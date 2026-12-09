@@ -1,0 +1,22 @@
+collecting ... collected 18 items
+
+tests/test_duties.py::test_reads_only_declared_task_fields PASSED        [  5%]
+tests/test_duties.py::test_derived_graph_equals_release_graph[bank] PASSED [ 11%]
+tests/test_duties.py::test_derived_graph_equals_release_graph[dmv] PASSED [ 16%]
+tests/test_duties.py::test_derived_graph_equals_release_graph[healthcare] PASSED [ 22%]
+tests/test_duties.py::test_derived_graph_equals_release_graph[hotel] PASSED [ 27%]
+tests/test_duties.py::test_derived_graph_equals_release_graph[library] PASSED [ 33%]
+tests/test_duties.py::test_derived_graph_equals_release_graph[online_market] PASSED [ 38%]
+tests/test_duties.py::test_derived_graph_equals_release_graph[university] PASSED [ 44%]
+tests/test_duties.py::test_open_duties_at_start_and_after_calls PASSED   [ 50%]
+tests/test_duties.py::test_prerequisites_of_non_goal_tools PASSED        [ 55%]
+tests/test_duties.py::test_errored_call_does_not_discharge PASSED        [ 61%]
+tests/test_duties.py::test_binding_from_known_values PASSED              [ 66%]
+tests/test_duties.py::test_flag_matches_dirgraph[calls0-True] PASSED     [ 72%]
+tests/test_duties.py::test_flag_matches_dirgraph[calls1-False] PASSED    [ 77%]
+tests/test_duties.py::test_flag_matches_dirgraph[calls2-False] PASSED    [ 83%]
+tests/test_duties.py::test_flag_matches_dirgraph[calls3-False] PASSED    [ 88%]
+tests/test_duties.py::test_outputs_ignore_label_and_oracle_fields PASSED [ 94%]
+tests/test_duties.py::test_hint_lists_open_duties_and_drops_unlisted_branches PASSED [100%]
+
+============================== 18 passed in 3.32s ==============================

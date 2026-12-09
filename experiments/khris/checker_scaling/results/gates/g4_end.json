@@ -1,0 +1,1715 @@
+{
+ "PASS": true,
+ "processes": [
+  {
+   "file": "results/gates/g3_end_run1/AC.jsonl",
+   "start_ns": 42.0,
+   "end_ns": 42.0,
+   "ok": true
+  },
+  {
+   "file": "results/gates/g3_end_run1/AC_LTL.jsonl",
+   "start_ns": 42.0,
+   "end_ns": 42.0,
+   "ok": true
+  },
+  {
+   "file": "results/gates/g3_end_run1/CA_G.jsonl",
+   "start_ns": 83.0,
+   "end_ns": 83.0,
+   "ok": true
+  },
+  {
+   "file": "results/gates/g3_end_run1/CA_L.jsonl",
+   "start_ns": 42.0,
+   "end_ns": 42.0,
+   "ok": true
+  },
+  {
+   "file": "results/gates/g3_end_run2/AC.jsonl",
+   "start_ns": 42.0,
+   "end_ns": 42.0,
+   "ok": true
+  },
+  {
+   "file": "results/gates/g3_end_run2/AC_LTL.jsonl",
+   "start_ns": 83.0,
+   "end_ns": 42.0,
+   "ok": true
+  },
+  {
+   "file": "results/gates/g3_end_run2/CA_G.jsonl",
+   "start_ns": 83.0,
+   "end_ns": 83.0,
+   "ok": true
+  },
+  {
+   "file": "results/gates/g3_end_run2/CA_L.jsonl",
+   "start_ns": 42.0,
+   "end_ns": 42.0,
+   "ok": true
+  },
+  {
+   "file": "results/sweep/AC.jsonl",
+   "start_ns": 83.0,
+   "end_ns": 83.0,
+   "ok": true
+  },
+  {
+   "file": "results/sweep/AC_C.jsonl",
+   "start_ns": 83.0,
+   "end_ns": 42.0,
+   "ok": true
+  },
+  {
+   "file": "results/sweep/AC_LTL.jsonl",
+   "start_ns": 42.0,
+   "end_ns": 42.0,
+   "ok": true
+  },
+  {
+   "file": "results/sweep/CA_G.jsonl",
+   "start_ns": 83.0,
+   "end_ns": 42.0,
+   "ok": true
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "start_ns": 42.0,
+   "end_ns": 83.0,
+   "ok": true
+  }
+ ],
+ "flagged": [
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 64,
+   "K": 16,
+   "T": 16,
+   "median_ns": 687.5,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 128,
+   "K": 16,
+   "T": 16,
+   "median_ns": 625.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 16,
+   "T": 16,
+   "median_ns": 687.5,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 32,
+   "T": 16,
+   "median_ns": 708.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 8,
+   "T": 16,
+   "median_ns": 583.5,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 16,
+   "T": 64,
+   "median_ns": 583.5,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 8,
+   "T": 16,
+   "median_ns": 625.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 64,
+   "T": 16,
+   "median_ns": 750.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 64,
+   "T": 16,
+   "median_ns": 708.5,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 16,
+   "T": 4,
+   "median_ns": 625.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 1,
+   "T": 4,
+   "median_ns": 646.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 32,
+   "T": 16,
+   "median_ns": 625.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 16,
+   "T": 16,
+   "median_ns": 687.5,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 32,
+   "T": 16,
+   "median_ns": 708.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 16,
+   "T": 8,
+   "median_ns": 667.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 1,
+   "T": 64,
+   "median_ns": 645.5,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 16,
+   "T": 0,
+   "median_ns": 584.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 8,
+   "T": 16,
+   "median_ns": 645.5,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 2,
+   "T": 16,
+   "median_ns": 625.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 64,
+   "T": 16,
+   "median_ns": 687.5,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 32,
+   "T": 16,
+   "median_ns": 604.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 256,
+   "K": 16,
+   "T": 16,
+   "median_ns": 583.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 4,
+   "T": 4,
+   "median_ns": 687.5,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 2,
+   "T": 16,
+   "median_ns": 604.5,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 4,
+   "T": 0,
+   "median_ns": 625.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 16,
+   "T": 128,
+   "median_ns": 625.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 2,
+   "T": 16,
+   "median_ns": 666.5,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 4,
+   "T": 256,
+   "median_ns": 583.5,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 4,
+   "T": 64,
+   "median_ns": 646.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 1,
+   "T": 16,
+   "median_ns": 625.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 4,
+   "T": 16,
+   "median_ns": 583.5,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 16,
+   "T": 16,
+   "median_ns": 625.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 16,
+   "T": 1,
+   "median_ns": 625.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 16,
+   "T": 256,
+   "median_ns": 625.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 64,
+   "T": 64,
+   "median_ns": 667.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 16,
+   "T": 2,
+   "median_ns": 667.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 16,
+   "K": 16,
+   "T": 16,
+   "median_ns": 625.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 16,
+   "T": 16,
+   "median_ns": 666.5,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 2,
+   "T": 16,
+   "median_ns": 604.5,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 1,
+   "T": 256,
+   "median_ns": 542.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 64,
+   "T": 0,
+   "median_ns": 687.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 16,
+   "T": 16,
+   "median_ns": 625.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 128,
+   "T": 16,
+   "median_ns": 750.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 16,
+   "T": 16,
+   "median_ns": 646.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 128,
+   "T": 16,
+   "median_ns": 770.5,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 64,
+   "T": 256,
+   "median_ns": 708.5,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 16,
+   "T": 16,
+   "median_ns": 666.5,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 64,
+   "T": 16,
+   "median_ns": 667.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 16,
+   "T": 16,
+   "median_ns": 709.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 16,
+   "T": 16,
+   "median_ns": 645.5,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 8,
+   "T": 16,
+   "median_ns": 666.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 8,
+   "K": 16,
+   "T": 16,
+   "median_ns": 625.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 64,
+   "T": 4,
+   "median_ns": 750.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 4,
+   "T": 16,
+   "median_ns": 583.5,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 16,
+   "T": 32,
+   "median_ns": 625.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 16,
+   "T": 16,
+   "median_ns": 625.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 1,
+   "T": 16,
+   "median_ns": 584.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 1,
+   "T": 0,
+   "median_ns": 625.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 1,
+   "T": 16,
+   "median_ns": 583.5,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 4,
+   "T": 16,
+   "median_ns": 584.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 1,
+   "T": 16,
+   "median_ns": 583.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 4,
+   "T": 16,
+   "median_ns": 584.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 16,
+   "T": 16,
+   "median_ns": 625.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 16,
+   "T": 128,
+   "median_ns": 583.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 1,
+   "T": 16,
+   "median_ns": 750.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 32,
+   "T": 16,
+   "median_ns": 708.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 16,
+   "T": 16,
+   "median_ns": 667.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 2,
+   "T": 16,
+   "median_ns": 646.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 128,
+   "K": 16,
+   "T": 16,
+   "median_ns": 625.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 16,
+   "T": 8,
+   "median_ns": 666.5,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 128,
+   "T": 16,
+   "median_ns": 791.5,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 64,
+   "T": 16,
+   "median_ns": 750.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 4,
+   "T": 16,
+   "median_ns": 583.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 16,
+   "T": 16,
+   "median_ns": 687.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 256,
+   "K": 16,
+   "T": 16,
+   "median_ns": 666.5,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 64,
+   "T": 16,
+   "median_ns": 667.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 8,
+   "T": 16,
+   "median_ns": 625.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 16,
+   "T": 64,
+   "median_ns": 646.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 16,
+   "T": 16,
+   "median_ns": 750.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 32,
+   "T": 16,
+   "median_ns": 666.5,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 16,
+   "T": 16,
+   "median_ns": 625.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 16,
+   "T": 16,
+   "median_ns": 667.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 32,
+   "T": 16,
+   "median_ns": 625.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 16,
+   "T": 4,
+   "median_ns": 667.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 8,
+   "K": 16,
+   "T": 16,
+   "median_ns": 625.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 128,
+   "T": 16,
+   "median_ns": 792.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 16,
+   "T": 16,
+   "median_ns": 625.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 16,
+   "T": 256,
+   "median_ns": 646.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 64,
+   "T": 16,
+   "median_ns": 666.5,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 1,
+   "T": 16,
+   "median_ns": 583.5,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 8,
+   "T": 16,
+   "median_ns": 645.5,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 16,
+   "T": 32,
+   "median_ns": 625.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 4,
+   "T": 16,
+   "median_ns": 625.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 2,
+   "T": 16,
+   "median_ns": 625.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 4,
+   "T": 16,
+   "median_ns": 625.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 64,
+   "T": 16,
+   "median_ns": 709.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 128,
+   "T": 16,
+   "median_ns": 812.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 8,
+   "T": 16,
+   "median_ns": 625.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 16,
+   "T": 16,
+   "median_ns": 625.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 8,
+   "T": 16,
+   "median_ns": 666.5,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 32,
+   "T": 16,
+   "median_ns": 625.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 16,
+   "T": 0,
+   "median_ns": 667.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 1,
+   "T": 16,
+   "median_ns": 687.5,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 16,
+   "T": 1,
+   "median_ns": 625.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 2,
+   "T": 16,
+   "median_ns": 604.5,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 16,
+   "T": 16,
+   "median_ns": 625.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 16,
+   "T": 2,
+   "median_ns": 625.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 4,
+   "T": 16,
+   "median_ns": 625.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 16,
+   "K": 16,
+   "T": 16,
+   "median_ns": 625.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 64,
+   "K": 16,
+   "T": 16,
+   "median_ns": 645.5,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 16,
+   "T": 16,
+   "median_ns": 708.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 2,
+   "T": 16,
+   "median_ns": 645.5,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 1,
+   "T": 16,
+   "median_ns": 583.5,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 8,
+   "T": 16,
+   "median_ns": 666.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 8,
+   "T": 16,
+   "median_ns": 646.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 16,
+   "T": 2,
+   "median_ns": 625.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 16,
+   "T": 16,
+   "median_ns": 667.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 4,
+   "T": 16,
+   "median_ns": 667.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 2,
+   "T": 16,
+   "median_ns": 666.5,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 8,
+   "T": 16,
+   "median_ns": 625.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 128,
+   "T": 16,
+   "median_ns": 770.5,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 16,
+   "T": 32,
+   "median_ns": 666.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 1,
+   "T": 16,
+   "median_ns": 625.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 256,
+   "K": 16,
+   "T": 16,
+   "median_ns": 625.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 128,
+   "T": 16,
+   "median_ns": 770.5,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 2,
+   "T": 16,
+   "median_ns": 667.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 16,
+   "T": 16,
+   "median_ns": 625.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 16,
+   "T": 16,
+   "median_ns": 666.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 4,
+   "T": 16,
+   "median_ns": 583.5,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 64,
+   "T": 16,
+   "median_ns": 750.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 8,
+   "T": 16,
+   "median_ns": 646.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 64,
+   "T": 16,
+   "median_ns": 645.5,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 16,
+   "T": 256,
+   "median_ns": 666.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 32,
+   "T": 16,
+   "median_ns": 666.5,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 16,
+   "T": 0,
+   "median_ns": 667.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 4,
+   "T": 16,
+   "median_ns": 625.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 16,
+   "K": 16,
+   "T": 16,
+   "median_ns": 667.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 16,
+   "T": 16,
+   "median_ns": 708.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 128,
+   "K": 16,
+   "T": 16,
+   "median_ns": 687.5,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 2,
+   "T": 16,
+   "median_ns": 708.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 16,
+   "T": 4,
+   "median_ns": 625.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 16,
+   "T": 16,
+   "median_ns": 625.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 1,
+   "T": 16,
+   "median_ns": 646.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 32,
+   "T": 16,
+   "median_ns": 625.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 4,
+   "T": 16,
+   "median_ns": 667.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 16,
+   "T": 1,
+   "median_ns": 667.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 16,
+   "T": 16,
+   "median_ns": 667.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 16,
+   "T": 16,
+   "median_ns": 645.5,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 64,
+   "T": 16,
+   "median_ns": 791.5,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 16,
+   "T": 16,
+   "median_ns": 666.5,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 1,
+   "T": 16,
+   "median_ns": 625.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 32,
+   "T": 16,
+   "median_ns": 645.5,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 16,
+   "T": 16,
+   "median_ns": 708.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 64,
+   "T": 16,
+   "median_ns": 729.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 16,
+   "T": 16,
+   "median_ns": 625.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 16,
+   "T": 64,
+   "median_ns": 666.5,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 16,
+   "T": 8,
+   "median_ns": 625.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 32,
+   "T": 16,
+   "median_ns": 666.5,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 8,
+   "K": 16,
+   "T": 16,
+   "median_ns": 584.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 16,
+   "T": 128,
+   "median_ns": 750.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 1,
+   "T": 16,
+   "median_ns": 666.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 2,
+   "T": 16,
+   "median_ns": 625.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/sweep/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 64,
+   "K": 16,
+   "T": 16,
+   "median_ns": 604.5,
+   "floor_ns": 83.0
+  }
+ ]
+}

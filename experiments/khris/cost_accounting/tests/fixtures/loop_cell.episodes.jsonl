@@ -1,0 +1,1 @@
+{"domain": "bank", "id": "t#0", "arm": "BLOCK", "catalog": "native", "seconds": 5.0, "error": null, "model": "4b", "cell": "4b_BLOCK_native_cuda", "meta": "{'machine': {'device': 'cuda', 'host': 'h'}, 'gpu': 'NVIDIA L40S', 'prefix_reuse': True, 'dtype': 'float32'}", "counts": {}}

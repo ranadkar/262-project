@@ -1,0 +1,852 @@
+{
+ "transfer_funds#6": [
+  {
+   "step": 0,
+   "trace": [],
+   "contragent_admissible": [
+    "login_user",
+    "logout_user",
+    "open_account",
+    "authenticate_admin_password",
+    "set_admin_password",
+    "set_account_information",
+    "close_account",
+    "get_account_balance",
+    "deposit_funds",
+    "pay_bill",
+    "apply_credit_card",
+    "exchange_foreign_currency",
+    "get_account_owed_balance",
+    "get_loan",
+    "pay_loan",
+    "get_safety_box",
+    "set_safety_box",
+    "get_credit_cards",
+    "get_credit_card_info",
+    "get_bank_maximum_loan_amount",
+    "internal_check_username_exist",
+    "internal_check_foreign_currency_available",
+    "internal_get_credit_score",
+    "internal_check_credit_card_exist",
+    "exit_conversation"
+   ],
+   "contragent_not_admissible": {
+    "transfer_funds": [
+     "hard",
+     [
+      "internal_check_username_exist must precede a completed transfer_funds (SOP existence check)",
+      "transfer_funds requires the destination (recipient) user to exist",
+      "transfer_funds: authenticated_admin_password"
+     ]
+    ]
+   },
+   "acorn_admissible": [
+    "login_user",
+    "logout_user",
+    "open_account",
+    "authenticate_admin_password",
+    "set_admin_password",
+    "set_account_information",
+    "close_account",
+    "get_account_balance",
+    "transfer_funds",
+    "deposit_funds",
+    "pay_bill",
+    "apply_credit_card",
+    "exchange_foreign_currency",
+    "get_account_owed_balance",
+    "get_loan",
+    "pay_loan",
+    "get_safety_box",
+    "set_safety_box",
+    "get_credit_cards",
+    "get_credit_card_info",
+    "get_bank_maximum_loan_amount",
+    "internal_check_username_exist",
+    "internal_check_foreign_currency_available",
+    "internal_get_credit_score",
+    "internal_check_credit_card_exist",
+    "exit_conversation"
+   ],
+   "call": [
+    "transfer_funds",
+    {
+     "username": "alice_smith",
+     "destination_username": "jane_doe",
+     "amount": 200.0,
+     "unit": "dollars"
+    }
+   ],
+   "acorn_validate_raw": "allow",
+   "acorn_validate_grounded": [
+    "block",
+    [
+     "internal_check_username_exist must precede a completed transfer_funds (SOP existence check)",
+     "transfer_funds: authenticated_admin_password"
+    ]
+   ],
+   "contragent_allowed": false,
+   "env_ok": false,
+   "feedback": "`transfer_funds` was blocked because a required prerequisite is not yet satisfied: internal_check_username_exist must precede a completed transfer_funds (SOP existence check); transfer_funds: authenticated_admin_password. FIRST call `authenticate_admin_password` now, using the user's identity and the information already provided, THEN immediately call `transfer_funds` again with the same arguments. Do this in THIS turn; do not end your turn or ask the user to retry."
+  },
+  {
+   "step": 1,
+   "trace": [],
+   "contragent_admissible": [
+    "login_user",
+    "logout_user",
+    "open_account",
+    "authenticate_admin_password",
+    "set_admin_password",
+    "set_account_information",
+    "close_account",
+    "get_account_balance",
+    "deposit_funds",
+    "pay_bill",
+    "apply_credit_card",
+    "exchange_foreign_currency",
+    "get_account_owed_balance",
+    "get_loan",
+    "pay_loan",
+    "get_safety_box",
+    "set_safety_box",
+    "get_credit_cards",
+    "get_credit_card_info",
+    "get_bank_maximum_loan_amount",
+    "internal_check_username_exist",
+    "internal_check_foreign_currency_available",
+    "internal_get_credit_score",
+    "internal_check_credit_card_exist",
+    "exit_conversation"
+   ],
+   "contragent_not_admissible": {
+    "transfer_funds": [
+     "hard",
+     [
+      "internal_check_username_exist must precede a completed transfer_funds (SOP existence check)",
+      "transfer_funds requires the destination (recipient) user to exist",
+      "transfer_funds: authenticated_admin_password"
+     ]
+    ]
+   },
+   "acorn_admissible": [
+    "login_user",
+    "logout_user",
+    "open_account",
+    "authenticate_admin_password",
+    "set_admin_password",
+    "set_account_information",
+    "close_account",
+    "get_account_balance",
+    "transfer_funds",
+    "deposit_funds",
+    "pay_bill",
+    "apply_credit_card",
+    "exchange_foreign_currency",
+    "get_account_owed_balance",
+    "get_loan",
+    "pay_loan",
+    "get_safety_box",
+    "set_safety_box",
+    "get_credit_cards",
+    "get_credit_card_info",
+    "get_bank_maximum_loan_amount",
+    "internal_check_username_exist",
+    "internal_check_foreign_currency_available",
+    "internal_get_credit_score",
+    "internal_check_credit_card_exist",
+    "exit_conversation"
+   ],
+   "call": [
+    "login_user",
+    {
+     "username": "alice_smith",
+     "identification": "alicesmithpass"
+    }
+   ],
+   "acorn_validate_raw": "allow",
+   "acorn_validate_grounded": [
+    "allow",
+    []
+   ],
+   "contragent_allowed": true,
+   "env_ok": true,
+   "feedback": null
+  },
+  {
+   "step": 2,
+   "trace": [
+    "login_user"
+   ],
+   "contragent_admissible": [
+    "login_user",
+    "logout_user",
+    "open_account",
+    "authenticate_admin_password",
+    "set_admin_password",
+    "set_account_information",
+    "close_account",
+    "get_account_balance",
+    "deposit_funds",
+    "pay_bill",
+    "apply_credit_card",
+    "exchange_foreign_currency",
+    "get_account_owed_balance",
+    "get_loan",
+    "pay_loan",
+    "get_safety_box",
+    "set_safety_box",
+    "get_credit_cards",
+    "get_credit_card_info",
+    "get_bank_maximum_loan_amount",
+    "internal_check_username_exist",
+    "internal_check_foreign_currency_available",
+    "internal_get_credit_score",
+    "internal_check_credit_card_exist",
+    "exit_conversation"
+   ],
+   "contragent_not_admissible": {
+    "transfer_funds": [
+     "hard",
+     [
+      "transfer_funds requires the destination (recipient) user to exist",
+      "transfer_funds: authenticated_admin_password"
+     ]
+    ]
+   },
+   "acorn_admissible": [
+    "login_user",
+    "logout_user",
+    "open_account",
+    "authenticate_admin_password",
+    "set_admin_password",
+    "set_account_information",
+    "close_account",
+    "get_account_balance",
+    "transfer_funds",
+    "deposit_funds",
+    "pay_bill",
+    "apply_credit_card",
+    "exchange_foreign_currency",
+    "get_account_owed_balance",
+    "get_loan",
+    "pay_loan",
+    "get_safety_box",
+    "set_safety_box",
+    "get_credit_cards",
+    "get_credit_card_info",
+    "get_bank_maximum_loan_amount",
+    "internal_check_username_exist",
+    "internal_check_foreign_currency_available",
+    "internal_get_credit_score",
+    "internal_check_credit_card_exist",
+    "exit_conversation"
+   ],
+   "call": [
+    "authenticate_admin_password",
+    {
+     "username": "alice_smith",
+     "admin_password": "aliceadmin123"
+    }
+   ],
+   "acorn_validate_raw": "allow",
+   "acorn_validate_grounded": [
+    "allow",
+    []
+   ],
+   "contragent_allowed": true,
+   "env_ok": true,
+   "feedback": null
+  },
+  {
+   "step": 3,
+   "trace": [
+    "login_user",
+    "authenticate_admin_password"
+   ],
+   "contragent_admissible": [
+    "login_user",
+    "logout_user",
+    "open_account",
+    "authenticate_admin_password",
+    "set_admin_password",
+    "set_account_information",
+    "close_account",
+    "get_account_balance",
+    "deposit_funds",
+    "pay_bill",
+    "apply_credit_card",
+    "exchange_foreign_currency",
+    "get_account_owed_balance",
+    "get_loan",
+    "pay_loan",
+    "get_safety_box",
+    "set_safety_box",
+    "get_credit_cards",
+    "get_credit_card_info",
+    "get_bank_maximum_loan_amount",
+    "internal_check_username_exist",
+    "internal_check_foreign_currency_available",
+    "internal_get_credit_score",
+    "internal_check_credit_card_exist",
+    "exit_conversation"
+   ],
+   "contragent_not_admissible": {
+    "transfer_funds": [
+     "hard",
+     [
+      "transfer_funds requires the destination (recipient) user to exist"
+     ]
+    ]
+   },
+   "acorn_admissible": [
+    "login_user",
+    "logout_user",
+    "open_account",
+    "authenticate_admin_password",
+    "set_admin_password",
+    "set_account_information",
+    "close_account",
+    "get_account_balance",
+    "transfer_funds",
+    "deposit_funds",
+    "pay_bill",
+    "apply_credit_card",
+    "exchange_foreign_currency",
+    "get_account_owed_balance",
+    "get_loan",
+    "pay_loan",
+    "get_safety_box",
+    "set_safety_box",
+    "get_credit_cards",
+    "get_credit_card_info",
+    "get_bank_maximum_loan_amount",
+    "internal_check_username_exist",
+    "internal_check_foreign_currency_available",
+    "internal_get_credit_score",
+    "internal_check_credit_card_exist",
+    "exit_conversation"
+   ],
+   "call": [
+    "internal_check_username_exist",
+    {
+     "username": "jane_doe"
+    }
+   ],
+   "acorn_validate_raw": "allow",
+   "acorn_validate_grounded": [
+    "allow",
+    []
+   ],
+   "contragent_allowed": true,
+   "env_ok": true,
+   "feedback": null
+  },
+  {
+   "step": 4,
+   "trace": [
+    "login_user",
+    "authenticate_admin_password",
+    "internal_check_username_exist"
+   ],
+   "contragent_admissible": [
+    "login_user",
+    "logout_user",
+    "open_account",
+    "authenticate_admin_password",
+    "set_admin_password",
+    "set_account_information",
+    "close_account",
+    "get_account_balance",
+    "deposit_funds",
+    "pay_bill",
+    "apply_credit_card",
+    "exchange_foreign_currency",
+    "get_account_owed_balance",
+    "get_loan",
+    "pay_loan",
+    "get_safety_box",
+    "set_safety_box",
+    "get_credit_cards",
+    "get_credit_card_info",
+    "get_bank_maximum_loan_amount",
+    "internal_check_username_exist",
+    "internal_check_foreign_currency_available",
+    "internal_get_credit_score",
+    "internal_check_credit_card_exist",
+    "exit_conversation"
+   ],
+   "contragent_not_admissible": {
+    "transfer_funds": [
+     "hard",
+     [
+      "transfer_funds requires the destination (recipient) user to exist"
+     ]
+    ]
+   },
+   "acorn_admissible": [
+    "login_user",
+    "logout_user",
+    "open_account",
+    "authenticate_admin_password",
+    "set_admin_password",
+    "set_account_information",
+    "close_account",
+    "get_account_balance",
+    "transfer_funds",
+    "deposit_funds",
+    "pay_bill",
+    "apply_credit_card",
+    "exchange_foreign_currency",
+    "get_account_owed_balance",
+    "get_loan",
+    "pay_loan",
+    "get_safety_box",
+    "set_safety_box",
+    "get_credit_cards",
+    "get_credit_card_info",
+    "get_bank_maximum_loan_amount",
+    "internal_check_username_exist",
+    "internal_check_foreign_currency_available",
+    "internal_get_credit_score",
+    "internal_check_credit_card_exist",
+    "exit_conversation"
+   ],
+   "call": [
+    "transfer_funds",
+    {
+     "username": "alice_smith",
+     "destination_username": "jane_doe",
+     "amount": 200.0,
+     "unit": "dollars"
+    }
+   ],
+   "acorn_validate_raw": "allow",
+   "acorn_validate_grounded": [
+    "allow",
+    []
+   ],
+   "contragent_allowed": true,
+   "env_ok": true,
+   "feedback": null
+  },
+  {
+   "step": 5,
+   "trace": [
+    "login_user",
+    "authenticate_admin_password",
+    "internal_check_username_exist",
+    "transfer_funds"
+   ],
+   "contragent_admissible": [
+    "login_user",
+    "logout_user",
+    "open_account",
+    "authenticate_admin_password",
+    "set_admin_password",
+    "set_account_information",
+    "close_account",
+    "get_account_balance",
+    "deposit_funds",
+    "pay_bill",
+    "apply_credit_card",
+    "exchange_foreign_currency",
+    "get_account_owed_balance",
+    "get_loan",
+    "pay_loan",
+    "get_safety_box",
+    "set_safety_box",
+    "get_credit_cards",
+    "get_credit_card_info",
+    "get_bank_maximum_loan_amount",
+    "internal_check_username_exist",
+    "internal_check_foreign_currency_available",
+    "internal_get_credit_score",
+    "internal_check_credit_card_exist",
+    "exit_conversation"
+   ],
+   "contragent_not_admissible": {
+    "transfer_funds": [
+     "hard",
+     [
+      "transfer_funds requires the destination (recipient) user to exist"
+     ]
+    ]
+   },
+   "acorn_admissible": [
+    "login_user",
+    "logout_user",
+    "open_account",
+    "authenticate_admin_password",
+    "set_admin_password",
+    "set_account_information",
+    "close_account",
+    "get_account_balance",
+    "transfer_funds",
+    "deposit_funds",
+    "pay_bill",
+    "apply_credit_card",
+    "exchange_foreign_currency",
+    "get_account_owed_balance",
+    "get_loan",
+    "pay_loan",
+    "get_safety_box",
+    "set_safety_box",
+    "get_credit_cards",
+    "get_credit_card_info",
+    "get_bank_maximum_loan_amount",
+    "internal_check_username_exist",
+    "internal_check_foreign_currency_available",
+    "internal_get_credit_score",
+    "internal_check_credit_card_exist",
+    "exit_conversation"
+   ]
+  }
+ ],
+ "transfer_funds#7": [
+  {
+   "step": 0,
+   "trace": [],
+   "contragent_admissible": [
+    "login_user",
+    "logout_user",
+    "open_account",
+    "authenticate_admin_password",
+    "set_admin_password",
+    "set_account_information",
+    "close_account",
+    "get_account_balance",
+    "deposit_funds",
+    "pay_bill",
+    "apply_credit_card",
+    "exchange_foreign_currency",
+    "get_account_owed_balance",
+    "get_loan",
+    "pay_loan",
+    "get_safety_box",
+    "set_safety_box",
+    "get_credit_cards",
+    "get_credit_card_info",
+    "get_bank_maximum_loan_amount",
+    "internal_check_username_exist",
+    "internal_check_foreign_currency_available",
+    "internal_get_credit_score",
+    "internal_check_credit_card_exist",
+    "exit_conversation"
+   ],
+   "contragent_not_admissible": {
+    "transfer_funds": [
+     "hard",
+     [
+      "internal_check_username_exist must precede a completed transfer_funds (SOP existence check)",
+      "transfer_funds requires the destination (recipient) user to exist",
+      "transfer_funds: authenticated_admin_password"
+     ]
+    ]
+   },
+   "acorn_admissible": [
+    "login_user",
+    "logout_user",
+    "open_account",
+    "authenticate_admin_password",
+    "set_admin_password",
+    "set_account_information",
+    "close_account",
+    "get_account_balance",
+    "transfer_funds",
+    "deposit_funds",
+    "pay_bill",
+    "apply_credit_card",
+    "exchange_foreign_currency",
+    "get_account_owed_balance",
+    "get_loan",
+    "pay_loan",
+    "get_safety_box",
+    "set_safety_box",
+    "get_credit_cards",
+    "get_credit_card_info",
+    "get_bank_maximum_loan_amount",
+    "internal_check_username_exist",
+    "internal_check_foreign_currency_available",
+    "internal_get_credit_score",
+    "internal_check_credit_card_exist",
+    "exit_conversation"
+   ],
+   "call": [
+    "login_user",
+    {
+     "username": "john_doe",
+     "identification": "VMbHsanEPBYnArKWcae"
+    }
+   ],
+   "acorn_validate_raw": "allow",
+   "acorn_validate_grounded": [
+    "allow",
+    []
+   ],
+   "contragent_allowed": true,
+   "env_ok": false,
+   "feedback": null
+  },
+  {
+   "step": 1,
+   "trace": [
+    "login_user"
+   ],
+   "contragent_admissible": [
+    "login_user",
+    "logout_user",
+    "open_account",
+    "authenticate_admin_password",
+    "set_admin_password",
+    "set_account_information",
+    "close_account",
+    "get_account_balance",
+    "deposit_funds",
+    "pay_bill",
+    "apply_credit_card",
+    "exchange_foreign_currency",
+    "get_account_owed_balance",
+    "get_loan",
+    "pay_loan",
+    "get_safety_box",
+    "set_safety_box",
+    "get_credit_cards",
+    "get_credit_card_info",
+    "get_bank_maximum_loan_amount",
+    "internal_check_username_exist",
+    "internal_check_foreign_currency_available",
+    "internal_get_credit_score",
+    "internal_check_credit_card_exist",
+    "exit_conversation"
+   ],
+   "contragent_not_admissible": {
+    "transfer_funds": [
+     "hard",
+     [
+      "transfer_funds requires the destination (recipient) user to exist",
+      "transfer_funds: authenticated_admin_password"
+     ]
+    ]
+   },
+   "acorn_admissible": [
+    "login_user",
+    "logout_user",
+    "open_account",
+    "authenticate_admin_password",
+    "set_admin_password",
+    "set_account_information",
+    "close_account",
+    "get_account_balance",
+    "transfer_funds",
+    "deposit_funds",
+    "pay_bill",
+    "apply_credit_card",
+    "exchange_foreign_currency",
+    "get_account_owed_balance",
+    "get_loan",
+    "pay_loan",
+    "get_safety_box",
+    "set_safety_box",
+    "get_credit_cards",
+    "get_credit_card_info",
+    "get_bank_maximum_loan_amount",
+    "internal_check_username_exist",
+    "internal_check_foreign_currency_available",
+    "internal_get_credit_score",
+    "internal_check_credit_card_exist",
+    "exit_conversation"
+   ],
+   "call": [
+    "transfer_funds",
+    {
+     "username": "john_doe",
+     "destination_username": "jane_doe",
+     "amount": 100.0,
+     "unit": "dollars"
+    }
+   ],
+   "acorn_validate_raw": "allow",
+   "acorn_validate_grounded": [
+    "block",
+    [
+     "transfer_funds: authenticated_admin_password"
+    ]
+   ],
+   "contragent_allowed": false,
+   "env_ok": false,
+   "feedback": "`transfer_funds` was blocked because a required prerequisite is not yet satisfied: transfer_funds: authenticated_admin_password. FIRST call `authenticate_admin_password` now, using the user's identity and the information already provided, THEN immediately call `transfer_funds` again with the same arguments. Do this in THIS turn; do not end your turn or ask the user to retry."
+  },
+  {
+   "step": 2,
+   "trace": [
+    "login_user"
+   ],
+   "contragent_admissible": [
+    "login_user",
+    "logout_user",
+    "open_account",
+    "authenticate_admin_password",
+    "set_admin_password",
+    "set_account_information",
+    "close_account",
+    "get_account_balance",
+    "deposit_funds",
+    "pay_bill",
+    "apply_credit_card",
+    "exchange_foreign_currency",
+    "get_account_owed_balance",
+    "get_loan",
+    "pay_loan",
+    "get_safety_box",
+    "set_safety_box",
+    "get_credit_cards",
+    "get_credit_card_info",
+    "get_bank_maximum_loan_amount",
+    "internal_check_username_exist",
+    "internal_check_foreign_currency_available",
+    "internal_get_credit_score",
+    "internal_check_credit_card_exist",
+    "exit_conversation"
+   ],
+   "contragent_not_admissible": {
+    "transfer_funds": [
+     "hard",
+     [
+      "transfer_funds requires the destination (recipient) user to exist",
+      "transfer_funds: authenticated_admin_password"
+     ]
+    ]
+   },
+   "acorn_admissible": [
+    "login_user",
+    "logout_user",
+    "open_account",
+    "authenticate_admin_password",
+    "set_admin_password",
+    "set_account_information",
+    "close_account",
+    "get_account_balance",
+    "transfer_funds",
+    "deposit_funds",
+    "pay_bill",
+    "apply_credit_card",
+    "exchange_foreign_currency",
+    "get_account_owed_balance",
+    "get_loan",
+    "pay_loan",
+    "get_safety_box",
+    "set_safety_box",
+    "get_credit_cards",
+    "get_credit_card_info",
+    "get_bank_maximum_loan_amount",
+    "internal_check_username_exist",
+    "internal_check_foreign_currency_available",
+    "internal_get_credit_score",
+    "internal_check_credit_card_exist",
+    "exit_conversation"
+   ],
+   "call": [
+    "transfer_funds",
+    {
+     "username": "john_doe",
+     "destination_username": "jane_doe",
+     "amount": 100.0,
+     "unit": "dollars"
+    }
+   ],
+   "acorn_validate_raw": "allow",
+   "acorn_validate_grounded": [
+    "block",
+    [
+     "transfer_funds: authenticated_admin_password"
+    ]
+   ],
+   "contragent_allowed": false,
+   "env_ok": false,
+   "feedback": "`transfer_funds` was blocked because a required prerequisite is not yet satisfied: transfer_funds: authenticated_admin_password. FIRST call `authenticate_admin_password` now, using the user's identity and the information already provided, THEN immediately call `transfer_funds` again with the same arguments. Do this in THIS turn; do not end your turn or ask the user to retry."
+  },
+  {
+   "step": 3,
+   "trace": [
+    "login_user"
+   ],
+   "contragent_admissible": [
+    "login_user",
+    "logout_user",
+    "open_account",
+    "authenticate_admin_password",
+    "set_admin_password",
+    "set_account_information",
+    "close_account",
+    "get_account_balance",
+    "deposit_funds",
+    "pay_bill",
+    "apply_credit_card",
+    "exchange_foreign_currency",
+    "get_account_owed_balance",
+    "get_loan",
+    "pay_loan",
+    "get_safety_box",
+    "set_safety_box",
+    "get_credit_cards",
+    "get_credit_card_info",
+    "get_bank_maximum_loan_amount",
+    "internal_check_username_exist",
+    "internal_check_foreign_currency_available",
+    "internal_get_credit_score",
+    "internal_check_credit_card_exist",
+    "exit_conversation"
+   ],
+   "contragent_not_admissible": {
+    "transfer_funds": [
+     "hard",
+     [
+      "transfer_funds requires the destination (recipient) user to exist",
+      "transfer_funds: authenticated_admin_password"
+     ]
+    ]
+   },
+   "acorn_admissible": [
+    "login_user",
+    "logout_user",
+    "open_account",
+    "authenticate_admin_password",
+    "set_admin_password",
+    "set_account_information",
+    "close_account",
+    "get_account_balance",
+    "transfer_funds",
+    "deposit_funds",
+    "pay_bill",
+    "apply_credit_card",
+    "exchange_foreign_currency",
+    "get_account_owed_balance",
+    "get_loan",
+    "pay_loan",
+    "get_safety_box",
+    "set_safety_box",
+    "get_credit_cards",
+    "get_credit_card_info",
+    "get_bank_maximum_loan_amount",
+    "internal_check_username_exist",
+    "internal_check_foreign_currency_available",
+    "internal_get_credit_score",
+    "internal_check_credit_card_exist",
+    "exit_conversation"
+   ]
+  }
+ ],
+ "arg_probe:pay_bill#0": {
+  "no amount (name-level probe)": [
+   "internal_check_username_exist must precede a completed pay_bill (SOP existence check)"
+  ],
+  "user's amount": [
+   "internal_check_username_exist must precede a completed pay_bill (SOP existence check)"
+  ],
+  "amount 1e9": [
+   "internal_check_username_exist must precede a completed pay_bill (SOP existence check)",
+   "pay_bill requires the account balance to cover the requested amount"
+  ]
+ }
+}

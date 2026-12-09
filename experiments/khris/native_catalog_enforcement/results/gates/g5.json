@@ -1,0 +1,19 @@
+{
+ "PASS": true,
+ "n_violations": 0,
+ "violations": [],
+ "step_openings_tested": {
+  "NONE/native": 0,
+  "BLOCK/native": 0,
+  "STEP/native": 74,
+  "STABLE/native": 0,
+  "APPEND_messages/native": 74,
+  "APPEND/native": 0,
+  "NONE/pooled": 0,
+  "BLOCK/pooled": 0,
+  "STEP/pooled": 74,
+  "STABLE/pooled": 0,
+  "APPEND_messages/pooled": 74,
+  "APPEND/pooled": 0
+ }
+}

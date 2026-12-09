@@ -1,0 +1,7 @@
+{
+  "status": "complete",
+  "completed_at": "2026-10-05T10:20:45.767677+00:00",
+  "requests": 960,
+  "report_pages": 9,
+  "verification": "6 tests; 960-request counter/fixture audit; cache logit and KV equivalence diagnostic; all PDF pages visually inspected"
+}

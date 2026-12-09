@@ -1,0 +1,23 @@
+FF                                                                       [100%]
+=================================== FAILURES ===================================
+_________________ test_revised_default_precision_and_deadline __________________
+
+    def test_revised_default_precision_and_deadline():
+        args=inspect.signature(Engine.__init__).parameters
+>       assert args['dtype'].default==torch.float32
+E       assert torch.bfloat16 == torch.float32
+E        +  where torch.bfloat16 = <Parameter "dtype=torch.bfloat16">.default
+E        +  and   torch.float32 = torch.float32
+
+tests/test_float32_gates.py:7: AssertionError
+_____________ test_near_tie_rule_is_strict_and_only_one_is_allowed _____________
+
+    def test_near_tie_rule_is_strict_and_only_one_is_allowed():
+>       from scripts.gates import pair_passes
+E       ImportError: cannot import name 'pair_passes' from 'scripts.gates' (<capstone>/Experiments/KV1_tool_pic_pilot/scripts/gates.py)
+
+tests/test_float32_gates.py:11: ImportError
+=========================== short test summary info ============================
+FAILED tests/test_float32_gates.py::test_revised_default_precision_and_deadline
+FAILED tests/test_float32_gates.py::test_near_tie_rule_is_strict_and_only_one_is_allowed
+2 failed in 1.90s

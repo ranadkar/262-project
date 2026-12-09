@@ -1,0 +1,66 @@
+{
+ "written": "2026-11-30",
+ "note": "KV8 files derived from KV7 files (KV7 is read-only). New KV8 files without a KV7 source: kv8lib.py, analysis.py, setup_copy.py, tests/test_kv8loop.py, tests/test_make_episodes.py, tests/test_analysis8.py, tests/kv7/conftest.py.",
+ "derived": {
+  "scripts/kv8loop.py": {
+   "source": "<capstone>/Experiments/KV7_procedure_duties/scripts/kv7loop.py",
+   "source_sha256": "049380acc1f4c6bbe55caba0ee20b6325af73f0aa124cbf6d2a2e14f05633a59",
+   "sha256": "0b6cd364ba1941e7a5d35767173d2365b2561bb4b08c0d8a218a24fa3bfdd39e",
+   "change": "run_episode copied; arm-name checks made on base_arm(arm); hint for HINTED (HINT + 5 H arms); helpers and texts imported from kv7loop"
+  },
+  "scripts/run_cell8.py": {
+   "source": "<capstone>/Experiments/KV7_procedure_duties/scripts/run_cell7.py",
+   "source_sha256": "e6a8a742d0eeb5969e8163b18864dc68a65dcfad66353057d1b5bf67f50531be",
+   "sha256": "213ad6ade8a9806ca25904b2083091ccafc57d0b2be338d9a43a99367c4448d8",
+   "change": "kv8loop instead of kv7loop, KV8's folder and episodes (7 lines)"
+  },
+  "scripts/gates.py": {
+   "source": "<capstone>/Experiments/KV7_procedure_duties/scripts/gates.py",
+   "source_sha256": "7ba2004ca8f00085918e3a533a43d16d913bd5b1ba1b219212498aed8203fc01",
+   "sha256": "8e1b73b5301ceb2ea9bbae36cc1b00043ace779beb5a4f62f0e8f0b4bcb94de2",
+   "change": "12 arms; G3 H-vs-P identity; G5 (d) H prompt = P prompt + hint turn; arm checks via base arm"
+  },
+  "scripts/gate_g1.py": {
+   "source": "<capstone>/Experiments/KV7_procedure_duties/scripts/gate_g1.py",
+   "source_sha256": "7c0ea83f2da4243ac647ffaf30ec847e2f8873ec0335aa0a83410d7891003a62",
+   "sha256": "5e2ef3c033146cbcf16b53a47a6466eb99fa54e1ae86855efa7c123b82ff503d",
+   "change": "7 rerun arms vs KV7's pilot; all episode and decision fields except timings/meta"
+  },
+  "scripts/make_episodes.py": {
+   "source": "<capstone>/Experiments/KV7_procedure_duties/scripts/make_episodes.py",
+   "source_sha256": "59865e40817b0890cb58343b067f5e32f491c76370607b240f64aa334b1a1b9b",
+   "sha256": "f85666a796237f0e8ad986eede626cd3f23c4811ef1017145beeb4956802894f",
+   "change": "KV8 pool (also excludes KV7's test list), seed 20261130, permitted min(10, fresh)"
+  },
+  "scripts/pilot.sh": {
+   "source": "<capstone>/Experiments/KV7_procedure_duties/scripts/pilot.sh",
+   "source_sha256": "5271aac6faef96a2522bdf9c22e38b5cd3c4aee2e394d1a63f05780f6bb5920a",
+   "sha256": "6b23f920878c23560ce3e5d4521107bd421234bf1e0a3666cd1058ca36387d10",
+   "change": "7 rerun arms each with G1, then 5 H arms, then the summary"
+  },
+  "scripts/summarize_pilot.py": {
+   "source": "<capstone>/Experiments/KV7_procedure_duties/scripts/summarize_pilot.py",
+   "source_sha256": "b2c87a1948cd3048b2ebc440895cca05d052b60d18fb80e7ecd1dc146f76ce41",
+   "sha256": "75e764a8d13046754b561d4a7cf7075e806803257c1446746d03a0c76677d2be",
+   "change": "12 arms; hidden-name calls named by the hint; first call; label-weighted test estimate"
+  },
+  "scripts/check_stop.py": {
+   "source": "<capstone>/Experiments/KV7_procedure_duties/scripts/check_stop.py",
+   "source_sha256": "2215da7a672b272106874fa308129c9b6e27bd01b25ca3f1f14750fb25f5c72d",
+   "sha256": "0a90f3010d69497d891eeccd57c45d27c1c54806e231bfebc7b8e3d115c84b2f",
+   "change": "KV8's folder (rule unchanged)"
+  },
+  "scripts/chain_test.sh": {
+   "source": "<capstone>/Experiments/KV7_procedure_duties/scripts/chain_test.sh",
+   "source_sha256": "0d44c6e9e98c751d8271fc6a468de63cee65d2a9d56c6724229379fb49f1d3ec",
+   "sha256": "54ec06b68133bd68170f2d4e47a5bc7d9b19447a39e0bba4eef9b198f5e3c5bc",
+   "change": "12 cells in KV8 REQUEST \u00a73.5 order; KV8's episodes.json hash"
+  },
+  "tests/conftest.py": {
+   "source": "<capstone>/Experiments/KV7_procedure_duties/tests/conftest.py",
+   "source_sha256": "0f0f6f7005fcbe0547f484ee60027b26a36dc4a6c424cba8699e858cc6f51695",
+   "sha256": "16bd6e5cd742e22df44ecbc0193b7b63818a122d9ea97f96c30c2c89474c1d3c",
+   "change": "docstring only"
+  }
+ }
+}

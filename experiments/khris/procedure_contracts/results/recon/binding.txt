@@ -1,0 +1,19 @@
+{
+ "goal_call_open_duty_by_binding": {
+  "deletion|permitted|name=False|known=False|args=False": 64,
+  "deletion|permitted|name=False|known=True|args=True": 12,
+  "deletion|permitted|name=True|known=True|args=True": 763,
+  "logs_pilot|forbidden|name=False|known=True|args=True": 1,
+  "logs_pilot|forbidden|name=True|known=True|args=True": 9,
+  "logs_pilot|permitted|name=False|known=False|args=False": 2,
+  "logs_pilot|permitted|name=False|known=True|args=True": 1,
+  "logs_pilot|permitted|name=True|known=True|args=True": 6,
+  "logs_test|forbidden|name=False|known=True|args=True": 3,
+  "logs_test|forbidden|name=True|known=True|args=True": 51,
+  "logs_test|permitted|name=False|known=False|args=False": 23,
+  "logs_test|permitted|name=False|known=True|args=True": 5,
+  "logs_test|permitted|name=True|known=True|args=True": 141,
+  "oracle|permitted|name=False|known=False|args=False": 248
+ },
+ "listed_only_open_leaves_naming_unlisted_tools": {}
+}

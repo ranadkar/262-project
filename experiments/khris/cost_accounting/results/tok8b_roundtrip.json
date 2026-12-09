@@ -1,0 +1,28 @@
+{
+ "run_utc": "2026-12-08T05:28:59Z",
+ "tokenizer": "Qwen/Qwen3-4B-Instruct-2507 cdbee75f (local copy)",
+ "cells": {
+  "8b_STEP_M_native_na_cuda": {
+   "file": "results/cells/8b_STEP_M_native_na_cuda.prompts.jsonl.gz",
+   "sha256": "fe6532d0967f8416ff9b6c307bc7b605767047dde96d70a6da3ba3f62d66f7f1",
+   "prompts": 254,
+   "identical": 254,
+   "tokens": 486668,
+   "max_id": 151668,
+   "first_difference": null
+  },
+  "8b_STABLE_native_far_cuda": {
+   "file": "results/cells/8b_STABLE_native_far_cuda.prompts.jsonl.gz",
+   "sha256": "8f5834f6130fc6d373030482bce8b091d13910c0df73b8e2f13ad6176af4b7d4",
+   "prompts": 244,
+   "identical": 244,
+   "tokens": 803899,
+   "max_id": 151668,
+   "first_difference": null
+  }
+ },
+ "prompts": 498,
+ "identical": 498,
+ "tokens": 1290567,
+ "all_identical": true
+}

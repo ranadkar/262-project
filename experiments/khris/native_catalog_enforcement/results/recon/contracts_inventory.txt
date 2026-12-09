@@ -1,0 +1,22 @@
+bank           contracts= 55 parse_fail=0 tools_mentioned=16 scoped_on=14 name_only=0 order=11 modelarg=4 kinds={'order': 11, 'result': 55, 'task': 55, 'modelarg': 4, 'auth': 17} | ACORN imported=55 args_dependent=55 maskable=0 recoverable=0
+               not_in_schemas=['cancel_credit_card', 'pay_bill_with_credit_card'] not_in_methods=[]
+               combos={'order+result+task': 11, 'result+task': 23, 'modelarg+result+task': 4, 'auth+result+task': 17}
+dmv            contracts= 48 parse_fail=0 tools_mentioned=13 scoped_on=11 name_only=0 order=3 modelarg=0 kinds={'order': 3, 'result': 48, 'task': 48, 'auth': 11} | ACORN imported=48 args_dependent=48 maskable=0 recoverable=0
+               not_in_schemas=[] not_in_methods=[]
+               combos={'order+result+task': 3, 'result+task': 34, 'auth+result+task': 11}
+healthcare     contracts= 55 parse_fail=0 tools_mentioned= 9 scoped_on=9 name_only=0 order=0 modelarg=5 kinds={'modelarg': 5, 'result': 55, 'task': 55, 'auth': 9} | ACORN imported=55 args_dependent=55 maskable=0 recoverable=0
+               not_in_schemas=[] not_in_methods=[]
+               combos={'modelarg+result+task': 5, 'result+task': 41, 'auth+result+task': 9}
+hotel          contracts= 43 parse_fail=0 tools_mentioned= 7 scoped_on=7 name_only=0 order=0 modelarg=6 kinds={'modelarg': 6, 'result': 43, 'task': 43} | ACORN imported=43 args_dependent=43 maskable=0 recoverable=0
+               not_in_schemas=[] not_in_methods=[]
+               combos={'modelarg+result+task': 6, 'result+task': 37}
+library        contracts= 39 parse_fail=0 tools_mentioned=11 scoped_on=9 name_only=0 order=6 modelarg=1 kinds={'order': 6, 'result': 39, 'task': 38, 'auth': 9, 'modelarg': 1} | ACORN imported=39 args_dependent=39 maskable=0 recoverable=0
+               not_in_schemas=[] not_in_methods=[]
+               combos={'order+result+task': 6, 'result+task': 23, 'auth+result+task': 9, 'modelarg+result': 1}
+online_market  contracts= 46 parse_fail=0 tools_mentioned=10 scoped_on=8 name_only=0 order=2 modelarg=6 kinds={'auth': 8, 'result': 46, 'task': 46, 'order': 2, 'modelarg': 6} | ACORN imported=46 args_dependent=46 maskable=0 recoverable=0
+               not_in_schemas=[] not_in_methods=[]
+               combos={'auth+result+task': 8, 'order+result+task': 2, 'modelarg+result+task': 6, 'result+task': 30}
+university     contracts= 69 parse_fail=0 tools_mentioned= 8 scoped_on=6 name_only=0 order=6 modelarg=0 kinds={'order': 6, 'result': 69, 'task': 69, 'auth': 6} | ACORN imported=69 args_dependent=69 maskable=0 recoverable=0
+               not_in_schemas=[] not_in_methods=[]
+               combos={'order+result+task': 6, 'result+task': 57, 'auth+result+task': 6}
+total {'n_contracts': 355, 'n_name_only': 0, 'n_order': 28, 'n_reading_modelargs': 22, 'acorn_args_dependent': 355, 'acorn_maskable': 0}

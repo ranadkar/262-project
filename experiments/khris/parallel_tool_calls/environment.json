@@ -1,0 +1,45 @@
+{
+ "date": "2026-11-16",
+ "experiment": "P1",
+ "machine": "Apple M5 Max",
+ "memory_gb": 48,
+ "macos": "27.0.1",
+ "python": "3.12.10",
+ "model_inference": "none (replay of KV4/KV5 logs and scripted schedulers)",
+ "acorn_commit": "416bf9918025e98470d99da3180fe91b3cd37ee3",
+ "contragent_commit": "e517b35963bb405923fc627a8c3e49a8084011af",
+ "sopbench_source": "https://huggingface.co/datasets/amazon/sop-bench (data/<domain>/)",
+ "sopbench_sha256": {
+  "aircraft_inspection_sop/sop.txt": "83e22b9604827ba07b2a1790580a6af1a5a5427d6a80204cdc3303fd47bb941b",
+  "aircraft_inspection_sop/test_set_with_outputs.csv": "20646ee23b8c09a93945eeac0a47bc851bd32564bbf9584ab805e26d3367d0f2",
+  "aircraft_inspection_sop/toolspecs.json": "12ae40830defdbe563490852d5d55466d42fbbc895ceae72a82de1141c9809d3",
+  "content_flagging_sop/sop.txt": "472bd3613f3bae66362c0f0ab081854e6130297ba8c538b0a82697fa1d4cda75",
+  "content_flagging_sop/test_set_with_outputs.csv": "f87bf1450f35f711d3f551e1fcfe021ddf82bae63fe6af6420ba6ac4d2c6c6dd",
+  "content_flagging_sop/toolspecs.json": "b3c7b070c9d6119233a9208b50898386f7094802f5550bef26a9af77a8395812",
+  "customer_service_sop/sop.txt": "cadf1ea145a27efc4a48ad39a9c16ba833d5cd58bbda0c6a426754ea2be420f4",
+  "customer_service_sop/test_set_with_outputs.csv": "675ae521af8ff350878c45370247566d3f950af11234dfb758311cbe5ed39c3b",
+  "customer_service_sop/toolspecs.json": "a1a93219568789614cf5bb86c6c59af0367015df32be87c924405f4fab413562",
+  "patient_intake_sop/sop.txt": "b5b45e864da06fef5d3fb7d66bced5229c31e0a6e89e7507ac9c04168037b3e5",
+  "patient_intake_sop/test_set_with_outputs.csv": "07588389201e02a4f19a6bacf62b400951b01910f498892293b3f53a8b43bfca",
+  "patient_intake_sop/toolspecs.json": "4593535221fe78159cedd91c01feb0e996cae27e2d4e9b3bc419b01d0bc9c041",
+  "warehouse_package_inspection_sop/sop.txt": "95d636c7b226af57486d45b7a381bbc2125e8758bc0a26f568a1babecfdafbcd",
+  "warehouse_package_inspection_sop/test_set_with_outputs.csv": "aaa6cc652400f1baed275c3cd9f7c1198dc2ad0a3f767821150011b714ed5c17",
+  "warehouse_package_inspection_sop/toolspecs.json": "8a94b979de9aa4c5a51ced869fc77c9d0491618ed4e0afe227fef01e621aa9a5"
+ },
+ "inputs": {
+  "KV4": "../KV4_distractor_scaling/results/cells/*_native_*.jsonl, latency_{4b,8b}_c1.jsonl",
+  "KV5": "../KV5_fastforward_ablation/results/cells/*.jsonl"
+ },
+ "llm_time_source": "KV4 vLLM 0.31.0 replay, NVIDIA L40S, bfloat16, concurrency 1",
+ "models_in_the_logs": {
+  "4b": [
+   "Qwen/Qwen3-4B-Instruct-2507",
+   "cdbee75f17c01a7cc42f958dc650907174af0554"
+  ],
+  "8b": [
+   "Qwen/Qwen3-8B",
+   "b968826d9c46dd6066d109eabc6255188de91218"
+  ]
+ },
+ "seed": 20261116
+}

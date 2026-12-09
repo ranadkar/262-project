@@ -1,0 +1,12 @@
+{
+ "cell": "4b_NONE_native_cuda",
+ "episodes": 84,
+ "ids_match": true,
+ "errors": [],
+ "decisions": 504,
+ "cap_hit": 0,
+ "parse_error": 0,
+ "cap_rate": 0.0,
+ "parse_rate": 0.0,
+ "triggered": false
+}

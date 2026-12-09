@@ -1,0 +1,8 @@
+    ^^^^^^^^^^^^^
+E   ModuleNotFoundError: No module named 'oracle'
+=========================== short test summary info ============================
+ERROR tests/test_equivalence.py
+ERROR tests/test_generator.py
+ERROR tests/test_oracle.py
+!!!!!!!!!!!!!!!!!!! Interrupted: 3 errors during collection !!!!!!!!!!!!!!!!!!!!
+3 errors in 0.05s

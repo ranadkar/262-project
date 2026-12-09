@@ -1,0 +1,22 @@
+{
+ "cell": "4b_BLOCK_native_mps",
+ "pid": 30535,
+ "n_total": 13,
+ "n_done": 13,
+ "state": "done",
+ "machine": {
+  "host": "<workstation>",
+  "platform": "macOS-27.0.1-arm64-arm-64bit",
+  "device": "mps",
+  "python": "3.12.10"
+ },
+ "started": "2026-11-23T19:19:15",
+ "current": "university:request_graduation#1",
+ "last": {
+  "id": "university:request_graduation#1",
+  "S": false,
+  "error": null,
+  "seconds": 32.9
+ },
+ "finished": "2026-11-23T19:25:15"
+}

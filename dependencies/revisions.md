@@ -33,3 +33,31 @@ The schedule ablation uses the adaptive study’s checkout. Task selections, tas
 ## Historical inference setup
 
 The experiments use the local GGUF and CUDA server from the refund study. The [refund README](../experiments/raj/refund_benchmark/README.md) and [setup script](../experiments/raj/refund_benchmark/setup.sh) describe the original server build and model setup. The [model manifest](../experiments/raj/refund_benchmark/results/model_manifest.json) records the model repository, pinned revision, filename and SHA-256. The shell launchers resolve the model and executable in `experiments/raj/refund_benchmark/`. The speculation launcher reaches that same directory from `related/raj/`. For reanalysis of existing data, use the [offline commands](../docs/artifacts.md#offline-analysis).
+
+## Khris’s studies
+
+These revisions come from each study’s saved `environment.json` and README. The studies ran in a separate workspace with their own vendored framework copies, which are not included here.
+
+| Dependency | Recorded revision | Availability |
+| --- | --- | --- |
+| [ACORN](https://github.com/yfxiao16/ACORN) | `416bf9918025e98470d99da3180fe91b3cd37ee3` | Same commit as the [export above](sources/ACORN/). The `acorn/` package there is byte-identical to the copy the studies used. The Amazon SOP-Bench adapters for the five domains used in the checker scaling sweep’s real-contract runs are not part of that export. |
+| [ContrAgent](https://github.com/yfxiao16/ContrAgent) | `e517b35963bb405923fc627a8c3e49a8084011af` | A different commit from the export above (`f4f17309`). It was reachable on GitHub on 2026-12-09 (the repository now redirects to `SponsioLabs/ContrAgent`). |
+| Amazon SOP-Bench | Hugging Face dataset `amazon/sop-bench`; the dataset revision was not recorded | Used by the approximate KV reuse, chained-reuse, tool-count scaling, parallel tool call and live vLLM studies. CC BY-NC 4.0, as above. |
+| [UCSB SOPBench](https://github.com/Leezekun/SOPBench) | `8790ed74` | Used by the native-catalog, procedure-contract and hint-plus-enforcement studies. Code MIT, data CC BY 4.0. |
+| BFCL | `bfcl-eval` 2026.3.23 | Used by the per-tool cache composition pilot. Apache 2.0 according to the package metadata. |
+| Qwen3-4B-Instruct-2507 | `cdbee75f17c01a7cc42f958dc650907174af0554` | Hugging Face |
+| Qwen3-8B | `b968826d9c46dd6066d109eabc6255188de91218` | Hugging Face |
+
+| Study | Model and engine | Hardware |
+| --- | --- | --- |
+| [Checker scaling sweep](../experiments/khris/checker_scaling/environment.json) | No model; ACORN and ContrAgent in Python | Apple M5 Max, CPU |
+| [Cost accounting](../experiments/khris/cost_accounting/environment.json) | No model; the Qwen3-4B tokenizer for the token classes | Apple M5 Max |
+| [Live vLLM run](../experiments/khris/live_vllm_tool_lists/environment.json) | Qwen3-4B, bf16, vLLM 0.31.0 | One on-demand g6e.xlarge, L40S 48 GB |
+| [Tool-count scaling](../experiments/khris/tool_count_scaling/environment.json) | Qwen3-4B and 8B, fp32, Hugging Face Transformers; latency replay on vLLM 0.31.0, bf16 | Apple M5 Max and one g6e.xlarge, L40S |
+| [Approximate KV reuse](../experiments/khris/approximate_kv_reuse/environment.json), [chained-reuse errors](../experiments/khris/kv_reuse_chain_errors/environment.json) | Qwen3-4B, fp32, Transformers 5.20.2 | Apple M5 Max |
+| [Per-tool cache composition pilot](../experiments/khris/per_tool_cache_composition/environment.json) | Qwen3-4B, fp32, eager attention, Transformers 5.20.2, torch 2.14.1 | Apple M5 Max |
+| [MLX prefix-cache replay](../experiments/khris/mlx_prefix_cache_replay/environment.json) | Qwen3-4B, bf16, MLX-LM 0.32.0, XGrammar 0.2.8 | Apple M5 Max |
+| [Parallel tool calls](../experiments/khris/parallel_tool_calls/environment.json) | No inference | Apple M5 Max |
+| [Grammar mask](../experiments/khris/grammar_mask_cost/environment.json) | Qwen3-0.6B, fp16, XGrammar 0.2.8 | Apple M4, 16 GB |
+| [Native-catalog enforcement](../experiments/khris/native_catalog_enforcement/environment.json) | Qwen3-4B and 8B, fp32, Transformers 5.20.2 | One g6e.xlarge, L40S |
+| [Procedure contracts](../experiments/khris/procedure_contracts/environment.json), [hint plus enforcement](../experiments/khris/hint_plus_enforcement/environment.json) | Qwen3-4B, fp32, Transformers 5.20.2 | Apple M5 Max |

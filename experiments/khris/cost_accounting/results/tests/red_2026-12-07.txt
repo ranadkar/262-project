@@ -1,0 +1,60 @@
+
+==================================== ERRORS ====================================
+_____________________ ERROR collecting tests/test_fig_b.py _____________________
+ImportError while importing test module '<capstone>/Experiments/RV2_cost_accounting/tests/test_fig_b.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/opt/homebrew/Cellar/python@3.12/3.12.10_1/Frameworks/Python.framework/Versions/3.12/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_fig_b.py:4: in <module>
+    import fig_b
+E   ModuleNotFoundError: No module named 'fig_b'
+_____________________ ERROR collecting tests/test_fig_c.py _____________________
+ImportError while importing test module '<capstone>/Experiments/RV2_cost_accounting/tests/test_fig_c.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/opt/homebrew/Cellar/python@3.12/3.12.10_1/Frameworks/Python.framework/Versions/3.12/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_fig_c.py:6: in <module>
+    import fig_c
+E   ModuleNotFoundError: No module named 'fig_c'
+_____________________ ERROR collecting tests/test_gates.py _____________________
+ImportError while importing test module '<capstone>/Experiments/RV2_cost_accounting/tests/test_gates.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/opt/homebrew/Cellar/python@3.12/3.12.10_1/Frameworks/Python.framework/Versions/3.12/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_gates.py:1: in <module>
+    import gates
+E   ModuleNotFoundError: No module named 'gates'
+_________________ ERROR collecting tests/test_readers_figa.py __________________
+ImportError while importing test module '<capstone>/Experiments/RV2_cost_accounting/tests/test_readers_figa.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/opt/homebrew/Cellar/python@3.12/3.12.10_1/Frameworks/Python.framework/Versions/3.12/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_readers_figa.py:4: in <module>
+    import fig_a
+E   ModuleNotFoundError: No module named 'fig_a'
+_____________________ ERROR collecting tests/test_stats.py _____________________
+ImportError while importing test module '<capstone>/Experiments/RV2_cost_accounting/tests/test_stats.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/opt/homebrew/Cellar/python@3.12/3.12.10_1/Frameworks/Python.framework/Versions/3.12/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_stats.py:5: in <module>
+    import stats
+E   ModuleNotFoundError: No module named 'stats'
+=========================== short test summary info ============================
+ERROR tests/test_fig_b.py
+ERROR tests/test_fig_c.py
+ERROR tests/test_gates.py
+ERROR tests/test_readers_figa.py
+ERROR tests/test_stats.py
+!!!!!!!!!!!!!!!!!!! Interrupted: 5 errors during collection !!!!!!!!!!!!!!!!!!!!
+5 errors in 0.09s

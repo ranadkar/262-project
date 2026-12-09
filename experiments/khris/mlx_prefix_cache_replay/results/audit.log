@@ -1,0 +1,18 @@
+{
+  "checks": {
+    "unique_960_requests": true,
+    "exact_group_counts": true,
+    "cold_caches_empty": true,
+    "warm_caches_evaluated": true,
+    "actual_offsets_match_prefill": true,
+    "actual_model_calls_match": true,
+    "prompt_fixture_hashes_match": true,
+    "paired_output_identical": true,
+    "all_grammar_valid": true,
+    "finite_positive_timings": true,
+    "run_sources_unchanged": true
+  },
+  "requests": 960,
+  "model_input_tokens": 4684080,
+  "peak_memory_gb": 15.070428204
+}

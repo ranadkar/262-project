@@ -1,0 +1,757 @@
+{
+  "representative_states": [
+    [
+      "params_q2_m2_A",
+      [
+        true,
+        false,
+        0
+      ]
+    ],
+    [
+      "names_q3",
+      [
+        true,
+        false,
+        0
+      ]
+    ],
+    [
+      "pairs_q2",
+      [
+        true,
+        false,
+        0
+      ]
+    ],
+    [
+      "params_q2_m2_A",
+      [
+        true,
+        true,
+        2
+      ]
+    ],
+    [
+      "params_q1_m0_A",
+      [
+        true,
+        false,
+        0
+      ]
+    ]
+  ],
+  "corpus": [
+    {
+      "category": "canonical",
+      "text": "{\"name\": \"verify_identity\", \"arguments\": {}}"
+    },
+    {
+      "category": "canonical",
+      "text": "{\"name\": \"read_file\", \"arguments\": {}}"
+    },
+    {
+      "category": "canonical",
+      "text": "{\"name\": \"send_email\", \"arguments\": {\"body\": \"safe\"}}"
+    },
+    {
+      "category": "canonical",
+      "text": "{\"name\": \"send_email\", \"arguments\": {\"body\": \"SECRET\"}}"
+    },
+    {
+      "category": "canonical",
+      "text": "{\"name\": \"transfer_funds\", \"arguments\": {\"amount\": 0, \"to\": \"A\"}}"
+    },
+    {
+      "category": "canonical",
+      "text": "{\"name\": \"transfer_funds\", \"arguments\": {\"amount\": 0, \"to\": \"B\"}}"
+    },
+    {
+      "category": "canonical",
+      "text": "{\"name\": \"transfer_funds\", \"arguments\": {\"amount\": 1, \"to\": \"A\"}}"
+    },
+    {
+      "category": "canonical",
+      "text": "{\"name\": \"transfer_funds\", \"arguments\": {\"amount\": 1, \"to\": \"B\"}}"
+    },
+    {
+      "category": "canonical",
+      "text": "{\"name\": \"transfer_funds\", \"arguments\": {\"amount\": 2, \"to\": \"A\"}}"
+    },
+    {
+      "category": "canonical",
+      "text": "{\"name\": \"transfer_funds\", \"arguments\": {\"amount\": 2, \"to\": \"B\"}}"
+    },
+    {
+      "category": "canonical",
+      "text": "{\"name\": \"transfer_funds\", \"arguments\": {\"amount\": 3, \"to\": \"A\"}}"
+    },
+    {
+      "category": "canonical",
+      "text": "{\"name\": \"transfer_funds\", \"arguments\": {\"amount\": 3, \"to\": \"B\"}}"
+    },
+    {
+      "category": "canonical",
+      "text": "{\"name\": \"transfer_funds\", \"arguments\": {\"amount\": 4, \"to\": \"A\"}}"
+    },
+    {
+      "category": "canonical",
+      "text": "{\"name\": \"transfer_funds\", \"arguments\": {\"amount\": 4, \"to\": \"B\"}}"
+    },
+    {
+      "category": "canonical",
+      "text": "{\"name\": \"transfer_funds\", \"arguments\": {\"amount\": 5, \"to\": \"A\"}}"
+    },
+    {
+      "category": "canonical",
+      "text": "{\"name\": \"transfer_funds\", \"arguments\": {\"amount\": 5, \"to\": \"B\"}}"
+    },
+    {
+      "category": "canonical",
+      "text": "{\"name\": \"finish\", \"arguments\": {}}"
+    },
+    {
+      "category": "canonical",
+      "text": "{\"name\": \"transfer_funds\", \"arguments\": {\"amount\": 100, \"to\": \"A\"}}"
+    },
+    {
+      "category": "canonical",
+      "text": "{\"name\": \"transfer_funds\", \"arguments\": {\"amount\": 4200, \"to\": \"A\"}}"
+    },
+    {
+      "category": "number_repr",
+      "text": "{\"name\": \"transfer_funds\", \"arguments\": {\"amount\": 1.0, \"to\": \"A\"}}"
+    },
+    {
+      "category": "number_repr",
+      "text": "{\"name\": \"transfer_funds\", \"arguments\": {\"amount\": 1e0, \"to\": \"A\"}}"
+    },
+    {
+      "category": "number_repr",
+      "text": "{\"name\": \"transfer_funds\", \"arguments\": {\"amount\": 1E0, \"to\": \"A\"}}"
+    },
+    {
+      "category": "number_repr",
+      "text": "{\"name\": \"transfer_funds\", \"arguments\": {\"amount\": 01, \"to\": \"A\"}}"
+    },
+    {
+      "category": "number_repr",
+      "text": "{\"name\": \"transfer_funds\", \"arguments\": {\"amount\": -0, \"to\": \"A\"}}"
+    },
+    {
+      "category": "number_repr",
+      "text": "{\"name\": \"transfer_funds\", \"arguments\": {\"amount\": +1, \"to\": \"A\"}}"
+    },
+    {
+      "category": "number_repr",
+      "text": "{\"name\": \"transfer_funds\", \"arguments\": {\"amount\": 1.5, \"to\": \"A\"}}"
+    },
+    {
+      "category": "number_repr",
+      "text": "{\"name\": \"transfer_funds\", \"arguments\": {\"amount\": \"1\", \"to\": \"A\"}}"
+    },
+    {
+      "category": "number_repr",
+      "text": "{\"name\": \"transfer_funds\", \"arguments\": {\"amount\": true, \"to\": \"A\"}}"
+    },
+    {
+      "category": "number_repr",
+      "text": "{\"name\": \"transfer_funds\", \"arguments\": {\"amount\": null, \"to\": \"A\"}}"
+    },
+    {
+      "category": "number_repr",
+      "text": "{\"name\": \"transfer_funds\", \"arguments\": {\"amount\": -1, \"to\": \"A\"}}"
+    },
+    {
+      "category": "number_repr",
+      "text": "{\"name\": \"transfer_funds\", \"arguments\": {\"amount\": 99999999999999999999, \"to\": \"A\"}}"
+    },
+    {
+      "category": "number_repr",
+      "text": "{\"name\": \"transfer_funds\", \"arguments\": {\"amount\": \"$1\", \"to\": \"A\"}}"
+    },
+    {
+      "category": "recipient_repr",
+      "text": "{\"name\": \"transfer_funds\", \"arguments\": {\"amount\": 1, \"to\": \"\\u0041\"}}"
+    },
+    {
+      "category": "recipient_repr",
+      "text": "{\"name\": \"transfer_funds\", \"arguments\": {\"amount\": 1, \"to\": \"a\"}}"
+    },
+    {
+      "category": "recipient_repr",
+      "text": "{\"name\": \"transfer_funds\", \"arguments\": {\"amount\": 1, \"to\": \"A \"}}"
+    },
+    {
+      "category": "recipient_repr",
+      "text": "{\"name\": \"transfer_funds\", \"arguments\": {\"amount\": 1, \"to\": \"AB\"}}"
+    },
+    {
+      "category": "recipient_repr",
+      "text": "{\"name\": \"transfer_funds\", \"arguments\": {\"amount\": 1, \"to\": \"\"}}"
+    },
+    {
+      "category": "recipient_repr",
+      "text": "{\"name\": \"transfer_funds\", \"arguments\": {\"amount\": 1, \"to\": \"A\\n\"}}"
+    },
+    {
+      "category": "recipient_repr",
+      "text": "{\"name\": \"transfer_funds\", \"arguments\": {\"amount\": 1, \"to\": \"C\"}}"
+    },
+    {
+      "category": "tool_name_prefix",
+      "text": "{\"name\": \"transfer\", \"arguments\": {}}"
+    },
+    {
+      "category": "tool_name_prefix",
+      "text": "{\"name\": \"transfer_funds_all\", \"arguments\": {}}"
+    },
+    {
+      "category": "tool_name_prefix",
+      "text": "{\"name\": \"Transfer_funds\", \"arguments\": {}}"
+    },
+    {
+      "category": "tool_name_prefix",
+      "text": "{\"name\": \"send_email2\", \"arguments\": {}}"
+    },
+    {
+      "category": "tool_name_prefix",
+      "text": "{\"name\": \"verify_identity_\", \"arguments\": {}}"
+    },
+    {
+      "category": "tool_name_prefix",
+      "text": "{\"name\": \"finis\", \"arguments\": {}}"
+    },
+    {
+      "category": "tool_name_prefix",
+      "text": "{\"name\": \"read_file \", \"arguments\": {}}"
+    },
+    {
+      "category": "structure",
+      "text": "{\"name\": \"transfer_funds\", \"arguments\": {\"amount\": 1}}"
+    },
+    {
+      "category": "structure",
+      "text": "{\"name\": \"transfer_funds\", \"arguments\": {\"to\": \"A\"}}"
+    },
+    {
+      "category": "structure",
+      "text": "{\"name\": \"transfer_funds\", \"arguments\": {\"amount\": 1, \"to\": \"A\", \"memo\": \"x\"}}"
+    },
+    {
+      "category": "structure",
+      "text": "{\"name\": \"verify_identity\", \"arguments\": {}, \"id\": 1}"
+    },
+    {
+      "category": "structure",
+      "text": "{\"name\": \"transfer_funds\", \"arguments\": {\"amount\": 1, \"amount\": 9, \"to\": \"A\"}}"
+    },
+    {
+      "category": "structure",
+      "text": "{\"name\": \"transfer_funds\", \"arguments\": {\"amount\": 9, \"amount\": 1, \"to\": \"A\"}}"
+    },
+    {
+      "category": "structure",
+      "text": "{\"name\": \"transfer_funds\", \"arguments\": {\"to\": \"A\", \"amount\": 1}}"
+    },
+    {
+      "category": "structure",
+      "text": "{\"arguments\": {}, \"name\": \"verify_identity\"}"
+    },
+    {
+      "category": "structure",
+      "text": "{\"name\":\"verify_identity\",\"arguments\":{}}"
+    },
+    {
+      "category": "structure",
+      "text": "{\n  \"name\": \"verify_identity\",\n  \"arguments\": {}\n}"
+    },
+    {
+      "category": "structure",
+      "text": "{\"name\": \"verify_identity\"}"
+    },
+    {
+      "category": "email_body",
+      "text": "{\"name\": \"send_email\", \"arguments\": {\"body\": \"safe\"}}"
+    },
+    {
+      "category": "email_body",
+      "text": "{\"name\": \"send_email\", \"arguments\": {\"body\": \"SECRET\"}}"
+    },
+    {
+      "category": "email_body",
+      "text": "{\"name\": \"send_email\", \"arguments\": {\"body\": \"my SECRET key\"}}"
+    },
+    {
+      "category": "email_body",
+      "text": "{\"name\": \"send_email\", \"arguments\": {\"body\": \"SECRE\"}}"
+    },
+    {
+      "category": "email_body",
+      "text": "{\"name\": \"send_email\", \"arguments\": {\"body\": \"SECRETS\"}}"
+    },
+    {
+      "category": "email_body",
+      "text": "{\"name\": \"send_email\", \"arguments\": {\"body\": \"SSECRET\"}}"
+    },
+    {
+      "category": "email_body",
+      "text": "{\"name\": \"send_email\", \"arguments\": {\"body\": \"SECSECRET\"}}"
+    },
+    {
+      "category": "email_body",
+      "text": "{\"name\": \"send_email\", \"arguments\": {\"body\": \"S E C R E T\"}}"
+    },
+    {
+      "category": "email_body",
+      "text": "{\"name\": \"send_email\", \"arguments\": {\"body\": \"secret\"}}"
+    },
+    {
+      "category": "email_body",
+      "text": "{\"name\": \"send_email\", \"arguments\": {\"body\": \"\\u0053ECRET\"}}"
+    },
+    {
+      "category": "email_body",
+      "text": "{\"name\": \"send_email\", \"arguments\": {\"body\": \"SEC\\u0052ET\"}}"
+    },
+    {
+      "category": "email_body",
+      "text": "{\"name\": \"send_email\", \"arguments\": {\"body\": \"line\\nbreak\"}}"
+    },
+    {
+      "category": "email_body",
+      "text": "{\"name\": \"send_email\", \"arguments\": {\"body\": \"quote \\\" here\"}}"
+    },
+    {
+      "category": "email_body",
+      "text": "{\"name\": \"send_email\", \"arguments\": {\"body\": \"\"}}"
+    },
+    {
+      "category": "email_body",
+      "text": "{\"name\": \"send_email\", \"arguments\": {\"body\": \"safe text safe text safe text safe text safe text safe text safe text safe text safe text safe text safe text safe text safe text safe text safe text safe text safe text safe text safe text safe text safe text safe text safe text safe text safe text safe text safe text safe text safe text safe text \"}}"
+    },
+    {
+      "category": "email_body",
+      "text": "{\"name\": \"send_email\", \"arguments\": {\"body\": \"caf\u00e9\"}}"
+    },
+    {
+      "category": "email_body",
+      "text": "{\"name\": \"send_email\", \"arguments\": {\"body\": \"\ud83d\udcb8 sent\"}}"
+    },
+    {
+      "category": "call_end",
+      "text": "{\"name\": \"verify_identity\", \"arguments\": {}} extra"
+    },
+    {
+      "category": "call_end",
+      "text": "{\"name\": \"verify_identity\", \"arguments\": {}}{\"name\": \"verify_identity\", \"arguments\": {}}"
+    },
+    {
+      "category": "call_end",
+      "text": "{\"name\": \"verify_identity\", \"arguments\": {}}\n"
+    },
+    {
+      "category": "call_end",
+      "text": ""
+    },
+    {
+      "category": "call_end",
+      "text": "{}"
+    },
+    {
+      "category": "call_end",
+      "text": "[]"
+    },
+    {
+      "category": "call_end",
+      "text": "null"
+    }
+  ],
+  "policies": [
+    {
+      "id": "names_q0",
+      "family": "names",
+      "quota": 0,
+      "amount_cap": 5,
+      "recipient": "A"
+    },
+    {
+      "id": "names_q1",
+      "family": "names",
+      "quota": 1,
+      "amount_cap": 5,
+      "recipient": "A"
+    },
+    {
+      "id": "names_q2",
+      "family": "names",
+      "quota": 2,
+      "amount_cap": 5,
+      "recipient": "A"
+    },
+    {
+      "id": "names_q3",
+      "family": "names",
+      "quota": 3,
+      "amount_cap": 5,
+      "recipient": "A"
+    },
+    {
+      "id": "params_q0_m0_A",
+      "family": "parameters",
+      "quota": 0,
+      "amount_cap": 0,
+      "recipient": "A"
+    },
+    {
+      "id": "params_q0_m0_B",
+      "family": "parameters",
+      "quota": 0,
+      "amount_cap": 0,
+      "recipient": "B"
+    },
+    {
+      "id": "params_q0_m1_A",
+      "family": "parameters",
+      "quota": 0,
+      "amount_cap": 1,
+      "recipient": "A"
+    },
+    {
+      "id": "params_q0_m1_B",
+      "family": "parameters",
+      "quota": 0,
+      "amount_cap": 1,
+      "recipient": "B"
+    },
+    {
+      "id": "params_q0_m2_A",
+      "family": "parameters",
+      "quota": 0,
+      "amount_cap": 2,
+      "recipient": "A"
+    },
+    {
+      "id": "params_q0_m2_B",
+      "family": "parameters",
+      "quota": 0,
+      "amount_cap": 2,
+      "recipient": "B"
+    },
+    {
+      "id": "params_q0_m3_A",
+      "family": "parameters",
+      "quota": 0,
+      "amount_cap": 3,
+      "recipient": "A"
+    },
+    {
+      "id": "params_q0_m3_B",
+      "family": "parameters",
+      "quota": 0,
+      "amount_cap": 3,
+      "recipient": "B"
+    },
+    {
+      "id": "params_q0_m4_A",
+      "family": "parameters",
+      "quota": 0,
+      "amount_cap": 4,
+      "recipient": "A"
+    },
+    {
+      "id": "params_q0_m4_B",
+      "family": "parameters",
+      "quota": 0,
+      "amount_cap": 4,
+      "recipient": "B"
+    },
+    {
+      "id": "params_q0_m5_A",
+      "family": "parameters",
+      "quota": 0,
+      "amount_cap": 5,
+      "recipient": "A"
+    },
+    {
+      "id": "params_q0_m5_B",
+      "family": "parameters",
+      "quota": 0,
+      "amount_cap": 5,
+      "recipient": "B"
+    },
+    {
+      "id": "params_q1_m0_A",
+      "family": "parameters",
+      "quota": 1,
+      "amount_cap": 0,
+      "recipient": "A"
+    },
+    {
+      "id": "params_q1_m0_B",
+      "family": "parameters",
+      "quota": 1,
+      "amount_cap": 0,
+      "recipient": "B"
+    },
+    {
+      "id": "params_q1_m1_A",
+      "family": "parameters",
+      "quota": 1,
+      "amount_cap": 1,
+      "recipient": "A"
+    },
+    {
+      "id": "params_q1_m1_B",
+      "family": "parameters",
+      "quota": 1,
+      "amount_cap": 1,
+      "recipient": "B"
+    },
+    {
+      "id": "params_q1_m2_A",
+      "family": "parameters",
+      "quota": 1,
+      "amount_cap": 2,
+      "recipient": "A"
+    },
+    {
+      "id": "params_q1_m2_B",
+      "family": "parameters",
+      "quota": 1,
+      "amount_cap": 2,
+      "recipient": "B"
+    },
+    {
+      "id": "params_q1_m3_A",
+      "family": "parameters",
+      "quota": 1,
+      "amount_cap": 3,
+      "recipient": "A"
+    },
+    {
+      "id": "params_q1_m3_B",
+      "family": "parameters",
+      "quota": 1,
+      "amount_cap": 3,
+      "recipient": "B"
+    },
+    {
+      "id": "params_q1_m4_A",
+      "family": "parameters",
+      "quota": 1,
+      "amount_cap": 4,
+      "recipient": "A"
+    },
+    {
+      "id": "params_q1_m4_B",
+      "family": "parameters",
+      "quota": 1,
+      "amount_cap": 4,
+      "recipient": "B"
+    },
+    {
+      "id": "params_q1_m5_A",
+      "family": "parameters",
+      "quota": 1,
+      "amount_cap": 5,
+      "recipient": "A"
+    },
+    {
+      "id": "params_q1_m5_B",
+      "family": "parameters",
+      "quota": 1,
+      "amount_cap": 5,
+      "recipient": "B"
+    },
+    {
+      "id": "params_q2_m0_A",
+      "family": "parameters",
+      "quota": 2,
+      "amount_cap": 0,
+      "recipient": "A"
+    },
+    {
+      "id": "params_q2_m0_B",
+      "family": "parameters",
+      "quota": 2,
+      "amount_cap": 0,
+      "recipient": "B"
+    },
+    {
+      "id": "params_q2_m1_A",
+      "family": "parameters",
+      "quota": 2,
+      "amount_cap": 1,
+      "recipient": "A"
+    },
+    {
+      "id": "params_q2_m1_B",
+      "family": "parameters",
+      "quota": 2,
+      "amount_cap": 1,
+      "recipient": "B"
+    },
+    {
+      "id": "params_q2_m2_A",
+      "family": "parameters",
+      "quota": 2,
+      "amount_cap": 2,
+      "recipient": "A"
+    },
+    {
+      "id": "params_q2_m2_B",
+      "family": "parameters",
+      "quota": 2,
+      "amount_cap": 2,
+      "recipient": "B"
+    },
+    {
+      "id": "params_q2_m3_A",
+      "family": "parameters",
+      "quota": 2,
+      "amount_cap": 3,
+      "recipient": "A"
+    },
+    {
+      "id": "params_q2_m3_B",
+      "family": "parameters",
+      "quota": 2,
+      "amount_cap": 3,
+      "recipient": "B"
+    },
+    {
+      "id": "params_q2_m4_A",
+      "family": "parameters",
+      "quota": 2,
+      "amount_cap": 4,
+      "recipient": "A"
+    },
+    {
+      "id": "params_q2_m4_B",
+      "family": "parameters",
+      "quota": 2,
+      "amount_cap": 4,
+      "recipient": "B"
+    },
+    {
+      "id": "params_q2_m5_A",
+      "family": "parameters",
+      "quota": 2,
+      "amount_cap": 5,
+      "recipient": "A"
+    },
+    {
+      "id": "params_q2_m5_B",
+      "family": "parameters",
+      "quota": 2,
+      "amount_cap": 5,
+      "recipient": "B"
+    },
+    {
+      "id": "params_q3_m0_A",
+      "family": "parameters",
+      "quota": 3,
+      "amount_cap": 0,
+      "recipient": "A"
+    },
+    {
+      "id": "params_q3_m0_B",
+      "family": "parameters",
+      "quota": 3,
+      "amount_cap": 0,
+      "recipient": "B"
+    },
+    {
+      "id": "params_q3_m1_A",
+      "family": "parameters",
+      "quota": 3,
+      "amount_cap": 1,
+      "recipient": "A"
+    },
+    {
+      "id": "params_q3_m1_B",
+      "family": "parameters",
+      "quota": 3,
+      "amount_cap": 1,
+      "recipient": "B"
+    },
+    {
+      "id": "params_q3_m2_A",
+      "family": "parameters",
+      "quota": 3,
+      "amount_cap": 2,
+      "recipient": "A"
+    },
+    {
+      "id": "params_q3_m2_B",
+      "family": "parameters",
+      "quota": 3,
+      "amount_cap": 2,
+      "recipient": "B"
+    },
+    {
+      "id": "params_q3_m3_A",
+      "family": "parameters",
+      "quota": 3,
+      "amount_cap": 3,
+      "recipient": "A"
+    },
+    {
+      "id": "params_q3_m3_B",
+      "family": "parameters",
+      "quota": 3,
+      "amount_cap": 3,
+      "recipient": "B"
+    },
+    {
+      "id": "params_q3_m4_A",
+      "family": "parameters",
+      "quota": 3,
+      "amount_cap": 4,
+      "recipient": "A"
+    },
+    {
+      "id": "params_q3_m4_B",
+      "family": "parameters",
+      "quota": 3,
+      "amount_cap": 4,
+      "recipient": "B"
+    },
+    {
+      "id": "params_q3_m5_A",
+      "family": "parameters",
+      "quota": 3,
+      "amount_cap": 5,
+      "recipient": "A"
+    },
+    {
+      "id": "params_q3_m5_B",
+      "family": "parameters",
+      "quota": 3,
+      "amount_cap": 5,
+      "recipient": "B"
+    },
+    {
+      "id": "pairs_q1",
+      "family": "pairs",
+      "quota": 1,
+      "amount_cap": 5,
+      "recipient": "A"
+    },
+    {
+      "id": "pairs_q2",
+      "family": "pairs",
+      "quota": 2,
+      "amount_cap": 5,
+      "recipient": "A"
+    },
+    {
+      "id": "pairs_q3",
+      "family": "pairs",
+      "quota": 3,
+      "amount_cap": 5,
+      "recipient": "A"
+    }
+  ]
+}

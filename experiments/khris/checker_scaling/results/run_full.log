@@ -1,0 +1,64 @@
+2026-12-07 22:05:14 chain start; load average { 2.50 2.41 2.24 }
+G3 PASS (tolerance 1.15):
+  AC     admissible         2.6325 ms      2.6740 ms  ratio 1.016 ok
+  AC     session            0.0083 ms      0.0084 ms  ratio 1.018 ok
+  AC     setup              0.0775 ms      0.0770 ms  ratio 1.006 ok
+  AC     verify             0.0948 ms      0.0965 ms  ratio 1.019 ok
+  AC     verify_blocked     0.0980 ms      0.1001 ms  ratio 1.021 ok
+  AC_LTL admissible         3.0527 ms      3.0805 ms  ratio 1.009 ok
+  AC_LTL session            0.0084 ms      0.0083 ms  ratio 1.003 ok
+  AC_LTL setup              0.2889 ms      0.2887 ms  ratio 1.001 ok
+  AC_LTL verify             0.1071 ms      0.1096 ms  ratio 1.024 ok
+  AC_LTL verify_blocked     0.1087 ms      0.1108 ms  ratio 1.019 ok
+  CA_G   admissible        36.2257 ms     36.2878 ms  ratio 1.002 ok
+  CA_G   session            0.0050 ms      0.0048 ms  ratio 1.035 ok
+  CA_G   setup              1.5505 ms      1.5184 ms  ratio 1.021 ok
+  CA_G   verify             0.2251 ms      0.2211 ms  ratio 1.018 ok
+  CA_G   verify_blocked     0.2646 ms      0.2630 ms  ratio 1.006 ok
+  CA_G   verify_cold        1.1601 ms      1.1628 ms  ratio 1.002 ok
+  CA_L   admissible       104.9148 ms    104.6916 ms  ratio 1.002 ok
+  CA_L   session            0.0007 ms      0.0007 ms  ratio 1.000 ok
+  CA_L   setup              1.5337 ms      1.5195 ms  ratio 1.009 ok
+  CA_L   verify             3.3089 ms      3.2871 ms  ratio 1.007 ok
+  CA_L   verify_blocked     3.3270 ms      3.2788 ms  ratio 1.015 ok
+G4 PASS: 8 processes, noise floor 42-83 ns; 0 points below 10x floor
+2026-12-07 22:05:33 sweep AC start; load average { 2.92 2.51 2.28 }
+2026-12-07 22:10:43 sweep AC_C start; load average { 3.41 2.89 2.51 }
+2026-12-07 22:11:02 sweep AC_LTL start; load average { 3.21 2.88 2.51 }
+2026-12-07 22:17:19 sweep CA_G start; load average { 2.49 2.52 2.43 }
+2026-12-07 22:38:23 sweep CA_L start; load average { 3.15 3.00 2.73 }
+2026-12-07 23:17:04 Part A ContrAgent start; load average { 2.55 2.52 2.50 }
+2026-12-07 23:31:41 Part A ACORN start; load average { 2.63 2.42 2.42 }
+G3 PASS (tolerance 1.15):
+  AC     admissible         2.6435 ms      2.6614 ms  ratio 1.007 ok
+  AC     session            0.0085 ms      0.0083 ms  ratio 1.015 ok
+  AC     setup              0.0746 ms      0.0760 ms  ratio 1.018 ok
+  AC     verify             0.0953 ms      0.0951 ms  ratio 1.002 ok
+  AC     verify_blocked     0.0969 ms      0.0998 ms  ratio 1.030 ok
+  AC_LTL admissible         3.0820 ms      3.0483 ms  ratio 1.011 ok
+  AC_LTL session            0.0083 ms      0.0085 ms  ratio 1.015 ok
+  AC_LTL setup              0.2824 ms      0.2886 ms  ratio 1.022 ok
+  AC_LTL verify             0.1088 ms      0.1075 ms  ratio 1.012 ok
+  AC_LTL verify_blocked     0.1115 ms      0.1098 ms  ratio 1.016 ok
+  CA_G   admissible        36.1443 ms     36.5303 ms  ratio 1.011 ok
+  CA_G   session            0.0050 ms      0.0051 ms  ratio 1.012 ok
+  CA_G   setup              1.5114 ms      1.5121 ms  ratio 1.000 ok
+  CA_G   verify             0.2218 ms      0.2239 ms  ratio 1.009 ok
+  CA_G   verify_blocked     0.2603 ms      0.2622 ms  ratio 1.007 ok
+  CA_G   verify_cold        1.1587 ms      1.1714 ms  ratio 1.011 ok
+  CA_L   admissible       105.0181 ms    105.4619 ms  ratio 1.004 ok
+  CA_L   session            0.0006 ms      0.0007 ms  ratio 1.063 ok
+  CA_L   setup              1.5321 ms      1.5170 ms  ratio 1.010 ok
+  CA_L   verify             3.3060 ms      3.3311 ms  ratio 1.008 ok
+  CA_L   verify_blocked     3.3146 ms      3.3163 ms  ratio 1.001 ok
+Traceback (most recent call last):
+  File "<capstone>/Experiments/RV1_checker_scaling/scripts/gate_g3_g4.py", line 88, in <module>
+    main()
+  File "<capstone>/Experiments/RV1_checker_scaling/scripts/gate_g3_g4.py", line 69, in main
+    procs.append({"file": str(f.relative_to(common.ROOT)), "start_ns": nf.get("start"), "end_ns": nf.get("end"),
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.12/3.12.10_1/Frameworks/Python.framework/Versions/3.12/lib/python3.12/pathlib.py", line 682, in relative_to
+    raise ValueError(f"{str(self)!r} is not in the subpath of {str(other)!r}")
+ValueError: 'results/sweep/AC.jsonl' is not in the subpath of '<capstone>/Experiments/RV1_checker_scaling'
+2026-12-07 23:33:04 STOP: G3/G4 at the end failed; no results written
+exit 1

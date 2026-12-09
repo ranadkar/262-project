@@ -1,0 +1,8 @@
+{"ts": "2026-11-24T03:51:42.321072+00:00", "event": "adopt", "id": "<instance-id>", "type": "g6e.xlarge", "spot": false}
+{"ts": "2026-11-24T03:51:42.344561+00:00", "event": "adopt", "id": "<instance-id>", "type": "t3.large", "spot": false}
+{"ts": "2026-11-24T04:15:45+00:00", "event": "start", "id": "<instance-id>", "type": "g6e.xlarge", "spot": false}
+{"ts": "2026-11-24T04:27:18.802119+00:00", "event": "stop", "id": "<instance-id>", "type": "g6e.xlarge", "spot": false, "note": "stopped outside the wrapper: User initiated"}
+{"ts": "2026-11-24T04:29:26+00:00", "event": "start", "id": "<instance-id>", "type": "g6e.xlarge", "spot": false}
+{"ts": "2026-11-24T11:21:38.285448+00:00", "event": "stop", "id": "<instance-id>", "type": "g6e.xlarge", "spot": false, "note": "stopped outside the wrapper: User initiated"}
+{"ts": "2026-11-24T11:50:40+00:00", "event": "start", "id": "<instance-id>", "type": "g6e.xlarge", "spot": false}
+{"ts": "2026-11-24T21:57:58+00:00", "event": "stop", "id": "<instance-id>", "type": "g6e.xlarge", "spot": false}

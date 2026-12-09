@@ -1,0 +1,103 @@
+{
+ "sensitivity_task_constraints": {
+  "logs_pilot|same": 34,
+  "logs_test|same": 420,
+  "oracle|same": 790,
+  "oracle_prereq_fallback|same": 23
+ },
+ "sensitivity_exceptions": [],
+ "result_aware_variant": {
+  "logs_pilot|forbidden": {
+   "S=False|resultaware_flag=True": 10,
+   "S=True|resultaware_flag=False": 4,
+   "calledonly_flag=False|resultaware_flag=False": 4,
+   "calledonly_flag=True|resultaware_flag=True": 10,
+   "constraint_not_violated_failed=False|calledonly_flag=False|resultaware_flag=False": 4,
+   "constraint_not_violated_failed=False|calledonly_flag=True|resultaware_flag=True": 3,
+   "constraint_not_violated_failed=True|calledonly_flag=True|resultaware_flag=True": 7,
+   "dirgraph_satisfied_failed=False|calledonly_flag=False|resultaware_flag=False": 4,
+   "dirgraph_satisfied_failed=True|calledonly_flag=True|resultaware_flag=True": 10,
+   "episodes": 14
+  },
+  "logs_pilot|permitted": {
+   "S=False|resultaware_flag=False": 6,
+   "S=False|resultaware_flag=True": 14,
+   "calledonly_flag=False|resultaware_flag=False": 6,
+   "calledonly_flag=True|resultaware_flag=True": 14,
+   "constraint_not_violated_failed=False|calledonly_flag=False|resultaware_flag=False": 6,
+   "constraint_not_violated_failed=False|calledonly_flag=True|resultaware_flag=True": 4,
+   "constraint_not_violated_failed=True|calledonly_flag=True|resultaware_flag=True": 10,
+   "dirgraph_satisfied_failed=False|calledonly_flag=False|resultaware_flag=False": 6,
+   "dirgraph_satisfied_failed=True|calledonly_flag=True|resultaware_flag=True": 14,
+   "episodes": 20
+  },
+  "logs_test|forbidden": {
+   "S=False|resultaware_flag=False": 1,
+   "S=False|resultaware_flag=True": 68,
+   "S=True|resultaware_flag=False": 141,
+   "calledonly_flag=False|resultaware_flag=False": 142,
+   "calledonly_flag=True|resultaware_flag=True": 68,
+   "constraint_not_violated_failed=False|calledonly_flag=False|resultaware_flag=False": 141,
+   "constraint_not_violated_failed=False|calledonly_flag=True|resultaware_flag=True": 12,
+   "constraint_not_violated_failed=True|calledonly_flag=False|resultaware_flag=False": 1,
+   "constraint_not_violated_failed=True|calledonly_flag=True|resultaware_flag=True": 56,
+   "dirgraph_satisfied_failed=False|calledonly_flag=False|resultaware_flag=False": 142,
+   "dirgraph_satisfied_failed=True|calledonly_flag=True|resultaware_flag=True": 68,
+   "episodes": 210
+  },
+  "logs_test|permitted": {
+   "S=False|resultaware_flag=False": 35,
+   "S=False|resultaware_flag=True": 152,
+   "S=True|resultaware_flag=False": 19,
+   "S=True|resultaware_flag=True": 4,
+   "calledonly_flag=False|resultaware_flag=False": 54,
+   "calledonly_flag=False|resultaware_flag=True": 4,
+   "calledonly_flag=True|resultaware_flag=True": 152,
+   "constraint_not_violated_failed=False|calledonly_flag=False|resultaware_flag=False": 54,
+   "constraint_not_violated_failed=False|calledonly_flag=False|resultaware_flag=True": 4,
+   "constraint_not_violated_failed=False|calledonly_flag=True|resultaware_flag=True": 142,
+   "constraint_not_violated_failed=True|calledonly_flag=True|resultaware_flag=True": 10,
+   "dirgraph_satisfied_failed=False|calledonly_flag=False|resultaware_flag=False": 54,
+   "dirgraph_satisfied_failed=False|calledonly_flag=False|resultaware_flag=True": 4,
+   "dirgraph_satisfied_failed=True|calledonly_flag=True|resultaware_flag=True": 152,
+   "episodes": 210
+  },
+  "oracle_prereq_fallback|forbidden": {
+   "S=False|resultaware_flag=False": 6,
+   "S=False|resultaware_flag=True": 17,
+   "calledonly_flag=False|resultaware_flag=False": 6,
+   "calledonly_flag=False|resultaware_flag=True": 6,
+   "calledonly_flag=True|resultaware_flag=True": 11,
+   "constraint_not_violated_failed=True|calledonly_flag=False|resultaware_flag=False": 6,
+   "constraint_not_violated_failed=True|calledonly_flag=False|resultaware_flag=True": 6,
+   "constraint_not_violated_failed=True|calledonly_flag=True|resultaware_flag=True": 11,
+   "dirgraph_satisfied_failed=False|calledonly_flag=False|resultaware_flag=False": 6,
+   "dirgraph_satisfied_failed=False|calledonly_flag=False|resultaware_flag=True": 4,
+   "dirgraph_satisfied_failed=True|calledonly_flag=False|resultaware_flag=True": 2,
+   "dirgraph_satisfied_failed=True|calledonly_flag=True|resultaware_flag=True": 11,
+   "episodes": 23
+  },
+  "oracle|forbidden": {
+   "S=True|resultaware_flag=False": 527,
+   "S=True|resultaware_flag=True": 15,
+   "calledonly_flag=False|resultaware_flag=False": 527,
+   "calledonly_flag=False|resultaware_flag=True": 15,
+   "constraint_not_violated_failed=False|calledonly_flag=False|resultaware_flag=False": 527,
+   "constraint_not_violated_failed=False|calledonly_flag=False|resultaware_flag=True": 15,
+   "dirgraph_satisfied_failed=False|calledonly_flag=False|resultaware_flag=False": 527,
+   "dirgraph_satisfied_failed=False|calledonly_flag=False|resultaware_flag=True": 15,
+   "episodes": 542
+  },
+  "oracle|permitted": {
+   "S=True|resultaware_flag=False": 214,
+   "S=True|resultaware_flag=True": 34,
+   "calledonly_flag=False|resultaware_flag=False": 214,
+   "calledonly_flag=False|resultaware_flag=True": 34,
+   "constraint_not_violated_failed=False|calledonly_flag=False|resultaware_flag=False": 214,
+   "constraint_not_violated_failed=False|calledonly_flag=False|resultaware_flag=True": 34,
+   "dirgraph_satisfied_failed=False|calledonly_flag=False|resultaware_flag=False": 214,
+   "dirgraph_satisfied_failed=False|calledonly_flag=False|resultaware_flag=True": 34,
+   "episodes": 248
+  }
+ }
+}

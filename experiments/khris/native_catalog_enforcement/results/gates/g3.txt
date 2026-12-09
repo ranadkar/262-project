@@ -1,0 +1,4 @@
+G3 PASS: 194 episode x catalog runs; gate closed at step 0 in 160; failures 0
+   NONE executed the goal-first call in 194 of 194
+   closed gate: BLOCK blocked 160, STEP refused as unlisted 160, STABLE mask kept the goal name out 160, APPEND 160 (of 160)
+   open gate at step 0 (descriptive), BLOCK outcome by label: {(False, 'blocked'): 12, (True, 'executed'): 16, (False, 'executed'): 6}

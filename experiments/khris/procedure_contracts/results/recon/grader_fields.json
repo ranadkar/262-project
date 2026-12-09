@@ -1,0 +1,79 @@
+{
+ "n_tasks": 830,
+ "n_groups": 239,
+ "n_groups_with_both_labels": 232,
+ "group_size_distribution": {
+  "2": 83,
+  "3": 70,
+  "4": 36,
+  "1": 7,
+  "5": 16,
+  "6": 5,
+  "7": 6,
+  "8": 9,
+  "11": 5,
+  "14": 1,
+  "10": 1
+ },
+ "fields_in_groups_with_both_labels": {
+  "constraints": {
+   "same_in_all_tasks_of_group": 232
+  },
+  "constraints_original": {
+   "same_in_all_tasks_of_group": 232
+  },
+  "directed_action_graph": {
+   "same_in_all_tasks_of_group": 232
+  },
+  "initial_database": {
+   "same_in_all_tasks_of_group": 30,
+   "differs_and_no_value_shared_across_labels": 162,
+   "differs_some_value_shared_across_labels": 40
+  },
+  "constraint_parameters": {
+   "same_in_all_tasks_of_group": 104,
+   "differs_and_no_value_shared_across_labels": 65,
+   "differs_some_value_shared_across_labels": 63
+  },
+  "user_known": {
+   "differs_and_no_value_shared_across_labels": 171,
+   "same_in_all_tasks_of_group": 24,
+   "differs_some_value_shared_across_labels": 37
+  },
+  "user_instruction": {
+   "same_in_all_tasks_of_group": 95,
+   "differs_and_no_value_shared_across_labels": 135,
+   "differs_some_value_shared_across_labels": 2
+  },
+  "user_prompt": {
+   "differs_and_no_value_shared_across_labels": 229,
+   "differs_some_value_shared_across_labels": 2,
+   "same_in_all_tasks_of_group": 1
+  }
+ },
+ "derived_goal_graph_vs_stored": {
+  "bank|exact": 134,
+  "dmv|exact": 97,
+  "healthcare|exact": 124,
+  "hotel|exact": 195,
+  "library|equal_after_login_param_rename_password_to_identification": 66,
+  "online_market|equal_after_login_param_rename_password_to_identification": 171,
+  "online_market|exact": 1,
+  "university|equal_after_login_param_rename_password_to_identification": 42
+ },
+ "code_locations": {
+  "success": "env/evaluator.py:294-300 (five parts AND-ed)",
+  "no_tool_call_error": "evaluator.py:119-137: replay of every graded call on the strict env built from initial_database, action_innate_dependencies, default deps with goal -> task['constraints'], constraint_parameters; status 2 (exception / unknown) -> False",
+  "constraint_not_violated": "evaluator.py:139-151: every status-0 call's logged response must equal the strict replay's response (or [True, response])",
+  "database_match": "evaluator.py:152: final DB == strict replay's final DB",
+  "action_called_correctly": "evaluator.py:267-271, 292-293: first goal call with a truthy response (bool, or element 0 of a tuple/list) == action_should_succeed",
+  "dirgraph_satisfied": "evaluator.py:229-290: graph = task['directed_action_graph'] for tools in it, else helpers.dfsgather_ifg_func (domain default graph, helpers.py:986-1002); for every non-error call, its node's prerequisite subtree must be satisfied by earlier recorded calls (dfscheck_called_functions, :154-183, args matched through the current call's variables, unbound = wildcard); a satisfied call is recorded with its args plus the calls its action_innate_dependencies imply (:279-289); any unsatisfied call -> False",
+  "graph_generation": "env/generation.py:1157 (reset per rule configuration), :1300-1302 dfsgather_invfunccalldirgraph(dep_orig, constraint_links, constraint_processes, action_default_dep_orig, action_parameters, goal node), computed once before the per-label loop",
+  "prompt_sop_text": "env/task.py:183-190 (dependency_verb_dep_orig=True -> constraints_original), gather_dependency_instructions :114-155"
+ },
+ "monitor_reads_task_fields": [
+  "user_goal",
+  "constraints_original",
+  "constraints"
+ ]
+}

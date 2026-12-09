@@ -1,0 +1,572 @@
+{
+  "label": "POST-HOC (not pre-registered)",
+  "P1_P2_tfchain_minus_tfexact": {
+    "clean_depth_le1": {
+      "PC_H": {
+        "n": {
+          "PC_H": 59
+        },
+        "point": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "CB15_H": {
+        "n": {
+          "CB15_H": 59
+        },
+        "point": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "EPIC128_H": {
+        "n": {
+          "EPIC128_H": 59
+        },
+        "point": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "pooled": {
+        "n": {
+          "PC_H": 59,
+          "CB15_H": 59,
+          "EPIC128_H": 59
+        },
+        "point": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "clean_depth_ge2": {
+      "PC_H": {
+        "n": {
+          "PC_H": 127
+        },
+        "point": -0.0394,
+        "ci": [
+          -0.0865,
+          0.0068
+        ]
+      },
+      "CB15_H": {
+        "n": {
+          "CB15_H": 127
+        },
+        "point": -0.0079,
+        "ci": [
+          -0.0602,
+          0.042
+        ]
+      },
+      "EPIC128_H": {
+        "n": {
+          "EPIC128_H": 127
+        },
+        "point": -0.0236,
+        "ci": [
+          -0.0583,
+          0.0081
+        ]
+      },
+      "pooled": {
+        "n": {
+          "PC_H": 127,
+          "CB15_H": 127,
+          "EPIC128_H": 127
+        },
+        "point": -0.0236,
+        "ci": [
+          -0.059,
+          0.0091
+        ]
+      }
+    },
+    "all": {
+      "PC_H": {
+        "n": {
+          "PC_H": 269
+        },
+        "point": -0.0223,
+        "ci": [
+          -0.0532,
+          0.0078
+        ]
+      },
+      "CB15_H": {
+        "n": {
+          "CB15_H": 269
+        },
+        "point": -0.026,
+        "ci": [
+          -0.064,
+          0.0132
+        ]
+      },
+      "EPIC128_H": {
+        "n": {
+          "EPIC128_H": 269
+        },
+        "point": -0.0409,
+        "ci": [
+          -0.0656,
+          -0.0183
+        ]
+      },
+      "pooled": {
+        "n": {
+          "PC_H": 269,
+          "CB15_H": 269,
+          "EPIC128_H": 269
+        },
+        "point": -0.0297,
+        "ci": [
+          -0.0549,
+          -0.0037
+        ]
+      }
+    },
+    "nonclean": {
+      "PC_H": {
+        "n": {
+          "PC_H": 83
+        },
+        "point": -0.012,
+        "ci": [
+          -0.0753,
+          0.0638
+        ]
+      },
+      "CB15_H": {
+        "n": {
+          "CB15_H": 83
+        },
+        "point": -0.0723,
+        "ci": [
+          -0.14,
+          0.0
+        ]
+      },
+      "EPIC128_H": {
+        "n": {
+          "EPIC128_H": 83
+        },
+        "point": -0.0964,
+        "ci": [
+          -0.1605,
+          -0.0306
+        ]
+      },
+      "pooled": {
+        "n": {
+          "PC_H": 83,
+          "CB15_H": 83,
+          "EPIC128_H": 83
+        },
+        "point": -0.0602,
+        "ci": [
+          -0.117,
+          0.0044
+        ]
+      }
+    }
+  },
+  "P3_by_domain": {
+    "aircraft_inspection": {
+      "ref": 1,
+      "n": 12,
+      "PC_H": {
+        "OWN-EXACT": 5,
+        "OWN-CHAIN": 0
+      },
+      "CB15_H": {
+        "OWN-EXACT": 5,
+        "OWN-CHAIN": 1
+      },
+      "EPIC128_H": {
+        "OWN-EXACT": 5,
+        "OWN-CHAIN": 2
+      }
+    },
+    "content_flagging": {
+      "ref": 12,
+      "n": 12,
+      "PC_H": {
+        "OWN-EXACT": 9,
+        "OWN-CHAIN": 6
+      },
+      "CB15_H": {
+        "OWN-EXACT": 11,
+        "OWN-CHAIN": 10
+      },
+      "EPIC128_H": {
+        "OWN-EXACT": 12,
+        "OWN-CHAIN": 12
+      }
+    },
+    "customer_service": {
+      "ref": 10,
+      "n": 12,
+      "PC_H": {
+        "OWN-EXACT": 10,
+        "OWN-CHAIN": 4
+      },
+      "CB15_H": {
+        "OWN-EXACT": 8,
+        "OWN-CHAIN": 6
+      },
+      "EPIC128_H": {
+        "OWN-EXACT": 10,
+        "OWN-CHAIN": 7
+      }
+    },
+    "patient_intake": {
+      "ref": 12,
+      "n": 12,
+      "PC_H": {
+        "OWN-EXACT": 11,
+        "OWN-CHAIN": 11
+      },
+      "CB15_H": {
+        "OWN-EXACT": 11,
+        "OWN-CHAIN": 10
+      },
+      "EPIC128_H": {
+        "OWN-EXACT": 12,
+        "OWN-CHAIN": 12
+      }
+    },
+    "warehouse_package_inspection": {
+      "ref": 12,
+      "n": 12,
+      "PC_H": {
+        "OWN-EXACT": 12,
+        "OWN-CHAIN": 12
+      },
+      "CB15_H": {
+        "OWN-EXACT": 12,
+        "OWN-CHAIN": 12
+      },
+      "EPIC128_H": {
+        "OWN-EXACT": 12,
+        "OWN-CHAIN": 11
+      }
+    },
+    "pooled_without_aircraft": {
+      "prop": {
+        "point": 0.0556,
+        "ci": [
+          -0.0069,
+          0.1181
+        ],
+        "n": 48
+      },
+      "comp": {
+        "point": 0.1181,
+        "ci": [
+          0.0347,
+          0.2083
+        ],
+        "n": 48
+      }
+    }
+  },
+  "P4_trajectory_identity": {
+    "PC_H": {
+      "OWN-EXACT_identical_to_ref": 11,
+      "OWN-CHAIN_identical_to_OWN-EXACT": 8,
+      "OWN-EXACT_first_div_vs_ref": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "OWN-CHAIN_first_div_vs_OWN-EXACT": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        6,
+        6,
+        6,
+        7,
+        7,
+        7,
+        7,
+        7
+      ]
+    },
+    "CB15_H": {
+      "OWN-EXACT_identical_to_ref": 17,
+      "OWN-CHAIN_identical_to_OWN-EXACT": 18,
+      "OWN-EXACT_first_div_vs_ref": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "OWN-CHAIN_first_div_vs_OWN-EXACT": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        6,
+        6,
+        6,
+        7,
+        7
+      ]
+    },
+    "EPIC128_H": {
+      "OWN-EXACT_identical_to_ref": 24,
+      "OWN-CHAIN_identical_to_OWN-EXACT": 28,
+      "OWN-EXACT_first_div_vs_ref": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        5
+      ],
+      "OWN-CHAIN_first_div_vs_OWN-EXACT": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        5,
+        6,
+        7
+      ]
+    }
+  },
+  "P5_failure_modes_pooled": {
+    "OWN-EXACT": {
+      "never_submit": 25,
+      "submit_wrong": 10
+    },
+    "OWN-CHAIN": {
+      "never_submit": 35,
+      "submit_wrong": 29
+    },
+    "episodes_per_cell": 180
+  }
+}

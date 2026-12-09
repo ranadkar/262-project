@@ -1,0 +1,26 @@
+FF                                                                       [100%]
+=================================== FAILURES ===================================
+_____________ test_i0_rejects_even_one_straddle_under_updated_gate _____________
+
+    def test_i0_rejects_even_one_straddle_under_updated_gate():
+        from scripts.i0 import validate_i0
+        tools=[{'function':{'name':'f'}},{'function':{'name':'g'}}]
+        rows=[]
+        for index in range(100):
+            rows.append({'id':str(index),'regime':'random','tools':tools,'token_ids':[9,1,2,8],'segments':[0,1,2,3],'straddles':[], 'permutations':{b:{'order':[1,0],'token_ids':[9,2,1,8],'segments':[0,1,2,3],'straddles':[]} for b in ['B1','B2','B3']}})
+        rows[0]['permutations']['B1']['straddles']=[{'token':1}]
+>       assert not validate_i0(rows)['passed']
+E       assert not True
+
+tests/test_segmentation.py:44: AssertionError
+____________ test_analysis_refuses_mixed_or_stale_result_provenance ____________
+
+    def test_analysis_refuses_mixed_or_stale_result_provenance():
+>       from scripts.runner import authorize_results
+E       ImportError: cannot import name 'authorize_results' from 'scripts.runner' (<capstone>/Experiments/KV1_tool_pic_pilot/scripts/runner.py)
+
+tests/test_main_guard.py:16: ImportError
+=========================== short test summary info ============================
+FAILED tests/test_segmentation.py::test_i0_rejects_even_one_straddle_under_updated_gate
+FAILED tests/test_main_guard.py::test_analysis_refuses_mixed_or_stale_result_provenance
+2 failed in 2.67s

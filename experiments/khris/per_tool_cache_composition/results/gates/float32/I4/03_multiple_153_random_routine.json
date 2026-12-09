@@ -1,0 +1,26 @@
+{
+  "text": "The Treaty of Lisbon was signed on December 13, 2007.<|im_end|>",
+  "token_ids": [
+    785,
+    51031,
+    315,
+    80701,
+    572,
+    8499,
+    389,
+    6652,
+    220,
+    16,
+    18,
+    11,
+    220,
+    17,
+    15,
+    15,
+    22,
+    13,
+    151645
+  ],
+  "first_logits_file": "results/gates/float32/I4/03_multiple_153_random_routine_first_logits.pt",
+  "over_length": false
+}

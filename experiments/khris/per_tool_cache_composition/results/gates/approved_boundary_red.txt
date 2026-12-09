@@ -1,0 +1,27 @@
+FF                                                                       [100%]
+=================================== FAILURES ===================================
+___________ test_approved_json_line_and_following_newline_boundaries ___________
+
+    def test_approved_json_line_and_following_newline_boundaries():
+        item=read_jsonl(ROOT/'items.jsonl')[0]
+        tok=tokenizer()
+        result=segment_prompt(tok,item['tools'],item['user'])
+        assert result['token_ids']==item['token_ids']
+>       assert result['straddles']==[]
+E       AssertionError: assert [{'token': 37...ned': 6}, ...] == []
+E         
+E         Left contains 21 more items, first extra item: {'token': 37, 'offset': [176, 178], 'boundaries': [177], 'assigned': 1}
+E         Use -v to get more diff
+
+tests/test_segmentation.py:12: AssertionError
+_________________ test_i0_detects_order_dependent_tool_tokens __________________
+
+    def test_i0_detects_order_dependent_tool_tokens():
+>       from scripts.i0 import validate_i0
+E       ModuleNotFoundError: No module named 'scripts.i0'
+
+tests/test_segmentation.py:25: ModuleNotFoundError
+=========================== short test summary info ============================
+FAILED tests/test_segmentation.py::test_approved_json_line_and_following_newline_boundaries
+FAILED tests/test_segmentation.py::test_i0_detects_order_dependent_tool_tokens
+2 failed in 3.00s

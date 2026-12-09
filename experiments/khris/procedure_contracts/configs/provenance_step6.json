@@ -1,0 +1,12 @@
+{
+ "scripts/stats.py": {
+  "source": "<capstone>/Experiments/KV7_procedure_duties/../KV6_native_catalog/scripts/stats.py",
+  "sha256": "855c517ffdb7432b105b61088b232f90bc00bc4ae70a455c869e2e209f1cdcf8",
+  "change": "docstring first line; SEED 20261123 -> 20261124"
+ },
+ "scripts/run_cell7.py": {
+  "source": "<capstone>/Experiments/KV7_procedure_duties/../KV6_native_catalog/scripts/run_cell.py",
+  "sha256": "2727f6f450ae82e6c5fd35d6ca23f92e7cd963940d17f7770d8b1c2c7573d645",
+  "change": "kv7loop, KV7 episodes, native only (new file derived from it)"
+ }
+}

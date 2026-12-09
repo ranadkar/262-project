@@ -1,0 +1,16 @@
+{
+  "gate": "I0",
+  "boundary_rule": "JSON line plus following newline; newline after <tools> in S; </tools> starts Q",
+  "canonical_prompts": 200,
+  "all_variants": 800,
+  "exact_token_slice_concatenation": true,
+  "canonical_straddling_prompts": 0,
+  "all_straddling_variants": 0,
+  "tool_token_identity_across_permutations": true,
+  "tool_comparisons": 12000,
+  "tool_identity_mismatches": [],
+  "passed": true,
+  "items_sha256": "eee88e675fcc88a738ed20e1d9e0862e052cbdbe95ccd863391a740cbd8de2b9",
+  "spec_sha256": "5af6d22b540e6cd48b608add7d704e67d6b3111abd091f3a87355585672b8549",
+  "rendered_text_and_full_token_ids_preserved": true
+}

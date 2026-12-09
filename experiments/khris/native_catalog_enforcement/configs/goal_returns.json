@@ -1,0 +1,86 @@
+{
+ "bank": {
+  "apply_credit_card": "true_or_false",
+  "cancel_credit_card": "unknown",
+  "close_account": "true_or_false",
+  "deposit_funds": "true_or_false",
+  "exchange_foreign_currency": "value",
+  "get_account_owed_balance": "value",
+  "get_loan": "true_or_false",
+  "open_account": "true_or_false",
+  "pay_bill": "true_or_false",
+  "pay_bill_with_credit_card": "true_or_false",
+  "pay_loan": "true_or_false",
+  "set_account_information": "true_or_false",
+  "set_safety_box": "true_or_false",
+  "transfer_funds": "true_or_false"
+ },
+ "dmv": {
+  "cancel_test": "true_or_false",
+  "change_dl_address": "true_or_false",
+  "change_vehicle_address": "true_or_false",
+  "register_vehicle": "true_or_false",
+  "renew_dl": "value",
+  "renew_vehicle": "value",
+  "schedule_test": "true_or_false",
+  "transfer_title": "true_or_false",
+  "update_dl_legal_name": "true_or_false",
+  "update_test_status": "true_or_false",
+  "validate_vehicle_insurance": "true_or_false"
+ },
+ "healthcare": {
+  "add_authorized_provider": "true_or_false",
+  "appeal_claim": "true_or_false",
+  "deactivate_policy": "true_or_false",
+  "get_claim_details": "value",
+  "get_policy_details": "value",
+  "get_provider_details": "value",
+  "reactivate_policy": "true_or_false",
+  "schedule_appointment": "true_or_false",
+  "submit_claim": "true_or_false",
+  "update_policy": "true_or_false"
+ },
+ "hotel": {
+  "book_room": "true_or_false",
+  "cancel_reservation": "true_or_false",
+  "find_booking_info": "value",
+  "modify_reservation": "true_or_false",
+  "place_room_service_order": "true_or_false",
+  "process_guest_checkin": "value",
+  "process_guest_checkout": "true_or_false",
+  "register_loyalty_member": "true_or_false",
+  "request_room_change": "true_or_false",
+  "show_available_rooms": "value"
+ },
+ "library": {
+  "add_book": "true_or_false",
+  "borrow_book": "true_or_false",
+  "check_return_date": "value",
+  "pay_late_fee": "true_or_false",
+  "remove_book": "true_or_false",
+  "reserve_room": "true_or_false",
+  "return_book": "true_or_false",
+  "show_available_rooms": "value",
+  "update_membership": "value"
+ },
+ "online_market": {
+  "add_review": "true_or_false",
+  "add_shipping_address": "true_or_false",
+  "add_to_cart": "true_or_false",
+  "cancel_order": "true_or_false",
+  "exchange_product": "true_or_false",
+  "get_order_details": "value",
+  "get_product_details": "value",
+  "place_order": "true_or_false",
+  "return_order": "true_or_false",
+  "use_coupon": "true_or_false"
+ },
+ "university": {
+  "apply_financial_aid": "true_or_false",
+  "change_major": "true_or_false",
+  "declare_minor": "true_or_false",
+  "drop_course": "true_or_false",
+  "enroll_course": "true_or_false",
+  "request_graduation": "true_or_false"
+ }
+}

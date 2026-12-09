@@ -1,0 +1,33 @@
+{
+  "workloads": [
+    [
+      "32t_8k",
+      32,
+      8192
+    ],
+    [
+      "8t_8k",
+      8,
+      8192
+    ],
+    [
+      "128t_8k",
+      128,
+      8192
+    ],
+    [
+      "32t_2k",
+      32,
+      2048
+    ]
+  ],
+  "conditions": [
+    "dynamic",
+    "stable_mask"
+  ],
+  "cold_per_condition": 20,
+  "warm_per_condition": 100,
+  "output": "{\"tool\":\"tool_000\",\"args\":{}}",
+  "seed": 20261005,
+  "cache_scope": "independent previous-round snapshots; batch 1"
+}

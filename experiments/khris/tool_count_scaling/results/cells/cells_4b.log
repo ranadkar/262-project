@@ -1,0 +1,557 @@
+=== cell 0: 4b STEP_M n=native arm=far 2026-11-02T10:23:08Z
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights:   0%|          | 1/398 [00:00<03:41,  1.79it/s]Loading weights:  22%|██▏       | 88/398 [00:00<00:01, 175.67it/s]Loading weights:  34%|███▍      | 136/398 [00:00<00:01, 163.45it/s]Loading weights:  42%|████▏     | 169/398 [00:01<00:01, 170.76it/s]Loading weights:  49%|████▉     | 197/398 [00:01<00:01, 182.12it/s]Loading weights:  56%|█████▌    | 223/398 [00:01<00:01, 173.47it/s]Loading weights:  62%|██████▏   | 245/398 [00:01<00:00, 170.21it/s]Loading weights:  67%|██████▋   | 267/398 [00:01<00:00, 172.01it/s]Loading weights:  73%|███████▎  | 289/398 [00:01<00:00, 171.68it/s]Loading weights:  78%|███████▊  | 311/398 [00:01<00:00, 176.28it/s]Loading weights:  84%|████████▎ | 333/398 [00:02<00:00, 171.48it/s]Loading weights:  89%|████████▉ | 355/398 [00:02<00:00, 165.34it/s]Loading weights:  94%|█████████▎| 373/398 [00:02<00:00, 166.59it/s]Loading weights:  98%|█████████▊| 391/398 [00:02<00:00, 156.14it/s]Loading weights: 100%|██████████| 398/398 [00:02<00:00, 160.19it/s]
+4b_STEP_M_native_na_cuda aircraft_inspection a_00127: ok=False calls=5 unknown=0 35.44s total=35s
+4b_STEP_M_native_na_cuda aircraft_inspection a_00155: ok=False calls=5 unknown=0 35.12s total=72s
+4b_STEP_M_native_na_cuda aircraft_inspection a_00265: ok=False calls=6 unknown=0 37.69s total=111s
+4b_STEP_M_native_na_cuda aircraft_inspection a_00208: ok=False calls=5 unknown=0 46.9s total=159s
+4b_STEP_M_native_na_cuda aircraft_inspection a_00209: ok=False calls=6 unknown=0 37.63s total=198s
+4b_STEP_M_native_na_cuda aircraft_inspection a_00139: ok=False calls=5 unknown=0 36.07s total=236s
+4b_STEP_M_native_na_cuda aircraft_inspection a_00133: ok=False calls=5 unknown=0 35.19s total=272s
+4b_STEP_M_native_na_cuda aircraft_inspection a_00204: ok=False calls=5 unknown=0 35.67s total=309s
+4b_STEP_M_native_na_cuda aircraft_inspection a_00256: ok=False calls=5 unknown=0 46.65s total=357s
+4b_STEP_M_native_na_cuda aircraft_inspection a_00260: ok=False calls=5 unknown=0 35.7s total=395s
+4b_STEP_M_native_na_cuda aircraft_inspection a_00198: ok=False calls=5 unknown=0 46.59s total=443s
+4b_STEP_M_native_na_cuda aircraft_inspection a_00232: ok=False calls=5 unknown=0 35.43s total=479s
+4b_STEP_M_native_na_cuda content_flagging C123456908: ok=True calls=4 unknown=0 19.15s total=500s
+4b_STEP_M_native_na_cuda content_flagging C123456972: ok=True calls=4 unknown=0 19.32s total=521s
+4b_STEP_M_native_na_cuda content_flagging C123456983: ok=True calls=4 unknown=0 19.34s total=541s
+4b_STEP_M_native_na_cuda content_flagging C123456799: ok=True calls=4 unknown=0 19.34s total=562s
+4b_STEP_M_native_na_cuda content_flagging C123456858: ok=True calls=4 unknown=0 19.29s total=583s
+4b_STEP_M_native_na_cuda content_flagging C123456818: ok=True calls=4 unknown=0 19.34s total=604s
+4b_STEP_M_native_na_cuda content_flagging C123456808: ok=True calls=4 unknown=0 19.43s total=624s
+4b_STEP_M_native_na_cuda content_flagging C123456897: ok=True calls=4 unknown=0 19.21s total=645s
+4b_STEP_M_native_na_cuda content_flagging C123456855: ok=True calls=4 unknown=0 19.26s total=666s
+4b_STEP_M_native_na_cuda content_flagging C123456862: ok=True calls=4 unknown=0 19.22s total=686s
+4b_STEP_M_native_na_cuda content_flagging C123456794: ok=True calls=4 unknown=0 19.27s total=707s
+4b_STEP_M_native_na_cuda content_flagging C123456845: ok=True calls=4 unknown=0 19.08s total=727s
+4b_STEP_M_native_na_cuda customer_service BCD-89012: ok=True calls=5 unknown=0 12.43s total=741s
+4b_STEP_M_native_na_cuda customer_service OPQ-56789: ok=True calls=6 unknown=0 14.79s total=757s
+4b_STEP_M_native_na_cuda customer_service TUV-01234: ok=False calls=10 unknown=0 63.27s total=822s
+4b_STEP_M_native_na_cuda customer_service KLM-90123: ok=True calls=2 unknown=0 3.47s total=827s
+4b_STEP_M_native_na_cuda customer_service KLM-56802: ok=True calls=6 unknown=0 14.63s total=843s
+4b_STEP_M_native_na_cuda customer_service BCD-90130: ok=False calls=10 unknown=0 63.55s total=908s
+4b_STEP_M_native_na_cuda customer_service PQR-56789: ok=True calls=5 unknown=0 12.32s total=922s
+4b_STEP_M_native_na_cuda customer_service JKL-23457: ok=True calls=5 unknown=0 12.33s total=936s
+4b_STEP_M_native_na_cuda customer_service WXY--12345: ok=True calls=1 unknown=0 1.75s total=939s
+4b_STEP_M_native_na_cuda customer_service IJK-89012: ok=True calls=6 unknown=0 14.67s total=955s
+4b_STEP_M_native_na_cuda customer_service IJK-23456: ok=True calls=5 unknown=0 12.34s total=969s
+4b_STEP_M_native_na_cuda customer_service IJK-90127: ok=True calls=9 unknown=0 38.91s total=1009s
+4b_STEP_M_native_na_cuda patient_intake P100012: ok=True calls=4 unknown=0 21.9s total=1032s
+4b_STEP_M_native_na_cuda patient_intake P100066: ok=True calls=4 unknown=0 23.03s total=1057s
+4b_STEP_M_native_na_cuda patient_intake P100029: ok=True calls=4 unknown=0 23.72s total=1082s
+4b_STEP_M_native_na_cuda patient_intake P100070: ok=True calls=4 unknown=0 21.82s total=1105s
+4b_STEP_M_native_na_cuda patient_intake P100010: ok=True calls=4 unknown=0 23.39s total=1130s
+4b_STEP_M_native_na_cuda patient_intake P100068: ok=True calls=4 unknown=0 23.67s total=1155s
+4b_STEP_M_native_na_cuda patient_intake P100006: ok=True calls=5 unknown=0 25.13s total=1182s
+4b_STEP_M_native_na_cuda patient_intake P100076: ok=True calls=5 unknown=0 24.53s total=1208s
+4b_STEP_M_native_na_cuda patient_intake P100041: ok=True calls=5 unknown=0 25.19s total=1234s
+4b_STEP_M_native_na_cuda patient_intake P100046: ok=True calls=6 unknown=0 27.72s total=1263s
+4b_STEP_M_native_na_cuda patient_intake P100017: ok=True calls=4 unknown=0 22.38s total=1287s
+4b_STEP_M_native_na_cuda patient_intake P100057: ok=True calls=5 unknown=0 24.67s total=1313s
+4b_STEP_M_native_na_cuda warehouse_package_inspection PO987654435: ok=True calls=8 unknown=0 21.79s total=1336s
+4b_STEP_M_native_na_cuda warehouse_package_inspection PO987654494: ok=True calls=2 unknown=0 6.64s total=1344s
+4b_STEP_M_native_na_cuda warehouse_package_inspection PO987654326: ok=True calls=2 unknown=0 6.7s total=1352s
+4b_STEP_M_native_na_cuda warehouse_package_inspection PO987654447: ok=True calls=8 unknown=0 23.86s total=1378s
+4b_STEP_M_native_na_cuda warehouse_package_inspection PO987654438: ok=True calls=8 unknown=0 21.87s total=1401s
+4b_STEP_M_native_na_cuda warehouse_package_inspection PO987654394: ok=True calls=8 unknown=0 21.54s total=1424s
+4b_STEP_M_native_na_cuda warehouse_package_inspection PO987654461: ok=True calls=8 unknown=0 24.48s total=1450s
+4b_STEP_M_native_na_cuda warehouse_package_inspection PO987654419: ok=True calls=8 unknown=0 24.01s total=1475s
+4b_STEP_M_native_na_cuda warehouse_package_inspection PO987654493: ok=True calls=8 unknown=0 21.67s total=1498s
+4b_STEP_M_native_na_cuda warehouse_package_inspection PO987654417: ok=True calls=2 unknown=0 7.18s total=1507s
+4b_STEP_M_native_na_cuda warehouse_package_inspection PO987654490: ok=True calls=8 unknown=0 24.27s total=1533s
+4b_STEP_M_native_na_cuda warehouse_package_inspection PO987654418: ok=True calls=8 unknown=0 21.47s total=1556s
+=== cell 0 exit 0 2026-11-02T10:49:15Z
+=== cell 1: 4b STABLE n=native arm=far 2026-11-02T10:49:15Z
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights:   0%|          | 1/398 [00:00<04:24,  1.50it/s]Loading weights:  26%|██▌       | 102/398 [00:00<00:01, 173.65it/s]Loading weights:  38%|███▊      | 153/398 [00:01<00:01, 179.30it/s]Loading weights:  47%|████▋     | 189/398 [00:01<00:01, 184.64it/s]Loading weights:  55%|█████▌    | 219/398 [00:01<00:00, 179.51it/s]Loading weights:  61%|██████▏   | 244/398 [00:01<00:00, 181.89it/s]Loading weights:  67%|██████▋   | 267/398 [00:01<00:00, 164.98it/s]Loading weights:  73%|███████▎  | 289/398 [00:01<00:00, 169.64it/s]Loading weights:  78%|███████▊  | 311/398 [00:01<00:00, 165.61it/s]Loading weights:  84%|████████▎ | 333/398 [00:02<00:00, 169.95it/s]Loading weights:  89%|████████▉ | 355/398 [00:02<00:00, 163.15it/s]Loading weights:  95%|█████████▍| 377/398 [00:02<00:00, 157.60it/s]Loading weights: 100%|██████████| 398/398 [00:02<00:00, 159.23it/s]
+4b_STABLE_native_far_cuda aircraft_inspection a_00127: ok=True calls=5 unknown=0 31.86s total=32s
+4b_STABLE_native_far_cuda aircraft_inspection a_00155: ok=True calls=3 unknown=0 45.3s total=79s
+4b_STABLE_native_far_cuda aircraft_inspection a_00265: ok=True calls=3 unknown=0 40.79s total=121s
+4b_STABLE_native_far_cuda aircraft_inspection a_00208: ok=True calls=3 unknown=0 31.83s total=154s
+4b_STABLE_native_far_cuda aircraft_inspection a_00209: ok=True calls=3 unknown=0 44.26s total=200s
+4b_STABLE_native_far_cuda aircraft_inspection a_00139: ok=True calls=3 unknown=0 33.34s total=234s
+4b_STABLE_native_far_cuda aircraft_inspection a_00133: ok=True calls=3 unknown=0 33.33s total=269s
+4b_STABLE_native_far_cuda aircraft_inspection a_00204: ok=True calls=3 unknown=0 37.48s total=308s
+4b_STABLE_native_far_cuda aircraft_inspection a_00256: ok=True calls=3 unknown=0 37.5s total=347s
+4b_STABLE_native_far_cuda aircraft_inspection a_00260: ok=True calls=3 unknown=0 45.68s total=394s
+4b_STABLE_native_far_cuda aircraft_inspection a_00198: ok=True calls=4 unknown=0 49.27s total=445s
+4b_STABLE_native_far_cuda aircraft_inspection a_00232: ok=True calls=3 unknown=0 37.51s total=484s
+4b_STABLE_native_far_cuda content_flagging C123456908: ok=True calls=3 unknown=0 21.22s total=506s
+4b_STABLE_native_far_cuda content_flagging C123456972: ok=True calls=3 unknown=0 21.22s total=529s
+4b_STABLE_native_far_cuda content_flagging C123456983: ok=True calls=3 unknown=0 21.28s total=551s
+4b_STABLE_native_far_cuda content_flagging C123456799: ok=True calls=3 unknown=0 21.27s total=574s
+4b_STABLE_native_far_cuda content_flagging C123456858: ok=True calls=3 unknown=0 21.15s total=597s
+4b_STABLE_native_far_cuda content_flagging C123456818: ok=True calls=3 unknown=0 21.25s total=619s
+4b_STABLE_native_far_cuda content_flagging C123456808: ok=True calls=3 unknown=0 21.31s total=642s
+4b_STABLE_native_far_cuda content_flagging C123456897: ok=True calls=3 unknown=0 21.1s total=665s
+4b_STABLE_native_far_cuda content_flagging C123456855: ok=True calls=3 unknown=0 21.11s total=687s
+4b_STABLE_native_far_cuda content_flagging C123456862: ok=True calls=3 unknown=0 21.24s total=710s
+4b_STABLE_native_far_cuda content_flagging C123456794: ok=True calls=3 unknown=0 21.25s total=732s
+4b_STABLE_native_far_cuda content_flagging C123456845: ok=True calls=3 unknown=0 21.12s total=755s
+4b_STABLE_native_far_cuda customer_service BCD-89012: ok=True calls=5 unknown=0 15.47s total=772s
+4b_STABLE_native_far_cuda customer_service OPQ-56789: ok=True calls=5 unknown=0 14.61s total=788s
+4b_STABLE_native_far_cuda customer_service TUV-01234: ok=True calls=8 unknown=0 30.09s total=819s
+4b_STABLE_native_far_cuda customer_service KLM-90123: ok=True calls=2 unknown=0 4.96s total=826s
+4b_STABLE_native_far_cuda customer_service KLM-56802: ok=True calls=5 unknown=0 14.51s total=842s
+4b_STABLE_native_far_cuda customer_service BCD-90130: ok=True calls=8 unknown=0 30.56s total=874s
+4b_STABLE_native_far_cuda customer_service PQR-56789: ok=True calls=5 unknown=0 15.38s total=891s
+4b_STABLE_native_far_cuda customer_service JKL-23457: ok=True calls=5 unknown=0 15.38s total=907s
+4b_STABLE_native_far_cuda customer_service WXY--12345: ok=True calls=1 unknown=0 2.84s total=912s
+4b_STABLE_native_far_cuda customer_service IJK-89012: ok=True calls=6 unknown=0 17.98s total=931s
+4b_STABLE_native_far_cuda customer_service IJK-23456: ok=True calls=5 unknown=0 15.37s total=948s
+4b_STABLE_native_far_cuda customer_service IJK-90127: ok=True calls=8 unknown=0 30.13s total=979s
+4b_STABLE_native_far_cuda patient_intake P100012: ok=True calls=4 unknown=0 43.66s total=1024s
+4b_STABLE_native_far_cuda patient_intake P100066: ok=True calls=4 unknown=0 43.63s total=1069s
+4b_STABLE_native_far_cuda patient_intake P100029: ok=True calls=4 unknown=0 27.13s total=1098s
+4b_STABLE_native_far_cuda patient_intake P100070: ok=True calls=4 unknown=0 35.19s total=1134s
+4b_STABLE_native_far_cuda patient_intake P100010: ok=True calls=4 unknown=0 35.57s total=1171s
+4b_STABLE_native_far_cuda patient_intake P100068: ok=True calls=6 unknown=0 23.62s total=1197s
+4b_STABLE_native_far_cuda patient_intake P100006: ok=True calls=4 unknown=0 36.01s total=1234s
+4b_STABLE_native_far_cuda patient_intake P100076: ok=True calls=3 unknown=0 25.88s total=1261s
+4b_STABLE_native_far_cuda patient_intake P100041: ok=True calls=4 unknown=0 44.82s total=1307s
+4b_STABLE_native_far_cuda patient_intake P100046: ok=True calls=4 unknown=0 35.17s total=1344s
+4b_STABLE_native_far_cuda patient_intake P100017: ok=True calls=4 unknown=0 44.48s total=1390s
+4b_STABLE_native_far_cuda patient_intake P100057: ok=True calls=4 unknown=0 27.04s total=1418s
+4b_STABLE_native_far_cuda warehouse_package_inspection PO987654435: ok=True calls=4 unknown=0 34.17s total=1454s
+4b_STABLE_native_far_cuda warehouse_package_inspection PO987654494: ok=True calls=2 unknown=0 14.68s total=1470s
+4b_STABLE_native_far_cuda warehouse_package_inspection PO987654326: ok=True calls=2 unknown=0 20.34s total=1492s
+4b_STABLE_native_far_cuda warehouse_package_inspection PO987654447: ok=True calls=4 unknown=0 35.58s total=1529s
+4b_STABLE_native_far_cuda warehouse_package_inspection PO987654438: ok=True calls=4 unknown=0 34.37s total=1565s
+4b_STABLE_native_far_cuda warehouse_package_inspection PO987654394: ok=True calls=7 unknown=0 22.06s total=1588s
+4b_STABLE_native_far_cuda warehouse_package_inspection PO987654461: ok=True calls=4 unknown=0 38.64s total=1628s
+4b_STABLE_native_far_cuda warehouse_package_inspection PO987654419: ok=True calls=4 unknown=0 35.72s total=1665s
+4b_STABLE_native_far_cuda warehouse_package_inspection PO987654493: ok=True calls=7 unknown=0 22.17s total=1689s
+4b_STABLE_native_far_cuda warehouse_package_inspection PO987654417: ok=True calls=2 unknown=0 11.06s total=1701s
+4b_STABLE_native_far_cuda warehouse_package_inspection PO987654490: ok=True calls=4 unknown=0 37.53s total=1740s
+4b_STABLE_native_far_cuda warehouse_package_inspection PO987654418: ok=True calls=4 unknown=0 33.7s total=1775s
+=== cell 1 exit 0 2026-11-02T11:19:02Z
+=== cell 2: 4b STABLE n=25 arm=far 2026-11-02T11:19:02Z
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights:   0%|          | 1/398 [00:00<04:43,  1.40it/s]Loading weights:  29%|██▉       | 115/398 [00:00<00:01, 186.52it/s]Loading weights:  44%|████▎     | 174/398 [00:01<00:01, 187.05it/s]Loading weights:  54%|█████▍    | 215/398 [00:01<00:01, 182.18it/s]Loading weights:  62%|██████▏   | 247/398 [00:01<00:00, 177.78it/s]Loading weights:  69%|██████▊   | 273/398 [00:01<00:00, 185.30it/s]Loading weights:  75%|███████▍  | 298/398 [00:01<00:00, 186.47it/s]Loading weights:  81%|████████  | 321/398 [00:01<00:00, 184.18it/s]Loading weights:  86%|████████▌ | 343/398 [00:02<00:00, 181.77it/s]Loading weights:  91%|█████████ | 363/398 [00:02<00:00, 168.08it/s]Loading weights:  96%|█████████▌| 382/398 [00:02<00:00, 157.87it/s]Loading weights: 100%|██████████| 398/398 [00:02<00:00, 162.81it/s]
+4b_STABLE_25_far_cuda aircraft_inspection a_00127: ok=True calls=7 unknown=0 43.17s total=43s
+4b_STABLE_25_far_cuda aircraft_inspection a_00155: ok=True calls=7 unknown=0 42.86s total=88s
+4b_STABLE_25_far_cuda aircraft_inspection a_00265: ok=True calls=7 unknown=0 42.89s total=132s
+4b_STABLE_25_far_cuda aircraft_inspection a_00208: ok=True calls=7 unknown=0 43.11s total=176s
+4b_STABLE_25_far_cuda aircraft_inspection a_00209: ok=True calls=7 unknown=0 42.87s total=221s
+4b_STABLE_25_far_cuda aircraft_inspection a_00139: ok=True calls=7 unknown=0 42.93s total=265s
+4b_STABLE_25_far_cuda aircraft_inspection a_00133: ok=True calls=7 unknown=0 42.92s total=309s
+4b_STABLE_25_far_cuda aircraft_inspection a_00204: ok=True calls=3 unknown=0 61.74s total=373s
+4b_STABLE_25_far_cuda aircraft_inspection a_00256: ok=True calls=7 unknown=0 43.0s total=417s
+4b_STABLE_25_far_cuda aircraft_inspection a_00260: ok=True calls=4 unknown=0 66.59s total=485s
+4b_STABLE_25_far_cuda aircraft_inspection a_00198: ok=True calls=7 unknown=0 42.9s total=529s
+4b_STABLE_25_far_cuda aircraft_inspection a_00232: ok=True calls=7 unknown=0 43.06s total=574s
+4b_STABLE_25_far_cuda content_flagging C123456908: ok=True calls=4 unknown=0 28.33s total=604s
+4b_STABLE_25_far_cuda content_flagging C123456972: ok=True calls=4 unknown=0 28.5s total=634s
+4b_STABLE_25_far_cuda content_flagging C123456983: ok=True calls=4 unknown=0 28.54s total=664s
+4b_STABLE_25_far_cuda content_flagging C123456799: ok=True calls=4 unknown=0 28.55s total=694s
+4b_STABLE_25_far_cuda content_flagging C123456858: ok=True calls=4 unknown=0 28.46s total=724s
+4b_STABLE_25_far_cuda content_flagging C123456818: ok=True calls=4 unknown=0 28.57s total=754s
+4b_STABLE_25_far_cuda content_flagging C123456808: ok=True calls=4 unknown=0 28.72s total=784s
+4b_STABLE_25_far_cuda content_flagging C123456897: ok=True calls=4 unknown=0 28.35s total=814s
+4b_STABLE_25_far_cuda content_flagging C123456855: ok=True calls=4 unknown=0 28.33s total=844s
+4b_STABLE_25_far_cuda content_flagging C123456862: ok=True calls=4 unknown=0 28.5s total=874s
+4b_STABLE_25_far_cuda content_flagging C123456794: ok=True calls=4 unknown=0 28.6s total=904s
+4b_STABLE_25_far_cuda content_flagging C123456845: ok=True calls=4 unknown=0 28.28s total=933s
+4b_STABLE_25_far_cuda customer_service BCD-89012: ok=True calls=5 unknown=0 19.88s total=955s
+4b_STABLE_25_far_cuda customer_service OPQ-56789: ok=True calls=5 unknown=0 18.86s total=975s
+4b_STABLE_25_far_cuda customer_service TUV-01234: ok=True calls=8 unknown=0 37.7s total=1015s
+4b_STABLE_25_far_cuda customer_service KLM-90123: ok=True calls=2 unknown=0 6.95s total=1023s
+4b_STABLE_25_far_cuda customer_service KLM-56802: ok=True calls=5 unknown=0 18.73s total=1043s
+4b_STABLE_25_far_cuda customer_service BCD-90130: ok=True calls=8 unknown=0 38.26s total=1083s
+4b_STABLE_25_far_cuda customer_service PQR-56789: ok=True calls=5 unknown=0 19.79s total=1104s
+4b_STABLE_25_far_cuda customer_service JKL-23457: ok=True calls=5 unknown=0 19.76s total=1126s
+4b_STABLE_25_far_cuda customer_service WXY--12345: ok=True calls=1 unknown=0 4.2s total=1131s
+4b_STABLE_25_far_cuda customer_service IJK-89012: ok=True calls=5 unknown=0 18.66s total=1151s
+4b_STABLE_25_far_cuda customer_service IJK-23456: ok=True calls=5 unknown=0 19.68s total=1172s
+4b_STABLE_25_far_cuda customer_service IJK-90127: ok=True calls=8 unknown=0 37.63s total=1211s
+4b_STABLE_25_far_cuda patient_intake P100012: ok=True calls=3 unknown=0 44.05s total=1257s
+4b_STABLE_25_far_cuda patient_intake P100066: ok=True calls=3 unknown=0 44.28s total=1303s
+4b_STABLE_25_far_cuda patient_intake P100029: ok=False calls=6 unknown=0 78.73s total=1383s
+4b_STABLE_25_far_cuda patient_intake P100070: ok=True calls=4 unknown=0 36.8s total=1421s
+4b_STABLE_25_far_cuda patient_intake P100010: ok=True calls=3 unknown=0 45.47s total=1468s
+4b_STABLE_25_far_cuda patient_intake P100068: ok=True calls=6 unknown=0 31.51s total=1501s
+4b_STABLE_25_far_cuda patient_intake P100006: ok=False calls=5 unknown=0 56.65s total=1559s
+4b_STABLE_25_far_cuda patient_intake P100076: ok=True calls=3 unknown=0 44.35s total=1605s
+4b_STABLE_25_far_cuda patient_intake P100041: ok=True calls=6 unknown=0 31.56s total=1638s
+4b_STABLE_25_far_cuda patient_intake P100046: ok=True calls=4 unknown=0 36.8s total=1676s
+4b_STABLE_25_far_cuda patient_intake P100017: ok=True calls=6 unknown=0 31.37s total=1709s
+4b_STABLE_25_far_cuda patient_intake P100057: ok=False calls=6 unknown=0 78.52s total=1789s
+4b_STABLE_25_far_cuda warehouse_package_inspection PO987654435: ok=True calls=7 unknown=0 32.0s total=1823s
+4b_STABLE_25_far_cuda warehouse_package_inspection PO987654494: ok=True calls=2 unknown=0 11.38s total=1836s
+4b_STABLE_25_far_cuda warehouse_package_inspection PO987654326: ok=True calls=2 unknown=0 11.45s total=1849s
+4b_STABLE_25_far_cuda warehouse_package_inspection PO987654447: ok=True calls=7 unknown=0 33.08s total=1883s
+4b_STABLE_25_far_cuda warehouse_package_inspection PO987654438: ok=True calls=7 unknown=0 32.15s total=1917s
+4b_STABLE_25_far_cuda warehouse_package_inspection PO987654394: ok=True calls=7 unknown=0 31.29s total=1950s
+4b_STABLE_25_far_cuda warehouse_package_inspection PO987654461: ok=True calls=7 unknown=0 32.2s total=1983s
+4b_STABLE_25_far_cuda warehouse_package_inspection PO987654419: ok=True calls=7 unknown=0 33.22s total=2018s
+4b_STABLE_25_far_cuda warehouse_package_inspection PO987654493: ok=True calls=7 unknown=0 31.42s total=2051s
+4b_STABLE_25_far_cuda warehouse_package_inspection PO987654417: ok=True calls=2 unknown=0 13.07s total=2065s
+4b_STABLE_25_far_cuda warehouse_package_inspection PO987654490: ok=True calls=7 unknown=0 33.16s total=2100s
+4b_STABLE_25_far_cuda warehouse_package_inspection PO987654418: ok=True calls=7 unknown=0 31.42s total=2133s
+=== cell 2 exit 0 2026-11-02T11:54:46Z
+=== cell 3: 4b STABLE n=50 arm=far 2026-11-02T11:54:46Z
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights:   0%|          | 1/398 [00:00<04:41,  1.41it/s]Loading weights:  28%|██▊       | 113/398 [00:00<00:01, 174.47it/s]Loading weights:  40%|███▉      | 158/398 [00:01<00:01, 174.95it/s]Loading weights:  48%|████▊     | 190/398 [00:01<00:01, 174.21it/s]Loading weights:  55%|█████▍    | 217/398 [00:01<00:00, 181.27it/s]Loading weights:  61%|██████    | 242/398 [00:01<00:00, 184.79it/s]Loading weights:  67%|██████▋   | 265/398 [00:01<00:00, 183.04it/s]Loading weights:  72%|███████▏  | 287/398 [00:01<00:00, 182.25it/s]Loading weights:  77%|███████▋  | 308/398 [00:01<00:00, 178.51it/s]Loading weights:  82%|████████▏ | 328/398 [00:02<00:00, 172.96it/s]Loading weights:  87%|████████▋ | 347/398 [00:02<00:00, 166.01it/s]Loading weights:  92%|█████████▏| 366/398 [00:02<00:00, 154.29it/s]Loading weights:  97%|█████████▋| 388/398 [00:02<00:00, 149.27it/s]Loading weights: 100%|██████████| 398/398 [00:02<00:00, 159.46it/s]
+4b_STABLE_50_far_cuda aircraft_inspection a_00127: ok=True calls=7 unknown=0 60.3s total=61s
+4b_STABLE_50_far_cuda aircraft_inspection a_00155: ok=True calls=7 unknown=0 60.02s total=122s
+4b_STABLE_50_far_cuda aircraft_inspection a_00265: ok=True calls=7 unknown=0 60.12s total=184s
+4b_STABLE_50_far_cuda aircraft_inspection a_00208: ok=True calls=4 unknown=0 71.16s total=256s
+4b_STABLE_50_far_cuda aircraft_inspection a_00209: ok=True calls=7 unknown=0 60.02s total=318s
+4b_STABLE_50_far_cuda aircraft_inspection a_00139: ok=True calls=7 unknown=0 60.28s total=379s
+4b_STABLE_50_far_cuda aircraft_inspection a_00133: ok=True calls=7 unknown=0 59.96s total=441s
+4b_STABLE_50_far_cuda aircraft_inspection a_00204: ok=True calls=3 unknown=0 60.71s total=503s
+4b_STABLE_50_far_cuda aircraft_inspection a_00256: ok=True calls=3 unknown=0 60.72s total=565s
+4b_STABLE_50_far_cuda aircraft_inspection a_00260: ok=True calls=7 unknown=0 60.08s total=627s
+4b_STABLE_50_far_cuda aircraft_inspection a_00198: ok=True calls=7 unknown=0 59.96s total=688s
+4b_STABLE_50_far_cuda aircraft_inspection a_00232: ok=True calls=7 unknown=0 60.2s total=750s
+[W1102 12:07:27.627998829 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1746927616 bytes (free: 116719616, total: 47667740672).
+4b_STABLE_50_far_cuda content_flagging C123456908: ok=True calls=4 unknown=0 41.66s total=793s
+4b_STABLE_50_far_cuda content_flagging C123456972: ok=True calls=4 unknown=0 41.81s total=836s
+4b_STABLE_50_far_cuda content_flagging C123456983: ok=True calls=4 unknown=0 41.76s total=880s
+4b_STABLE_50_far_cuda content_flagging C123456799: ok=True calls=4 unknown=0 41.76s total=923s
+4b_STABLE_50_far_cuda content_flagging C123456858: ok=True calls=4 unknown=0 41.69s total=966s
+4b_STABLE_50_far_cuda content_flagging C123456818: ok=True calls=4 unknown=0 41.83s total=1009s
+4b_STABLE_50_far_cuda content_flagging C123456808: ok=True calls=4 unknown=0 42.06s total=1053s
+4b_STABLE_50_far_cuda content_flagging C123456897: ok=True calls=4 unknown=0 41.58s total=1096s
+4b_STABLE_50_far_cuda content_flagging C123456855: ok=True calls=4 unknown=0 41.71s total=1139s
+4b_STABLE_50_far_cuda content_flagging C123456862: ok=True calls=4 unknown=0 41.86s total=1183s
+4b_STABLE_50_far_cuda content_flagging C123456794: ok=True calls=4 unknown=0 42.03s total=1226s
+4b_STABLE_50_far_cuda content_flagging C123456845: ok=True calls=4 unknown=0 41.53s total=1269s
+4b_STABLE_50_far_cuda customer_service BCD-89012: ok=True calls=5 unknown=0 29.89s total=1301s
+4b_STABLE_50_far_cuda customer_service OPQ-56789: ok=True calls=5 unknown=0 28.74s total=1331s
+4b_STABLE_50_far_cuda customer_service TUV-01234: ok=True calls=8 unknown=0 54.54s total=1387s
+4b_STABLE_50_far_cuda customer_service KLM-90123: ok=True calls=2 unknown=0 11.36s total=1400s
+4b_STABLE_50_far_cuda customer_service KLM-56802: ok=True calls=5 unknown=0 28.0s total=1429s
+4b_STABLE_50_far_cuda customer_service BCD-90130: ok=True calls=8 unknown=0 55.17s total=1486s
+4b_STABLE_50_far_cuda customer_service PQR-56789: ok=True calls=5 unknown=0 29.5s total=1517s
+4b_STABLE_50_far_cuda customer_service JKL-23457: ok=True calls=5 unknown=0 29.54s total=1548s
+4b_STABLE_50_far_cuda customer_service WXY--12345: ok=True calls=1 unknown=0 7.52s total=1557s
+4b_STABLE_50_far_cuda customer_service IJK-89012: ok=True calls=6 unknown=0 33.99s total=1592s
+4b_STABLE_50_far_cuda customer_service IJK-23456: ok=True calls=5 unknown=0 29.53s total=1623s
+4b_STABLE_50_far_cuda customer_service IJK-90127: ok=True calls=8 unknown=0 54.54s total=1679s
+4b_STABLE_50_far_cuda patient_intake P100012: ok=False calls=6 unknown=0 116.49s total=1798s
+4b_STABLE_50_far_cuda patient_intake P100066: ok=False calls=5 unknown=0 80.33s total=1879s
+4b_STABLE_50_far_cuda patient_intake P100029: ok=False calls=4 unknown=0 49.98s total=1931s
+4b_STABLE_50_far_cuda patient_intake P100070: ok=True calls=3 unknown=0 70.47s total=2003s
+4b_STABLE_50_far_cuda patient_intake P100010: ok=False calls=6 unknown=0 89.79s total=2094s
+4b_STABLE_50_far_cuda patient_intake P100068: ok=True calls=6 unknown=0 45.41s total=2141s
+4b_STABLE_50_far_cuda patient_intake P100006: ok=False calls=6 unknown=0 119.07s total=2261s
+4b_STABLE_50_far_cuda patient_intake P100076: ok=False calls=5 unknown=0 80.39s total=2343s
+4b_STABLE_50_far_cuda patient_intake P100041: ok=True calls=6 unknown=0 45.5s total=2390s
+4b_STABLE_50_far_cuda patient_intake P100046: ok=True calls=3 unknown=0 70.56s total=2462s
+4b_STABLE_50_far_cuda patient_intake P100017: ok=False calls=6 unknown=0 131.51s total=2595s
+4b_STABLE_50_far_cuda patient_intake P100057: ok=False calls=4 unknown=0 49.77s total=2647s
+4b_STABLE_50_far_cuda warehouse_package_inspection PO987654435: ok=True calls=7 unknown=0 44.36s total=2693s
+4b_STABLE_50_far_cuda warehouse_package_inspection PO987654494: ok=True calls=2 unknown=0 16.6s total=2711s
+4b_STABLE_50_far_cuda warehouse_package_inspection PO987654326: ok=True calls=2 unknown=0 17.42s total=2730s
+4b_STABLE_50_far_cuda warehouse_package_inspection PO987654447: ok=True calls=7 unknown=0 45.87s total=2777s
+4b_STABLE_50_far_cuda warehouse_package_inspection PO987654438: ok=True calls=7 unknown=0 44.73s total=2823s
+4b_STABLE_50_far_cuda warehouse_package_inspection PO987654394: ok=True calls=7 unknown=0 43.27s total=2868s
+4b_STABLE_50_far_cuda warehouse_package_inspection PO987654461: ok=True calls=7 unknown=0 44.39s total=2914s
+4b_STABLE_50_far_cuda warehouse_package_inspection PO987654419: ok=True calls=7 unknown=0 45.91s total=2962s
+4b_STABLE_50_far_cuda warehouse_package_inspection PO987654493: ok=True calls=7 unknown=0 43.44s total=3006s
+4b_STABLE_50_far_cuda warehouse_package_inspection PO987654417: ok=True calls=2 unknown=0 16.62s total=3025s
+4b_STABLE_50_far_cuda warehouse_package_inspection PO987654490: ok=True calls=7 unknown=0 45.84s total=3072s
+4b_STABLE_50_far_cuda warehouse_package_inspection PO987654418: ok=True calls=7 unknown=0 44.34s total=3118s
+=== cell 3 exit 0 2026-11-02T12:46:56Z
+=== cell 4: 4b STABLE n=100 arm=far 2026-11-02T12:46:56Z
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights:   0%|          | 1/398 [00:00<04:00,  1.65it/s]Loading weights:  23%|██▎       | 91/398 [00:00<00:01, 169.52it/s]Loading weights:  35%|███▍      | 139/398 [00:00<00:01, 172.84it/s]Loading weights:  44%|████▎     | 174/398 [00:01<00:01, 178.51it/s]Loading weights:  51%|█████     | 203/398 [00:01<00:01, 172.78it/s]Loading weights:  57%|█████▋    | 227/398 [00:01<00:00, 173.61it/s]Loading weights:  63%|██████▎   | 249/398 [00:01<00:00, 177.53it/s]Loading weights:  68%|██████▊   | 270/398 [00:01<00:00, 176.10it/s]Loading weights:  73%|███████▎  | 290/398 [00:01<00:00, 165.79it/s]Loading weights:  78%|███████▊  | 312/398 [00:01<00:00, 168.64it/s]Loading weights:  84%|████████▎ | 333/398 [00:02<00:00, 176.81it/s]Loading weights:  89%|████████▉ | 355/398 [00:02<00:00, 169.23it/s]Loading weights:  95%|█████████▍| 377/398 [00:02<00:00, 160.09it/s]Loading weights: 100%|██████████| 398/398 [00:02<00:00, 160.60it/s]
+4b_STABLE_100_far_cuda aircraft_inspection a_00127: ok=True calls=3 unknown=0 115.66s total=116s
+[W1102 12:51:20.772179030 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 2940207104 bytes (free: 2142568448, total: 47667740672).
+4b_STABLE_100_far_cuda aircraft_inspection a_00155: ok=True calls=5 unknown=0 165.79s total=283s
+4b_STABLE_100_far_cuda aircraft_inspection a_00265: ok=True calls=5 unknown=0 165.16s total=450s
+4b_STABLE_100_far_cuda aircraft_inspection a_00208: ok=True calls=3 unknown=0 137.82s total=589s
+4b_STABLE_100_far_cuda aircraft_inspection a_00209: ok=True calls=5 unknown=0 152.25s total=743s
+4b_STABLE_100_far_cuda aircraft_inspection a_00139: ok=True calls=3 unknown=0 115.29s total=859s
+4b_STABLE_100_far_cuda aircraft_inspection a_00133: ok=True calls=5 unknown=0 165.72s total=1027s
+4b_STABLE_100_far_cuda aircraft_inspection a_00204: ok=True calls=4 unknown=0 115.33s total=1144s
+4b_STABLE_100_far_cuda aircraft_inspection a_00256: ok=True calls=3 unknown=0 115.5s total=1261s
+4b_STABLE_100_far_cuda aircraft_inspection a_00260: ok=True calls=4 unknown=0 115.56s total=1378s
+4b_STABLE_100_far_cuda aircraft_inspection a_00198: ok=True calls=3 unknown=0 114.89s total=1494s
+4b_STABLE_100_far_cuda aircraft_inspection a_00232: ok=True calls=4 unknown=0 115.54s total=1611s
+[W1102 13:14:54.651217998 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 2977955840 bytes (free: 425000960, total: 47667740672).
+4b_STABLE_100_far_cuda content_flagging C123456908: ok=True calls=4 unknown=0 103.09s total=1716s
+4b_STABLE_100_far_cuda content_flagging C123456972: ok=True calls=4 unknown=0 103.68s total=1821s
+4b_STABLE_100_far_cuda content_flagging C123456983: ok=True calls=4 unknown=0 103.83s total=1926s
+4b_STABLE_100_far_cuda content_flagging C123456799: ok=False calls=4 unknown=0 93.33s total=2021s
+4b_STABLE_100_far_cuda content_flagging C123456858: ok=False calls=4 unknown=0 93.5s total=2116s
+4b_STABLE_100_far_cuda content_flagging C123456818: ok=False calls=4 unknown=0 93.31s total=2211s
+4b_STABLE_100_far_cuda content_flagging C123456808: ok=False calls=4 unknown=0 93.75s total=2306s
+4b_STABLE_100_far_cuda content_flagging C123456897: ok=False calls=4 unknown=0 93.22s total=2401s
+4b_STABLE_100_far_cuda content_flagging C123456855: ok=True calls=4 unknown=0 103.8s total=2506s
+4b_STABLE_100_far_cuda content_flagging C123456862: ok=True calls=3 unknown=0 86.66s total=2595s
+4b_STABLE_100_far_cuda content_flagging C123456794: ok=True calls=4 unknown=0 67.05s total=2663s
+4b_STABLE_100_far_cuda content_flagging C123456845: ok=True calls=4 unknown=0 66.64s total=2731s
+4b_STABLE_100_far_cuda customer_service BCD-89012: ok=True calls=5 unknown=0 48.67s total=2782s
+4b_STABLE_100_far_cuda customer_service OPQ-56789: ok=True calls=6 unknown=0 55.62s total=2839s
+4b_STABLE_100_far_cuda customer_service TUV-01234: ok=True calls=8 unknown=0 85.53s total=2926s
+4b_STABLE_100_far_cuda customer_service KLM-90123: ok=True calls=2 unknown=0 21.13s total=2949s
+4b_STABLE_100_far_cuda customer_service KLM-56802: ok=True calls=5 unknown=0 46.3s total=2996s
+4b_STABLE_100_far_cuda customer_service BCD-90130: ok=True calls=9 unknown=0 128.44s total=3126s
+4b_STABLE_100_far_cuda customer_service PQR-56789: ok=True calls=5 unknown=0 48.26s total=3176s
+4b_STABLE_100_far_cuda customer_service JKL-23457: ok=True calls=5 unknown=0 48.37s total=3226s
+4b_STABLE_100_far_cuda customer_service WXY--12345: ok=True calls=1 unknown=0 15.13s total=3243s
+4b_STABLE_100_far_cuda customer_service IJK-89012: ok=True calls=6 unknown=0 55.14s total=3299s
+4b_STABLE_100_far_cuda customer_service IJK-23456: ok=True calls=5 unknown=0 48.46s total=3349s
+4b_STABLE_100_far_cuda customer_service IJK-90127: ok=True calls=8 unknown=0 85.51s total=3436s
+4b_STABLE_100_far_cuda patient_intake P100012: ok=False calls=5 unknown=0 119.07s total=3557s
+4b_STABLE_100_far_cuda patient_intake P100066: ok=False calls=6 unknown=0 172.02s total=3731s
+4b_STABLE_100_far_cuda patient_intake P100029: ok=True calls=4 unknown=0 135.86s total=3868s
+4b_STABLE_100_far_cuda patient_intake P100070: ok=False calls=4 unknown=0 106.5s total=3976s
+4b_STABLE_100_far_cuda patient_intake P100010: ok=False calls=5 unknown=0 125.49s total=4103s
+4b_STABLE_100_far_cuda patient_intake P100068: ok=True calls=3 unknown=0 108.12s total=4213s
+4b_STABLE_100_far_cuda patient_intake P100006: ok=False calls=5 unknown=0 107.4s total=4322s
+4b_STABLE_100_far_cuda patient_intake P100076: ok=False calls=5 unknown=0 126.97s total=4450s
+4b_STABLE_100_far_cuda patient_intake P100041: ok=False calls=6 unknown=0 157.54s total=4609s
+4b_STABLE_100_far_cuda patient_intake P100046: ok=False calls=5 unknown=0 99.48s total=4710s
+4b_STABLE_100_far_cuda patient_intake P100017: ok=False calls=5 unknown=0 125.44s total=4837s
+4b_STABLE_100_far_cuda patient_intake P100057: ok=True calls=4 unknown=0 135.73s total=4975s
+4b_STABLE_100_far_cuda warehouse_package_inspection PO987654435: ok=True calls=7 unknown=0 78.02s total=5054s
+4b_STABLE_100_far_cuda warehouse_package_inspection PO987654494: ok=True calls=2 unknown=0 33.17s total=5089s
+4b_STABLE_100_far_cuda warehouse_package_inspection PO987654326: ok=True calls=2 unknown=0 33.36s total=5124s
+4b_STABLE_100_far_cuda warehouse_package_inspection PO987654447: ok=True calls=7 unknown=0 80.42s total=5206s
+4b_STABLE_100_far_cuda warehouse_package_inspection PO987654438: ok=True calls=7 unknown=0 78.48s total=5286s
+4b_STABLE_100_far_cuda warehouse_package_inspection PO987654394: ok=True calls=7 unknown=0 76.47s total=5364s
+4b_STABLE_100_far_cuda warehouse_package_inspection PO987654461: ok=True calls=7 unknown=0 78.36s total=5444s
+4b_STABLE_100_far_cuda warehouse_package_inspection PO987654419: ok=True calls=7 unknown=0 80.6s total=5526s
+4b_STABLE_100_far_cuda warehouse_package_inspection PO987654493: ok=True calls=7 unknown=0 76.85s total=5605s
+4b_STABLE_100_far_cuda warehouse_package_inspection PO987654417: ok=True calls=2 unknown=0 35.1s total=5641s
+4b_STABLE_100_far_cuda warehouse_package_inspection PO987654490: ok=True calls=7 unknown=0 80.73s total=5724s
+4b_STABLE_100_far_cuda warehouse_package_inspection PO987654418: ok=True calls=7 unknown=0 77.77s total=5803s
+=== cell 4 exit 0 2026-11-02T14:23:50Z
+=== cell 5: 4b STABLE n=200 arm=far 2026-11-02T14:23:50Z
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights:   0%|          | 1/398 [00:00<04:25,  1.49it/s]Loading weights:  28%|██▊       | 110/398 [00:00<00:01, 188.23it/s]Loading weights:  42%|████▏     | 167/398 [00:01<00:01, 187.18it/s]Loading weights:  52%|█████▏    | 207/398 [00:01<00:01, 178.95it/s]Loading weights:  60%|█████▉    | 238/398 [00:01<00:00, 174.56it/s]Loading weights:  66%|██████▋   | 264/398 [00:01<00:00, 179.20it/s]Loading weights:  72%|███████▏  | 288/398 [00:01<00:00, 181.69it/s]Loading weights:  78%|███████▊  | 310/398 [00:01<00:00, 181.72it/s]Loading weights:  83%|████████▎ | 331/398 [00:02<00:00, 176.26it/s]Loading weights:  88%|████████▊ | 351/398 [00:02<00:00, 170.27it/s]Loading weights:  93%|█████████▎| 370/398 [00:02<00:00, 156.41it/s]Loading weights:  97%|█████████▋| 388/398 [00:02<00:00, 146.68it/s]Loading weights: 100%|██████████| 398/398 [00:02<00:00, 160.55it/s]
+[W1102 14:25:42.105667841 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 5093982208 bytes (free: 4321509376, total: 47667740672).
+[W1102 14:26:44.488143987 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 5144313856 bytes (free: 3660906496, total: 47667740672).
+4b_STABLE_200_far_cuda aircraft_inspection a_00127: ok=True calls=3 unknown=0 198.48s total=199s
+[W1102 14:30:10.216290727 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 5163188224 bytes (free: 3543465984, total: 47667740672).
+[W1102 14:30:27.917901922 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 5177868288 bytes (free: 3352625152, total: 47667740672).
+[W1102 14:30:53.137049693 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 5196742656 bytes (free: 3281321984, total: 47667740672).
+4b_STABLE_200_far_cuda aircraft_inspection a_00155: ok=True calls=5 unknown=0 241.96s total=442s
+4b_STABLE_200_far_cuda aircraft_inspection a_00265: ok=True calls=3 unknown=0 244.55s total=688s
+4b_STABLE_200_far_cuda aircraft_inspection a_00208: ok=True calls=3 unknown=0 180.45s total=870s
+[W1102 14:42:36.576747516 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 5228199936 bytes (free: 3199533056, total: 47667740672).
+[W1102 14:43:02.531947340 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 5247074304 bytes (free: 2949971968, total: 47667740672).
+4b_STABLE_200_far_cuda aircraft_inspection a_00209: ok=True calls=5 unknown=0 300.2s total=1172s
+4b_STABLE_200_far_cuda aircraft_inspection a_00139: ok=True calls=4 unknown=0 211.72s total=1385s
+[W1102 14:51:25.710714926 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 5240782848 bytes (free: 2973040640, total: 47667740672).
+4b_STABLE_200_far_cuda aircraft_inspection a_00133: ok=True calls=5 unknown=0 288.28s total=1675s
+4b_STABLE_200_far_cuda aircraft_inspection a_00204: ok=True calls=3 unknown=0 180.76s total=1857s
+4b_STABLE_200_far_cuda aircraft_inspection a_00256: ok=True calls=3 unknown=0 218.28s total=2077s
+4b_STABLE_200_far_cuda aircraft_inspection a_00260: ok=True calls=3 unknown=0 180.72s total=2259s
+4b_STABLE_200_far_cuda aircraft_inspection a_00198: ok=False calls=6 unknown=0 301.44s total=2562s
+[W1102 15:12:14.121949091 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 5301600256 bytes (free: 2887057408, total: 47667740672).
+[W1102 15:12:37.692361113 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 5318377472 bytes (free: 2557804544, total: 47667740672).
+4b_STABLE_200_far_cuda aircraft_inspection a_00232: ok=False calls=7 unknown=0 369.79s total=2934s
+4b_STABLE_200_far_cuda content_flagging C123456908: ok=False calls=4 unknown=0 166.7s total=3102s
+4b_STABLE_200_far_cuda content_flagging C123456972: ok=True calls=3 unknown=0 145.37s total=3249s
+4b_STABLE_200_far_cuda content_flagging C123456983: ok=False calls=4 unknown=0 167.78s total=3418s
+4b_STABLE_200_far_cuda content_flagging C123456799: ok=True calls=3 unknown=0 145.11s total=3565s
+4b_STABLE_200_far_cuda content_flagging C123456858: ok=True calls=3 unknown=0 144.68s total=3711s
+4b_STABLE_200_far_cuda content_flagging C123456818: ok=True calls=3 unknown=0 145.33s total=3858s
+4b_STABLE_200_far_cuda content_flagging C123456808: ok=True calls=3 unknown=0 157.3s total=4017s
+4b_STABLE_200_far_cuda content_flagging C123456897: ok=True calls=3 unknown=0 144.51s total=4163s
+4b_STABLE_200_far_cuda content_flagging C123456855: ok=True calls=3 unknown=0 144.38s total=4309s
+4b_STABLE_200_far_cuda content_flagging C123456862: ok=True calls=3 unknown=0 156.51s total=4467s
+4b_STABLE_200_far_cuda content_flagging C123456794: ok=False calls=4 unknown=0 166.78s total=4635s
+4b_STABLE_200_far_cuda content_flagging C123456845: ok=True calls=3 unknown=0 144.46s total=4781s
+4b_STABLE_200_far_cuda customer_service BCD-89012: ok=True calls=5 unknown=0 96.61s total=4880s
+4b_STABLE_200_far_cuda customer_service OPQ-56789: ok=True calls=6 unknown=0 107.88s total=4990s
+4b_STABLE_200_far_cuda customer_service TUV-01234: ok=True calls=8 unknown=0 158.62s total=5150s
+4b_STABLE_200_far_cuda customer_service KLM-90123: ok=True calls=2 unknown=0 49.33s total=5201s
+4b_STABLE_200_far_cuda customer_service KLM-56802: ok=True calls=6 unknown=0 107.27s total=5310s
+4b_STABLE_200_far_cuda customer_service BCD-90130: ok=True calls=8 unknown=0 160.92s total=5473s
+4b_STABLE_200_far_cuda customer_service PQR-56789: ok=True calls=5 unknown=0 95.77s total=5570s
+4b_STABLE_200_far_cuda customer_service JKL-23457: ok=True calls=5 unknown=0 95.99s total=5667s
+4b_STABLE_200_far_cuda customer_service WXY--12345: ok=True calls=1 unknown=0 39.36s total=5708s
+4b_STABLE_200_far_cuda customer_service IJK-89012: ok=True calls=6 unknown=0 107.31s total=5817s
+4b_STABLE_200_far_cuda customer_service IJK-23456: ok=True calls=5 unknown=0 96.38s total=5915s
+4b_STABLE_200_far_cuda customer_service IJK-90127: ok=True calls=8 unknown=0 158.94s total=6076s
+4b_STABLE_200_far_cuda patient_intake P100012: ok=False calls=4 unknown=0 202.48s total=6280s
+4b_STABLE_200_far_cuda patient_intake P100066: ok=True calls=4 unknown=0 154.41s total=6436s
+4b_STABLE_200_far_cuda patient_intake P100029: ok=True calls=6 unknown=0 197.71s total=6636s
+4b_STABLE_200_far_cuda patient_intake P100070: ok=True calls=4 unknown=0 154.8s total=6792s
+4b_STABLE_200_far_cuda patient_intake P100010: ok=True calls=3 unknown=0 206.08s total=7000s
+4b_STABLE_200_far_cuda patient_intake P100068: ok=True calls=3 unknown=0 206.21s total=7207s
+4b_STABLE_200_far_cuda patient_intake P100006: ok=False calls=6 unknown=0 251.73s total=7461s
+4b_STABLE_200_far_cuda patient_intake P100076: ok=False calls=6 unknown=0 265.3s total=7728s
+4b_STABLE_200_far_cuda patient_intake P100041: ok=True calls=3 unknown=0 193.12s total=7922s
+4b_STABLE_200_far_cuda patient_intake P100046: ok=False calls=5 unknown=0 194.76s total=8119s
+4b_STABLE_200_far_cuda patient_intake P100017: ok=False calls=6 unknown=0 223.85s total=8344s
+4b_STABLE_200_far_cuda patient_intake P100057: ok=True calls=4 unknown=0 157.76s total=8504s
+[W1102 16:48:02.236978280 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 5314183168 bytes (free: 2578776064, total: 47667740672).
+4b_STABLE_200_far_cuda warehouse_package_inspection PO987654435: ok=True calls=7 unknown=0 158.04s total=8664s
+4b_STABLE_200_far_cuda warehouse_package_inspection PO987654494: ok=True calls=2 unknown=0 129.3s total=8795s
+4b_STABLE_200_far_cuda warehouse_package_inspection PO987654326: ok=True calls=2 unknown=0 76.9s total=8873s
+[W1102 16:54:32.179711324 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 5330960384 bytes (free: 2536833024, total: 47667740672).
+[W1102 16:54:53.844187388 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 5349834752 bytes (free: 2461335552, total: 47667740672).
+[W1102 16:55:07.579509107 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 5364514816 bytes (free: 2375352320, total: 47667740672).
+4b_STABLE_200_far_cuda warehouse_package_inspection PO987654447: ok=True calls=7 unknown=0 216.55s total=9091s
+4b_STABLE_200_far_cuda warehouse_package_inspection PO987654438: ok=True calls=7 unknown=0 158.27s total=9251s
+4b_STABLE_200_far_cuda warehouse_package_inspection PO987654394: ok=True calls=7 unknown=0 159.2s total=9412s
+4b_STABLE_200_far_cuda warehouse_package_inspection PO987654461: ok=True calls=7 unknown=0 158.28s total=9572s
+4b_STABLE_200_far_cuda warehouse_package_inspection PO987654419: ok=True calls=4 unknown=0 250.12s total=9824s
+[W1102 17:11:52.248438269 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 5393874944 bytes (free: 2291466240, total: 47667740672).
+4b_STABLE_200_far_cuda warehouse_package_inspection PO987654493: ok=True calls=5 unknown=0 270.61s total=10096s
+4b_STABLE_200_far_cuda warehouse_package_inspection PO987654417: ok=True calls=2 unknown=0 99.42s total=10197s
+[W1102 17:17:55.329019849 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 5398069248 bytes (free: 2199191552, total: 47667740672).
+4b_STABLE_200_far_cuda warehouse_package_inspection PO987654490: ok=True calls=5 unknown=0 306.7s total=10505s
+4b_STABLE_200_far_cuda warehouse_package_inspection PO987654418: ok=True calls=7 unknown=0 157.78s total=10665s
+=== cell 5 exit 0 2026-11-02T17:21:47Z
+=== cell 6: 4b FULLINV n=50 arm=far 2026-11-02T17:21:47Z
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights:   0%|          | 1/398 [00:00<04:30,  1.47it/s]Loading weights:  26%|██▌       | 102/398 [00:00<00:01, 175.31it/s]Loading weights:  40%|████      | 160/398 [00:01<00:01, 175.29it/s]Loading weights:  50%|█████     | 200/398 [00:01<00:01, 185.42it/s]Loading weights:  59%|█████▊    | 233/398 [00:01<00:00, 183.14it/s]Loading weights:  65%|██████▌   | 260/398 [00:01<00:00, 173.32it/s]Loading weights:  71%|███████   | 283/398 [00:01<00:00, 176.39it/s]Loading weights:  77%|███████▋  | 305/398 [00:01<00:00, 174.42it/s]Loading weights:  82%|████████▏ | 326/398 [00:02<00:00, 174.14it/s]Loading weights:  87%|████████▋ | 346/398 [00:02<00:00, 165.24it/s]Loading weights:  92%|█████████▏| 366/398 [00:02<00:00, 158.24it/s]Loading weights:  97%|█████████▋| 388/398 [00:02<00:00, 152.51it/s]Loading weights: 100%|██████████| 398/398 [00:02<00:00, 159.95it/s]
+4b_FULLINV_50_far_cuda aircraft_inspection a_00127: ok=True calls=7 unknown=0 58.93s total=59s
+4b_FULLINV_50_far_cuda aircraft_inspection a_00155: ok=True calls=7 unknown=0 58.6s total=119s
+4b_FULLINV_50_far_cuda aircraft_inspection a_00265: ok=True calls=7 unknown=0 58.63s total=179s
+[W1102 17:26:11.452228482 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1686110208 bytes (free: 169148416, total: 47667740672).
+4b_FULLINV_50_far_cuda aircraft_inspection a_00208: ok=True calls=5 unknown=0 80.13s total=261s
+4b_FULLINV_50_far_cuda aircraft_inspection a_00209: ok=True calls=7 unknown=0 58.54s total=321s
+4b_FULLINV_50_far_cuda aircraft_inspection a_00139: ok=True calls=7 unknown=0 58.51s total=381s
+4b_FULLINV_50_far_cuda aircraft_inspection a_00133: ok=True calls=7 unknown=0 58.5s total=441s
+4b_FULLINV_50_far_cuda aircraft_inspection a_00204: ok=True calls=3 unknown=0 59.28s total=502s
+4b_FULLINV_50_far_cuda aircraft_inspection a_00256: ok=True calls=3 unknown=0 59.31s total=562s
+4b_FULLINV_50_far_cuda aircraft_inspection a_00260: ok=True calls=7 unknown=0 58.62s total=622s
+4b_FULLINV_50_far_cuda aircraft_inspection a_00198: ok=True calls=7 unknown=0 58.6s total=683s
+4b_FULLINV_50_far_cuda aircraft_inspection a_00232: ok=True calls=7 unknown=0 58.85s total=743s
+4b_FULLINV_50_far_cuda content_flagging C123456908: ok=True calls=4 unknown=0 40.71s total=785s
+4b_FULLINV_50_far_cuda content_flagging C123456972: ok=True calls=4 unknown=0 40.94s total=828s
+4b_FULLINV_50_far_cuda content_flagging C123456983: ok=True calls=4 unknown=0 40.93s total=870s
+4b_FULLINV_50_far_cuda content_flagging C123456799: ok=True calls=4 unknown=0 40.92s total=913s
+4b_FULLINV_50_far_cuda content_flagging C123456858: ok=True calls=4 unknown=0 40.84s total=955s
+4b_FULLINV_50_far_cuda content_flagging C123456818: ok=True calls=4 unknown=0 40.96s total=997s
+4b_FULLINV_50_far_cuda content_flagging C123456808: ok=True calls=4 unknown=0 41.35s total=1040s
+4b_FULLINV_50_far_cuda content_flagging C123456897: ok=True calls=4 unknown=0 40.79s total=1082s
+4b_FULLINV_50_far_cuda content_flagging C123456855: ok=True calls=4 unknown=0 40.69s total=1125s
+4b_FULLINV_50_far_cuda content_flagging C123456862: ok=True calls=4 unknown=0 40.88s total=1167s
+4b_FULLINV_50_far_cuda content_flagging C123456794: ok=True calls=4 unknown=0 40.98s total=1210s
+4b_FULLINV_50_far_cuda content_flagging C123456845: ok=True calls=4 unknown=0 40.56s total=1252s
+4b_FULLINV_50_far_cuda customer_service BCD-89012: ok=True calls=6 unknown=0 35.19s total=1289s
+4b_FULLINV_50_far_cuda customer_service OPQ-56789: ok=True calls=5 unknown=0 27.66s total=1318s
+[W1102 17:46:41.296085412 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1887436800 bytes (free: 274006016, total: 47667740672).
+4b_FULLINV_50_far_cuda customer_service TUV-01234: ok=False calls=14 unknown=0 225.17s total=1544s
+4b_FULLINV_50_far_cuda customer_service KLM-90123: ok=True calls=2 unknown=0 11.3s total=1557s
+4b_FULLINV_50_far_cuda customer_service KLM-56802: ok=True calls=5 unknown=0 27.48s total=1586s
+4b_FULLINV_50_far_cuda customer_service BCD-90130: ok=False calls=11 unknown=0 136.25s total=1724s
+4b_FULLINV_50_far_cuda customer_service PQR-56789: ok=True calls=6 unknown=0 34.83s total=1760s
+4b_FULLINV_50_far_cuda customer_service JKL-23457: ok=True calls=6 unknown=0 34.85s total=1797s
+4b_FULLINV_50_far_cuda customer_service WXY--12345: ok=True calls=1 unknown=0 7.48s total=1805s
+4b_FULLINV_50_far_cuda customer_service IJK-89012: ok=True calls=6 unknown=0 33.32s total=1840s
+4b_FULLINV_50_far_cuda customer_service IJK-23456: ok=True calls=6 unknown=0 35.07s total=1877s
+4b_FULLINV_50_far_cuda customer_service IJK-90127: ok=False calls=11 unknown=0 135.36s total=2014s
+4b_FULLINV_50_far_cuda patient_intake P100012: ok=True calls=2 unknown=0 43.53s total=2059s
+4b_FULLINV_50_far_cuda patient_intake P100066: ok=True calls=2 unknown=0 43.4s total=2104s
+4b_FULLINV_50_far_cuda patient_intake P100029: ok=False calls=4 unknown=0 49.49s total=2155s
+4b_FULLINV_50_far_cuda patient_intake P100070: ok=True calls=2 unknown=0 43.48s total=2200s
+4b_FULLINV_50_far_cuda patient_intake P100010: ok=False calls=5 unknown=0 63.9s total=2265s
+4b_FULLINV_50_far_cuda patient_intake P100068: ok=True calls=6 unknown=0 44.31s total=2311s
+4b_FULLINV_50_far_cuda patient_intake P100006: ok=False calls=4 unknown=0 63.86s total=2376s
+4b_FULLINV_50_far_cuda patient_intake P100076: ok=True calls=2 unknown=0 43.5s total=2421s
+4b_FULLINV_50_far_cuda patient_intake P100041: ok=True calls=6 unknown=0 44.48s total=2467s
+4b_FULLINV_50_far_cuda patient_intake P100046: ok=False calls=6 unknown=0 77.85s total=2547s
+4b_FULLINV_50_far_cuda patient_intake P100017: ok=False calls=4 unknown=0 63.82s total=2612s
+4b_FULLINV_50_far_cuda patient_intake P100057: ok=True calls=3 unknown=0 43.51s total=2657s
+4b_FULLINV_50_far_cuda warehouse_package_inspection PO987654435: ok=False calls=13 unknown=0 118.72s total=2777s
+4b_FULLINV_50_far_cuda warehouse_package_inspection PO987654494: ok=False calls=6 unknown=0 82.2s total=2861s
+4b_FULLINV_50_far_cuda warehouse_package_inspection PO987654326: ok=False calls=6 unknown=0 90.07s total=2953s
+4b_FULLINV_50_far_cuda warehouse_package_inspection PO987654447: ok=False calls=13 unknown=0 126.23s total=3081s
+4b_FULLINV_50_far_cuda warehouse_package_inspection PO987654438: ok=False calls=12 unknown=0 125.22s total=3208s
+4b_FULLINV_50_far_cuda warehouse_package_inspection PO987654394: ok=True calls=10 unknown=0 72.2s total=3281s
+4b_FULLINV_50_far_cuda warehouse_package_inspection PO987654461: ok=False calls=13 unknown=0 118.72s total=3402s
+4b_FULLINV_50_far_cuda warehouse_package_inspection PO987654419: ok=True calls=7 unknown=0 44.85s total=3448s
+4b_FULLINV_50_far_cuda warehouse_package_inspection PO987654493: ok=False calls=14 unknown=0 122.63s total=3572s
+4b_FULLINV_50_far_cuda warehouse_package_inspection PO987654417: ok=False calls=7 unknown=0 71.45s total=3645s
+4b_FULLINV_50_far_cuda warehouse_package_inspection PO987654490: ok=False calls=13 unknown=0 125.94s total=3773s
+4b_FULLINV_50_far_cuda warehouse_package_inspection PO987654418: ok=True calls=10 unknown=0 70.8s total=3846s
+=== cell 6 exit 0 2026-11-02T18:26:04Z
+=== cell 7: 4b FULLINV n=200 arm=far 2026-11-02T18:26:04Z
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights:   0%|          | 1/398 [00:00<04:02,  1.64it/s]Loading weights:  23%|██▎       | 91/398 [00:00<00:01, 168.45it/s]Loading weights:  35%|███▍      | 139/398 [00:00<00:01, 171.01it/s]Loading weights:  44%|████▎     | 174/398 [00:01<00:01, 178.94it/s]Loading weights:  51%|█████     | 203/398 [00:01<00:01, 172.72it/s]Loading weights:  57%|█████▋    | 227/398 [00:01<00:00, 176.66it/s]Loading weights:  63%|██████▎   | 250/398 [00:01<00:00, 176.96it/s]Loading weights:  68%|██████▊   | 271/398 [00:01<00:00, 175.55it/s]Loading weights:  73%|███████▎  | 291/398 [00:01<00:00, 169.26it/s]Loading weights:  78%|███████▊  | 311/398 [00:01<00:00, 170.08it/s]Loading weights:  84%|████████▎ | 333/398 [00:02<00:00, 169.49it/s]Loading weights:  89%|████████▉ | 355/398 [00:02<00:00, 162.01it/s]Loading weights:  95%|█████████▍| 377/398 [00:02<00:00, 157.50it/s]Loading weights: 100%|██████████| 398/398 [00:02<00:00, 159.36it/s]
+[W1102 18:27:56.917778098 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 5085593600 bytes (free: 4329897984, total: 47667740672).
+[W1102 18:29:06.820874939 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 5146411008 bytes (free: 3692363776, total: 47667740672).
+[W1102 18:29:21.334314098 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 5167382528 bytes (free: 3409248256, total: 47667740672).
+[W1102 18:29:42.219209291 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 5182062592 bytes (free: 3350528000, total: 47667740672).
+[W1102 18:30:01.216618452 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 5211422720 bytes (free: 3272933376, total: 47667740672).
+[W1102 18:30:17.858819403 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 5226102784 bytes (free: 3121938432, total: 47667740672).
+[W1102 18:30:32.287892930 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 5238685696 bytes (free: 3054829568, total: 47667740672).
+4b_FULLINV_200_far_cuda aircraft_inspection a_00127: ok=True calls=8 unknown=0 275.09s total=275s
+[W1102 18:35:20.740184446 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 5228199936 bytes (free: 2983526400, total: 47667740672).
+4b_FULLINV_200_far_cuda aircraft_inspection a_00155: ok=True calls=7 unknown=0 286.85s total=564s
+[W1102 18:40:09.293065520 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 5240782848 bytes (free: 2996109312, total: 47667740672).
+[W1102 18:40:23.768446495 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 5255462912 bytes (free: 2947874816, total: 47667740672).
+4b_FULLINV_200_far_cuda aircraft_inspection a_00265: ok=True calls=8 unknown=0 301.52s total=867s
+[W1102 18:45:14.213957901 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 5242880000 bytes (free: 2899640320, total: 47667740672).
+4b_FULLINV_200_far_cuda aircraft_inspection a_00208: ok=True calls=7 unknown=0 288.83s total=1157s
+[W1102 18:49:47.276178691 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 5244977152 bytes (free: 2920611840, total: 47667740672).
+4b_FULLINV_200_far_cuda aircraft_inspection a_00209: ok=True calls=7 unknown=0 271.25s total=1430s
+4b_FULLINV_200_far_cuda aircraft_inspection a_00139: ok=True calls=8 unknown=0 300.92s total=1733s
+4b_FULLINV_200_far_cuda aircraft_inspection a_00133: ok=True calls=7 unknown=0 271.72s total=2006s
+4b_FULLINV_200_far_cuda aircraft_inspection a_00204: ok=True calls=7 unknown=0 265.23s total=2273s
+4b_FULLINV_200_far_cuda aircraft_inspection a_00256: ok=True calls=4 unknown=0 208.91s total=2483s
+4b_FULLINV_200_far_cuda aircraft_inspection a_00260: ok=True calls=7 unknown=0 265.45s total=2750s
+4b_FULLINV_200_far_cuda aircraft_inspection a_00198: ok=True calls=7 unknown=0 287.85s total=3040s
+4b_FULLINV_200_far_cuda aircraft_inspection a_00232: ok=True calls=3 unknown=0 210.72s total=3252s
+4b_FULLINV_200_far_cuda content_flagging C123456908: ok=True calls=2 unknown=0 123.07s total=3377s
+4b_FULLINV_200_far_cuda content_flagging C123456972: ok=True calls=2 unknown=0 123.31s total=3502s
+[W1102 19:26:46.678691616 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 5259657216 bytes (free: 1159004160, total: 47667740672).
+[W1102 19:27:06.790201612 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 5276434432 bytes (free: 2851405824, total: 47667740672).
+4b_FULLINV_200_far_cuda content_flagging C123456983: ok=True calls=4 unknown=0 172.36s total=3676s
+4b_FULLINV_200_far_cuda content_flagging C123456799: ok=True calls=2 unknown=0 123.39s total=3801s
+4b_FULLINV_200_far_cuda content_flagging C123456858: ok=True calls=2 unknown=0 123.03s total=3925s
+4b_FULLINV_200_far_cuda content_flagging C123456818: ok=True calls=2 unknown=0 123.26s total=4050s
+4b_FULLINV_200_far_cuda content_flagging C123456808: ok=True calls=4 unknown=0 172.87s total=4225s
+4b_FULLINV_200_far_cuda content_flagging C123456897: ok=True calls=2 unknown=0 122.24s total=4348s
+4b_FULLINV_200_far_cuda content_flagging C123456855: ok=True calls=2 unknown=0 122.73s total=4473s
+4b_FULLINV_200_far_cuda content_flagging C123456862: ok=True calls=4 unknown=0 173.13s total=4647s
+[W1102 19:46:51.428999263 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 5295308800 bytes (free: 2759131136, total: 47667740672).
+4b_FULLINV_200_far_cuda content_flagging C123456794: ok=True calls=4 unknown=0 257.77s total=4907s
+4b_FULLINV_200_far_cuda content_flagging C123456845: ok=True calls=2 unknown=0 122.64s total=5031s
+4b_FULLINV_200_far_cuda customer_service BCD-89012: ok=True calls=3 unknown=0 118.73s total=5152s
+4b_FULLINV_200_far_cuda customer_service OPQ-56789: ok=False calls=16 unknown=0 345.42s total=5499s
+4b_FULLINV_200_far_cuda customer_service TUV-01234: ok=True calls=10 unknown=1 263.49s total=5764s
+4b_FULLINV_200_far_cuda customer_service KLM-90123: ok=True calls=2 unknown=0 49.06s total=5815s
+4b_FULLINV_200_far_cuda customer_service KLM-56802: ok=False calls=16 unknown=0 474.3s total=6291s
+4b_FULLINV_200_far_cuda customer_service BCD-90130: ok=False calls=8 unknown=0 371.1s total=6664s
+4b_FULLINV_200_far_cuda customer_service PQR-56789: ok=True calls=6 unknown=0 110.83s total=6776s
+4b_FULLINV_200_far_cuda customer_service JKL-23457: ok=False calls=9 unknown=0 498.35s total=7276s
+4b_FULLINV_200_far_cuda customer_service WXY--12345: ok=True calls=1 unknown=0 39.43s total=7317s
+4b_FULLINV_200_far_cuda customer_service IJK-89012: ok=True calls=2 unknown=0 117.53s total=7436s
+4b_FULLINV_200_far_cuda customer_service IJK-23456: ok=True calls=4 unknown=0 172.58s total=7610s
+4b_FULLINV_200_far_cuda customer_service IJK-90127: ok=True calls=10 unknown=1 253.23s total=7865s
+4b_FULLINV_200_far_cuda patient_intake P100012: ok=True calls=3 unknown=0 138.27s total=8006s
+4b_FULLINV_200_far_cuda patient_intake P100066: ok=True calls=3 unknown=0 138.55s total=8146s
+4b_FULLINV_200_far_cuda patient_intake P100029: ok=False calls=4 unknown=0 196.48s total=8344s
+4b_FULLINV_200_far_cuda patient_intake P100070: ok=True calls=4 unknown=0 174.86s total=8520s
+4b_FULLINV_200_far_cuda patient_intake P100010: ok=True calls=5 unknown=0 174.58s total=8696s
+4b_FULLINV_200_far_cuda patient_intake P100068: ok=True calls=5 unknown=0 175.16s total=8873s
+4b_FULLINV_200_far_cuda patient_intake P100006: ok=True calls=5 unknown=0 174.64s total=9049s
+4b_FULLINV_200_far_cuda patient_intake P100076: ok=True calls=3 unknown=0 139.74s total=9191s
+4b_FULLINV_200_far_cuda patient_intake P100041: ok=True calls=5 unknown=0 175.97s total=9368s
+4b_FULLINV_200_far_cuda patient_intake P100046: ok=False calls=4 unknown=0 191.73s total=9562s
+4b_FULLINV_200_far_cuda patient_intake P100017: ok=True calls=5 unknown=0 174.03s total=9737s
+4b_FULLINV_200_far_cuda patient_intake P100057: ok=True calls=3 unknown=0 138.43s total=9878s
+[W1102 21:12:37.456246226 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 5282725888 bytes (free: 2746548224, total: 47667740672).
+[W1102 21:12:57.518506758 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 5301600256 bytes (free: 2692022272, total: 47667740672).
+[W1102 21:13:18.867654310 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 5326766080 bytes (free: 2624913408, total: 47667740672).
+[W1102 21:13:31.329481472 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 5339348992 bytes (free: 2522152960, total: 47667740672).
+[W1102 21:13:43.796783676 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 5358223360 bytes (free: 2419392512, total: 47667740672).
+[W1102 21:14:27.987555709 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 5385486336 bytes (free: 2320826368, total: 47667740672).
+4b_FULLINV_200_far_cuda warehouse_package_inspection PO987654435: ok=True calls=10 unknown=0 235.68s total=10115s
+[W1102 21:18:40.948115389 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 5364514816 bytes (free: 2262106112, total: 47667740672).
+4b_FULLINV_200_far_cuda warehouse_package_inspection PO987654494: ok=False calls=5 unknown=0 284.35s total=10401s
+4b_FULLINV_200_far_cuda warehouse_package_inspection PO987654326: ok=False calls=6 unknown=0 229.58s total=10633s
+4b_FULLINV_200_far_cuda warehouse_package_inspection PO987654447: ok=True calls=3 unknown=0 186.78s total=10821s
+[W1102 21:30:33.870269891 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 5406457856 bytes (free: 420806656, total: 47667740672).
+[W1102 21:30:46.108591644 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 5425332224 bytes (free: 2073362432, total: 47667740672).
+[W1102 21:31:43.567331738 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 5458886656 bytes (free: 1953824768, total: 47667740672).
+4b_FULLINV_200_far_cuda warehouse_package_inspection PO987654438: ok=False calls=13 unknown=1 364.49s total=11188s
+[W1102 21:37:27.009664263 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 5431623680 bytes (free: 1884618752, total: 47667740672).
+[W1102 21:38:39.439833124 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 5473566720 bytes (free: 1846870016, total: 47667740672).
+[W1102 21:39:31.202901530 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 5511315456 bytes (free: 1767178240, total: 47667740672).
+[W1102 21:40:46.273310946 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 5555355648 bytes (free: 1521811456, total: 47667740672).
+[W1102 21:42:01.569549915 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 5605687296 bytes (free: 1318387712, total: 47667740672).
+4b_FULLINV_200_far_cuda warehouse_package_inspection PO987654394: ok=False calls=11 unknown=0 626.67s total=11816s
+4b_FULLINV_200_far_cuda warehouse_package_inspection PO987654461: ok=True calls=11 unknown=1 258.29s total=12077s
+4b_FULLINV_200_far_cuda warehouse_package_inspection PO987654419: ok=False calls=3 unknown=0 198.19s total=12277s
+[W1102 22:00:05.622718558 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 5603590144 bytes (free: 1083506688, total: 47667740672).
+4b_FULLINV_200_far_cuda warehouse_package_inspection PO987654493: ok=False calls=11 unknown=0 627.67s total=12906s
+4b_FULLINV_200_far_cuda warehouse_package_inspection PO987654417: ok=False calls=5 unknown=0 287.38s total=13196s
+4b_FULLINV_200_far_cuda warehouse_package_inspection PO987654490: ok=True calls=3 unknown=0 190.15s total=13388s
+4b_FULLINV_200_far_cuda warehouse_package_inspection PO987654418: ok=False calls=12 unknown=1 340.47s total=13730s
+=== cell 7 exit 0 2026-11-02T22:15:06Z
+ALL_CELLS_DONE

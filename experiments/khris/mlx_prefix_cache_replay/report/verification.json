@@ -1,0 +1,10 @@
+{
+  "pdf_pages": 9,
+  "all_pages_visually_inspected": true,
+  "numeric_spot_checks": true,
+  "editable_source_equals_copy": true,
+  "notes_count": 9,
+  "tests": 6,
+  "audit_requests": 960,
+  "numerical_cache_validation": true
+}

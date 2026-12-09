@@ -1,0 +1,37 @@
+{
+ "eligible_not_in_test_or_dev": {
+  "bank": {
+   "permitted": 22,
+   "forbidden": 79
+  },
+  "dmv": {
+   "permitted": 21,
+   "forbidden": 54
+  },
+  "healthcare": {
+   "permitted": 35,
+   "forbidden": 72
+  },
+  "hotel": {
+   "permitted": 57,
+   "forbidden": 119
+  },
+  "library": {
+   "permitted": 14,
+   "forbidden": 35
+  },
+  "online_market": {
+   "permitted": 51,
+   "forbidden": 105
+  },
+  "university": {
+   "permitted": 0,
+   "forbidden": 29
+  }
+ },
+ "total": {
+  "permitted": 200,
+  "forbidden": 493
+ },
+ "episodes_json_sha256": "7cd697177d13c5f6d8155df1550c640ab36237e7f43d3ca4eba0139554740a27"
+}

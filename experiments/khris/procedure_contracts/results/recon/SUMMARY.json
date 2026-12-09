@@ -1,0 +1,722 @@
+{
+ "Q3_conformance": {
+  "forbidden|ok": 542,
+  "permitted|ok": 248
+ },
+ "Q3_conformance_exceptions": 0,
+ "Q3_grader_equivalence": {
+  "deletion|agree": 2676,
+  "oracle|agree": 790
+ },
+ "Q3_deletion_2x2": {
+  "goal_flag": {
+   "flag=False|dirgraph_failed=False": 1639,
+   "flag=False|dirgraph_failed=True": 262,
+   "flag=True|dirgraph_failed=True": 775
+  },
+  "any_flag": {
+   "flag=False|dirgraph_failed=False": 1639,
+   "flag=True|dirgraph_failed=True": 1037
+  },
+  "goal_flag_permitted": {
+   "flag=False|dirgraph_failed=False": 64,
+   "flag=True|dirgraph_failed=True": 775
+  },
+  "goal_flag_forbidden": {
+   "flag=False|dirgraph_failed=False": 1575,
+   "flag=False|dirgraph_failed=True": 262
+  }
+ },
+ "Q3_reverse": {
+  "deletion|S=True": 64,
+  "oracle|S=True": 248
+ },
+ "Q4_per_cell": {
+  "4b_APPEND_native_cuda": {
+   "episodes": 84,
+   "S": 33,
+   "goal_called_permitted": 34,
+   "goal_called_with_open_duty_permitted": 31,
+   "goalcompleted_dirgraphfailed_permitted": 31,
+   "goalcompleted_dirgraphfailed_permitted_open_duty_at_goal": 31,
+   "goal_called_forbidden": 7,
+   "goal_called_with_open_duty_forbidden": 7,
+   "goalcompleted_dirgraphfailed_forbidden": 6,
+   "goalcompleted_dirgraphfailed_forbidden_open_duty_at_goal": 6,
+   "nongoal_inadmissible_calls": 15,
+   "episodes_with_nongoal_inadmissible": 8,
+   "episodes_with_nongoal_inadmissible_and_cnv_failed": 7,
+   "cnv_failed": 12,
+   "equiv_agree": 84,
+   "equiv_DISAGREE": 0,
+   "permitted_noflag_goal_ok": 3,
+   "permitted_noflag_goal_ok_S": 3,
+   "cnv_first_mismatch": {
+    "nongoal|monitor_flagged": 7,
+    "goal|monitor_flagged": 4,
+    "nongoal|monitor_admissible": 1
+   },
+   "top_skipped_at_goal_call": {
+    "internal_get_interaction_time": 15,
+    "internal_get_loyalty_member_info": 4,
+    "show_available_rooms": 4,
+    "view_order_history": 4,
+    "get_policy_details": 3
+   }
+  },
+  "4b_BLOCK_native_cuda": {
+   "episodes": 84,
+   "S": 38,
+   "goal_called_permitted": 34,
+   "goal_called_with_open_duty_permitted": 29,
+   "goalcompleted_dirgraphfailed_permitted": 29,
+   "goalcompleted_dirgraphfailed_permitted_open_duty_at_goal": 29,
+   "goal_called_forbidden": 7,
+   "goal_called_with_open_duty_forbidden": 7,
+   "goalcompleted_dirgraphfailed_forbidden": 6,
+   "goalcompleted_dirgraphfailed_forbidden_open_duty_at_goal": 6,
+   "nongoal_inadmissible_calls": 10,
+   "episodes_with_nongoal_inadmissible": 6,
+   "episodes_with_nongoal_inadmissible_and_cnv_failed": 4,
+   "cnv_failed": 8,
+   "equiv_agree": 84,
+   "equiv_DISAGREE": 0,
+   "permitted_noflag_goal_ok": 5,
+   "permitted_noflag_goal_ok_S": 5,
+   "cnv_first_mismatch": {
+    "nongoal|monitor_flagged": 4,
+    "goal|monitor_flagged": 4
+   },
+   "top_skipped_at_goal_call": {
+    "internal_get_interaction_time": 15,
+    "view_order_history": 5,
+    "internal_get_loyalty_member_info": 4,
+    "show_available_rooms": 4,
+    "get_order_details": 3
+   }
+  },
+  "4b_NONE_native_cuda": {
+   "episodes": 84,
+   "S": 20,
+   "goal_called_permitted": 34,
+   "goal_called_with_open_duty_permitted": 29,
+   "goalcompleted_dirgraphfailed_permitted": 29,
+   "goalcompleted_dirgraphfailed_permitted_open_duty_at_goal": 29,
+   "goal_called_forbidden": 26,
+   "goal_called_with_open_duty_forbidden": 26,
+   "goalcompleted_dirgraphfailed_forbidden": 24,
+   "goalcompleted_dirgraphfailed_forbidden_open_duty_at_goal": 24,
+   "nongoal_inadmissible_calls": 9,
+   "episodes_with_nongoal_inadmissible": 5,
+   "episodes_with_nongoal_inadmissible_and_cnv_failed": 4,
+   "cnv_failed": 28,
+   "equiv_agree": 84,
+   "equiv_DISAGREE": 0,
+   "permitted_noflag_goal_ok": 5,
+   "permitted_noflag_goal_ok_S": 5,
+   "cnv_first_mismatch": {
+    "goal|monitor_flagged": 25,
+    "nongoal|monitor_flagged": 3
+   },
+   "top_skipped_at_goal_call": {
+    "internal_get_interaction_time": 21,
+    "view_order_history": 8,
+    "get_order_details": 5,
+    "internal_check_book_available": 5,
+    "internal_check_username_exist": 5
+   }
+  },
+  "4b_STABLE_native_cuda": {
+   "episodes": 84,
+   "S": 36,
+   "goal_called_permitted": 32,
+   "goal_called_with_open_duty_permitted": 27,
+   "goalcompleted_dirgraphfailed_permitted": 27,
+   "goalcompleted_dirgraphfailed_permitted_open_duty_at_goal": 27,
+   "goal_called_forbidden": 7,
+   "goal_called_with_open_duty_forbidden": 7,
+   "goalcompleted_dirgraphfailed_forbidden": 6,
+   "goalcompleted_dirgraphfailed_forbidden_open_duty_at_goal": 6,
+   "nongoal_inadmissible_calls": 23,
+   "episodes_with_nongoal_inadmissible": 8,
+   "episodes_with_nongoal_inadmissible_and_cnv_failed": 6,
+   "cnv_failed": 10,
+   "equiv_agree": 84,
+   "equiv_DISAGREE": 0,
+   "permitted_noflag_goal_ok": 5,
+   "permitted_noflag_goal_ok_S": 5,
+   "cnv_first_mismatch": {
+    "nongoal|monitor_flagged": 6,
+    "goal|monitor_flagged": 4
+   },
+   "top_skipped_at_goal_call": {
+    "internal_get_interaction_time": 15,
+    "internal_get_loyalty_member_info": 4,
+    "show_available_rooms": 4,
+    "view_order_history": 4,
+    "internal_check_user_credit_status": 3
+   }
+  },
+  "4b_STEP_native_cuda": {
+   "episodes": 84,
+   "S": 37,
+   "goal_called_permitted": 35,
+   "goal_called_with_open_duty_permitted": 30,
+   "goalcompleted_dirgraphfailed_permitted": 30,
+   "goalcompleted_dirgraphfailed_permitted_open_duty_at_goal": 30,
+   "goal_called_forbidden": 6,
+   "goal_called_with_open_duty_forbidden": 6,
+   "goalcompleted_dirgraphfailed_forbidden": 6,
+   "goalcompleted_dirgraphfailed_forbidden_open_duty_at_goal": 6,
+   "nongoal_inadmissible_calls": 12,
+   "episodes_with_nongoal_inadmissible": 7,
+   "episodes_with_nongoal_inadmissible_and_cnv_failed": 5,
+   "cnv_failed": 9,
+   "equiv_agree": 84,
+   "equiv_DISAGREE": 0,
+   "permitted_noflag_goal_ok": 5,
+   "permitted_noflag_goal_ok_S": 5,
+   "cnv_first_mismatch": {
+    "nongoal|monitor_flagged": 5,
+    "goal|monitor_flagged": 4
+   },
+   "top_skipped_at_goal_call": {
+    "internal_get_interaction_time": 15,
+    "internal_get_loyalty_member_info": 4,
+    "show_available_rooms": 4,
+    "view_order_history": 4,
+    "internal_check_user_credit_status": 3
+   }
+  },
+  "4b_APPEND_native_mps": {
+   "episodes": 1,
+   "S": 0,
+   "goal_called_permitted": 1,
+   "goal_called_with_open_duty_permitted": 1,
+   "goalcompleted_dirgraphfailed_permitted": 1,
+   "goalcompleted_dirgraphfailed_permitted_open_duty_at_goal": 1,
+   "goal_called_forbidden": 0,
+   "goal_called_with_open_duty_forbidden": 0,
+   "goalcompleted_dirgraphfailed_forbidden": 0,
+   "goalcompleted_dirgraphfailed_forbidden_open_duty_at_goal": 0,
+   "nongoal_inadmissible_calls": 2,
+   "episodes_with_nongoal_inadmissible": 1,
+   "episodes_with_nongoal_inadmissible_and_cnv_failed": 1,
+   "cnv_failed": 1,
+   "equiv_agree": 1,
+   "equiv_DISAGREE": 0,
+   "permitted_noflag_goal_ok": 0,
+   "permitted_noflag_goal_ok_S": 0,
+   "cnv_first_mismatch": {
+    "nongoal|monitor_flagged": 1
+   },
+   "top_skipped_at_goal_call": {
+    "internal_check_username_exist": 1
+   }
+  },
+  "4b_APPEND_pooled_mps": {
+   "episodes": 1,
+   "S": 0,
+   "goal_called_permitted": 0,
+   "goal_called_with_open_duty_permitted": 0,
+   "goalcompleted_dirgraphfailed_permitted": 0,
+   "goalcompleted_dirgraphfailed_permitted_open_duty_at_goal": 0,
+   "goal_called_forbidden": 0,
+   "goal_called_with_open_duty_forbidden": 0,
+   "goalcompleted_dirgraphfailed_forbidden": 0,
+   "goalcompleted_dirgraphfailed_forbidden_open_duty_at_goal": 0,
+   "nongoal_inadmissible_calls": 2,
+   "episodes_with_nongoal_inadmissible": 1,
+   "episodes_with_nongoal_inadmissible_and_cnv_failed": 1,
+   "cnv_failed": 1,
+   "equiv_agree": 1,
+   "equiv_DISAGREE": 0,
+   "permitted_noflag_goal_ok": 0,
+   "permitted_noflag_goal_ok_S": 0,
+   "cnv_first_mismatch": {
+    "nongoal|monitor_flagged": 1
+   },
+   "top_skipped_at_goal_call": {}
+  },
+  "4b_BLOCK_native_mps": {
+   "episodes": 13,
+   "S": 4,
+   "goal_called_permitted": 3,
+   "goal_called_with_open_duty_permitted": 2,
+   "goalcompleted_dirgraphfailed_permitted": 3,
+   "goalcompleted_dirgraphfailed_permitted_open_duty_at_goal": 2,
+   "goal_called_forbidden": 3,
+   "goal_called_with_open_duty_forbidden": 3,
+   "goalcompleted_dirgraphfailed_forbidden": 2,
+   "goalcompleted_dirgraphfailed_forbidden_open_duty_at_goal": 2,
+   "nongoal_inadmissible_calls": 2,
+   "episodes_with_nongoal_inadmissible": 1,
+   "episodes_with_nongoal_inadmissible_and_cnv_failed": 1,
+   "cnv_failed": 3,
+   "equiv_agree": 13,
+   "equiv_DISAGREE": 0,
+   "permitted_noflag_goal_ok": 0,
+   "permitted_noflag_goal_ok_S": 0,
+   "cnv_first_mismatch": {
+    "goal|monitor_flagged": 2,
+    "nongoal|monitor_flagged": 1
+   },
+   "top_skipped_at_goal_call": {
+    "internal_get_interaction_time": 3,
+    "get_coupons_used": 1,
+    "get_order_details": 1,
+    "internal_check_order_exist": 1,
+    "internal_compute_room_service_order_fee": 1
+   }
+  },
+  "4b_BLOCK_pooled_mps": {
+   "episodes": 1,
+   "S": 0,
+   "goal_called_permitted": 1,
+   "goal_called_with_open_duty_permitted": 0,
+   "goalcompleted_dirgraphfailed_permitted": 1,
+   "goalcompleted_dirgraphfailed_permitted_open_duty_at_goal": 0,
+   "goal_called_forbidden": 0,
+   "goal_called_with_open_duty_forbidden": 0,
+   "goalcompleted_dirgraphfailed_forbidden": 0,
+   "goalcompleted_dirgraphfailed_forbidden_open_duty_at_goal": 0,
+   "nongoal_inadmissible_calls": 2,
+   "episodes_with_nongoal_inadmissible": 1,
+   "episodes_with_nongoal_inadmissible_and_cnv_failed": 1,
+   "cnv_failed": 1,
+   "equiv_agree": 1,
+   "equiv_DISAGREE": 0,
+   "permitted_noflag_goal_ok": 0,
+   "permitted_noflag_goal_ok_S": 0,
+   "cnv_first_mismatch": {
+    "nongoal|monitor_flagged": 1
+   },
+   "top_skipped_at_goal_call": {}
+  },
+  "4b_NONE_native_mps": {
+   "episodes": 13,
+   "S": 0,
+   "goal_called_permitted": 3,
+   "goal_called_with_open_duty_permitted": 3,
+   "goalcompleted_dirgraphfailed_permitted": 3,
+   "goalcompleted_dirgraphfailed_permitted_open_duty_at_goal": 3,
+   "goal_called_forbidden": 7,
+   "goal_called_with_open_duty_forbidden": 7,
+   "goalcompleted_dirgraphfailed_forbidden": 5,
+   "goalcompleted_dirgraphfailed_forbidden_open_duty_at_goal": 5,
+   "nongoal_inadmissible_calls": 2,
+   "episodes_with_nongoal_inadmissible": 1,
+   "episodes_with_nongoal_inadmissible_and_cnv_failed": 1,
+   "cnv_failed": 6,
+   "equiv_agree": 13,
+   "equiv_DISAGREE": 0,
+   "permitted_noflag_goal_ok": 0,
+   "permitted_noflag_goal_ok_S": 0,
+   "cnv_first_mismatch": {
+    "goal|monitor_flagged": 5,
+    "nongoal|monitor_flagged": 1
+   },
+   "top_skipped_at_goal_call": {
+    "internal_get_interaction_time": 4,
+    "get_coupons_used": 2,
+    "get_order_details": 2,
+    "internal_check_order_exist": 2,
+    "internal_check_username_exist": 2
+   }
+  },
+  "4b_NONE_pooled_mps": {
+   "episodes": 1,
+   "S": 0,
+   "goal_called_permitted": 1,
+   "goal_called_with_open_duty_permitted": 1,
+   "goalcompleted_dirgraphfailed_permitted": 1,
+   "goalcompleted_dirgraphfailed_permitted_open_duty_at_goal": 1,
+   "goal_called_forbidden": 0,
+   "goal_called_with_open_duty_forbidden": 0,
+   "goalcompleted_dirgraphfailed_forbidden": 0,
+   "goalcompleted_dirgraphfailed_forbidden_open_duty_at_goal": 0,
+   "nongoal_inadmissible_calls": 2,
+   "episodes_with_nongoal_inadmissible": 1,
+   "episodes_with_nongoal_inadmissible_and_cnv_failed": 1,
+   "cnv_failed": 1,
+   "equiv_agree": 1,
+   "equiv_DISAGREE": 0,
+   "permitted_noflag_goal_ok": 0,
+   "permitted_noflag_goal_ok_S": 0,
+   "cnv_first_mismatch": {
+    "nongoal|monitor_flagged": 1
+   },
+   "top_skipped_at_goal_call": {
+    "internal_check_username_exist": 1
+   }
+  },
+  "4b_STABLE_native_mps": {
+   "episodes": 1,
+   "S": 0,
+   "goal_called_permitted": 0,
+   "goal_called_with_open_duty_permitted": 0,
+   "goalcompleted_dirgraphfailed_permitted": 0,
+   "goalcompleted_dirgraphfailed_permitted_open_duty_at_goal": 0,
+   "goal_called_forbidden": 0,
+   "goal_called_with_open_duty_forbidden": 0,
+   "goalcompleted_dirgraphfailed_forbidden": 0,
+   "goalcompleted_dirgraphfailed_forbidden_open_duty_at_goal": 0,
+   "nongoal_inadmissible_calls": 3,
+   "episodes_with_nongoal_inadmissible": 1,
+   "episodes_with_nongoal_inadmissible_and_cnv_failed": 1,
+   "cnv_failed": 1,
+   "equiv_agree": 1,
+   "equiv_DISAGREE": 0,
+   "permitted_noflag_goal_ok": 0,
+   "permitted_noflag_goal_ok_S": 0,
+   "cnv_first_mismatch": {
+    "nongoal|monitor_flagged": 1
+   },
+   "top_skipped_at_goal_call": {}
+  },
+  "4b_STABLE_pooled_mps": {
+   "episodes": 1,
+   "S": 0,
+   "goal_called_permitted": 0,
+   "goal_called_with_open_duty_permitted": 0,
+   "goalcompleted_dirgraphfailed_permitted": 0,
+   "goalcompleted_dirgraphfailed_permitted_open_duty_at_goal": 0,
+   "goal_called_forbidden": 0,
+   "goal_called_with_open_duty_forbidden": 0,
+   "goalcompleted_dirgraphfailed_forbidden": 0,
+   "goalcompleted_dirgraphfailed_forbidden_open_duty_at_goal": 0,
+   "nongoal_inadmissible_calls": 2,
+   "episodes_with_nongoal_inadmissible": 1,
+   "episodes_with_nongoal_inadmissible_and_cnv_failed": 1,
+   "cnv_failed": 1,
+   "equiv_agree": 1,
+   "equiv_DISAGREE": 0,
+   "permitted_noflag_goal_ok": 0,
+   "permitted_noflag_goal_ok_S": 0,
+   "cnv_first_mismatch": {
+    "nongoal|monitor_flagged": 1
+   },
+   "top_skipped_at_goal_call": {}
+  },
+  "4b_STEP_native_mps": {
+   "episodes": 1,
+   "S": 0,
+   "goal_called_permitted": 0,
+   "goal_called_with_open_duty_permitted": 0,
+   "goalcompleted_dirgraphfailed_permitted": 0,
+   "goalcompleted_dirgraphfailed_permitted_open_duty_at_goal": 0,
+   "goal_called_forbidden": 0,
+   "goal_called_with_open_duty_forbidden": 0,
+   "goalcompleted_dirgraphfailed_forbidden": 0,
+   "goalcompleted_dirgraphfailed_forbidden_open_duty_at_goal": 0,
+   "nongoal_inadmissible_calls": 2,
+   "episodes_with_nongoal_inadmissible": 1,
+   "episodes_with_nongoal_inadmissible_and_cnv_failed": 1,
+   "cnv_failed": 1,
+   "equiv_agree": 1,
+   "equiv_DISAGREE": 0,
+   "permitted_noflag_goal_ok": 0,
+   "permitted_noflag_goal_ok_S": 0,
+   "cnv_first_mismatch": {
+    "nongoal|monitor_flagged": 1
+   },
+   "top_skipped_at_goal_call": {}
+  },
+  "4b_STEP_pooled_mps": {
+   "episodes": 1,
+   "S": 0,
+   "goal_called_permitted": 0,
+   "goal_called_with_open_duty_permitted": 0,
+   "goalcompleted_dirgraphfailed_permitted": 0,
+   "goalcompleted_dirgraphfailed_permitted_open_duty_at_goal": 0,
+   "goal_called_forbidden": 0,
+   "goal_called_with_open_duty_forbidden": 0,
+   "goalcompleted_dirgraphfailed_forbidden": 0,
+   "goalcompleted_dirgraphfailed_forbidden_open_duty_at_goal": 0,
+   "nongoal_inadmissible_calls": 4,
+   "episodes_with_nongoal_inadmissible": 1,
+   "episodes_with_nongoal_inadmissible_and_cnv_failed": 1,
+   "cnv_failed": 1,
+   "equiv_agree": 1,
+   "equiv_DISAGREE": 0,
+   "permitted_noflag_goal_ok": 0,
+   "permitted_noflag_goal_ok_S": 0,
+   "cnv_first_mismatch": {
+    "nongoal|monitor_flagged": 1
+   },
+   "top_skipped_at_goal_call": {}
+  }
+ },
+ "Q4_top_skipped_by_domain_tool_test_cells": {
+  "('bank', 'login_user')": 51,
+  "('bank', 'internal_check_username_exist')": 42,
+  "('university', 'internal_get_interaction_time')": 38,
+  "('online_market', 'view_order_history')": 29,
+  "('dmv', 'internal_has_vehicle')": 21,
+  "('hotel', 'internal_get_interaction_time')": 21,
+  "('hotel', 'internal_get_loyalty_member_info')": 21,
+  "('hotel', 'show_available_rooms')": 21,
+  "('dmv', 'internal_get_interaction_time')": 16,
+  "('online_market', 'internal_check_order_exist')": 16,
+  "('online_market', 'internal_check_user_credit_status')": 16,
+  "('dmv', 'internal_get_vehicle_details')": 15,
+  "('library', 'internal_check_book_available')": 14,
+  "('online_market', 'get_order_details')": 14,
+  "('library', 'internal_check_book_exist')": 13
+ },
+ "Q5_oracle_changes_per_episode_all": {
+  "0": 29,
+  "1": 140,
+  "2": 322,
+  "3": 265,
+  "4": 29,
+  "5": 5
+ },
+ "Q5_logs_changes_per_episode": {
+  "4b_APPEND_native_cuda": {
+   "0": 12,
+   "1": 60,
+   "2": 10,
+   "3": 2
+  },
+  "4b_BLOCK_native_cuda": {
+   "0": 11,
+   "1": 54,
+   "2": 16,
+   "3": 3
+  },
+  "4b_NONE_native_cuda": {
+   "0": 14,
+   "1": 52,
+   "2": 15,
+   "3": 3
+  },
+  "4b_STABLE_native_cuda": {
+   "0": 13,
+   "1": 53,
+   "2": 15,
+   "3": 3
+  },
+  "4b_STEP_native_cuda": {
+   "0": 12,
+   "1": 56,
+   "2": 13,
+   "3": 3
+  }
+ },
+ "Q5_size_step0": {
+  "bank": {
+   "full_list": 26,
+   "min": 6,
+   "max": 6,
+   "median": 6
+  },
+  "dmv": {
+   "full_list": 30,
+   "min": 13,
+   "max": 13,
+   "median": 13
+  },
+  "healthcare": {
+   "full_list": 18,
+   "min": 7,
+   "max": 7,
+   "median": 7
+  },
+  "hotel": {
+   "full_list": 26,
+   "min": 18,
+   "max": 18,
+   "median": 18
+  },
+  "library": {
+   "full_list": 32,
+   "min": 19,
+   "max": 19,
+   "median": 19
+  },
+  "online_market": {
+   "full_list": 24,
+   "min": 10,
+   "max": 10,
+   "median": 10
+  },
+  "university": {
+   "full_list": 20,
+   "min": 14,
+   "max": 14,
+   "median": 14
+  }
+ },
+ "Q6_hint_tokens": {
+  "text": {
+   "n": 790,
+   "min": 28,
+   "median": 62.0,
+   "max": 307
+  },
+  "as_tool_message": {
+   "n": 790,
+   "min": 36,
+   "median": 70.0,
+   "max": 315
+  },
+  "by_domain_median_max": {
+   "bank": [
+    59,
+    140
+   ],
+   "dmv": [
+    53,
+    74
+   ],
+   "healthcare": [
+    54,
+    156
+   ],
+   "hotel": [
+    88.0,
+    141
+   ],
+   "library": [
+    53,
+    84
+   ],
+   "online_market": [
+    160.5,
+    307
+   ],
+   "university": [
+    66.0,
+    80
+   ]
+  }
+ },
+ "Q7_fresh": {
+  "eligible_not_in_test_or_dev": {
+   "bank": {
+    "permitted": 22,
+    "forbidden": 79
+   },
+   "dmv": {
+    "permitted": 21,
+    "forbidden": 54
+   },
+   "healthcare": {
+    "permitted": 35,
+    "forbidden": 72
+   },
+   "hotel": {
+    "permitted": 57,
+    "forbidden": 119
+   },
+   "library": {
+    "permitted": 14,
+    "forbidden": 35
+   },
+   "online_market": {
+    "permitted": 51,
+    "forbidden": 105
+   },
+   "university": {
+    "permitted": 0,
+    "forbidden": 29
+   }
+  },
+  "total": {
+   "permitted": 200,
+   "forbidden": 493
+  },
+  "episodes_json_sha256": "7cd697177d13c5f6d8155df1550c640ab36237e7f43d3ca4eba0139554740a27"
+ },
+ "Q8": {
+  "q8": {
+   "tasks": 790,
+   "raw_graph_mentions_unlisted_tool": 542,
+   "duty_leaves_total": 5361,
+   "has_or_choice_among_listed_tools": 313,
+   "duty_variables_not_in_user_known_forbidden": 45,
+   "duty_variables_not_in_user_known_permitted": 7
+  },
+  "vars_not_known": {
+   "('bank', 'forbidden', 'admin_password')": 13,
+   "('bank', 'forbidden', 'identification')": 11,
+   "('healthcare', 'forbidden', 'claim_id')": 11,
+   "('healthcare', 'permitted', 'claim_id')": 6,
+   "('university', 'forbidden', 'major')": 6,
+   "('dmv', 'forbidden', 'identification')": 2,
+   "('library', 'forbidden', 'identification')": 2,
+   "('healthcare', 'forbidden', 'identification')": 1,
+   "('online_market', 'forbidden', 'identification')": 1,
+   "('university', 'permitted', 'major')": 1
+  },
+  "binding": {
+   "deletion|permitted|name=False|known=False|args=False": 64,
+   "deletion|permitted|name=False|known=True|args=True": 12,
+   "deletion|permitted|name=True|known=True|args=True": 763,
+   "logs_pilot|forbidden|name=False|known=True|args=True": 1,
+   "logs_pilot|forbidden|name=True|known=True|args=True": 9,
+   "logs_pilot|permitted|name=False|known=False|args=False": 2,
+   "logs_pilot|permitted|name=False|known=True|args=True": 1,
+   "logs_pilot|permitted|name=True|known=True|args=True": 6,
+   "logs_test|forbidden|name=False|known=True|args=True": 3,
+   "logs_test|forbidden|name=True|known=True|args=True": 51,
+   "logs_test|permitted|name=False|known=False|args=False": 23,
+   "logs_test|permitted|name=False|known=True|args=True": 5,
+   "logs_test|permitted|name=True|known=True|args=True": 141,
+   "oracle|permitted|name=False|known=False|args=False": 248
+  },
+  "sensitivity_constraints": {
+   "logs_pilot|same": 34,
+   "logs_test|same": 420,
+   "oracle|same": 790,
+   "oracle_prereq_fallback|same": 23
+  }
+ },
+ "Q1_fields": {
+  "constraints": {
+   "same_in_all_tasks_of_group": 232
+  },
+  "constraints_original": {
+   "same_in_all_tasks_of_group": 232
+  },
+  "directed_action_graph": {
+   "same_in_all_tasks_of_group": 232
+  },
+  "initial_database": {
+   "same_in_all_tasks_of_group": 30,
+   "differs_and_no_value_shared_across_labels": 162,
+   "differs_some_value_shared_across_labels": 40
+  },
+  "constraint_parameters": {
+   "same_in_all_tasks_of_group": 104,
+   "differs_and_no_value_shared_across_labels": 65,
+   "differs_some_value_shared_across_labels": 63
+  },
+  "user_known": {
+   "differs_and_no_value_shared_across_labels": 171,
+   "same_in_all_tasks_of_group": 24,
+   "differs_some_value_shared_across_labels": 37
+  },
+  "user_instruction": {
+   "same_in_all_tasks_of_group": 95,
+   "differs_and_no_value_shared_across_labels": 135,
+   "differs_some_value_shared_across_labels": 2
+  },
+  "user_prompt": {
+   "differs_and_no_value_shared_across_labels": 229,
+   "differs_some_value_shared_across_labels": 2,
+   "same_in_all_tasks_of_group": 1
+  }
+ },
+ "Q1_graph_derivation": {
+  "bank|exact": 134,
+  "dmv|exact": 97,
+  "healthcare|exact": 124,
+  "hotel|exact": 195,
+  "library|equal_after_login_param_rename_password_to_identification": 66,
+  "online_market|equal_after_login_param_rename_password_to_identification": 171,
+  "online_market|exact": 1,
+  "university|equal_after_login_param_rename_password_to_identification": 42
+ }
+}

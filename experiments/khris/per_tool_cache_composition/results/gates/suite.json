@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "seed": 20261019,
+  "dtype": "float32",
+  "generation_timeout_seconds": 90,
+  "tolerance": 0.01,
+  "items_sha256": "eee88e675fcc88a738ed20e1d9e0862e052cbdbe95ccd863391a740cbd8de2b9",
+  "spec_sha256": "5af6d22b540e6cd48b608add7d704e67d6b3111abd091f3a87355585672b8549",
+  "engine_sha256": "ce1ee62aca7d378106fc8de4410675a0c16fa74f375c164a5226595b5a138cd3",
+  "environment_sha256": "384cfacf36e39a911fe1cca0a2a974d672438c696d6ce03e270d123c5ea26ba7",
+  "source_sha256": "610d173e109c843aec25928f05b3835b51e8f172def4e84143941df357f4be8b",
+  "requirements_sha256": "594c5d29ff3bb33c4b45aab3832b79bb41548e4da1537ce89fd0c6a9a14d018e",
+  "gates": {
+    "I0": "passed",
+    "I5": "passed",
+    "I1": "passed",
+    "I2": "passed",
+    "I3": "passed",
+    "I4": "passed"
+  }
+}

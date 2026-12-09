@@ -1,0 +1,35 @@
+#!/bin/bash
+# gpu wrapper with the RV3 spend ledger (copied from KV6, comments only changed; cap $10 in aws_cost.py). Use instead of `gpu` for up/start/stop.
+#   GPUW_HOURS=2 scripts/gpuw up g6e.xlarge [--spot]   # refuses if spent + projected > $10
+#   GPUW_HOURS=2 scripts/gpuw start i-0abc
+#   scripts/gpuw stop i-0abc
+#   (rm is forbidden in RV3: never remove a machine)
+# Anything else is passed to `gpu` unchanged.
+set -euo pipefail
+HERE="$(cd "$(dirname "$0")" && pwd)"
+PY="$HERE/../.runtime/venv/bin/python"
+COST() { "$PY" "$HERE/aws_cost.py" "$@"; }
+GPU="${GPU_BIN:-$HOME/bin/gpu}"
+cmd="${1:-help}"; shift || true
+now() { date -u +%Y-%m-%dT%H:%M:%S+00:00; }
+case "$cmd" in
+  up)
+    type="g6e.xlarge"; spot=""
+    for a in "$@"; do case "$a" in --spot) spot="--spot" ;; --*) ;; *) type="$a" ;; esac; done
+    COST check "$type" "${GPUW_HOURS:?set GPUW_HOURS to the expected run length}" ${GPUW_USER_OK:+--user-ok}
+    ts=$(now)
+    out=$("$GPU" up "$@" 2>&1 | tee /dev/stderr)
+    id=$(grep -oE 'i-[0-9a-f]{8,}' <<<"$out" | head -1)
+    [ -n "$id" ] || { echo "gpuw: no instance id in gpu output; run 'aws_cost.py status'" >&2; exit 1; }
+    COST log launch "$id" "$type" $spot --ts "$ts" ;;
+  start)
+    id="$1"; type=$(COST type-of "$id")
+    COST check "$type" "${GPUW_HOURS:?set GPUW_HOURS to the expected run length}" ${GPUW_USER_OK:+--user-ok}
+    ts=$(now); "$GPU" start "$id"; COST log start "$id" "$type" --ts "$ts" ;;
+  stop)
+    id="$1"; type=$(COST type-of "$id")
+    "$GPU" stop "$id"; COST log stop "$id" "$type" ;;
+  rm) echo "gpuw: rm is not allowed in RV3" >&2; exit 1 ;;
+  status) COST status ;;
+  *) exec "$GPU" "$cmd" "$@" ;;
+esac

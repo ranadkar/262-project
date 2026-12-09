@@ -1,0 +1,2 @@
+empty trace    26 tools x 56 contracts: 16.0 ms per full probe (0.61 ms per tool)
+after 4 calls  26 tools x 56 contracts: 72.6 ms per full probe (2.79 ms per tool)

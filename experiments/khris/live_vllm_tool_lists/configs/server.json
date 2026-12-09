@@ -1,0 +1,14 @@
+{
+  "_comment": "vllm serve flags for every RV3 cell. Only the prefix-caching flag differs between cells. Finalized after `vllm serve --help` on the box (smoke stage), before any timed request.",
+  "bin": "~/kvllm/bin/vllm",
+  "model_path": "~/kv4/.runtime/hf/models--Qwen--Qwen3-4B-Instruct-2507/snapshots/cdbee75f17c01a7cc42f958dc650907174af0554",
+  "model_id": "Qwen/Qwen3-4B-Instruct-2507",
+  "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+  "served_model_name": "qwen3-4b",
+  "host": "127.0.0.1",
+  "args": ["--dtype", "bfloat16", "--max-model-len", "40960", "--gpu-memory-utilization", "0.9",
+           "--seed", "20261208", "--enable-prompt-tokens-details"],
+  "cache_on": ["--enable-prefix-caching"],
+  "cache_off": ["--no-enable-prefix-caching"],
+  "env": {"HF_HUB_OFFLINE": "1", "TRANSFORMERS_OFFLINE": "1", "VLLM_NO_USAGE_STATS": "1", "DO_NOT_TRACK": "1"}
+}

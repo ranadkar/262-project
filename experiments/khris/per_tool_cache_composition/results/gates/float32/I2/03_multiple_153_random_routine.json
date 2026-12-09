@@ -1,0 +1,32 @@
+{
+  "text": "<tool_call>\n{\"name\": \"get_event_date\", \"arguments\": {\"event\": \"Treaty of Lisbon\"}}\n</tool_call><|im_end|>",
+  "token_ids": [
+    151657,
+    198,
+    4913,
+    606,
+    788,
+    330,
+    455,
+    6748,
+    4164,
+    497,
+    330,
+    16370,
+    788,
+    5212,
+    3087,
+    788,
+    330,
+    51,
+    1222,
+    88,
+    315,
+    80701,
+    95642,
+    151658,
+    151645
+  ],
+  "first_logits_file": "results/gates/float32/I2/03_multiple_153_random_routine_first_logits.pt",
+  "over_length": false
+}

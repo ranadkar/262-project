@@ -1,0 +1,32 @@
+{
+ "episode": "bank:transfer_funds#0",
+ "load_s": 11.378435134887695,
+ "after_load_gb": 15.48,
+ "native": {
+  "n_prompt": 6268,
+  "prefill_s": 8.041323042009026,
+  "decode16_s": 1.4574584590736777,
+  "decode_s_per_token": 0.09109115369210485,
+  "first_tokens": "<tool_call>\n{\"name\": \"get_account_balance\", \"arguments\": {\"username\":",
+  "mem_after_prefill_gb": 19.66,
+  "n_prompt2": 6302,
+  "reused": 6274,
+  "prefill_reuse_s": 0.19981679203920066,
+  "mem_with_two_caches_gb": 21.73,
+  "decode16_s_at_2": 1.2128437501378357
+ },
+ "pooled": {
+  "n_prompt": 23131,
+  "prefill_s": 49.820127750048414,
+  "decode16_s": 3.550972209079191,
+  "decode_s_per_token": 0.22193576306744944,
+  "first_tokens": "I'll help you with the fund transfer. Let me first check if both accounts",
+  "mem_after_prefill_gb": 30.2,
+  "n_prompt2": 23165,
+  "reused": 23131,
+  "prefill_reuse_s": 5.527117707999423,
+  "mem_with_two_caches_gb": 39.71,
+  "decode16_s_at_2": 2.6667024169582874
+ },
+ "recommended_max_gb": 37.44
+}

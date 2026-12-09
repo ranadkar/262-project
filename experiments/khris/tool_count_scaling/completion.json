@@ -1,0 +1,113 @@
+{
+ "experiment": "KV4",
+ "status": "complete",
+ "completed_at": "2026-11-03",
+ "question": "When does the stable full tool list + decode-time name mask (STABLE) stop winning as non-admissible distractor tools are added? Q1: STABLE = information x mask (2x2). Q2: STABLE(N) - STEP+M vs N, success and replayed latency.",
+ "models": {
+  "4b": "Qwen/Qwen3-4B-Instruct-2507 @ cdbee75f17c01a7cc42f958dc650907174af0554",
+  "8b": "Qwen/Qwen3-8B @ b968826d9c46dd6066d109eabc6255188de91218 (enable_thinking=False)"
+ },
+ "agent": "ACORN 416bf99, ContrAgent e517b35, unmodified (vendor/)",
+ "engines": {
+  "success": "HF Transformers fp32 greedy, eager attention; Mac MPS (4B 2x2) and AWS L40S CUDA TF32 off (curves, 8B)",
+  "latency": "vLLM 0.31.0 bf16, prefix caching, L40S driver 595.112.07, c=1/8/32"
+ },
+ "gates": {
+  "G1": true,
+  "G2": true,
+  "G3": true,
+  "G4": true,
+  "G5": true,
+  "G6_budget": "$60.39 of $100 (report line $75 not reached)"
+ },
+ "results": {
+  "Q1_claimed": {
+   "4b": [
+    "M +0.133",
+    "X +0.300"
+   ],
+   "8b": [
+    "I -0.042",
+    "M +0.042",
+    "X +0.083"
+   ]
+  },
+  "N_star": {
+   "4b_far": {
+    "tie": "50",
+    "loss": "> 200",
+    "cost": "native"
+   },
+   "4b_near": {
+    "tie": "50",
+    "loss": "> 50",
+    "cost": "native"
+   },
+   "8b_far": {
+    "tie": "native",
+    "loss": "> 100",
+    "cost": "native"
+   },
+   "8b_near": {
+    "tie": "native",
+    "loss": "> 50",
+    "cost": "native"
+   }
+  },
+  "Q1_reading": "Interaction claimed for both models: the full list helps only with the mask; neither factor alone helps (4B), full list without mask hurts 8B (simple effect -0.083 [-0.167, -0.017])."
+ },
+ "cells_run": [
+  "4b_FULLINV_200_far_cuda",
+  "4b_FULLINV_50_far_cuda",
+  "4b_FULLINV_50_near_cuda",
+  "4b_FULLINV_native_far_mps",
+  "4b_HINT_native_na_mps",
+  "4b_STABLE_100_far_cuda",
+  "4b_STABLE_200_far_cuda",
+  "4b_STABLE_25_far_cuda",
+  "4b_STABLE_25_near_cuda",
+  "4b_STABLE_50_far_cuda",
+  "4b_STABLE_50_near_cuda",
+  "4b_STABLE_native_far_cuda",
+  "4b_STEP_M_native_na_cuda",
+  "4b_STEP_M_native_na_mps",
+  "8b_FULLINV_50_far_cuda",
+  "8b_FULLINV_50_near_cuda",
+  "8b_FULLINV_native_far_cuda",
+  "8b_HINT_native_na_cuda",
+  "8b_STABLE_100_far_cuda",
+  "8b_STABLE_25_far_cuda",
+  "8b_STABLE_25_near_cuda",
+  "8b_STABLE_50_far_cuda",
+  "8b_STABLE_50_near_cuda",
+  "8b_STABLE_native_far_cuda",
+  "8b_STEP_M_native_na_cuda",
+  "8b_STEP_native_na_cuda"
+ ],
+ "latency_files": [
+  "results/latency_4b_c1.jsonl",
+  "results/latency_4b_c8.jsonl",
+  "results/latency_4b_c32.jsonl",
+  "results/latency_8b_c1.jsonl",
+  "results/latency_8b_c8.jsonl",
+  "results/latency_8b_c32.jsonl"
+ ],
+ "not_run": [
+  "8b STEP+M/STABLE/FULLINV @200 far (H100 row; needs the sandbox administrator's approval, not requested)",
+  "near arm above N=50 (pre-registered scope)"
+ ],
+ "posthoc_labelled": "scripts/posthoc.py -> results/posthoc_latency.{json,md}",
+ "unit_tests": "115 passed",
+ "report": "README.md (results first); no PDF",
+ "aws": {
+  "spend_usd": 60.39,
+  "ledger": "results/aws_ledger.jsonl",
+  "instances_kept_stopped": [
+   "<instance-id> (g6e.xlarge)",
+   "<instance-id> (t3.large)"
+  ],
+  "s3_prefix": "s3://contragent-kv-research-<aws-account>/users/khris/kv4/"
+ },
+ "source_frozen": true,
+ "final_review": "fresh reviewer (Opus) 2026-11-03: 0 Critical, 6 Important fixed (see PROGRESS.md 19:10), minors deferred and listed there"
+}

@@ -1,0 +1,4 @@
+fresh {'bank': {'permitted': 12, 'forbidden': 73}, 'dmv': {'permitted': 11, 'forbidden': 48}, 'healthcare': {'permitted': 25, 'forbidden': 66}, 'hotel': {'permitted': 47, 'forbidden': 113}, 'library': {'permitted': 4, 'forbidden': 29}, 'online_market': {'permitted': 41, 'forbidden': 99}, 'university': {'permitted': 0, 'forbidden': 23}}
+test 96 {'bank': {'permitted': 10, 'forbidden': 6}, 'dmv': {'permitted': 10, 'forbidden': 6}, 'healthcare': {'permitted': 10, 'forbidden': 6}, 'hotel': {'permitted': 10, 'forbidden': 6}, 'library': {'permitted': 4, 'forbidden': 6}, 'online_market': {'permitted': 10, 'forbidden': 6}, 'university': {'permitted': 0, 'forbidden': 6}}
+dev 13
+configs/episodes.json sha256 a212f47b5806bfcddd7e240fd8ee99c8f367b77d538d148b1bb6f2180bf91838

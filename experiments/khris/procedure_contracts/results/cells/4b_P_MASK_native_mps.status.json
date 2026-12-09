@@ -1,0 +1,22 @@
+{
+ "cell": "4b_P_MASK_native_mps",
+ "pid": 70542,
+ "n_total": 102,
+ "n_done": 102,
+ "state": "done",
+ "machine": {
+  "host": "<workstation>",
+  "platform": "macOS-27.0.1-arm64-arm-64bit",
+  "device": "mps",
+  "python": "3.12.10"
+ },
+ "started": "2026-11-24T05:36:32",
+ "current": "university:request_graduation#7",
+ "last": {
+  "id": "university:request_graduation#7",
+  "S": true,
+  "error": null,
+  "seconds": 14.0
+ },
+ "finished": "2026-11-24T06:32:28"
+}

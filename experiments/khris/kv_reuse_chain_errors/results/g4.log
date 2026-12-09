@@ -1,0 +1,7 @@
+W1027 13:01:17.256000 48789 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights:   0%|          | 1/398 [00:00<04:50,  1.37it/s]Loading weights:  37%|███▋      | 146/398 [00:00<00:01, 222.46it/s]Loading weights:  52%|█████▏    | 206/398 [00:01<00:00, 225.00it/s]Loading weights:  63%|██████▎   | 249/398 [00:01<00:00, 221.99it/s]Loading weights:  71%|███████▏  | 284/398 [00:01<00:00, 223.30it/s]Loading weights:  79%|███████▉  | 315/398 [00:01<00:00, 211.30it/s]Loading weights:  86%|████████▌ | 342/398 [00:01<00:00, 218.58it/s]Loading weights:  92%|█████████▏| 368/398 [00:01<00:00, 206.38it/s]Loading weights:  98%|█████████▊| 392/398 [00:02<00:00, 212.79it/s]Loading weights: 100%|██████████| 398/398 [00:02<00:00, 196.66it/s]
+PC_H/chain aircraft_inspection a_00127: ok=False calls=6 blocked=0 44.98s total=45s
+PC_H/chain content_flagging C123456908: ok=False calls=7 blocked=2 69.39s total=114s
+PC_H/chain customer_service BCD-89012: ok=False calls=6 blocked=0 41.44s total=156s
+PC_H/chain patient_intake P100012: ok=True calls=5 blocked=0 27.41s total=183s
+PC_H/chain warehouse_package_inspection PO987654435: ok=True calls=8 blocked=0 24.61s total=208s

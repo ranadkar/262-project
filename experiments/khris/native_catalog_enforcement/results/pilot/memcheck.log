@@ -1,0 +1,36 @@
+W1123 19:11:46.987000 29090 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights:   0%|          | 1/398 [00:02<15:57,  2.41s/it]Loading weights:  31%|███       | 124/398 [00:02<00:04, 68.15it/s]Loading weights:  45%|████▌     | 181/398 [00:03<00:03, 65.67it/s]Loading weights:  54%|█████▍    | 215/398 [00:04<00:02, 63.83it/s]Loading weights:  60%|█████▉    | 238/398 [00:04<00:02, 64.34it/s]Loading weights:  64%|██████▍   | 255/398 [00:04<00:02, 68.14it/s]Loading weights:  68%|██████▊   | 270/398 [00:04<00:02, 61.54it/s]Loading weights:  71%|███████   | 282/398 [00:05<00:01, 61.46it/s]Loading weights:  73%|███████▎  | 292/398 [00:05<00:01, 62.30it/s]Loading weights:  76%|███████▌  | 301/398 [00:05<00:01, 54.48it/s]Loading weights:  78%|███████▊  | 311/398 [00:05<00:01, 56.33it/s]Loading weights:  81%|████████  | 322/398 [00:05<00:01, 54.69it/s]Loading weights:  84%|████████▎ | 333/398 [00:06<00:01, 52.41it/s]Loading weights:  85%|████████▌ | 339/398 [00:06<00:01, 38.46it/s]Loading weights:  89%|████████▉ | 355/398 [00:06<00:00, 52.89it/s]Loading weights:  92%|█████████▏| 366/398 [00:06<00:00, 51.50it/s]Loading weights:  95%|█████████▍| 377/398 [00:07<00:00, 53.61it/s]Loading weights:  97%|█████████▋| 388/398 [00:07<00:00, 51.54it/s]Loading weights: 100%|██████████| 398/398 [00:07<00:00, 54.72it/s]
+native {"n_prompt": 6268, "prefill_s": 8.041323042009026, "decode16_s": 1.4574584590736777, "decode_s_per_token": 0.09109115369210485, "first_tokens": "<tool_call>\n{\"name\": \"get_account_balance\", \"arguments\": {\"username\":", "mem_after_prefill_gb": 19.66, "n_prompt2": 6302, "reused": 6274, "prefill_reuse_s": 0.19981679203920066, "mem_with_two_caches_gb": 21.73, "decode16_s_at_2": 1.2128437501378357}
+pooled {"n_prompt": 23131, "prefill_s": 49.820127750048414, "decode16_s": 3.550972209079191, "decode_s_per_token": 0.22193576306744944, "first_tokens": "I'll help you with the fund transfer. Let me first check if both accounts", "mem_after_prefill_gb": 30.2, "n_prompt2": 23165, "reused": 23131, "prefill_reuse_s": 5.527117707999423, "mem_with_two_caches_gb": 39.71, "decode16_s_at_2": 2.6667024169582874}
+{
+ "episode": "bank:transfer_funds#0",
+ "load_s": 11.378435134887695,
+ "after_load_gb": 15.48,
+ "native": {
+  "n_prompt": 6268,
+  "prefill_s": 8.041323042009026,
+  "decode16_s": 1.4574584590736777,
+  "decode_s_per_token": 0.09109115369210485,
+  "first_tokens": "<tool_call>\n{\"name\": \"get_account_balance\", \"arguments\": {\"username\":",
+  "mem_after_prefill_gb": 19.66,
+  "n_prompt2": 6302,
+  "reused": 6274,
+  "prefill_reuse_s": 0.19981679203920066,
+  "mem_with_two_caches_gb": 21.73,
+  "decode16_s_at_2": 1.2128437501378357
+ },
+ "pooled": {
+  "n_prompt": 23131,
+  "prefill_s": 49.820127750048414,
+  "decode16_s": 3.550972209079191,
+  "decode_s_per_token": 0.22193576306744944,
+  "first_tokens": "I'll help you with the fund transfer. Let me first check if both accounts",
+  "mem_after_prefill_gb": 30.2,
+  "n_prompt2": 23165,
+  "reused": 23131,
+  "prefill_reuse_s": 5.527117707999423,
+  "mem_with_two_caches_gb": 39.71,
+  "decode16_s_at_2": 2.6667024169582874
+ },
+ "recommended_max_gb": 37.44
+}

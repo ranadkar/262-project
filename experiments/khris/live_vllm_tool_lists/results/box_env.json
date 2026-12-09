@@ -1,0 +1,47 @@
+{
+ "host": "<host>",
+ "platform": "Linux-7.0.0-1014-aws-x86_64-with-glibc2.39",
+ "python": "3.12.3",
+ "vllm": "0.31.0",
+ "torch": "2.13.0+cu130",
+ "cuda": "13.0",
+ "gpus": [
+  "NVIDIA L40S"
+ ],
+ "driver": "595.112.07",
+ "gpu_memory": "46068 MiB",
+ "gpu_apps": [],
+ "instance_type": "g6e.xlarge",
+ "instance_life_cycle": "on-demand",
+ "serve_help_has": {
+  "--enable-prefix-caching": true,
+  "--no-enable-prefix-caching": true,
+  "--enable-prompt-tokens-details": true,
+  "--disable-log-requests": false,
+  "--enable-log-requests": true,
+  "--seed": true,
+  "--max-model-len": true
+ },
+ "model_snapshot_files": [
+  ".gitattributes",
+  "LICENSE",
+  "README.md",
+  "config.json",
+  "generation_config.json",
+  "merges.txt",
+  "model-00001-of-00003.safetensors",
+  "model-00001-of-00003.safetensors.854F3BC4",
+  "model-00002-of-00003.safetensors",
+  "model-00002-of-00003.safetensors.5862A9D3",
+  "model-00003-of-00003.safetensors",
+  "model-00003-of-00003.safetensors.F80EDF4C",
+  "model.safetensors.index.json",
+  "model.safetensors.index.json.d5E1Eac9",
+  "tokenizer.json",
+  "tokenizer.json.650436e3",
+  "tokenizer_config.json",
+  "tokenizer_config.json.147Bf07F",
+  "vocab.json",
+  "vocab.json.ECB5cf35"
+ ]
+}

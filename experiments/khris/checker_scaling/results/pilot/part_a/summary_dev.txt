@@ -1,0 +1,15 @@
+Part A pilot (development data, reps 10): per domain, median over (episode, position) medians
+== ContrAgent CA_L (LiveEnforcer) 112 positions
+  bank                         K=56-56 N=25-25  verify/admissible ms by T: T0:0.70/15.6 T1:1.19/28.8 T2:1.85/45.9 T3:2.47/62.3 T4:4.01/76.2
+  dmv                          K=48-49 N=29-29  verify/admissible ms by T: T0:0.62/15.3 T1:1.04/30.3 T2:1.98/43.3 T3:2.30/63.4
+  healthcare                   K=56-56 N=17-17  verify/admissible ms by T: T0:0.71/11.1 T1:1.19/20.3 T2:1.76/30.5 T3:3.26/41.8 T4:4.40/52.5
+  hotel                        K=43-44 N=25-25  verify/admissible ms by T: T0:0.48/11.7 T1:0.89/20.9 T2:1.27/31.3 T3:1.82/44.6 T4:2.26/57.6 T5:4.34/72.8
+  library                      K=40-40 N=31-31  verify/admissible ms by T: T0:0.52/14.0 T1:0.91/25.8 T2:1.36/39.8 T3:2.98/54.7
+  online_market                K=47-47 N=23-23  verify/admissible ms by T: T0:0.56/12.4 T1:0.98/22.5 T2:1.50/33.9 T3:2.07/46.6 T4:2.65/61.4 T5:3.29/78.6 T6:5.51/92.9
+  university                   K=70-70 N=19-19  verify/admissible ms by T: T0:0.88/17.2 T1:1.51/30.0 T2:2.17/43.3 T3:2.96/58.3 T4:3.73/76.4 T5:9.26/91.8
+== ACORN AC 64 positions
+  aircraft_inspection          K=11-11 N=8-8  verify/admissible ms by T: T0:0.07/0.4 T1:0.07/0.4 T2:0.07/0.4 T3:0.07/0.5 T4:0.07/0.5 T5:0.08/0.5 T6:0.08/0.5 T7:0.08/0.5
+  content_flagging             K=8-8 N=5-5  verify/admissible ms by T: T0:0.06/0.2 T1:0.06/0.2 T2:0.06/0.2 T3:0.06/0.2 T4:0.06/0.2
+  customer_service             K=23-23 N=11-11  verify/admissible ms by T: T0:0.09/0.9 T1:0.10/1.0 T2:0.10/1.0 T3:0.10/1.0 T4:0.11/1.0 T5:0.11/1.0 T6:0.12/1.1
+  patient_intake               K=11-11 N=7-7  verify/admissible ms by T: T0:0.07/0.4 T1:0.07/0.4 T2:0.07/0.4 T3:0.07/0.4 T4:0.07/0.4 T5:0.08/0.4 T6:0.08/0.4
+  warehouse_package_inspection K=15-15 N=8-8  verify/admissible ms by T: T0:0.07/0.5 T1:0.08/0.5 T2:0.08/0.5 T3:0.08/0.6 T4:0.09/0.5 T5:0.08/0.6 T6:0.09/0.6 T7:0.08/0.6

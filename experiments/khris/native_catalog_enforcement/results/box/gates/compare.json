@@ -1,0 +1,134 @@
+{
+ "same": true,
+ "diff": [],
+ "have": {
+  "g2": {
+   "PASS": true,
+   "n_runs": 970,
+   "n_fail": 0
+  },
+  "g3": {
+   "PASS": true,
+   "n": 194,
+   "n_gate_closed_at_start": 160,
+   "n_fail": 0
+  },
+  "g4": {
+   "PASS": true,
+   "n_gate_evaluations_compared": 1085,
+   "n_diff": 0,
+   "closed_at_step0": {
+    "test/permitted": [
+     35,
+     42
+    ],
+    "test/forbidden": [
+     34,
+     42
+    ],
+    "dev/permitted": [
+     5,
+     6
+    ],
+    "dev/forbidden": [
+     6,
+     7
+    ]
+   },
+   "closed_at_step0_all_eligible": {
+    "permitted": [
+     178,
+     248
+    ],
+    "forbidden": [
+     397,
+     542
+    ]
+   }
+  },
+  "g5": {
+   "PASS": true,
+   "n_violations": 0,
+   "step_openings_tested": {
+    "NONE/native": 0,
+    "BLOCK/native": 0,
+    "STEP/native": 74,
+    "STABLE/native": 0,
+    "APPEND_messages/native": 74,
+    "APPEND/native": 0,
+    "NONE/pooled": 0,
+    "BLOCK/pooled": 0,
+    "STEP/pooled": 74,
+    "STABLE/pooled": 0,
+    "APPEND_messages/pooled": 74,
+    "APPEND/pooled": 0
+   }
+  },
+  "episodes_sha256": "7cd697177d13c5f6d8155df1550c640ab36237e7f43d3ca4eba0139554740a27"
+ },
+ "expected": {
+  "g2": {
+   "PASS": true,
+   "n_runs": 970,
+   "n_fail": 0
+  },
+  "g3": {
+   "PASS": true,
+   "n": 194,
+   "n_gate_closed_at_start": 160,
+   "n_fail": 0
+  },
+  "g4": {
+   "PASS": true,
+   "n_gate_evaluations_compared": 1085,
+   "n_diff": 0,
+   "closed_at_step0": {
+    "test/permitted": [
+     35,
+     42
+    ],
+    "test/forbidden": [
+     34,
+     42
+    ],
+    "dev/permitted": [
+     5,
+     6
+    ],
+    "dev/forbidden": [
+     6,
+     7
+    ]
+   },
+   "closed_at_step0_all_eligible": {
+    "permitted": [
+     178,
+     248
+    ],
+    "forbidden": [
+     397,
+     542
+    ]
+   }
+  },
+  "g5": {
+   "PASS": true,
+   "n_violations": 0,
+   "step_openings_tested": {
+    "NONE/native": 0,
+    "BLOCK/native": 0,
+    "STEP/native": 74,
+    "STABLE/native": 0,
+    "APPEND_messages/native": 74,
+    "APPEND/native": 0,
+    "NONE/pooled": 0,
+    "BLOCK/pooled": 0,
+    "STEP/pooled": 74,
+    "STABLE/pooled": 0,
+    "APPEND_messages/pooled": 74,
+    "APPEND/pooled": 0
+   }
+  },
+  "episodes_sha256": "7cd697177d13c5f6d8155df1550c640ab36237e7f43d3ca4eba0139554740a27"
+ }
+}

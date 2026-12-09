@@ -1,0 +1,21 @@
+{
+  "status": "stopped_gate_failure",
+  "failed_gate": "segmentation_straddling_threshold",
+  "base_items": 100,
+  "canonical_prompts": 200,
+  "variants": 800,
+  "canonical_straddling_prompts": 200,
+  "canonical_straddling_rate": 1.0,
+  "maximum_permitted_straddling_rate": 0.01,
+  "I0_token_identity": true,
+  "I1": "not_run",
+  "I2": "not_run",
+  "I3": "not_run",
+  "I4": "not_run",
+  "main_generations": 0,
+  "accuracy_results": null,
+  "pending_decision": "Amend newline segment boundaries or retain original specification and stop",
+  "items_sha256": "fa43537d582e0906048f94a0c07a04dfaf5d33502fc2f51b23d551e26a2d1e16",
+  "environment_sha256": "1fcab28a257c55fd539564e0bd4db5e625adfadaa53edb213e23c7f854fb4f1d",
+  "spec_sha256": "1283cbaaa9c2d533e5a443c29f2c10f36e40ceeb575f89c55c2f5d8a2815b6dd"
+}

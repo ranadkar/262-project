@@ -1,0 +1,30 @@
+{
+  "text": "<tool_call>\n{\"name\": \"paint_color.trends\", \"arguments\": {\"room\": \"Living room\"}}\n</tool_call><|im_end|>",
+  "token_ids": [
+    151657,
+    198,
+    4913,
+    606,
+    788,
+    330,
+    33617,
+    6714,
+    734,
+    78617,
+    497,
+    330,
+    16370,
+    788,
+    5212,
+    2966,
+    788,
+    330,
+    44505,
+    3054,
+    95642,
+    151658,
+    151645
+  ],
+  "first_logits_file": "results/gates/float32/I1/07_multiple_75_similar_routine_first_logits.pt",
+  "over_length": false
+}

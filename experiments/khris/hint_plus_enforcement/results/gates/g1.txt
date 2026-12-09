@@ -1,0 +1,8 @@
+G1 PASS
+   HINT: 13 episodes, 90 decisions, 0 differences, 0 meta differences; first: null
+   P_GUIDE: 13 episodes, 103 decisions, 0 differences, 0 meta differences; first: null
+   P_MASK: 13 episodes, 93 decisions, 0 differences, 0 meta differences; first: null
+   BASE: 13 episodes, 82 decisions, 0 differences, 0 meta differences; first: null
+   P_BARE: 13 episodes, 98 decisions, 0 differences, 0 meta differences; first: null
+   P_HIDE: 13 episodes, 107 decisions, 0 differences, 0 meta differences; first: null
+   P_APPEND: 13 episodes, 100 decisions, 0 differences, 0 meta differences; first: null

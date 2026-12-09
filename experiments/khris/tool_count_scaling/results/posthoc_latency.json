@@ -1,0 +1,510 @@
+{
+ "4b": {
+  "meta_c1": {
+   "meta": true,
+   "vllm": "0.31.0",
+   "torch": "2.13.0+cu130",
+   "gpu": "NVIDIA L40S",
+   "driver": "595.112.07",
+   "host": "<ec2-host>",
+   "model": "Qwen/Qwen3-4B-Instruct-2507",
+   "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+   "concurrency": 1,
+   "dtype": "bfloat16"
+  },
+  "fit_c1": {
+   "base_s": -0.04979494796337669,
+   "ms_per_out_token": 15.135700827075828,
+   "ms_per_uncached_prompt_token": 0.09547059649960782,
+   "r2": 0.9356171096262625,
+   "n": 2361
+  },
+  "by_c": {
+   "1": {
+    "4b_STABLE_100_far_cuda": {
+     "decisions": 285,
+     "episodes": 60,
+     "decision_s": 1.797801259950885,
+     "episode_s": 8.539555984766704,
+     "out_tokens_per_decision": 109.49473684210527,
+     "ms_per_out_token": 16.419065535025386,
+     "prompt_per_decision": 18337.610526315788,
+     "uncached_per_decision": 472.06666666666666
+    },
+    "4b_STABLE_200_far_cuda": {
+     "decisions": 270,
+     "episodes": 60,
+     "decision_s": 2.3250856815592638,
+     "episode_s": 10.462885567016686,
+     "out_tokens_per_decision": 115.35185185185185,
+     "ms_per_out_token": 20.156466014480692,
+     "prompt_per_decision": 34419.15185185185,
+     "uncached_per_decision": 796.1
+    },
+    "4b_STABLE_25_far_cuda": {
+     "decisions": 311,
+     "episodes": 60,
+     "decision_s": 1.1330242401318287,
+     "episode_s": 5.872842311349979,
+     "out_tokens_per_decision": 82.44372990353698,
+     "ms_per_out_token": 13.743000728588095,
+     "prompt_per_decision": 6368.987138263666,
+     "uncached_per_decision": 199.62379421221866
+    },
+    "4b_STABLE_25_near_cuda": {
+     "decisions": 317,
+     "episodes": 60,
+     "decision_s": 1.1272078965142054,
+     "episode_s": 5.955415053250052,
+     "out_tokens_per_decision": 82.52365930599369,
+     "ms_per_out_token": 13.659208837729476,
+     "prompt_per_decision": 5890.873817034701,
+     "uncached_per_decision": 197.29652996845425
+    },
+    "4b_STABLE_50_far_cuda": {
+     "decisions": 313,
+     "episodes": 60,
+     "decision_s": 1.2481461834249203,
+     "episode_s": 6.511162590200001,
+     "out_tokens_per_decision": 85.30990415335464,
+     "ms_per_out_token": 14.63073011055352,
+     "prompt_per_decision": 10329.562300319489,
+     "uncached_per_decision": 266.7891373801917
+    },
+    "4b_STABLE_50_near_cuda": {
+     "decisions": 318,
+     "episodes": 60,
+     "decision_s": 1.251669252795598,
+     "episode_s": 6.633847039816669,
+     "out_tokens_per_decision": 86.18238993710692,
+     "ms_per_out_token": 14.52349202324309,
+     "prompt_per_decision": 9666.449685534591,
+     "uncached_per_decision": 259.70754716981133
+    },
+    "4b_STABLE_native_far_cuda": {
+     "decisions": 235,
+     "episodes": 60,
+     "decision_s": 1.6398267898553087,
+     "episode_s": 6.422654926933292,
+     "out_tokens_per_decision": 126.00851063829788,
+     "ms_per_out_token": 13.013619330541589,
+     "prompt_per_decision": 3364.736170212766,
+     "uncached_per_decision": 237.65531914893617
+    },
+    "4b_STEP_M_native_na_cuda": {
+     "decisions": 312,
+     "episodes": 60,
+     "decision_s": 1.2164824196826978,
+     "episode_s": 6.325708582350028,
+     "out_tokens_per_decision": 94.36538461538461,
+     "ms_per_out_token": 12.891193361218724,
+     "prompt_per_decision": 1968.9551282051282,
+     "uncached_per_decision": 470.54487179487177
+    }
+   },
+   "8": {
+    "4b_STABLE_100_far_cuda": {
+     "decisions": 285,
+     "episodes": 60,
+     "decision_s": 4.03465970831934,
+     "episode_s": 19.164633614516863,
+     "out_tokens_per_decision": 109.49473684210527,
+     "ms_per_out_token": 36.84797849359135,
+     "prompt_per_decision": 18337.610526315788,
+     "uncached_per_decision": 472.9087719298246
+    },
+    "4b_STABLE_200_far_cuda": {
+     "decisions": 270,
+     "episodes": 60,
+     "decision_s": 6.301771530951845,
+     "episode_s": 28.357971889283302,
+     "out_tokens_per_decision": 115.35185185185185,
+     "ms_per_out_token": 54.6308657362979,
+     "prompt_per_decision": 34419.15185185185,
+     "uncached_per_decision": 797.7592592592592
+    },
+    "4b_STABLE_25_far_cuda": {
+     "decisions": 311,
+     "episodes": 60,
+     "decision_s": 2.4708379599582218,
+     "episode_s": 12.807176759116782,
+     "out_tokens_per_decision": 82.44372990353698,
+     "ms_per_out_token": 29.969992416029914,
+     "prompt_per_decision": 6368.987138263666,
+     "uncached_per_decision": 200.08681672025725
+    },
+    "4b_STABLE_25_near_cuda": {
+     "decisions": 317,
+     "episodes": 60,
+     "decision_s": 2.039690430044146,
+     "episode_s": 10.776364438733237,
+     "out_tokens_per_decision": 82.52365930599369,
+     "ms_per_out_token": 24.716432198929446,
+     "prompt_per_decision": 5890.873817034701,
+     "uncached_per_decision": 197.64984227129338
+    },
+    "4b_STABLE_50_far_cuda": {
+     "decisions": 313,
+     "episodes": 60,
+     "decision_s": 2.730609542498333,
+     "episode_s": 14.244679780032971,
+     "out_tokens_per_decision": 85.30990415335464,
+     "ms_per_out_token": 32.00811874773344,
+     "prompt_per_decision": 10329.562300319489,
+     "uncached_per_decision": 266.0223642172524
+    },
+    "4b_STABLE_50_near_cuda": {
+     "decisions": 318,
+     "episodes": 60,
+     "decision_s": 2.8050138855755646,
+     "episode_s": 14.866573593550493,
+     "out_tokens_per_decision": 86.18238993710692,
+     "ms_per_out_token": 32.547413544954736,
+     "prompt_per_decision": 9666.449685534591,
+     "uncached_per_decision": 259.4056603773585
+    },
+    "4b_STABLE_native_far_cuda": {
+     "decisions": 235,
+     "episodes": 60,
+     "decision_s": 3.087429216514889,
+     "episode_s": 12.092431098016649,
+     "out_tokens_per_decision": 126.00851063829788,
+     "ms_per_out_token": 24.501751515635515,
+     "prompt_per_decision": 3364.736170212766,
+     "uncached_per_decision": 236.83829787234043
+    },
+    "4b_STEP_M_native_na_cuda": {
+     "decisions": 312,
+     "episodes": 60,
+     "decision_s": 2.147523609958306,
+     "episode_s": 11.167122771783193,
+     "out_tokens_per_decision": 94.36538461538461,
+     "ms_per_out_token": 22.757535707730167,
+     "prompt_per_decision": 1968.9551282051282,
+     "uncached_per_decision": 470.8525641025641
+    }
+   },
+   "32": {
+    "4b_STABLE_100_far_cuda": {
+     "decisions": 285,
+     "episodes": 60,
+     "decision_s": 8.514525705361335,
+     "episode_s": 40.44399710046634,
+     "out_tokens_per_decision": 109.49473684210527,
+     "ms_per_out_token": 77.76196327718965,
+     "prompt_per_decision": 18337.610526315788,
+     "uncached_per_decision": 472.9087719298246
+    },
+    "4b_STABLE_200_far_cuda": {
+     "decisions": 270,
+     "episodes": 60,
+     "decision_s": 14.529367618799911,
+     "episode_s": 65.38215428459961,
+     "out_tokens_per_decision": 115.35185185185185,
+     "ms_per_out_token": 125.95695158375264,
+     "prompt_per_decision": 34419.15185185185,
+     "uncached_per_decision": 797.8185185185185
+    },
+    "4b_STABLE_25_far_cuda": {
+     "decisions": 311,
+     "episodes": 60,
+     "decision_s": 4.209355359861574,
+     "episode_s": 21.818491948615822,
+     "out_tokens_per_decision": 82.44372990353698,
+     "ms_per_out_token": 51.05731345229911,
+     "prompt_per_decision": 6368.987138263666,
+     "uncached_per_decision": 199.7266881028939
+    },
+    "4b_STABLE_25_near_cuda": {
+     "decisions": 317,
+     "episodes": 60,
+     "decision_s": 3.449010832962027,
+     "episode_s": 18.22227390081604,
+     "out_tokens_per_decision": 82.52365930599369,
+     "ms_per_out_token": 41.7942061945322,
+     "prompt_per_decision": 5890.873817034701,
+     "uncached_per_decision": 197.34700315457414
+    },
+    "4b_STABLE_50_far_cuda": {
+     "decisions": 313,
+     "episodes": 60,
+     "decision_s": 4.726120959999916,
+     "episode_s": 24.654597674666228,
+     "out_tokens_per_decision": 85.30990415335464,
+     "ms_per_out_token": 55.39944050932416,
+     "prompt_per_decision": 10329.562300319489,
+     "uncached_per_decision": 266.63578274760386
+    },
+    "4b_STABLE_50_near_cuda": {
+     "decisions": 318,
+     "episodes": 60,
+     "decision_s": 4.747255950430873,
+     "episode_s": 25.160456537283622,
+     "out_tokens_per_decision": 86.18238993710692,
+     "ms_per_out_token": 55.08382807549505,
+     "prompt_per_decision": 9666.449685534591,
+     "uncached_per_decision": 259.3050314465409
+    },
+    "4b_STABLE_native_far_cuda": {
+     "decisions": 235,
+     "episodes": 60,
+     "decision_s": 4.578935373634,
+     "episode_s": 17.934163546733163,
+     "out_tokens_per_decision": 126.00851063829788,
+     "ms_per_out_token": 36.33830247210556,
+     "prompt_per_decision": 3364.736170212766,
+     "uncached_per_decision": 238.40425531914894
+    },
+    "4b_STEP_M_native_na_cuda": {
+     "decisions": 312,
+     "episodes": 60,
+     "decision_s": 3.783055506484218,
+     "episode_s": 19.671888633717934,
+     "out_tokens_per_decision": 94.36538461538461,
+     "ms_per_out_token": 40.089440867572726,
+     "prompt_per_decision": 1968.9551282051282,
+     "uncached_per_decision": 471.8269230769231
+    }
+   }
+  }
+ },
+ "8b": {
+  "meta_c1": {
+   "meta": true,
+   "vllm": "0.31.0",
+   "torch": "2.13.0+cu130",
+   "gpu": "NVIDIA L40S",
+   "driver": "595.112.07",
+   "host": "<ec2-host>",
+   "model": "Qwen/Qwen3-8B",
+   "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+   "concurrency": 1,
+   "dtype": "bfloat16"
+  },
+  "fit_c1": {
+   "base_s": -0.01114655781901325,
+   "ms_per_out_token": 23.50743443255197,
+   "ms_per_uncached_prompt_token": 0.10500385245352112,
+   "r2": 0.9934202891787266,
+   "n": 1805
+  },
+  "by_c": {
+   "1": {
+    "8b_STABLE_100_far_cuda": {
+     "decisions": 263,
+     "episodes": 60,
+     "decision_s": 2.784942016205363,
+     "episode_s": 12.207329171033507,
+     "out_tokens_per_decision": 106.49429657794677,
+     "ms_per_out_token": 26.151090769137763,
+     "prompt_per_decision": 18276.15589353612,
+     "uncached_per_decision": 542.0114068441064
+    },
+    "8b_STABLE_25_far_cuda": {
+     "decisions": 262,
+     "episodes": 60,
+     "decision_s": 2.3110649792137,
+     "episode_s": 10.091650409233155,
+     "out_tokens_per_decision": 99.02671755725191,
+     "ms_per_out_token": 23.33779242836729,
+     "prompt_per_decision": 6324.916030534351,
+     "uncached_per_decision": 300.85496183206106
+    },
+    "8b_STABLE_25_near_cuda": {
+     "decisions": 261,
+     "episodes": 60,
+     "decision_s": 2.2872660245210406,
+     "episode_s": 9.949607206666526,
+     "out_tokens_per_decision": 98.42528735632185,
+     "ms_per_out_token": 23.238601440304862,
+     "prompt_per_decision": 5764.007662835249,
+     "uncached_per_decision": 286.06130268199234
+    },
+    "8b_STABLE_50_far_cuda": {
+     "decisions": 266,
+     "episodes": 60,
+     "decision_s": 2.3668295416917493,
+     "episode_s": 10.49294430150009,
+     "out_tokens_per_decision": 97.56015037593986,
+     "ms_per_out_token": 24.26020801086684,
+     "prompt_per_decision": 10300.646616541353,
+     "uncached_per_decision": 374.57142857142856
+    },
+    "8b_STABLE_50_near_cuda": {
+     "decisions": 255,
+     "episodes": 60,
+     "decision_s": 2.4929421109607897,
+     "episode_s": 10.595003971583356,
+     "out_tokens_per_decision": 103.33333333333333,
+     "ms_per_out_token": 24.125246235104413,
+     "prompt_per_decision": 9554.050980392158,
+     "uncached_per_decision": 378.96078431372547
+    },
+    "8b_STABLE_native_far_cuda": {
+     "decisions": 244,
+     "episodes": 60,
+     "decision_s": 2.4467442202582537,
+     "episode_s": 9.950093162383563,
+     "out_tokens_per_decision": 108.20081967213115,
+     "ms_per_out_token": 22.612991543616296,
+     "prompt_per_decision": 3294.6680327868853,
+     "uncached_per_decision": 263.7827868852459
+    },
+    "8b_STEP_M_native_na_cuda": {
+     "decisions": 254,
+     "episodes": 60,
+     "decision_s": 2.0785379281495895,
+     "episode_s": 8.79914389583326,
+     "out_tokens_per_decision": 92.13779527559055,
+     "ms_per_out_token": 22.55901524377198,
+     "prompt_per_decision": 1916.015748031496,
+     "uncached_per_decision": 540.2047244094488
+    }
+   },
+   "8": {
+    "8b_STABLE_100_far_cuda": {
+     "decisions": 263,
+     "episodes": 60,
+     "decision_s": 5.548724165041804,
+     "episode_s": 24.321907590099908,
+     "out_tokens_per_decision": 106.49429657794677,
+     "ms_per_out_token": 52.103486696872125,
+     "prompt_per_decision": 18276.15589353612,
+     "uncached_per_decision": 542.0114068441064
+    },
+    "8b_STABLE_25_far_cuda": {
+     "decisions": 262,
+     "episodes": 60,
+     "decision_s": 4.084838128061026,
+     "episode_s": 17.837126492533148,
+     "out_tokens_per_decision": 99.02671755725191,
+     "ms_per_out_token": 41.24985891508918,
+     "prompt_per_decision": 6324.916030534351,
+     "uncached_per_decision": 300.85496183206106
+    },
+    "8b_STABLE_25_near_cuda": {
+     "decisions": 261,
+     "episodes": 60,
+     "decision_s": 4.060933551387056,
+     "episode_s": 17.665060948533696,
+     "out_tokens_per_decision": 98.42528735632185,
+     "ms_per_out_token": 41.259046942738976,
+     "prompt_per_decision": 5764.007662835249,
+     "uncached_per_decision": 286.06130268199234
+    },
+    "8b_STABLE_50_far_cuda": {
+     "decisions": 266,
+     "episodes": 60,
+     "decision_s": 4.665398463567671,
+     "episode_s": 20.683266521816677,
+     "out_tokens_per_decision": 97.56015037593986,
+     "ms_per_out_token": 47.820738750298666,
+     "prompt_per_decision": 10300.646616541353,
+     "uncached_per_decision": 374.57142857142856
+    },
+    "8b_STABLE_50_near_cuda": {
+     "decisions": 255,
+     "episodes": 60,
+     "decision_s": 4.898594050690165,
+     "episode_s": 20.8190247154332,
+     "out_tokens_per_decision": 103.33333333333333,
+     "ms_per_out_token": 47.40574887764676,
+     "prompt_per_decision": 9554.050980392158,
+     "uncached_per_decision": 378.96078431372547
+    },
+    "8b_STABLE_native_far_cuda": {
+     "decisions": 244,
+     "episodes": 60,
+     "decision_s": 3.946755934676216,
+     "episode_s": 16.05014080101661,
+     "out_tokens_per_decision": 108.20081967213115,
+     "ms_per_out_token": 36.47621105492203,
+     "prompt_per_decision": 3294.6680327868853,
+     "uncached_per_decision": 263.7827868852459
+    },
+    "8b_STEP_M_native_na_cuda": {
+     "decisions": 254,
+     "episodes": 60,
+     "decision_s": 3.441720449775528,
+     "episode_s": 14.569949904049736,
+     "out_tokens_per_decision": 92.13779527559055,
+     "ms_per_out_token": 37.354056926162635,
+     "prompt_per_decision": 1916.015748031496,
+     "uncached_per_decision": 540.2047244094488
+    }
+   },
+   "32": {
+    "8b_STABLE_100_far_cuda": {
+     "decisions": 263,
+     "episodes": 60,
+     "decision_s": 10.412471523969437,
+     "episode_s": 45.64133351339936,
+     "out_tokens_per_decision": 106.49429657794677,
+     "ms_per_out_token": 97.77492183675955,
+     "prompt_per_decision": 18276.15589353612,
+     "uncached_per_decision": 542.0114068441064
+    },
+    "8b_STABLE_25_far_cuda": {
+     "decisions": 262,
+     "episodes": 60,
+     "decision_s": 6.457761079068259,
+     "episode_s": 28.19889004526473,
+     "out_tokens_per_decision": 99.02671755725191,
+     "ms_per_out_token": 65.21231076183788,
+     "prompt_per_decision": 6324.916030534351,
+     "uncached_per_decision": 300.85496183206106
+    },
+    "8b_STABLE_25_near_cuda": {
+     "decisions": 261,
+     "episodes": 60,
+     "decision_s": 5.970073976724237,
+     "episode_s": 25.96982179875043,
+     "out_tokens_per_decision": 98.42528735632185,
+     "ms_per_out_token": 60.65589582798185,
+     "prompt_per_decision": 5764.007662835249,
+     "uncached_per_decision": 286.06130268199234
+    },
+    "8b_STABLE_50_far_cuda": {
+     "decisions": 266,
+     "episodes": 60,
+     "decision_s": 7.517273613011454,
+     "episode_s": 33.32657968435078,
+     "out_tokens_per_decision": 97.56015037593986,
+     "ms_per_out_token": 77.05270629498081,
+     "prompt_per_decision": 10300.646616541353,
+     "uncached_per_decision": 374.57142857142856
+    },
+    "8b_STABLE_50_near_cuda": {
+     "decisions": 255,
+     "episodes": 60,
+     "decision_s": 7.302794514200129,
+     "episode_s": 31.03687668535055,
+     "out_tokens_per_decision": 103.33333333333333,
+     "ms_per_out_token": 70.67220497613029,
+     "prompt_per_decision": 9554.050980392158,
+     "uncached_per_decision": 378.96078431372547
+    },
+    "8b_STABLE_native_far_cuda": {
+     "decisions": 244,
+     "episodes": 60,
+     "decision_s": 5.659754916745732,
+     "episode_s": 23.016336661432646,
+     "out_tokens_per_decision": 108.20081967213115,
+     "ms_per_out_token": 52.30787468982079,
+     "prompt_per_decision": 3294.6680327868853,
+     "uncached_per_decision": 263.7827868852459
+    },
+    "8b_STEP_M_native_na_cuda": {
+     "decisions": 254,
+     "episodes": 60,
+     "decision_s": 4.946170551732809,
+     "episode_s": 20.938788669002225,
+     "out_tokens_per_decision": 92.13779527559055,
+     "ms_per_out_token": 53.68231936675356,
+     "prompt_per_decision": 1916.015748031496,
+     "uncached_per_decision": 540.2047244094488
+    }
+   }
+  }
+ }
+}

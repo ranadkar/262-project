@@ -1,0 +1,221 @@
+{
+  "G1": {
+    "pass": true,
+    "identical": true
+  },
+  "G4": {
+    "episodes": [
+      {
+        "domain": "aircraft_inspection",
+        "key": "a_00127",
+        "ok": false,
+        "ref_ok": false,
+        "calls": 6,
+        "ref_calls": 6,
+        "diffs": {
+          "text": [],
+          "used": []
+        },
+        "pass": true
+      },
+      {
+        "domain": "content_flagging",
+        "key": "C123456908",
+        "ok": false,
+        "ref_ok": false,
+        "calls": 7,
+        "ref_calls": 7,
+        "diffs": {
+          "text": [],
+          "used": []
+        },
+        "pass": true
+      },
+      {
+        "domain": "customer_service",
+        "key": "BCD-89012",
+        "ok": false,
+        "ref_ok": false,
+        "calls": 6,
+        "ref_calls": 6,
+        "diffs": {
+          "text": [],
+          "used": []
+        },
+        "pass": true
+      },
+      {
+        "domain": "patient_intake",
+        "key": "P100012",
+        "ok": true,
+        "ref_ok": true,
+        "calls": 5,
+        "ref_calls": 5,
+        "diffs": {
+          "text": [],
+          "used": []
+        },
+        "pass": true
+      },
+      {
+        "domain": "warehouse_package_inspection",
+        "key": "PO987654435",
+        "ok": true,
+        "ref_ok": true,
+        "calls": 8,
+        "ref_calls": 8,
+        "diffs": {
+          "text": [],
+          "used": []
+        },
+        "pass": true
+      }
+    ],
+    "n": 5,
+    "pass": true
+  },
+  "G3": {
+    "episodes": [
+      {
+        "domain": "aircraft_inspection",
+        "key": "a_00127",
+        "ok": false,
+        "ref_ok": false,
+        "calls": 6,
+        "ref_calls": 6,
+        "diffs": {
+          "text": []
+        },
+        "pass": true
+      },
+      {
+        "domain": "aircraft_inspection",
+        "key": "a_00155",
+        "ok": false,
+        "ref_ok": false,
+        "calls": 6,
+        "ref_calls": 6,
+        "diffs": {
+          "text": []
+        },
+        "pass": true
+      },
+      {
+        "domain": "content_flagging",
+        "key": "C123456908",
+        "ok": true,
+        "ref_ok": true,
+        "calls": 4,
+        "ref_calls": 4,
+        "diffs": {
+          "text": []
+        },
+        "pass": true
+      },
+      {
+        "domain": "content_flagging",
+        "key": "C123456972",
+        "ok": true,
+        "ref_ok": true,
+        "calls": 4,
+        "ref_calls": 4,
+        "diffs": {
+          "text": []
+        },
+        "pass": true
+      },
+      {
+        "domain": "customer_service",
+        "key": "BCD-89012",
+        "ok": true,
+        "ref_ok": true,
+        "calls": 5,
+        "ref_calls": 5,
+        "diffs": {
+          "text": []
+        },
+        "pass": true
+      },
+      {
+        "domain": "customer_service",
+        "key": "OPQ-56789",
+        "ok": true,
+        "ref_ok": true,
+        "calls": 7,
+        "ref_calls": 7,
+        "diffs": {
+          "text": []
+        },
+        "pass": true
+      },
+      {
+        "domain": "patient_intake",
+        "key": "P100012",
+        "ok": true,
+        "ref_ok": true,
+        "calls": 4,
+        "ref_calls": 4,
+        "diffs": {
+          "text": []
+        },
+        "pass": true
+      },
+      {
+        "domain": "patient_intake",
+        "key": "P100066",
+        "ok": true,
+        "ref_ok": true,
+        "calls": 4,
+        "ref_calls": 4,
+        "diffs": {
+          "text": []
+        },
+        "pass": true
+      },
+      {
+        "domain": "warehouse_package_inspection",
+        "key": "PO987654435",
+        "ok": true,
+        "ref_ok": true,
+        "calls": 8,
+        "ref_calls": 8,
+        "diffs": {
+          "text": []
+        },
+        "pass": true
+      },
+      {
+        "domain": "warehouse_package_inspection",
+        "key": "PO987654494",
+        "ok": true,
+        "ref_ok": true,
+        "calls": 2,
+        "ref_calls": 2,
+        "diffs": {
+          "text": []
+        },
+        "pass": true
+      }
+    ],
+    "n": 10,
+    "pass": true
+  },
+  "G2": {
+    "PC_H": {
+      "n_expected": 59,
+      "n_found": 59,
+      "mismatch": []
+    },
+    "CB15_H": {
+      "n_expected": 59,
+      "n_found": 59,
+      "mismatch": []
+    },
+    "EPIC128_H": {
+      "n_expected": 59,
+      "n_found": 59,
+      "mismatch": []
+    },
+    "pass": true
+  }
+}

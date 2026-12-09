@@ -1,0 +1,2626 @@
+{
+ "run_utc": "2026-12-08T05:26:22Z",
+ "pass": false,
+ "G1": {
+  "pass": false,
+  "n": 284,
+  "failed": [
+   {
+    "check": "KV7 NONE computed/episode (README cost table)",
+    "mine": 5605.450980392156,
+    "stated": "5,606",
+    "pass": false
+   },
+   {
+    "check": "KV8 H_GUIDE computed/episode (README cost table)",
+    "mine": 5852.458333333333,
+    "stated": "5,853",
+    "pass": false
+   },
+   {
+    "check": "KV6 native computed max, NONE/BLOCK/STABLE/APPEND (README)",
+    "mine": 5846.523809523809,
+    "stated": "5.6k",
+    "pass": false
+   },
+   {
+    "check": "KV4 4b STABLE 25/50 far output tokens/decision max (README '82-86')",
+    "mine": 85.30990415335464,
+    "stated": "86",
+    "pass": false
+   }
+  ],
+  "rows": [
+   {
+    "check": "KV7 NONE computed/episode (README cost table)",
+    "mine": 5605.450980392156,
+    "stated": "5,606",
+    "pass": false
+   },
+   {
+    "check": "KV7 NONE reused/episode (README cost table)",
+    "mine": 23818.441176470587,
+    "stated": "23,818",
+    "pass": true
+   },
+   {
+    "check": "KV7 NONE out/episode (README cost table)",
+    "mine": 283.0686274509804,
+    "stated": "283",
+    "pass": true
+   },
+   {
+    "check": "KV7 NONE calls/episode (README cost table)",
+    "mine": 5.264705882352941,
+    "stated": "5.3",
+    "pass": true
+   },
+   {
+    "check": "KV7 NONE wall/episode (README cost table)",
+    "mine": 25.327584381197013,
+    "stated": "25.3",
+    "pass": true
+   },
+   {
+    "check": "KV7 BASE computed/episode (README cost table)",
+    "mine": 5651.009803921569,
+    "stated": "5,651",
+    "pass": true
+   },
+   {
+    "check": "KV7 BASE reused/episode (README cost table)",
+    "mine": 26359.156862745098,
+    "stated": "26,359",
+    "pass": true
+   },
+   {
+    "check": "KV7 BASE out/episode (README cost table)",
+    "mine": 319.54901960784315,
+    "stated": "320",
+    "pass": true
+   },
+   {
+    "check": "KV7 BASE calls/episode (README cost table)",
+    "mine": 5.6568627450980395,
+    "stated": "5.7",
+    "pass": true
+   },
+   {
+    "check": "KV7 BASE wall/episode (README cost table)",
+    "mine": 28.09888146905338,
+    "stated": "28.1",
+    "pass": true
+   },
+   {
+    "check": "KV7 HINT computed/episode (README cost table)",
+    "mine": 5819.274509803921,
+    "stated": "5,819",
+    "pass": true
+   },
+   {
+    "check": "KV7 HINT reused/episode (README cost table)",
+    "mine": 32782.813725490196,
+    "stated": "32,783",
+    "pass": true
+   },
+   {
+    "check": "KV7 HINT out/episode (README cost table)",
+    "mine": 307.0980392156863,
+    "stated": "307",
+    "pass": true
+   },
+   {
+    "check": "KV7 HINT calls/episode (README cost table)",
+    "mine": 6.696078431372549,
+    "stated": "6.7",
+    "pass": true
+   },
+   {
+    "check": "KV7 HINT wall/episode (README cost table)",
+    "mine": 27.65652223661834,
+    "stated": "27.7",
+    "pass": true
+   },
+   {
+    "check": "KV7 P_BARE computed/episode (README cost table)",
+    "mine": 5742.049019607844,
+    "stated": "5,742",
+    "pass": true
+   },
+   {
+    "check": "KV7 P_BARE reused/episode (README cost table)",
+    "mine": 36314.69607843137,
+    "stated": "36,315",
+    "pass": true
+   },
+   {
+    "check": "KV7 P_BARE out/episode (README cost table)",
+    "mine": 479.70588235294116,
+    "stated": "480",
+    "pass": true
+   },
+   {
+    "check": "KV7 P_BARE calls/episode (README cost table)",
+    "mine": 7.323529411764706,
+    "stated": "7.3",
+    "pass": true
+   },
+   {
+    "check": "KV7 P_BARE wall/episode (README cost table)",
+    "mine": 40.146157909842096,
+    "stated": "40.1",
+    "pass": true
+   },
+   {
+    "check": "KV7 P_GUIDE computed/episode (README cost table)",
+    "mine": 5763.196078431372,
+    "stated": "5,763",
+    "pass": true
+   },
+   {
+    "check": "KV7 P_GUIDE reused/episode (README cost table)",
+    "mine": 34320.77450980392,
+    "stated": "34,321",
+    "pass": true
+   },
+   {
+    "check": "KV7 P_GUIDE out/episode (README cost table)",
+    "mine": 378.8627450980392,
+    "stated": "379",
+    "pass": true
+   },
+   {
+    "check": "KV7 P_GUIDE calls/episode (README cost table)",
+    "mine": 7.009803921568627,
+    "stated": "7.0",
+    "pass": true
+   },
+   {
+    "check": "KV7 P_GUIDE wall/episode (README cost table)",
+    "mine": 32.934852029763015,
+    "stated": "32.9",
+    "pass": true
+   },
+   {
+    "check": "KV7 P_HIDE computed/episode (README cost table)",
+    "mine": 6683.656862745098,
+    "stated": "6,684",
+    "pass": true
+   },
+   {
+    "check": "KV7 P_HIDE reused/episode (README cost table)",
+    "mine": 21646.960784313724,
+    "stated": "21,647",
+    "pass": true
+   },
+   {
+    "check": "KV7 P_HIDE out/episode (README cost table)",
+    "mine": 421.4019607843137,
+    "stated": "421",
+    "pass": true
+   },
+   {
+    "check": "KV7 P_HIDE calls/episode (README cost table)",
+    "mine": 6.950980392156863,
+    "stated": "7.0",
+    "pass": true
+   },
+   {
+    "check": "KV7 P_HIDE wall/episode (README cost table)",
+    "mine": 32.20165129035127,
+    "stated": "32.2",
+    "pass": true
+   },
+   {
+    "check": "KV7 P_MASK computed/episode (README cost table)",
+    "mine": 5691.382352941177,
+    "stated": "5,691",
+    "pass": true
+   },
+   {
+    "check": "KV7 P_MASK reused/episode (README cost table)",
+    "mine": 33157.23529411765,
+    "stated": "33,157",
+    "pass": true
+   },
+   {
+    "check": "KV7 P_MASK out/episode (README cost table)",
+    "mine": 372.4313725490196,
+    "stated": "372",
+    "pass": true
+   },
+   {
+    "check": "KV7 P_MASK calls/episode (README cost table)",
+    "mine": 6.813725490196078,
+    "stated": "6.8",
+    "pass": true
+   },
+   {
+    "check": "KV7 P_MASK wall/episode (README cost table)",
+    "mine": 32.85060192089455,
+    "stated": "32.9",
+    "pass": true
+   },
+   {
+    "check": "KV7 P_APPEND computed/episode (README cost table)",
+    "mine": 4382.931372549019,
+    "stated": "4,383",
+    "pass": true
+   },
+   {
+    "check": "KV7 P_APPEND reused/episode (README cost table)",
+    "mine": 25196.264705882353,
+    "stated": "25,196",
+    "pass": true
+   },
+   {
+    "check": "KV7 P_APPEND out/episode (README cost table)",
+    "mine": 390.8627450980392,
+    "stated": "391",
+    "pass": true
+   },
+   {
+    "check": "KV7 P_APPEND calls/episode (README cost table)",
+    "mine": 7.088235294117647,
+    "stated": "7.1",
+    "pass": true
+   },
+   {
+    "check": "KV7 P_APPEND wall/episode (README cost table)",
+    "mine": 29.27071017143773,
+    "stated": "29.3",
+    "pass": true
+   },
+   {
+    "check": "KV8 BASE computed/episode (README cost table)",
+    "mine": 5635.333333333333,
+    "stated": "5,635",
+    "pass": true
+   },
+   {
+    "check": "KV8 BASE reused/episode (README cost table)",
+    "mine": 26150.291666666668,
+    "stated": "26,150",
+    "pass": true
+   },
+   {
+    "check": "KV8 BASE out/episode (README cost table)",
+    "mine": 371.375,
+    "stated": "371",
+    "pass": true
+   },
+   {
+    "check": "KV8 BASE calls/episode (README cost table)",
+    "mine": 5.645833333333333,
+    "stated": "5.6",
+    "pass": true
+   },
+   {
+    "check": "KV8 BASE wall/episode (README cost table)",
+    "mine": 31.556315856675308,
+    "stated": "31.6",
+    "pass": true
+   },
+   {
+    "check": "KV8 HINT computed/episode (README cost table)",
+    "mine": 5840.270833333333,
+    "stated": "5,840",
+    "pass": true
+   },
+   {
+    "check": "KV8 HINT reused/episode (README cost table)",
+    "mine": 33679.885416666664,
+    "stated": "33,680",
+    "pass": true
+   },
+   {
+    "check": "KV8 HINT out/episode (README cost table)",
+    "mine": 318.71875,
+    "stated": "319",
+    "pass": true
+   },
+   {
+    "check": "KV8 HINT calls/episode (README cost table)",
+    "mine": 6.895833333333333,
+    "stated": "6.9",
+    "pass": true
+   },
+   {
+    "check": "KV8 HINT wall/episode (README cost table)",
+    "mine": 28.811052267750103,
+    "stated": "28.8",
+    "pass": true
+   },
+   {
+    "check": "KV8 P_BARE computed/episode (README cost table)",
+    "mine": 5716.677083333333,
+    "stated": "5,717",
+    "pass": true
+   },
+   {
+    "check": "KV8 P_BARE reused/episode (README cost table)",
+    "mine": 35714.25,
+    "stated": "35,714",
+    "pass": true
+   },
+   {
+    "check": "KV8 P_BARE out/episode (README cost table)",
+    "mine": 520.9479166666666,
+    "stated": "521",
+    "pass": true
+   },
+   {
+    "check": "KV8 P_BARE calls/episode (README cost table)",
+    "mine": 7.25,
+    "stated": "7.3",
+    "pass": true
+   },
+   {
+    "check": "KV8 P_BARE wall/episode (README cost table)",
+    "mine": 42.52222532530626,
+    "stated": "42.5",
+    "pass": true
+   },
+   {
+    "check": "KV8 H_BARE computed/episode (README cost table)",
+    "mine": 5857.802083333333,
+    "stated": "5,858",
+    "pass": true
+   },
+   {
+    "check": "KV8 H_BARE reused/episode (README cost table)",
+    "mine": 35151.885416666664,
+    "stated": "35,152",
+    "pass": true
+   },
+   {
+    "check": "KV8 H_BARE out/episode (README cost table)",
+    "mine": 351.0208333333333,
+    "stated": "351",
+    "pass": true
+   },
+   {
+    "check": "KV8 H_BARE calls/episode (README cost table)",
+    "mine": 7.135416666666667,
+    "stated": "7.1",
+    "pass": true
+   },
+   {
+    "check": "KV8 H_BARE wall/episode (README cost table)",
+    "mine": 30.800999159614246,
+    "stated": "30.8",
+    "pass": true
+   },
+   {
+    "check": "KV8 P_GUIDE computed/episode (README cost table)",
+    "mine": 5741.28125,
+    "stated": "5,741",
+    "pass": true
+   },
+   {
+    "check": "KV8 P_GUIDE reused/episode (README cost table)",
+    "mine": 34108.020833333336,
+    "stated": "34,108",
+    "pass": true
+   },
+   {
+    "check": "KV8 P_GUIDE out/episode (README cost table)",
+    "mine": 429.1979166666667,
+    "stated": "429",
+    "pass": true
+   },
+   {
+    "check": "KV8 P_GUIDE calls/episode (README cost table)",
+    "mine": 6.989583333333333,
+    "stated": "7.0",
+    "pass": true
+   },
+   {
+    "check": "KV8 P_GUIDE wall/episode (README cost table)",
+    "mine": 36.35156800597906,
+    "stated": "36.4",
+    "pass": true
+   },
+   {
+    "check": "KV8 H_GUIDE computed/episode (README cost table)",
+    "mine": 5852.458333333333,
+    "stated": "5,853",
+    "pass": false
+   },
+   {
+    "check": "KV8 H_GUIDE reused/episode (README cost table)",
+    "mine": 34607.25,
+    "stated": "34,607",
+    "pass": true
+   },
+   {
+    "check": "KV8 H_GUIDE out/episode (README cost table)",
+    "mine": 326.8958333333333,
+    "stated": "327",
+    "pass": true
+   },
+   {
+    "check": "KV8 H_GUIDE calls/episode (README cost table)",
+    "mine": 7.041666666666667,
+    "stated": "7.0",
+    "pass": true
+   },
+   {
+    "check": "KV8 H_GUIDE wall/episode (README cost table)",
+    "mine": 29.035310144225758,
+    "stated": "29.0",
+    "pass": true
+   },
+   {
+    "check": "KV8 P_HIDE computed/episode (README cost table)",
+    "mine": 6790.510416666667,
+    "stated": "6,791",
+    "pass": true
+   },
+   {
+    "check": "KV8 P_HIDE reused/episode (README cost table)",
+    "mine": 22631.041666666668,
+    "stated": "22,631",
+    "pass": true
+   },
+   {
+    "check": "KV8 P_HIDE out/episode (README cost table)",
+    "mine": 435.625,
+    "stated": "436",
+    "pass": true
+   },
+   {
+    "check": "KV8 P_HIDE calls/episode (README cost table)",
+    "mine": 7.135416666666667,
+    "stated": "7.1",
+    "pass": true
+   },
+   {
+    "check": "KV8 P_HIDE wall/episode (README cost table)",
+    "mine": 32.85491549472014,
+    "stated": "32.9",
+    "pass": true
+   },
+   {
+    "check": "KV8 H_HIDE computed/episode (README cost table)",
+    "mine": 8387.333333333334,
+    "stated": "8,387",
+    "pass": true
+   },
+   {
+    "check": "KV8 H_HIDE reused/episode (README cost table)",
+    "mine": 21958.90625,
+    "stated": "21,959",
+    "pass": true
+   },
+   {
+    "check": "KV8 H_HIDE out/episode (README cost table)",
+    "mine": 317.6770833333333,
+    "stated": "318",
+    "pass": true
+   },
+   {
+    "check": "KV8 H_HIDE calls/episode (README cost table)",
+    "mine": 7.145833333333333,
+    "stated": "7.1",
+    "pass": true
+   },
+   {
+    "check": "KV8 H_HIDE wall/episode (README cost table)",
+    "mine": 27.116772902508576,
+    "stated": "27.1",
+    "pass": true
+   },
+   {
+    "check": "KV8 P_MASK computed/episode (README cost table)",
+    "mine": 5679.864583333333,
+    "stated": "5,680",
+    "pass": true
+   },
+   {
+    "check": "KV8 P_MASK reused/episode (README cost table)",
+    "mine": 32361.291666666668,
+    "stated": "32,361",
+    "pass": true
+   },
+   {
+    "check": "KV8 P_MASK out/episode (README cost table)",
+    "mine": 415.3958333333333,
+    "stated": "415",
+    "pass": true
+   },
+   {
+    "check": "KV8 P_MASK calls/episode (README cost table)",
+    "mine": 6.708333333333333,
+    "stated": "6.7",
+    "pass": true
+   },
+   {
+    "check": "KV8 P_MASK wall/episode (README cost table)",
+    "mine": 35.70919148623943,
+    "stated": "35.7",
+    "pass": true
+   },
+   {
+    "check": "KV8 H_MASK computed/episode (README cost table)",
+    "mine": 5847.583333333333,
+    "stated": "5,848",
+    "pass": true
+   },
+   {
+    "check": "KV8 H_MASK reused/episode (README cost table)",
+    "mine": 34304.3125,
+    "stated": "34,304",
+    "pass": true
+   },
+   {
+    "check": "KV8 H_MASK out/episode (README cost table)",
+    "mine": 322.3229166666667,
+    "stated": "322",
+    "pass": true
+   },
+   {
+    "check": "KV8 H_MASK calls/episode (README cost table)",
+    "mine": 7.010416666666667,
+    "stated": "7.0",
+    "pass": true
+   },
+   {
+    "check": "KV8 H_MASK wall/episode (README cost table)",
+    "mine": 29.103420371810596,
+    "stated": "29.1",
+    "pass": true
+   },
+   {
+    "check": "KV8 P_APPEND computed/episode (README cost table)",
+    "mine": 4415.65625,
+    "stated": "4,416",
+    "pass": true
+   },
+   {
+    "check": "KV8 P_APPEND reused/episode (README cost table)",
+    "mine": 25567.885416666668,
+    "stated": "25,568",
+    "pass": true
+   },
+   {
+    "check": "KV8 P_APPEND out/episode (README cost table)",
+    "mine": 387.6458333333333,
+    "stated": "388",
+    "pass": true
+   },
+   {
+    "check": "KV8 P_APPEND calls/episode (README cost table)",
+    "mine": 7.15625,
+    "stated": "7.2",
+    "pass": true
+   },
+   {
+    "check": "KV8 P_APPEND wall/episode (README cost table)",
+    "mine": 28.675784528255463,
+    "stated": "28.7",
+    "pass": true
+   },
+   {
+    "check": "KV8 H_APPEND computed/episode (README cost table)",
+    "mine": 4733.510416666667,
+    "stated": "4,734",
+    "pass": true
+   },
+   {
+    "check": "KV8 H_APPEND reused/episode (README cost table)",
+    "mine": 28801.385416666668,
+    "stated": "28,801",
+    "pass": true
+   },
+   {
+    "check": "KV8 H_APPEND out/episode (README cost table)",
+    "mine": 331.7708333333333,
+    "stated": "332",
+    "pass": true
+   },
+   {
+    "check": "KV8 H_APPEND calls/episode (README cost table)",
+    "mine": 7.677083333333333,
+    "stated": "7.7",
+    "pass": true
+   },
+   {
+    "check": "KV8 H_APPEND wall/episode (README cost table)",
+    "mine": 25.819938977559406,
+    "stated": "25.8",
+    "pass": true
+   },
+   {
+    "check": "KV6 4b_APPEND_native_cuda computed/episode (final/summary.md)",
+    "mine": 5525.607142857143,
+    "stated": "5526",
+    "pass": true
+   },
+   {
+    "check": "KV6 4b_APPEND_native_cuda reused/episode (final/summary.md)",
+    "mine": 25678.70238095238,
+    "stated": "25679",
+    "pass": true
+   },
+   {
+    "check": "KV6 4b_APPEND_native_cuda out/episode (final/summary.md)",
+    "mine": 379.8809523809524,
+    "stated": "380",
+    "pass": true
+   },
+   {
+    "check": "KV6 4b_APPEND_native_cuda calls/episode (final/summary.md)",
+    "mine": 5.714285714285714,
+    "stated": "5.71",
+    "pass": true
+   },
+   {
+    "check": "KV6 4b_APPEND_pooled_cuda computed/episode (final/summary.md)",
+    "mine": 22964.380952380954,
+    "stated": "22964",
+    "pass": true
+   },
+   {
+    "check": "KV6 4b_APPEND_pooled_cuda reused/episode (final/summary.md)",
+    "mine": 110564.04761904762,
+    "stated": "110564",
+    "pass": true
+   },
+   {
+    "check": "KV6 4b_APPEND_pooled_cuda out/episode (final/summary.md)",
+    "mine": 371.98809523809524,
+    "stated": "372",
+    "pass": true
+   },
+   {
+    "check": "KV6 4b_APPEND_pooled_cuda calls/episode (final/summary.md)",
+    "mine": 5.809523809523809,
+    "stated": "5.81",
+    "pass": true
+   },
+   {
+    "check": "KV6 4b_BLOCK_native_cuda computed/episode (final/summary.md)",
+    "mine": 5597.559523809524,
+    "stated": "5598",
+    "pass": true
+   },
+   {
+    "check": "KV6 4b_BLOCK_native_cuda reused/episode (final/summary.md)",
+    "mine": 29510.404761904763,
+    "stated": "29510",
+    "pass": true
+   },
+   {
+    "check": "KV6 4b_BLOCK_native_cuda out/episode (final/summary.md)",
+    "mine": 376.9761904761905,
+    "stated": "377",
+    "pass": true
+   },
+   {
+    "check": "KV6 4b_BLOCK_native_cuda calls/episode (final/summary.md)",
+    "mine": 6.333333333333333,
+    "stated": "6.33",
+    "pass": true
+   },
+   {
+    "check": "KV6 4b_BLOCK_pooled_cuda computed/episode (final/summary.md)",
+    "mine": 23018.380952380954,
+    "stated": "23018",
+    "pass": true
+   },
+   {
+    "check": "KV6 4b_BLOCK_pooled_cuda reused/episode (final/summary.md)",
+    "mine": 114747.14285714286,
+    "stated": "114747",
+    "pass": true
+   },
+   {
+    "check": "KV6 4b_BLOCK_pooled_cuda out/episode (final/summary.md)",
+    "mine": 321.5,
+    "stated": "322",
+    "pass": true
+   },
+   {
+    "check": "KV6 4b_BLOCK_pooled_cuda calls/episode (final/summary.md)",
+    "mine": 5.988095238095238,
+    "stated": "5.99",
+    "pass": true
+   },
+   {
+    "check": "KV6 4b_NONE_native_cuda computed/episode (final/summary.md)",
+    "mine": 5549.928571428572,
+    "stated": "5550",
+    "pass": true
+   },
+   {
+    "check": "KV6 4b_NONE_native_cuda reused/episode (final/summary.md)",
+    "mine": 27362.714285714286,
+    "stated": "27363",
+    "pass": true
+   },
+   {
+    "check": "KV6 4b_NONE_native_cuda out/episode (final/summary.md)",
+    "mine": 341.3452380952381,
+    "stated": "341",
+    "pass": true
+   },
+   {
+    "check": "KV6 4b_NONE_native_cuda calls/episode (final/summary.md)",
+    "mine": 6.0,
+    "stated": "6.00",
+    "pass": true
+   },
+   {
+    "check": "KV6 4b_NONE_pooled_cuda computed/episode (final/summary.md)",
+    "mine": 22987.0,
+    "stated": "22987",
+    "pass": true
+   },
+   {
+    "check": "KV6 4b_NONE_pooled_cuda reused/episode (final/summary.md)",
+    "mine": 108264.40476190476,
+    "stated": "108264",
+    "pass": true
+   },
+   {
+    "check": "KV6 4b_NONE_pooled_cuda out/episode (final/summary.md)",
+    "mine": 294.98809523809524,
+    "stated": "295",
+    "pass": true
+   },
+   {
+    "check": "KV6 4b_NONE_pooled_cuda calls/episode (final/summary.md)",
+    "mine": 5.714285714285714,
+    "stated": "5.71",
+    "pass": true
+   },
+   {
+    "check": "KV6 4b_STABLE_native_cuda computed/episode (final/summary.md)",
+    "mine": 5594.166666666667,
+    "stated": "5594",
+    "pass": true
+   },
+   {
+    "check": "KV6 4b_STABLE_native_cuda reused/episode (final/summary.md)",
+    "mine": 29828.119047619046,
+    "stated": "29828",
+    "pass": true
+   },
+   {
+    "check": "KV6 4b_STABLE_native_cuda out/episode (final/summary.md)",
+    "mine": 380.45238095238096,
+    "stated": "380",
+    "pass": true
+   },
+   {
+    "check": "KV6 4b_STABLE_native_cuda calls/episode (final/summary.md)",
+    "mine": 6.380952380952381,
+    "stated": "6.38",
+    "pass": true
+   },
+   {
+    "check": "KV6 4b_STABLE_pooled_cuda computed/episode (final/summary.md)",
+    "mine": 23010.964285714286,
+    "stated": "23011",
+    "pass": true
+   },
+   {
+    "check": "KV6 4b_STABLE_pooled_cuda reused/episode (final/summary.md)",
+    "mine": 118413.26190476191,
+    "stated": "118413",
+    "pass": true
+   },
+   {
+    "check": "KV6 4b_STABLE_pooled_cuda out/episode (final/summary.md)",
+    "mine": 352.4642857142857,
+    "stated": "352",
+    "pass": true
+   },
+   {
+    "check": "KV6 4b_STABLE_pooled_cuda calls/episode (final/summary.md)",
+    "mine": 6.142857142857143,
+    "stated": "6.14",
+    "pass": true
+   },
+   {
+    "check": "KV6 4b_STEP_native_cuda computed/episode (final/summary.md)",
+    "mine": 6927.869047619048,
+    "stated": "6928",
+    "pass": true
+   },
+   {
+    "check": "KV6 4b_STEP_native_cuda reused/episode (final/summary.md)",
+    "mine": 28019.238095238095,
+    "stated": "28019",
+    "pass": true
+   },
+   {
+    "check": "KV6 4b_STEP_native_cuda out/episode (final/summary.md)",
+    "mine": 385.60714285714283,
+    "stated": "386",
+    "pass": true
+   },
+   {
+    "check": "KV6 4b_STEP_native_cuda calls/episode (final/summary.md)",
+    "mine": 6.369047619047619,
+    "stated": "6.37",
+    "pass": true
+   },
+   {
+    "check": "KV6 4b_STEP_pooled_cuda computed/episode (final/summary.md)",
+    "mine": 26975.619047619046,
+    "stated": "26976",
+    "pass": true
+   },
+   {
+    "check": "KV6 4b_STEP_pooled_cuda reused/episode (final/summary.md)",
+    "mine": 110195.64285714286,
+    "stated": "110196",
+    "pass": true
+   },
+   {
+    "check": "KV6 4b_STEP_pooled_cuda out/episode (final/summary.md)",
+    "mine": 345.2142857142857,
+    "stated": "345",
+    "pass": true
+   },
+   {
+    "check": "KV6 4b_STEP_pooled_cuda calls/episode (final/summary.md)",
+    "mine": 5.976190476190476,
+    "stated": "5.98",
+    "pass": true
+   },
+   {
+    "check": "KV6 8b_APPEND_native_cuda computed/episode (final/summary.md)",
+    "mine": 5738.488095238095,
+    "stated": "5738",
+    "pass": true
+   },
+   {
+    "check": "KV6 8b_APPEND_native_cuda reused/episode (final/summary.md)",
+    "mine": 26813.630952380954,
+    "stated": "26814",
+    "pass": true
+   },
+   {
+    "check": "KV6 8b_APPEND_native_cuda out/episode (final/summary.md)",
+    "mine": 219.83333333333334,
+    "stated": "220",
+    "pass": true
+   },
+   {
+    "check": "KV6 8b_APPEND_native_cuda calls/episode (final/summary.md)",
+    "mine": 5.916666666666667,
+    "stated": "5.92",
+    "pass": true
+   },
+   {
+    "check": "KV6 8b_BLOCK_native_cuda computed/episode (final/summary.md)",
+    "mine": 5836.011904761905,
+    "stated": "5836",
+    "pass": true
+   },
+   {
+    "check": "KV6 8b_BLOCK_native_cuda reused/episode (final/summary.md)",
+    "mine": 31514.369047619046,
+    "stated": "31514",
+    "pass": true
+   },
+   {
+    "check": "KV6 8b_BLOCK_native_cuda out/episode (final/summary.md)",
+    "mine": 262.6666666666667,
+    "stated": "263",
+    "pass": true
+   },
+   {
+    "check": "KV6 8b_BLOCK_native_cuda calls/episode (final/summary.md)",
+    "mine": 6.7023809523809526,
+    "stated": "6.70",
+    "pass": true
+   },
+   {
+    "check": "KV6 8b_NONE_native_cuda computed/episode (final/summary.md)",
+    "mine": 5695.428571428572,
+    "stated": "5695",
+    "pass": true
+   },
+   {
+    "check": "KV6 8b_NONE_native_cuda reused/episode (final/summary.md)",
+    "mine": 25817.178571428572,
+    "stated": "25817",
+    "pass": true
+   },
+   {
+    "check": "KV6 8b_NONE_native_cuda out/episode (final/summary.md)",
+    "mine": 212.92857142857142,
+    "stated": "213",
+    "pass": true
+   },
+   {
+    "check": "KV6 8b_NONE_native_cuda calls/episode (final/summary.md)",
+    "mine": 5.714285714285714,
+    "stated": "5.71",
+    "pass": true
+   },
+   {
+    "check": "KV6 8b_STABLE_native_cuda computed/episode (final/summary.md)",
+    "mine": 5846.523809523809,
+    "stated": "5847",
+    "pass": true
+   },
+   {
+    "check": "KV6 8b_STABLE_native_cuda reused/episode (final/summary.md)",
+    "mine": 32914.01190476191,
+    "stated": "32914",
+    "pass": true
+   },
+   {
+    "check": "KV6 8b_STABLE_native_cuda out/episode (final/summary.md)",
+    "mine": 272.2738095238095,
+    "stated": "272",
+    "pass": true
+   },
+   {
+    "check": "KV6 8b_STABLE_native_cuda calls/episode (final/summary.md)",
+    "mine": 6.9523809523809526,
+    "stated": "6.95",
+    "pass": true
+   },
+   {
+    "check": "KV6 8b_STEP_native_cuda computed/episode (final/summary.md)",
+    "mine": 7211.880952380952,
+    "stated": "7212",
+    "pass": true
+   },
+   {
+    "check": "KV6 8b_STEP_native_cuda reused/episode (final/summary.md)",
+    "mine": 31887.785714285714,
+    "stated": "31888",
+    "pass": true
+   },
+   {
+    "check": "KV6 8b_STEP_native_cuda out/episode (final/summary.md)",
+    "mine": 285.6666666666667,
+    "stated": "286",
+    "pass": true
+   },
+   {
+    "check": "KV6 8b_STEP_native_cuda calls/episode (final/summary.md)",
+    "mine": 7.023809523809524,
+    "stated": "7.02",
+    "pass": true
+   },
+   {
+    "check": "KV6 native computed min, NONE/BLOCK/STABLE/APPEND (README)",
+    "mine": 5525.607142857143,
+    "stated": "5.5k",
+    "pass": true
+   },
+   {
+    "check": "KV6 native computed max, NONE/BLOCK/STABLE/APPEND (README)",
+    "mine": 5846.523809523809,
+    "stated": "5.6k",
+    "pass": false
+   },
+   {
+    "check": "KV6 4b STEP native computed (README)",
+    "mine": 6927.869047619048,
+    "stated": "6.9k",
+    "pass": true
+   },
+   {
+    "check": "KV6 8b STEP native computed (README)",
+    "mine": 7211.880952380952,
+    "stated": "7.2k",
+    "pass": true
+   },
+   {
+    "check": "KV6 native reused min (README)",
+    "mine": 25678.70238095238,
+    "stated": "25.7k",
+    "pass": true
+   },
+   {
+    "check": "KV6 native reused max (README)",
+    "mine": 32914.01190476191,
+    "stated": "32.9k",
+    "pass": true
+   },
+   {
+    "check": "KV6 native 4b output min (README)",
+    "mine": 341.3452380952381,
+    "stated": "341",
+    "pass": true
+   },
+   {
+    "check": "KV6 native 4b output max (README)",
+    "mine": 385.60714285714283,
+    "stated": "386",
+    "pass": true
+   },
+   {
+    "check": "KV6 native 8b output min (README)",
+    "mine": 212.92857142857142,
+    "stated": "213",
+    "pass": true
+   },
+   {
+    "check": "KV6 native 8b output max (README)",
+    "mine": 285.6666666666667,
+    "stated": "286",
+    "pass": true
+   },
+   {
+    "check": "KV6 native calls min (README)",
+    "mine": 5.714285714285714,
+    "stated": "5.7",
+    "pass": true
+   },
+   {
+    "check": "KV6 native calls max (README)",
+    "mine": 7.023809523809524,
+    "stated": "7.0",
+    "pass": true
+   },
+   {
+    "check": "KV4 4b STEP_M cuda wall s/episode (PROGRESS)",
+    "mine": 24.540333333333333,
+    "stated": "24.5",
+    "pass": true
+   },
+   {
+    "check": "KV4 4b STEP_M cuda decisions/episode (PROGRESS)",
+    "mine": 5.2,
+    "stated": "5.2",
+    "pass": true
+   },
+   {
+    "check": "KV4 4b STEP_M cuda decode s/decision (PROGRESS)",
+    "mine": 4.397414997554488,
+    "stated": "4.4",
+    "pass": true
+   },
+   {
+    "check": "KV4 4b STEP_M cuda prefill s/decision (PROGRESS)",
+    "mine": 0.31562022952562513,
+    "stated": "0.32",
+    "pass": true
+   },
+   {
+    "check": "KV4 4b_STEP_M_native_na_cuda output tokens/decision (README)",
+    "mine": 94.36538461538461,
+    "stated": "94",
+    "pass": true
+   },
+   {
+    "check": "KV4 4b_STABLE_native_far_cuda output tokens/decision (README)",
+    "mine": 126.00851063829788,
+    "stated": "126",
+    "pass": true
+   },
+   {
+    "check": "KV4 4b STABLE 25/50 far output tokens/decision min (README '82-86')",
+    "mine": 82.44372990353698,
+    "stated": "82",
+    "pass": true
+   },
+   {
+    "check": "KV4 4b STABLE 25/50 far output tokens/decision max (README '82-86')",
+    "mine": 85.30990415335464,
+    "stated": "86",
+    "pass": false
+   },
+   {
+    "check": "KV4 4b_FULLINV_200_far_cuda mask overrides (tables.md)",
+    "mine": 0,
+    "stated": "0",
+    "pass": true
+   },
+   {
+    "check": "KV4 4b_FULLINV_200_far_cuda blocked unknown (tables.md)",
+    "mine": 5,
+    "stated": "5",
+    "pass": true
+   },
+   {
+    "check": "KV4 4b_FULLINV_200_far_cuda blocked stage (tables.md)",
+    "mine": 28,
+    "stated": "28",
+    "pass": true
+   },
+   {
+    "check": "KV4 4b_FULLINV_200_far_cuda blocked contract (tables.md)",
+    "mine": 82,
+    "stated": "82",
+    "pass": true
+   },
+   {
+    "check": "KV4 4b_FULLINV_50_far_cuda mask overrides (tables.md)",
+    "mine": 0,
+    "stated": "0",
+    "pass": true
+   },
+   {
+    "check": "KV4 4b_FULLINV_50_far_cuda blocked unknown (tables.md)",
+    "mine": 0,
+    "stated": "0",
+    "pass": true
+   },
+   {
+    "check": "KV4 4b_FULLINV_50_far_cuda blocked stage (tables.md)",
+    "mine": 10,
+    "stated": "10",
+    "pass": true
+   },
+   {
+    "check": "KV4 4b_FULLINV_50_far_cuda blocked contract (tables.md)",
+    "mine": 42,
+    "stated": "42",
+    "pass": true
+   },
+   {
+    "check": "KV4 4b_FULLINV_50_near_cuda mask overrides (tables.md)",
+    "mine": 0,
+    "stated": "0",
+    "pass": true
+   },
+   {
+    "check": "KV4 4b_FULLINV_50_near_cuda blocked unknown (tables.md)",
+    "mine": 6,
+    "stated": "6",
+    "pass": true
+   },
+   {
+    "check": "KV4 4b_FULLINV_50_near_cuda blocked stage (tables.md)",
+    "mine": 7,
+    "stated": "7",
+    "pass": true
+   },
+   {
+    "check": "KV4 4b_FULLINV_50_near_cuda blocked contract (tables.md)",
+    "mine": 98,
+    "stated": "98",
+    "pass": true
+   },
+   {
+    "check": "KV4 4b_FULLINV_native_far_mps mask overrides (tables.md)",
+    "mine": 0,
+    "stated": "0",
+    "pass": true
+   },
+   {
+    "check": "KV4 4b_FULLINV_native_far_mps blocked unknown (tables.md)",
+    "mine": 0,
+    "stated": "0",
+    "pass": true
+   },
+   {
+    "check": "KV4 4b_FULLINV_native_far_mps blocked stage (tables.md)",
+    "mine": 9,
+    "stated": "9",
+    "pass": true
+   },
+   {
+    "check": "KV4 4b_FULLINV_native_far_mps blocked contract (tables.md)",
+    "mine": 90,
+    "stated": "90",
+    "pass": true
+   },
+   {
+    "check": "KV4 4b_HINT_native_na_mps mask overrides (tables.md)",
+    "mine": 0,
+    "stated": "0",
+    "pass": true
+   },
+   {
+    "check": "KV4 4b_HINT_native_na_mps blocked unknown (tables.md)",
+    "mine": 0,
+    "stated": "0",
+    "pass": true
+   },
+   {
+    "check": "KV4 4b_HINT_native_na_mps blocked stage (tables.md)",
+    "mine": 0,
+    "stated": "0",
+    "pass": true
+   },
+   {
+    "check": "KV4 4b_HINT_native_na_mps blocked contract (tables.md)",
+    "mine": 17,
+    "stated": "17",
+    "pass": true
+   },
+   {
+    "check": "KV4 4b_STABLE_100_far_cuda mask overrides (tables.md)",
+    "mine": 203,
+    "stated": "203",
+    "pass": true
+   },
+   {
+    "check": "KV4 4b_STABLE_100_far_cuda blocked unknown (tables.md)",
+    "mine": 0,
+    "stated": "0",
+    "pass": true
+   },
+   {
+    "check": "KV4 4b_STABLE_100_far_cuda blocked stage (tables.md)",
+    "mine": 0,
+    "stated": "0",
+    "pass": true
+   },
+   {
+    "check": "KV4 4b_STABLE_100_far_cuda blocked contract (tables.md)",
+    "mine": 49,
+    "stated": "49",
+    "pass": true
+   },
+   {
+    "check": "KV4 4b_STABLE_200_far_cuda mask overrides (tables.md)",
+    "mine": 251,
+    "stated": "251",
+    "pass": true
+   },
+   {
+    "check": "KV4 4b_STABLE_200_far_cuda blocked unknown (tables.md)",
+    "mine": 0,
+    "stated": "0",
+    "pass": true
+   },
+   {
+    "check": "KV4 4b_STABLE_200_far_cuda blocked stage (tables.md)",
+    "mine": 0,
+    "stated": "0",
+    "pass": true
+   },
+   {
+    "check": "KV4 4b_STABLE_200_far_cuda blocked contract (tables.md)",
+    "mine": 66,
+    "stated": "66",
+    "pass": true
+   },
+   {
+    "check": "KV4 4b_STABLE_25_far_cuda mask overrides (tables.md)",
+    "mine": 90,
+    "stated": "90",
+    "pass": true
+   },
+   {
+    "check": "KV4 4b_STABLE_25_far_cuda blocked unknown (tables.md)",
+    "mine": 0,
+    "stated": "0",
+    "pass": true
+   },
+   {
+    "check": "KV4 4b_STABLE_25_far_cuda blocked stage (tables.md)",
+    "mine": 0,
+    "stated": "0",
+    "pass": true
+   },
+   {
+    "check": "KV4 4b_STABLE_25_far_cuda blocked contract (tables.md)",
+    "mine": 15,
+    "stated": "15",
+    "pass": true
+   },
+   {
+    "check": "KV4 4b_STABLE_25_near_cuda mask overrides (tables.md)",
+    "mine": 104,
+    "stated": "104",
+    "pass": true
+   },
+   {
+    "check": "KV4 4b_STABLE_25_near_cuda blocked unknown (tables.md)",
+    "mine": 0,
+    "stated": "0",
+    "pass": true
+   },
+   {
+    "check": "KV4 4b_STABLE_25_near_cuda blocked stage (tables.md)",
+    "mine": 0,
+    "stated": "0",
+    "pass": true
+   },
+   {
+    "check": "KV4 4b_STABLE_25_near_cuda blocked contract (tables.md)",
+    "mine": 17,
+    "stated": "17",
+    "pass": true
+   },
+   {
+    "check": "KV4 4b_STABLE_50_far_cuda mask overrides (tables.md)",
+    "mine": 74,
+    "stated": "74",
+    "pass": true
+   },
+   {
+    "check": "KV4 4b_STABLE_50_far_cuda blocked unknown (tables.md)",
+    "mine": 0,
+    "stated": "0",
+    "pass": true
+   },
+   {
+    "check": "KV4 4b_STABLE_50_far_cuda blocked stage (tables.md)",
+    "mine": 0,
+    "stated": "0",
+    "pass": true
+   },
+   {
+    "check": "KV4 4b_STABLE_50_far_cuda blocked contract (tables.md)",
+    "mine": 17,
+    "stated": "17",
+    "pass": true
+   },
+   {
+    "check": "KV4 4b_STABLE_50_near_cuda mask overrides (tables.md)",
+    "mine": 116,
+    "stated": "116",
+    "pass": true
+   },
+   {
+    "check": "KV4 4b_STABLE_50_near_cuda blocked unknown (tables.md)",
+    "mine": 0,
+    "stated": "0",
+    "pass": true
+   },
+   {
+    "check": "KV4 4b_STABLE_50_near_cuda blocked stage (tables.md)",
+    "mine": 0,
+    "stated": "0",
+    "pass": true
+   },
+   {
+    "check": "KV4 4b_STABLE_50_near_cuda blocked contract (tables.md)",
+    "mine": 17,
+    "stated": "17",
+    "pass": true
+   },
+   {
+    "check": "KV4 4b_STABLE_native_far_cuda mask overrides (tables.md)",
+    "mine": 180,
+    "stated": "180",
+    "pass": true
+   },
+   {
+    "check": "KV4 4b_STABLE_native_far_cuda blocked unknown (tables.md)",
+    "mine": 0,
+    "stated": "0",
+    "pass": true
+   },
+   {
+    "check": "KV4 4b_STABLE_native_far_cuda blocked stage (tables.md)",
+    "mine": 0,
+    "stated": "0",
+    "pass": true
+   },
+   {
+    "check": "KV4 4b_STABLE_native_far_cuda blocked contract (tables.md)",
+    "mine": 76,
+    "stated": "76",
+    "pass": true
+   },
+   {
+    "check": "KV4 4b_STEP_M_native_na_cuda mask overrides (tables.md)",
+    "mine": 17,
+    "stated": "17",
+    "pass": true
+   },
+   {
+    "check": "KV4 4b_STEP_M_native_na_cuda blocked unknown (tables.md)",
+    "mine": 0,
+    "stated": "0",
+    "pass": true
+   },
+   {
+    "check": "KV4 4b_STEP_M_native_na_cuda blocked stage (tables.md)",
+    "mine": 0,
+    "stated": "0",
+    "pass": true
+   },
+   {
+    "check": "KV4 4b_STEP_M_native_na_cuda blocked contract (tables.md)",
+    "mine": 0,
+    "stated": "0",
+    "pass": true
+   },
+   {
+    "check": "KV4 4b_STEP_M_native_na_mps mask overrides (tables.md)",
+    "mine": 17,
+    "stated": "17",
+    "pass": true
+   },
+   {
+    "check": "KV4 4b_STEP_M_native_na_mps blocked unknown (tables.md)",
+    "mine": 0,
+    "stated": "0",
+    "pass": true
+   },
+   {
+    "check": "KV4 4b_STEP_M_native_na_mps blocked stage (tables.md)",
+    "mine": 0,
+    "stated": "0",
+    "pass": true
+   },
+   {
+    "check": "KV4 4b_STEP_M_native_na_mps blocked contract (tables.md)",
+    "mine": 0,
+    "stated": "0",
+    "pass": true
+   },
+   {
+    "check": "KV4 8b_FULLINV_50_far_cuda mask overrides (tables.md)",
+    "mine": 0,
+    "stated": "0",
+    "pass": true
+   },
+   {
+    "check": "KV4 8b_FULLINV_50_far_cuda blocked unknown (tables.md)",
+    "mine": 0,
+    "stated": "0",
+    "pass": true
+   },
+   {
+    "check": "KV4 8b_FULLINV_50_far_cuda blocked stage (tables.md)",
+    "mine": 13,
+    "stated": "13",
+    "pass": true
+   },
+   {
+    "check": "KV4 8b_FULLINV_50_far_cuda blocked contract (tables.md)",
+    "mine": 73,
+    "stated": "73",
+    "pass": true
+   },
+   {
+    "check": "KV4 8b_FULLINV_50_near_cuda mask overrides (tables.md)",
+    "mine": 0,
+    "stated": "0",
+    "pass": true
+   },
+   {
+    "check": "KV4 8b_FULLINV_50_near_cuda blocked unknown (tables.md)",
+    "mine": 3,
+    "stated": "3",
+    "pass": true
+   },
+   {
+    "check": "KV4 8b_FULLINV_50_near_cuda blocked stage (tables.md)",
+    "mine": 17,
+    "stated": "17",
+    "pass": true
+   },
+   {
+    "check": "KV4 8b_FULLINV_50_near_cuda blocked contract (tables.md)",
+    "mine": 68,
+    "stated": "68",
+    "pass": true
+   },
+   {
+    "check": "KV4 8b_FULLINV_native_far_cuda mask overrides (tables.md)",
+    "mine": 0,
+    "stated": "0",
+    "pass": true
+   },
+   {
+    "check": "KV4 8b_FULLINV_native_far_cuda blocked unknown (tables.md)",
+    "mine": 0,
+    "stated": "0",
+    "pass": true
+   },
+   {
+    "check": "KV4 8b_FULLINV_native_far_cuda blocked stage (tables.md)",
+    "mine": 18,
+    "stated": "18",
+    "pass": true
+   },
+   {
+    "check": "KV4 8b_FULLINV_native_far_cuda blocked contract (tables.md)",
+    "mine": 49,
+    "stated": "49",
+    "pass": true
+   },
+   {
+    "check": "KV4 8b_HINT_native_na_cuda mask overrides (tables.md)",
+    "mine": 0,
+    "stated": "0",
+    "pass": true
+   },
+   {
+    "check": "KV4 8b_HINT_native_na_cuda blocked unknown (tables.md)",
+    "mine": 0,
+    "stated": "0",
+    "pass": true
+   },
+   {
+    "check": "KV4 8b_HINT_native_na_cuda blocked stage (tables.md)",
+    "mine": 0,
+    "stated": "0",
+    "pass": true
+   },
+   {
+    "check": "KV4 8b_HINT_native_na_cuda blocked contract (tables.md)",
+    "mine": 0,
+    "stated": "0",
+    "pass": true
+   },
+   {
+    "check": "KV4 8b_STABLE_100_far_cuda mask overrides (tables.md)",
+    "mine": 133,
+    "stated": "133",
+    "pass": true
+   },
+   {
+    "check": "KV4 8b_STABLE_100_far_cuda blocked unknown (tables.md)",
+    "mine": 0,
+    "stated": "0",
+    "pass": true
+   },
+   {
+    "check": "KV4 8b_STABLE_100_far_cuda blocked stage (tables.md)",
+    "mine": 0,
+    "stated": "0",
+    "pass": true
+   },
+   {
+    "check": "KV4 8b_STABLE_100_far_cuda blocked contract (tables.md)",
+    "mine": 41,
+    "stated": "41",
+    "pass": true
+   },
+   {
+    "check": "KV4 8b_STABLE_25_far_cuda mask overrides (tables.md)",
+    "mine": 93,
+    "stated": "93",
+    "pass": true
+   },
+   {
+    "check": "KV4 8b_STABLE_25_far_cuda blocked unknown (tables.md)",
+    "mine": 0,
+    "stated": "0",
+    "pass": true
+   },
+   {
+    "check": "KV4 8b_STABLE_25_far_cuda blocked stage (tables.md)",
+    "mine": 0,
+    "stated": "0",
+    "pass": true
+   },
+   {
+    "check": "KV4 8b_STABLE_25_far_cuda blocked contract (tables.md)",
+    "mine": 28,
+    "stated": "28",
+    "pass": true
+   },
+   {
+    "check": "KV4 8b_STABLE_25_near_cuda mask overrides (tables.md)",
+    "mine": 100,
+    "stated": "100",
+    "pass": true
+   },
+   {
+    "check": "KV4 8b_STABLE_25_near_cuda blocked unknown (tables.md)",
+    "mine": 0,
+    "stated": "0",
+    "pass": true
+   },
+   {
+    "check": "KV4 8b_STABLE_25_near_cuda blocked stage (tables.md)",
+    "mine": 0,
+    "stated": "0",
+    "pass": true
+   },
+   {
+    "check": "KV4 8b_STABLE_25_near_cuda blocked contract (tables.md)",
+    "mine": 19,
+    "stated": "19",
+    "pass": true
+   },
+   {
+    "check": "KV4 8b_STABLE_50_far_cuda mask overrides (tables.md)",
+    "mine": 99,
+    "stated": "99",
+    "pass": true
+   },
+   {
+    "check": "KV4 8b_STABLE_50_far_cuda blocked unknown (tables.md)",
+    "mine": 0,
+    "stated": "0",
+    "pass": true
+   },
+   {
+    "check": "KV4 8b_STABLE_50_far_cuda blocked stage (tables.md)",
+    "mine": 0,
+    "stated": "0",
+    "pass": true
+   },
+   {
+    "check": "KV4 8b_STABLE_50_far_cuda blocked contract (tables.md)",
+    "mine": 32,
+    "stated": "32",
+    "pass": true
+   },
+   {
+    "check": "KV4 8b_STABLE_50_near_cuda mask overrides (tables.md)",
+    "mine": 129,
+    "stated": "129",
+    "pass": true
+   },
+   {
+    "check": "KV4 8b_STABLE_50_near_cuda blocked unknown (tables.md)",
+    "mine": 0,
+    "stated": "0",
+    "pass": true
+   },
+   {
+    "check": "KV4 8b_STABLE_50_near_cuda blocked stage (tables.md)",
+    "mine": 0,
+    "stated": "0",
+    "pass": true
+   },
+   {
+    "check": "KV4 8b_STABLE_50_near_cuda blocked contract (tables.md)",
+    "mine": 35,
+    "stated": "35",
+    "pass": true
+   },
+   {
+    "check": "KV4 8b_STABLE_native_far_cuda mask overrides (tables.md)",
+    "mine": 96,
+    "stated": "96",
+    "pass": true
+   },
+   {
+    "check": "KV4 8b_STABLE_native_far_cuda blocked unknown (tables.md)",
+    "mine": 0,
+    "stated": "0",
+    "pass": true
+   },
+   {
+    "check": "KV4 8b_STABLE_native_far_cuda blocked stage (tables.md)",
+    "mine": 0,
+    "stated": "0",
+    "pass": true
+   },
+   {
+    "check": "KV4 8b_STABLE_native_far_cuda blocked contract (tables.md)",
+    "mine": 37,
+    "stated": "37",
+    "pass": true
+   },
+   {
+    "check": "KV4 8b_STEP_M_native_na_cuda mask overrides (tables.md)",
+    "mine": 5,
+    "stated": "5",
+    "pass": true
+   },
+   {
+    "check": "KV4 8b_STEP_M_native_na_cuda blocked unknown (tables.md)",
+    "mine": 0,
+    "stated": "0",
+    "pass": true
+   },
+   {
+    "check": "KV4 8b_STEP_M_native_na_cuda blocked stage (tables.md)",
+    "mine": 0,
+    "stated": "0",
+    "pass": true
+   },
+   {
+    "check": "KV4 8b_STEP_M_native_na_cuda blocked contract (tables.md)",
+    "mine": 0,
+    "stated": "0",
+    "pass": true
+   },
+   {
+    "check": "KV4 8b_STEP_native_na_cuda mask overrides (tables.md)",
+    "mine": 0,
+    "stated": "0",
+    "pass": true
+   },
+   {
+    "check": "KV4 8b_STEP_native_na_cuda blocked unknown (tables.md)",
+    "mine": 5,
+    "stated": "5",
+    "pass": true
+   },
+   {
+    "check": "KV4 8b_STEP_native_na_cuda blocked stage (tables.md)",
+    "mine": 0,
+    "stated": "0",
+    "pass": true
+   },
+   {
+    "check": "KV4 8b_STEP_native_na_cuda blocked contract (tables.md)",
+    "mine": 2,
+    "stated": "2",
+    "pass": true
+   }
+  ]
+ },
+ "G2": {
+  "pass": true,
+  "n": 126,
+  "failed": [],
+  "rows": [
+   {
+    "check": "KV4 4b_FULLINV_200_far_cuda episodes",
+    "mine": 60,
+    "stated": 60,
+    "pass": true
+   },
+   {
+    "check": "KV4 4b_FULLINV_50_far_cuda episodes",
+    "mine": 60,
+    "stated": 60,
+    "pass": true
+   },
+   {
+    "check": "KV4 4b_FULLINV_50_near_cuda episodes",
+    "mine": 60,
+    "stated": 60,
+    "pass": true
+   },
+   {
+    "check": "KV4 4b_FULLINV_native_far_mps episodes",
+    "mine": 60,
+    "stated": 60,
+    "pass": true
+   },
+   {
+    "check": "KV4 4b_HINT_native_na_mps episodes",
+    "mine": 60,
+    "stated": 60,
+    "pass": true
+   },
+   {
+    "check": "KV4 4b_STABLE_100_far_cuda episodes",
+    "mine": 60,
+    "stated": 60,
+    "pass": true
+   },
+   {
+    "check": "KV4 4b_STABLE_200_far_cuda episodes",
+    "mine": 60,
+    "stated": 60,
+    "pass": true
+   },
+   {
+    "check": "KV4 4b_STABLE_25_far_cuda episodes",
+    "mine": 60,
+    "stated": 60,
+    "pass": true
+   },
+   {
+    "check": "KV4 4b_STABLE_25_near_cuda episodes",
+    "mine": 60,
+    "stated": 60,
+    "pass": true
+   },
+   {
+    "check": "KV4 4b_STABLE_50_far_cuda episodes",
+    "mine": 60,
+    "stated": 60,
+    "pass": true
+   },
+   {
+    "check": "KV4 4b_STABLE_50_near_cuda episodes",
+    "mine": 60,
+    "stated": 60,
+    "pass": true
+   },
+   {
+    "check": "KV4 4b_STABLE_native_far_cuda episodes",
+    "mine": 60,
+    "stated": 60,
+    "pass": true
+   },
+   {
+    "check": "KV4 4b_STEP_M_native_na_cuda episodes",
+    "mine": 60,
+    "stated": 60,
+    "pass": true
+   },
+   {
+    "check": "KV4 4b_STEP_M_native_na_mps episodes",
+    "mine": 60,
+    "stated": 60,
+    "pass": true
+   },
+   {
+    "check": "KV4 8b_FULLINV_50_far_cuda episodes",
+    "mine": 60,
+    "stated": 60,
+    "pass": true
+   },
+   {
+    "check": "KV4 8b_FULLINV_50_near_cuda episodes",
+    "mine": 60,
+    "stated": 60,
+    "pass": true
+   },
+   {
+    "check": "KV4 8b_FULLINV_native_far_cuda episodes",
+    "mine": 60,
+    "stated": 60,
+    "pass": true
+   },
+   {
+    "check": "KV4 8b_HINT_native_na_cuda episodes",
+    "mine": 60,
+    "stated": 60,
+    "pass": true
+   },
+   {
+    "check": "KV4 8b_STABLE_100_far_cuda episodes",
+    "mine": 60,
+    "stated": 60,
+    "pass": true
+   },
+   {
+    "check": "KV4 8b_STABLE_25_far_cuda episodes",
+    "mine": 60,
+    "stated": 60,
+    "pass": true
+   },
+   {
+    "check": "KV4 8b_STABLE_25_near_cuda episodes",
+    "mine": 60,
+    "stated": 60,
+    "pass": true
+   },
+   {
+    "check": "KV4 8b_STABLE_50_far_cuda episodes",
+    "mine": 60,
+    "stated": 60,
+    "pass": true
+   },
+   {
+    "check": "KV4 8b_STABLE_50_near_cuda episodes",
+    "mine": 60,
+    "stated": 60,
+    "pass": true
+   },
+   {
+    "check": "KV4 8b_STABLE_native_far_cuda episodes",
+    "mine": 60,
+    "stated": 60,
+    "pass": true
+   },
+   {
+    "check": "KV4 8b_STEP_M_native_na_cuda episodes",
+    "mine": 60,
+    "stated": 60,
+    "pass": true
+   },
+   {
+    "check": "KV4 8b_STEP_native_na_cuda episodes",
+    "mine": 60,
+    "stated": 60,
+    "pass": true
+   },
+   {
+    "check": "KV4 4b_STEP_M_native_na_cuda decisions (README)",
+    "mine": 312,
+    "stated": 312,
+    "pass": true
+   },
+   {
+    "check": "KV4 4b_STABLE_native_far_cuda decisions (README)",
+    "mine": 235,
+    "stated": 235,
+    "pass": true
+   },
+   {
+    "check": "KV6 4b_APPEND_native_cuda episodes",
+    "mine": 84,
+    "stated": 84,
+    "pass": true
+   },
+   {
+    "check": "KV6 4b_APPEND_native_cuda decisions (stopcheck.json)",
+    "mine": 480,
+    "stated": 480,
+    "pass": true
+   },
+   {
+    "check": "KV6 4b_APPEND_native_cuda decisions (final/summary.md)",
+    "mine": 480,
+    "stated": 480,
+    "pass": true
+   },
+   {
+    "check": "KV6 4b_APPEND_pooled_cuda episodes",
+    "mine": 84,
+    "stated": 84,
+    "pass": true
+   },
+   {
+    "check": "KV6 4b_APPEND_pooled_cuda decisions (stopcheck.json)",
+    "mine": 488,
+    "stated": 488,
+    "pass": true
+   },
+   {
+    "check": "KV6 4b_APPEND_pooled_cuda decisions (final/summary.md)",
+    "mine": 488,
+    "stated": 488,
+    "pass": true
+   },
+   {
+    "check": "KV6 4b_BLOCK_native_cuda episodes",
+    "mine": 84,
+    "stated": 84,
+    "pass": true
+   },
+   {
+    "check": "KV6 4b_BLOCK_native_cuda decisions (stopcheck.json)",
+    "mine": 532,
+    "stated": 532,
+    "pass": true
+   },
+   {
+    "check": "KV6 4b_BLOCK_native_cuda decisions (final/summary.md)",
+    "mine": 532,
+    "stated": 532,
+    "pass": true
+   },
+   {
+    "check": "KV6 4b_BLOCK_pooled_cuda episodes",
+    "mine": 84,
+    "stated": 84,
+    "pass": true
+   },
+   {
+    "check": "KV6 4b_BLOCK_pooled_cuda decisions (stopcheck.json)",
+    "mine": 503,
+    "stated": 503,
+    "pass": true
+   },
+   {
+    "check": "KV6 4b_BLOCK_pooled_cuda decisions (final/summary.md)",
+    "mine": 503,
+    "stated": 503,
+    "pass": true
+   },
+   {
+    "check": "KV6 4b_NONE_native_cuda episodes",
+    "mine": 84,
+    "stated": 84,
+    "pass": true
+   },
+   {
+    "check": "KV6 4b_NONE_native_cuda decisions (stopcheck.json)",
+    "mine": 504,
+    "stated": 504,
+    "pass": true
+   },
+   {
+    "check": "KV6 4b_NONE_native_cuda decisions (final/summary.md)",
+    "mine": 504,
+    "stated": 504,
+    "pass": true
+   },
+   {
+    "check": "KV6 4b_NONE_pooled_cuda episodes",
+    "mine": 84,
+    "stated": 84,
+    "pass": true
+   },
+   {
+    "check": "KV6 4b_NONE_pooled_cuda decisions (stopcheck.json)",
+    "mine": 480,
+    "stated": 480,
+    "pass": true
+   },
+   {
+    "check": "KV6 4b_NONE_pooled_cuda decisions (final/summary.md)",
+    "mine": 480,
+    "stated": 480,
+    "pass": true
+   },
+   {
+    "check": "KV6 4b_STABLE_native_cuda episodes",
+    "mine": 84,
+    "stated": 84,
+    "pass": true
+   },
+   {
+    "check": "KV6 4b_STABLE_native_cuda decisions (stopcheck.json)",
+    "mine": 536,
+    "stated": 536,
+    "pass": true
+   },
+   {
+    "check": "KV6 4b_STABLE_native_cuda decisions (final/summary.md)",
+    "mine": 536,
+    "stated": 536,
+    "pass": true
+   },
+   {
+    "check": "KV6 4b_STABLE_pooled_cuda episodes",
+    "mine": 84,
+    "stated": 84,
+    "pass": true
+   },
+   {
+    "check": "KV6 4b_STABLE_pooled_cuda decisions (stopcheck.json)",
+    "mine": 516,
+    "stated": 516,
+    "pass": true
+   },
+   {
+    "check": "KV6 4b_STABLE_pooled_cuda decisions (final/summary.md)",
+    "mine": 516,
+    "stated": 516,
+    "pass": true
+   },
+   {
+    "check": "KV6 4b_STEP_native_cuda episodes",
+    "mine": 84,
+    "stated": 84,
+    "pass": true
+   },
+   {
+    "check": "KV6 4b_STEP_native_cuda decisions (stopcheck.json)",
+    "mine": 535,
+    "stated": 535,
+    "pass": true
+   },
+   {
+    "check": "KV6 4b_STEP_native_cuda decisions (final/summary.md)",
+    "mine": 535,
+    "stated": 535,
+    "pass": true
+   },
+   {
+    "check": "KV6 4b_STEP_pooled_cuda episodes",
+    "mine": 84,
+    "stated": 84,
+    "pass": true
+   },
+   {
+    "check": "KV6 4b_STEP_pooled_cuda decisions (stopcheck.json)",
+    "mine": 502,
+    "stated": 502,
+    "pass": true
+   },
+   {
+    "check": "KV6 4b_STEP_pooled_cuda decisions (final/summary.md)",
+    "mine": 502,
+    "stated": 502,
+    "pass": true
+   },
+   {
+    "check": "KV6 8b_APPEND_native_cuda episodes",
+    "mine": 84,
+    "stated": 84,
+    "pass": true
+   },
+   {
+    "check": "KV6 8b_APPEND_native_cuda decisions (stopcheck.json)",
+    "mine": 497,
+    "stated": 497,
+    "pass": true
+   },
+   {
+    "check": "KV6 8b_APPEND_native_cuda decisions (final/summary.md)",
+    "mine": 497,
+    "stated": 497,
+    "pass": true
+   },
+   {
+    "check": "KV6 8b_BLOCK_native_cuda episodes",
+    "mine": 84,
+    "stated": 84,
+    "pass": true
+   },
+   {
+    "check": "KV6 8b_BLOCK_native_cuda decisions (stopcheck.json)",
+    "mine": 563,
+    "stated": 563,
+    "pass": true
+   },
+   {
+    "check": "KV6 8b_BLOCK_native_cuda decisions (final/summary.md)",
+    "mine": 563,
+    "stated": 563,
+    "pass": true
+   },
+   {
+    "check": "KV6 8b_NONE_native_cuda episodes",
+    "mine": 84,
+    "stated": 84,
+    "pass": true
+   },
+   {
+    "check": "KV6 8b_NONE_native_cuda decisions (stopcheck.json)",
+    "mine": 480,
+    "stated": 480,
+    "pass": true
+   },
+   {
+    "check": "KV6 8b_NONE_native_cuda decisions (final/summary.md)",
+    "mine": 480,
+    "stated": 480,
+    "pass": true
+   },
+   {
+    "check": "KV6 8b_STABLE_native_cuda episodes",
+    "mine": 84,
+    "stated": 84,
+    "pass": true
+   },
+   {
+    "check": "KV6 8b_STABLE_native_cuda decisions (stopcheck.json)",
+    "mine": 584,
+    "stated": 584,
+    "pass": true
+   },
+   {
+    "check": "KV6 8b_STABLE_native_cuda decisions (final/summary.md)",
+    "mine": 584,
+    "stated": 584,
+    "pass": true
+   },
+   {
+    "check": "KV6 8b_STEP_native_cuda episodes",
+    "mine": 84,
+    "stated": 84,
+    "pass": true
+   },
+   {
+    "check": "KV6 8b_STEP_native_cuda decisions (stopcheck.json)",
+    "mine": 590,
+    "stated": 590,
+    "pass": true
+   },
+   {
+    "check": "KV6 8b_STEP_native_cuda decisions (final/summary.md)",
+    "mine": 590,
+    "stated": 590,
+    "pass": true
+   },
+   {
+    "check": "KV7 4b_BASE_native_mps episodes",
+    "mine": 102,
+    "stated": 102,
+    "pass": true
+   },
+   {
+    "check": "KV7 4b_BASE_native_mps decisions (stopcheck.json)",
+    "mine": 577,
+    "stated": 577,
+    "pass": true
+   },
+   {
+    "check": "KV7 4b_HINT_native_mps episodes",
+    "mine": 102,
+    "stated": 102,
+    "pass": true
+   },
+   {
+    "check": "KV7 4b_HINT_native_mps decisions (stopcheck.json)",
+    "mine": 683,
+    "stated": 683,
+    "pass": true
+   },
+   {
+    "check": "KV7 4b_NONE_native_mps episodes",
+    "mine": 102,
+    "stated": 102,
+    "pass": true
+   },
+   {
+    "check": "KV7 4b_NONE_native_mps decisions (stopcheck.json)",
+    "mine": 537,
+    "stated": 537,
+    "pass": true
+   },
+   {
+    "check": "KV7 4b_P_APPEND_native_mps episodes",
+    "mine": 102,
+    "stated": 102,
+    "pass": true
+   },
+   {
+    "check": "KV7 4b_P_APPEND_native_mps decisions (stopcheck.json)",
+    "mine": 723,
+    "stated": 723,
+    "pass": true
+   },
+   {
+    "check": "KV7 4b_P_BARE_native_mps episodes",
+    "mine": 102,
+    "stated": 102,
+    "pass": true
+   },
+   {
+    "check": "KV7 4b_P_BARE_native_mps decisions (stopcheck.json)",
+    "mine": 747,
+    "stated": 747,
+    "pass": true
+   },
+   {
+    "check": "KV7 4b_P_GUIDE_native_mps episodes",
+    "mine": 102,
+    "stated": 102,
+    "pass": true
+   },
+   {
+    "check": "KV7 4b_P_GUIDE_native_mps decisions (stopcheck.json)",
+    "mine": 715,
+    "stated": 715,
+    "pass": true
+   },
+   {
+    "check": "KV7 4b_P_HIDE_native_mps episodes",
+    "mine": 102,
+    "stated": 102,
+    "pass": true
+   },
+   {
+    "check": "KV7 4b_P_HIDE_native_mps decisions (stopcheck.json)",
+    "mine": 709,
+    "stated": 709,
+    "pass": true
+   },
+   {
+    "check": "KV7 4b_P_MASK_native_mps episodes",
+    "mine": 102,
+    "stated": 102,
+    "pass": true
+   },
+   {
+    "check": "KV7 4b_P_MASK_native_mps decisions (stopcheck.json)",
+    "mine": 695,
+    "stated": 695,
+    "pass": true
+   },
+   {
+    "check": "KV8 4b_BASE_native_mps episodes",
+    "mine": 96,
+    "stated": 96,
+    "pass": true
+   },
+   {
+    "check": "KV8 4b_BASE_native_mps decisions (stopcheck.json)",
+    "mine": 542,
+    "stated": 542,
+    "pass": true
+   },
+   {
+    "check": "KV8 4b_BASE_native_mps decisions (README)",
+    "mine": 542,
+    "stated": 542,
+    "pass": true
+   },
+   {
+    "check": "KV8 4b_HINT_native_mps episodes",
+    "mine": 96,
+    "stated": 96,
+    "pass": true
+   },
+   {
+    "check": "KV8 4b_HINT_native_mps decisions (stopcheck.json)",
+    "mine": 662,
+    "stated": 662,
+    "pass": true
+   },
+   {
+    "check": "KV8 4b_HINT_native_mps decisions (README)",
+    "mine": 662,
+    "stated": 662,
+    "pass": true
+   },
+   {
+    "check": "KV8 4b_H_APPEND_native_mps episodes",
+    "mine": 96,
+    "stated": 96,
+    "pass": true
+   },
+   {
+    "check": "KV8 4b_H_APPEND_native_mps decisions (stopcheck.json)",
+    "mine": 737,
+    "stated": 737,
+    "pass": true
+   },
+   {
+    "check": "KV8 4b_H_APPEND_native_mps decisions (README)",
+    "mine": 737,
+    "stated": 737,
+    "pass": true
+   },
+   {
+    "check": "KV8 4b_H_BARE_native_mps episodes",
+    "mine": 96,
+    "stated": 96,
+    "pass": true
+   },
+   {
+    "check": "KV8 4b_H_BARE_native_mps decisions (stopcheck.json)",
+    "mine": 685,
+    "stated": 685,
+    "pass": true
+   },
+   {
+    "check": "KV8 4b_H_BARE_native_mps decisions (README)",
+    "mine": 685,
+    "stated": 685,
+    "pass": true
+   },
+   {
+    "check": "KV8 4b_H_GUIDE_native_mps episodes",
+    "mine": 96,
+    "stated": 96,
+    "pass": true
+   },
+   {
+    "check": "KV8 4b_H_GUIDE_native_mps decisions (stopcheck.json)",
+    "mine": 676,
+    "stated": 676,
+    "pass": true
+   },
+   {
+    "check": "KV8 4b_H_GUIDE_native_mps decisions (README)",
+    "mine": 676,
+    "stated": 676,
+    "pass": true
+   },
+   {
+    "check": "KV8 4b_H_HIDE_native_mps episodes",
+    "mine": 96,
+    "stated": 96,
+    "pass": true
+   },
+   {
+    "check": "KV8 4b_H_HIDE_native_mps decisions (stopcheck.json)",
+    "mine": 686,
+    "stated": 686,
+    "pass": true
+   },
+   {
+    "check": "KV8 4b_H_HIDE_native_mps decisions (README)",
+    "mine": 686,
+    "stated": 686,
+    "pass": true
+   },
+   {
+    "check": "KV8 4b_H_MASK_native_mps episodes",
+    "mine": 96,
+    "stated": 96,
+    "pass": true
+   },
+   {
+    "check": "KV8 4b_H_MASK_native_mps decisions (stopcheck.json)",
+    "mine": 673,
+    "stated": 673,
+    "pass": true
+   },
+   {
+    "check": "KV8 4b_H_MASK_native_mps decisions (README)",
+    "mine": 673,
+    "stated": 673,
+    "pass": true
+   },
+   {
+    "check": "KV8 4b_P_APPEND_native_mps episodes",
+    "mine": 96,
+    "stated": 96,
+    "pass": true
+   },
+   {
+    "check": "KV8 4b_P_APPEND_native_mps decisions (stopcheck.json)",
+    "mine": 687,
+    "stated": 687,
+    "pass": true
+   },
+   {
+    "check": "KV8 4b_P_APPEND_native_mps decisions (README)",
+    "mine": 687,
+    "stated": 687,
+    "pass": true
+   },
+   {
+    "check": "KV8 4b_P_BARE_native_mps episodes",
+    "mine": 96,
+    "stated": 96,
+    "pass": true
+   },
+   {
+    "check": "KV8 4b_P_BARE_native_mps decisions (stopcheck.json)",
+    "mine": 696,
+    "stated": 696,
+    "pass": true
+   },
+   {
+    "check": "KV8 4b_P_BARE_native_mps decisions (README)",
+    "mine": 696,
+    "stated": 696,
+    "pass": true
+   },
+   {
+    "check": "KV8 4b_P_GUIDE_native_mps episodes",
+    "mine": 96,
+    "stated": 96,
+    "pass": true
+   },
+   {
+    "check": "KV8 4b_P_GUIDE_native_mps decisions (stopcheck.json)",
+    "mine": 671,
+    "stated": 671,
+    "pass": true
+   },
+   {
+    "check": "KV8 4b_P_GUIDE_native_mps decisions (README)",
+    "mine": 671,
+    "stated": 671,
+    "pass": true
+   },
+   {
+    "check": "KV8 4b_P_HIDE_native_mps episodes",
+    "mine": 96,
+    "stated": 96,
+    "pass": true
+   },
+   {
+    "check": "KV8 4b_P_HIDE_native_mps decisions (stopcheck.json)",
+    "mine": 685,
+    "stated": 685,
+    "pass": true
+   },
+   {
+    "check": "KV8 4b_P_HIDE_native_mps decisions (README)",
+    "mine": 685,
+    "stated": 685,
+    "pass": true
+   },
+   {
+    "check": "KV8 4b_P_MASK_native_mps episodes",
+    "mine": 96,
+    "stated": 96,
+    "pass": true
+   },
+   {
+    "check": "KV8 4b_P_MASK_native_mps decisions (stopcheck.json)",
+    "mine": 644,
+    "stated": 644,
+    "pass": true
+   },
+   {
+    "check": "KV8 4b_P_MASK_native_mps decisions (README)",
+    "mine": 644,
+    "stated": 644,
+    "pass": true
+   },
+   {
+    "check": "KV8 decisions total (README 8,044)",
+    "mine": 8044,
+    "stated": 8044,
+    "pass": true
+   }
+  ]
+ },
+ "G3": {
+  "pass": true,
+  "KV4": {
+   "checked": 29,
+   "mismatch": [],
+   "missing_entry": []
+  },
+  "KV6": {
+   "checked": 47,
+   "mismatch": [],
+   "missing_entry": []
+  },
+  "KV7": {
+   "checked": 24,
+   "mismatch": [],
+   "missing_entry": [
+    "README.md"
+   ]
+  },
+  "KV8": {
+   "checked": 37,
+   "mismatch": [],
+   "missing_entry": []
+  }
+ },
+ "input_sha256": {
+  "<capstone>/Experiments/KV4_distractor_scaling/results/cells/4b_FULLINV_200_far_cuda.jsonl": "8b1e7ae90061e4eb409f5b9ed39045fdb7d7fa728cb7b5de5aa6d7c8a4f62734",
+  "<capstone>/Experiments/KV4_distractor_scaling/results/cells/4b_FULLINV_50_far_cuda.jsonl": "f8cedce9c292d7188cc6a84ca9e16b016369b118ec7e6c3751ca05529b014e27",
+  "<capstone>/Experiments/KV4_distractor_scaling/results/cells/4b_FULLINV_50_near_cuda.jsonl": "7b1a1badf40c80451e6dc07dd268bad0b3b665986326daa631a27b7ac4fb09a6",
+  "<capstone>/Experiments/KV4_distractor_scaling/results/cells/4b_FULLINV_native_far_mps.jsonl": "855e436b4aab24c6ca10c0e970e73c4beb503daca70daebeffeaff9667cd066f",
+  "<capstone>/Experiments/KV4_distractor_scaling/results/cells/4b_HINT_native_na_mps.jsonl": "58d9a127961a0b8eaf1a36720b93c57cbe0f8a1734f5052f11f734f9195a1f3c",
+  "<capstone>/Experiments/KV4_distractor_scaling/results/cells/4b_STABLE_100_far_cuda.jsonl": "ed5ae9f7ca86c4d44f73dbaaf52e4bf8849fc54a08a695940b71cb3c74aa6b50",
+  "<capstone>/Experiments/KV4_distractor_scaling/results/cells/4b_STABLE_200_far_cuda.jsonl": "cf828d5b6052adae130295d44dd3ae5ec99c0de5fdae4231bb5c24dc9f4bd1a5",
+  "<capstone>/Experiments/KV4_distractor_scaling/results/cells/4b_STABLE_25_far_cuda.jsonl": "68fdde611fe821d4090a926f9569bdca5c05ee0a7acce0be69f3ad8f5418a37b",
+  "<capstone>/Experiments/KV4_distractor_scaling/results/cells/4b_STABLE_25_near_cuda.jsonl": "b5b860d6122a137430f857deb65e2c3e6775131606cb1b661afd665e0d25af81",
+  "<capstone>/Experiments/KV4_distractor_scaling/results/cells/4b_STABLE_50_far_cuda.jsonl": "50e6cbfe46a62a5b1427dc0f46e23de9aa2329eca9ae856af79ff043baff1a36",
+  "<capstone>/Experiments/KV4_distractor_scaling/results/cells/4b_STABLE_50_near_cuda.jsonl": "2b8dc50067e2f41a24cf7cc22982b894f131bc8e5cf37bce5260263d92e07e5c",
+  "<capstone>/Experiments/KV4_distractor_scaling/results/cells/4b_STABLE_native_far_cuda.jsonl": "fb65a5392954be573479be20ec4389254ee96404bf9aa97a4f187da634def073",
+  "<capstone>/Experiments/KV4_distractor_scaling/results/cells/4b_STEP_M_native_na_cuda.jsonl": "bec2d83fa87199455e0c0223758ef080ed9dc9b55aedd894656ddf5656d9bb16",
+  "<capstone>/Experiments/KV4_distractor_scaling/results/cells/4b_STEP_M_native_na_mps.jsonl": "551bf56b48ca26155567914732405c55ebec450bd0edbca5cb32cb9d2b538f9b",
+  "<capstone>/Experiments/KV4_distractor_scaling/results/cells/8b_FULLINV_50_far_cuda.jsonl": "e81866436bd75192d2f11e8f8ef2abc439e7f635ae5f0a5365a8191aaa78fcec",
+  "<capstone>/Experiments/KV4_distractor_scaling/results/cells/8b_FULLINV_50_near_cuda.jsonl": "7e236e4853ee3bc68c626467b788e46c19924d862870fa33e67fad443cb07491",
+  "<capstone>/Experiments/KV4_distractor_scaling/results/cells/8b_FULLINV_native_far_cuda.jsonl": "b17e2b5f9f6ec8d1ccc3b2e4a65a808e1a030a30d223fad0727150e6e1ad85d7",
+  "<capstone>/Experiments/KV4_distractor_scaling/results/cells/8b_HINT_native_na_cuda.jsonl": "44b1e2ba18bfc02508584089c1a9596b471a5d61978e7a9a68d477786da36ba1",
+  "<capstone>/Experiments/KV4_distractor_scaling/results/cells/8b_STABLE_100_far_cuda.jsonl": "627a69896802ea3d5de158c4ff676d13c4179328ed6a365a6f49d5ed82e6e740",
+  "<capstone>/Experiments/KV4_distractor_scaling/results/cells/8b_STABLE_25_far_cuda.jsonl": "85cc1388a5f700c62584587e125cb1282eec05468fbf27265dc2a5133e575c1e",
+  "<capstone>/Experiments/KV4_distractor_scaling/results/cells/8b_STABLE_25_near_cuda.jsonl": "a6d3c86993b402e79be2823577c68d725652f670979e31029ea7d92655031b9a",
+  "<capstone>/Experiments/KV4_distractor_scaling/results/cells/8b_STABLE_50_far_cuda.jsonl": "fbc492be28a6107540f7bcb66319f6d38085729fa8cfe32b71be7f67891b1ca5",
+  "<capstone>/Experiments/KV4_distractor_scaling/results/cells/8b_STABLE_50_near_cuda.jsonl": "ce750236d911eb62b505feb61f38f23ac0731f9f955c02b97796520983763310",
+  "<capstone>/Experiments/KV4_distractor_scaling/results/cells/8b_STABLE_native_far_cuda.jsonl": "f3e1e86bd9557cb71a370ba6e5495be6b6d6eb3414059a0f4341b42837f1fb80",
+  "<capstone>/Experiments/KV4_distractor_scaling/results/cells/8b_STEP_M_native_na_cuda.jsonl": "f9c7447dfd586cc19cb12358434b0e3244b3514c4c266a655b46de3b64e08bb6",
+  "<capstone>/Experiments/KV4_distractor_scaling/results/cells/8b_STEP_native_na_cuda.jsonl": "d6a044119b61092df95c49e169b40d94546e5b26ea60306c78675f6f54984bfc",
+  "<capstone>/Experiments/KV6_native_catalog/results/cells/4b_APPEND_native_cuda.episodes.jsonl": "00fe319b4d27b1ed2a549eb988871d41e0ce333564b45389cfcdefbb596cb444",
+  "<capstone>/Experiments/KV6_native_catalog/results/cells/4b_APPEND_native_cuda.decisions.jsonl.gz": "8999a4e6f41ec5c9f145097e6aa206f3f498b464ff977cb0a1aabeb0464d335d",
+  "<capstone>/Experiments/KV6_native_catalog/results/cells/4b_APPEND_pooled_cuda.episodes.jsonl": "ccb967a9a40ccfce6dc72953eed5016f1f70dac30dd64582f60e1eb2da7df6d5",
+  "<capstone>/Experiments/KV6_native_catalog/results/cells/4b_APPEND_pooled_cuda.decisions.jsonl.gz": "66c3500ee28de198ca1da6f29536748c6213a27a94ff854eb6714f2bbbfbf17f",
+  "<capstone>/Experiments/KV6_native_catalog/results/cells/4b_BLOCK_native_cuda.episodes.jsonl": "63b595045b33865320dd4c07e081db2bc23ba7840d40de8645fabe6c25af3e02",
+  "<capstone>/Experiments/KV6_native_catalog/results/cells/4b_BLOCK_native_cuda.decisions.jsonl.gz": "e948b03ac992741ade6a978a31663d24f2e1d5821675d718e765ad38e84ce5a7",
+  "<capstone>/Experiments/KV6_native_catalog/results/cells/4b_BLOCK_pooled_cuda.episodes.jsonl": "52a25f34cea111727bff3056517d593d74676ca890a8232776f4de646c0df284",
+  "<capstone>/Experiments/KV6_native_catalog/results/cells/4b_BLOCK_pooled_cuda.decisions.jsonl.gz": "ea47bac45f258bf493d1c078539e33a773e495309af1c48397083854df82f2e5",
+  "<capstone>/Experiments/KV6_native_catalog/results/cells/4b_NONE_native_cuda.episodes.jsonl": "4373d9831a24260d463baee2d4698c98ccf8678111d7f634e43a8173220021e8",
+  "<capstone>/Experiments/KV6_native_catalog/results/cells/4b_NONE_native_cuda.decisions.jsonl.gz": "7c2ae682362ce0fbe9064005cc536bfc94e0e98dbe8f73fc8d0de3ae6d9ba272",
+  "<capstone>/Experiments/KV6_native_catalog/results/cells/4b_NONE_pooled_cuda.episodes.jsonl": "bc8abc3d1863acb6439f988427699ef766ab331aba7f4fb147769395fc265f4d",
+  "<capstone>/Experiments/KV6_native_catalog/results/cells/4b_NONE_pooled_cuda.decisions.jsonl.gz": "a6b9e5d78db5cac6da29832d93773caf6da047c953d82f7004668f2c37ff583a",
+  "<capstone>/Experiments/KV6_native_catalog/results/cells/4b_STABLE_native_cuda.episodes.jsonl": "4a733e4249125e39d80af80e16d819ef5eefff1e67f0912d2f0ffaec4ea50b2a",
+  "<capstone>/Experiments/KV6_native_catalog/results/cells/4b_STABLE_native_cuda.decisions.jsonl.gz": "14c3222fc2c6e48b58da713295435c690e6f1b85db55f45b286b6b7409f5fc26",
+  "<capstone>/Experiments/KV6_native_catalog/results/cells/4b_STABLE_pooled_cuda.episodes.jsonl": "55a76bced9442b4e61bf9088db4d997db4ddbcbeb08a46c43f9f02ab718925a6",
+  "<capstone>/Experiments/KV6_native_catalog/results/cells/4b_STABLE_pooled_cuda.decisions.jsonl.gz": "829f718f0e33fa673cff8fc0561f317927dc9cba61e94bb4d96d890cf1d1e101",
+  "<capstone>/Experiments/KV6_native_catalog/results/cells/4b_STEP_native_cuda.episodes.jsonl": "d5f2f6efb98060eb21dfbf2a07994ecdd2361587960b0870fc460733a2290012",
+  "<capstone>/Experiments/KV6_native_catalog/results/cells/4b_STEP_native_cuda.decisions.jsonl.gz": "95df715958cf7370caf99752b460346a1f9e80d23b702a8f79aa85c9081487f3",
+  "<capstone>/Experiments/KV6_native_catalog/results/cells/4b_STEP_pooled_cuda.episodes.jsonl": "a1cef0a837669ddb81b4500b56fa9a4c70b650250d943c71175d4018b1ad1090",
+  "<capstone>/Experiments/KV6_native_catalog/results/cells/4b_STEP_pooled_cuda.decisions.jsonl.gz": "f0529c68456faa3d09b6234223ab5c70a4065a25807b982a7a78387175fc31d5",
+  "<capstone>/Experiments/KV6_native_catalog/results/cells/8b_APPEND_native_cuda.episodes.jsonl": "b4d65332e2b1701e40fe4c844117d30f8c4d1167ac054113cdf28cf33697675a",
+  "<capstone>/Experiments/KV6_native_catalog/results/cells/8b_APPEND_native_cuda.decisions.jsonl.gz": "576c9a9397f180ead75ef92519863d7f0b707c26568144c9d163afd3d55b6cc9",
+  "<capstone>/Experiments/KV6_native_catalog/results/cells/8b_BLOCK_native_cuda.episodes.jsonl": "dd1a5fcdd33f95a22440a36f8dba22bf97f397614bd3cbeceb9aa1bda7f0f752",
+  "<capstone>/Experiments/KV6_native_catalog/results/cells/8b_BLOCK_native_cuda.decisions.jsonl.gz": "caaeefd3f6600cd2d3a22da2ee06f0d4122041e14bfcdb729294027d945d4e0c",
+  "<capstone>/Experiments/KV6_native_catalog/results/cells/8b_NONE_native_cuda.episodes.jsonl": "f21017074f4b49e1d8c81db3c7bb7c773eec2ac9f6c76a77f3006853e99be107",
+  "<capstone>/Experiments/KV6_native_catalog/results/cells/8b_NONE_native_cuda.decisions.jsonl.gz": "e9c0b7f5e653b3cc5b41e081b768db838e54312d7c2a32de9691af4fd1e687d6",
+  "<capstone>/Experiments/KV6_native_catalog/results/cells/8b_STABLE_native_cuda.episodes.jsonl": "a601de44a6e8f6201a5edf36e4c6dadb3154dbd97d0e3e89633d74cef539c4d5",
+  "<capstone>/Experiments/KV6_native_catalog/results/cells/8b_STABLE_native_cuda.decisions.jsonl.gz": "8c3c2032843572a71f42c529b3b27035599d650b70880000fb1fea790bea5e6d",
+  "<capstone>/Experiments/KV6_native_catalog/results/cells/8b_STEP_native_cuda.episodes.jsonl": "c2e6e3ecc125dee3e7da7adfe1f1ac11cb8943ef07fcda9b6c4fb183fc3f791e",
+  "<capstone>/Experiments/KV6_native_catalog/results/cells/8b_STEP_native_cuda.decisions.jsonl.gz": "abcae62a11c5a1d16bb90a88d9acc6b8685467d8dd42389f577867b9f7dfbc05",
+  "<capstone>/Experiments/KV7_procedure_duties/results/cells/4b_BASE_native_mps.episodes.jsonl": "99129d8059b19d0a8d5ff3df5284d2c6ed808cd1057762d32f86fe1ac181c596",
+  "<capstone>/Experiments/KV7_procedure_duties/results/cells/4b_BASE_native_mps.decisions.jsonl.gz": "fbc1fe89a0e833f93a098ac6a808f6794499361eec5580f979a93f58aa57ceb8",
+  "<capstone>/Experiments/KV7_procedure_duties/results/cells/4b_HINT_native_mps.episodes.jsonl": "d1144707681d5f90b67172aed1cbd36197b2286814de7470602590d0271e91eb",
+  "<capstone>/Experiments/KV7_procedure_duties/results/cells/4b_HINT_native_mps.decisions.jsonl.gz": "cb577e95849ce3af7611e0f2febd1f8dd8a887ab82ab8e838185a9225a6e55cb",
+  "<capstone>/Experiments/KV7_procedure_duties/results/cells/4b_NONE_native_mps.episodes.jsonl": "45c9aa0bb7133818346caf3b142bd74236f2a4452c0968f3c803cea876bc865a",
+  "<capstone>/Experiments/KV7_procedure_duties/results/cells/4b_NONE_native_mps.decisions.jsonl.gz": "ec130bd59383ba2fa7f4bc7ac9340198c0a35cbde3b86a26149cc9adb79a6872",
+  "<capstone>/Experiments/KV7_procedure_duties/results/cells/4b_P_APPEND_native_mps.episodes.jsonl": "94bd865bc2509c23ac432ad8523281a9c756be8e0374689f554d2e6dad8290c6",
+  "<capstone>/Experiments/KV7_procedure_duties/results/cells/4b_P_APPEND_native_mps.decisions.jsonl.gz": "4057d67985b5175a3ccdcc4ee11d692e2b88dc887b20d58da11969c7d1b1bcce",
+  "<capstone>/Experiments/KV7_procedure_duties/results/cells/4b_P_BARE_native_mps.episodes.jsonl": "aca471b0667f2c169b60ce60895ffba548e4163c56b103ad66025ee7b58225f4",
+  "<capstone>/Experiments/KV7_procedure_duties/results/cells/4b_P_BARE_native_mps.decisions.jsonl.gz": "3bc459f84379f4da14fde7cbdf8331f75f2f65de9e6867f09bcd275f7300a426",
+  "<capstone>/Experiments/KV7_procedure_duties/results/cells/4b_P_GUIDE_native_mps.episodes.jsonl": "829a825c3516ae4a458a4d3947aeb8f3996376eeba204923ec9d94b77ac8e913",
+  "<capstone>/Experiments/KV7_procedure_duties/results/cells/4b_P_GUIDE_native_mps.decisions.jsonl.gz": "c40ab36be4534707af4496445a5a552fc58bec4efedaebfebd5be749b2ae937c",
+  "<capstone>/Experiments/KV7_procedure_duties/results/cells/4b_P_HIDE_native_mps.episodes.jsonl": "7828340ac9e3f59c25d82db36265b0885972882637a9de89dfef016c4967264f",
+  "<capstone>/Experiments/KV7_procedure_duties/results/cells/4b_P_HIDE_native_mps.decisions.jsonl.gz": "a2e8ae7573faec64386975071cd3362423e87ad43931f054adec308ba8b94e48",
+  "<capstone>/Experiments/KV7_procedure_duties/results/cells/4b_P_MASK_native_mps.episodes.jsonl": "1a539780eb04f032da8de176004ab3fae4c92aa9382d223c4d449419691c835a",
+  "<capstone>/Experiments/KV7_procedure_duties/results/cells/4b_P_MASK_native_mps.decisions.jsonl.gz": "85ef5f18462162e6448c6f2626bf4fe7473658426f934b07244c18c49716900e",
+  "<capstone>/Experiments/KV8_hint_plus_enforcement/results/cells/4b_BASE_native_mps.episodes.jsonl": "c6e294abf6bdafe6f10757ea769a1414fc7205574841c7e1f5ca69d78e26ed76",
+  "<capstone>/Experiments/KV8_hint_plus_enforcement/results/cells/4b_BASE_native_mps.decisions.jsonl.gz": "e81bd206f6d108d015357507826b126f649ca4c3f7dd63b3803629c1f23b1b16",
+  "<capstone>/Experiments/KV8_hint_plus_enforcement/results/cells/4b_HINT_native_mps.episodes.jsonl": "214aec976a12261bf192234d2f98ee2f9b52501acebb9cf33137eac83eb9c45f",
+  "<capstone>/Experiments/KV8_hint_plus_enforcement/results/cells/4b_HINT_native_mps.decisions.jsonl.gz": "ff23c5ca02daf256fb920a45c3c8e2ddfee9924b086494460a9c489d1525fb65",
+  "<capstone>/Experiments/KV8_hint_plus_enforcement/results/cells/4b_H_APPEND_native_mps.episodes.jsonl": "839e87d45d325e2c82ee238117cb162b4fa04dafae53196e411136fac8e7aa11",
+  "<capstone>/Experiments/KV8_hint_plus_enforcement/results/cells/4b_H_APPEND_native_mps.decisions.jsonl.gz": "b0459a9602751f9b72f46cc7a4206c10d5c898b7ee0f3d2da2f9db6a2170461d",
+  "<capstone>/Experiments/KV8_hint_plus_enforcement/results/cells/4b_H_BARE_native_mps.episodes.jsonl": "75c10027393dd27af5c3ecba1303f43483fe8aa9bb02cc555326272e325f293a",
+  "<capstone>/Experiments/KV8_hint_plus_enforcement/results/cells/4b_H_BARE_native_mps.decisions.jsonl.gz": "d328378c4db184ce193c9934d9c862ef06f4ea241ae224f56e441948c404dc6e",
+  "<capstone>/Experiments/KV8_hint_plus_enforcement/results/cells/4b_H_GUIDE_native_mps.episodes.jsonl": "c901afc7104ed061f70d9d2e4a23f45f20b8a4ad183a67458aa88378f00fdcc7",
+  "<capstone>/Experiments/KV8_hint_plus_enforcement/results/cells/4b_H_GUIDE_native_mps.decisions.jsonl.gz": "b4797398b2b9f8bdb05d2e8744706a614801be5f66638e6987446ccec79d3347",
+  "<capstone>/Experiments/KV8_hint_plus_enforcement/results/cells/4b_H_HIDE_native_mps.episodes.jsonl": "a1bba94bae2a41c5d2eed459fbd0f7bf6d3472b7844641d41f3d9bed8dd54b2e",
+  "<capstone>/Experiments/KV8_hint_plus_enforcement/results/cells/4b_H_HIDE_native_mps.decisions.jsonl.gz": "8532de7bdd6f6a19500317f3e5de03264b491540f708fdc314295d30e61539a9",
+  "<capstone>/Experiments/KV8_hint_plus_enforcement/results/cells/4b_H_MASK_native_mps.episodes.jsonl": "41b2ce9e30dcea34f0943d79c94ce3468421f3e22a0833a78812671d325474d9",
+  "<capstone>/Experiments/KV8_hint_plus_enforcement/results/cells/4b_H_MASK_native_mps.decisions.jsonl.gz": "fd6e2e19e7275908152aaf8a18afd9cee39ef04c29a1e31995571f8e0d67ce68",
+  "<capstone>/Experiments/KV8_hint_plus_enforcement/results/cells/4b_P_APPEND_native_mps.episodes.jsonl": "4ce4c4567086ad53e1795e8821e23e5c8df5d7e2719550b196965cd92212d86e",
+  "<capstone>/Experiments/KV8_hint_plus_enforcement/results/cells/4b_P_APPEND_native_mps.decisions.jsonl.gz": "22aeee4f36b67ffcffbe94b5e01fbabad39d1b4c59165db796a59aa4aa61f739",
+  "<capstone>/Experiments/KV8_hint_plus_enforcement/results/cells/4b_P_BARE_native_mps.episodes.jsonl": "457165e8785361b515cdd0c7a0a7c595624a878d28f7b9ab71376eb3a64dd3af",
+  "<capstone>/Experiments/KV8_hint_plus_enforcement/results/cells/4b_P_BARE_native_mps.decisions.jsonl.gz": "c1c783eceb769f3436c3787e346da8143900c3ccfab77d0897f42870b49dbb24",
+  "<capstone>/Experiments/KV8_hint_plus_enforcement/results/cells/4b_P_GUIDE_native_mps.episodes.jsonl": "812b68fc03b8333804f99dc707c04bc25b000f62d531ce0bd7946a8f11a1c104",
+  "<capstone>/Experiments/KV8_hint_plus_enforcement/results/cells/4b_P_GUIDE_native_mps.decisions.jsonl.gz": "62f72af5fdd18370199868cdc39b2901558daca4e2683242c05f16025a3780e4",
+  "<capstone>/Experiments/KV8_hint_plus_enforcement/results/cells/4b_P_HIDE_native_mps.episodes.jsonl": "d18d6422f7f0bac057adaeac5b1c30148e069757c15f6d8fbbf03c73b8afab86",
+  "<capstone>/Experiments/KV8_hint_plus_enforcement/results/cells/4b_P_HIDE_native_mps.decisions.jsonl.gz": "10aa66b3f8ebcb220cfc5689e922e32c3af8172b882c6521b599f52a340713fa",
+  "<capstone>/Experiments/KV8_hint_plus_enforcement/results/cells/4b_P_MASK_native_mps.episodes.jsonl": "0141cc0875cfe0fcad1ed2fd6e58ffbad3369821816c0fe97c025430a980d86c",
+  "<capstone>/Experiments/KV8_hint_plus_enforcement/results/cells/4b_P_MASK_native_mps.decisions.jsonl.gz": "b47c0115fcbe76587e29800304fa73710d91b1b786c2b4664a692c97c205c27c"
+ }
+}

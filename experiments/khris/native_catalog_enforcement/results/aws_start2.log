@@ -1,0 +1,8 @@
+attempt 1 2026-11-24T04:27:50Z
+aws: [ERROR]: An error occurred (InsufficientInstanceCapacity) when calling the StartInstances operation (reached max retries: 2): Insufficient capacity.
+attempt 2 2026-11-24T04:29:25Z
+ok: spent $0.36 + projected $16.94 ≤ $20
+pending
+Running: gpu ssh <instance-id>
+logged start <instance-id>; spent now $0.37
+STARTED 2026-11-24T04:29:42Z

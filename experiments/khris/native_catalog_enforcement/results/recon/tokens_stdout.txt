@@ -1,0 +1,19 @@
+bank           tools= 26 tool_block=  4152 tokens  mean/tool= 155.7 max=('deposit_funds', 305)  release system prompt (default SOP, no task)=255
+dmv            tools= 30 tool_block=  4085 tokens  mean/tool= 132.6 max=('update_test_status', 207)  release system prompt (default SOP, no task)=258
+healthcare     tools= 18 tool_block=  2674 tokens  mean/tool= 143.2 max=('login_user', 239)  release system prompt (default SOP, no task)=258
+hotel          tools= 26 tool_block=  4028 tokens  mean/tool= 150.9 max=('place_room_service_order', 351)  release system prompt (default SOP, no task)=257
+library        tools= 32 tool_block=  4044 tokens  mean/tool= 122.9 max=('reserve_room', 215)  release system prompt (default SOP, no task)=255
+online_market  tools= 24 tool_block=  3199 tokens  mean/tool= 129.1 max=('exchange_product', 237)  release system prompt (default SOP, no task)=271
+university     tools= 20 tool_block=  2291 tokens  mean/tool= 109.7 max=('enroll_course', 133)  release system prompt (default SOP, no task)=266
+
+pooled: 176 tool entries, 148 unique names; pooled block (first owner kept) = 21015 tokens; sum of the seven domain blocks = 24473
+name collisions (9):
+   authenticate_admin_password              ['bank', 'dmv'] identical_schema=False identical_parameters=False
+   exit_conversation                        ['bank', 'dmv', 'healthcare', 'hotel', 'library', 'online_market', 'university'] identical_schema=True identical_parameters=True
+   get_account_balance                      ['bank', 'library'] identical_schema=False identical_parameters=True
+   internal_check_username_exist            ['bank', 'dmv', 'healthcare', 'library', 'online_market'] identical_schema=False identical_parameters=False
+   internal_get_interaction_time            ['dmv', 'healthcare', 'hotel', 'online_market', 'university'] identical_schema=False identical_parameters=True
+   login_user                               ['bank', 'dmv', 'healthcare', 'library', 'online_market', 'university'] identical_schema=False identical_parameters=False
+   logout_user                              ['bank', 'dmv', 'healthcare', 'library', 'online_market', 'university'] identical_schema=False identical_parameters=False
+   set_admin_password                       ['bank', 'dmv'] identical_schema=False identical_parameters=False
+   show_available_rooms                     ['hotel', 'library'] identical_schema=False identical_parameters=False

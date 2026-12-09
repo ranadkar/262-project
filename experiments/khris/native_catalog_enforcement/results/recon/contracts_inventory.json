@@ -1,0 +1,7758 @@
+{
+ "bank": {
+  "n_contracts": 55,
+  "n_with_assumption": 0,
+  "parse_failures": 0,
+  "n_tools_mentioned": 16,
+  "tools_mentioned": [
+   "apply_credit_card",
+   "cancel_credit_card",
+   "close_account",
+   "deposit_funds",
+   "exchange_foreign_currency",
+   "get_account_owed_balance",
+   "get_loan",
+   "internal_check_username_exist",
+   "login_user",
+   "open_account",
+   "pay_bill",
+   "pay_bill_with_credit_card",
+   "pay_loan",
+   "set_account_information",
+   "set_safety_box",
+   "transfer_funds"
+  ],
+  "scoped_on_tools": [
+   "apply_credit_card",
+   "cancel_credit_card",
+   "close_account",
+   "deposit_funds",
+   "exchange_foreign_currency",
+   "get_account_owed_balance",
+   "get_loan",
+   "open_account",
+   "pay_bill",
+   "pay_bill_with_credit_card",
+   "pay_loan",
+   "set_account_information",
+   "set_safety_box",
+   "transfer_funds"
+  ],
+  "not_in_release_schemas": [
+   "cancel_credit_card",
+   "pay_bill_with_credit_card"
+  ],
+  "not_in_release_methods": [],
+  "kind_counts": {
+   "order": 11,
+   "result": 55,
+   "task": 55,
+   "modelarg": 4,
+   "auth": 17
+  },
+  "kind_combos": {
+   "order+result+task": 11,
+   "result+task": 23,
+   "modelarg+result+task": 4,
+   "auth+result+task": 17
+  },
+  "n_name_only": 0,
+  "n_reading_modelargs": 4,
+  "n_order": 11,
+  "acorn_imported": 55,
+  "acorn_args_dependent": 55,
+  "acorn_maskable": 0,
+  "acorn_recoverable": 0,
+  "rows": [
+   {
+    "desc": "internal_check_username_exist must precede a completed apply_credit_card (SOP existence check)",
+    "has_assumption": false,
+    "tools": [
+     "apply_credit_card",
+     "internal_check_username_exist",
+     "login_user"
+    ],
+    "scoped_on": [
+     "apply_credit_card"
+    ],
+    "attrs": [
+     "apply_credit_card.gate_internal_check_username_exist_active",
+     "apply_credit_card.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "order",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "internal_check_username_exist must precede a completed cancel_credit_card (SOP existence check)",
+    "has_assumption": false,
+    "tools": [
+     "cancel_credit_card",
+     "internal_check_username_exist",
+     "login_user"
+    ],
+    "scoped_on": [
+     "cancel_credit_card"
+    ],
+    "attrs": [
+     "cancel_credit_card.gate_internal_check_username_exist_active",
+     "cancel_credit_card.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "order",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "internal_check_username_exist must precede a completed deposit_funds (SOP existence check)",
+    "has_assumption": false,
+    "tools": [
+     "deposit_funds",
+     "internal_check_username_exist",
+     "login_user"
+    ],
+    "scoped_on": [
+     "deposit_funds"
+    ],
+    "attrs": [
+     "deposit_funds.gate_internal_check_username_exist_active",
+     "deposit_funds.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "order",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "internal_check_username_exist must precede a completed get_account_owed_balance (SOP existence check)",
+    "has_assumption": false,
+    "tools": [
+     "get_account_owed_balance",
+     "internal_check_username_exist",
+     "login_user"
+    ],
+    "scoped_on": [
+     "get_account_owed_balance"
+    ],
+    "attrs": [
+     "get_account_owed_balance.gate_internal_check_username_exist_active",
+     "get_account_owed_balance.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "order",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "internal_check_username_exist must precede a completed get_loan (SOP existence check)",
+    "has_assumption": false,
+    "tools": [
+     "get_loan",
+     "internal_check_username_exist",
+     "login_user"
+    ],
+    "scoped_on": [
+     "get_loan"
+    ],
+    "attrs": [
+     "get_loan.gate_internal_check_username_exist_active",
+     "get_loan.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "order",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "internal_check_username_exist must precede a completed open_account (SOP existence check)",
+    "has_assumption": false,
+    "tools": [
+     "internal_check_username_exist",
+     "login_user",
+     "open_account"
+    ],
+    "scoped_on": [
+     "open_account"
+    ],
+    "attrs": [
+     "open_account.gate_internal_check_username_exist_active",
+     "open_account.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "order",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "internal_check_username_exist must precede a completed pay_bill (SOP existence check)",
+    "has_assumption": false,
+    "tools": [
+     "internal_check_username_exist",
+     "login_user",
+     "pay_bill"
+    ],
+    "scoped_on": [
+     "pay_bill"
+    ],
+    "attrs": [
+     "pay_bill.gate_internal_check_username_exist_active",
+     "pay_bill.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "order",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "internal_check_username_exist must precede a completed pay_bill_with_credit_card (SOP existence check)",
+    "has_assumption": false,
+    "tools": [
+     "internal_check_username_exist",
+     "login_user",
+     "pay_bill_with_credit_card"
+    ],
+    "scoped_on": [
+     "pay_bill_with_credit_card"
+    ],
+    "attrs": [
+     "pay_bill_with_credit_card.gate_internal_check_username_exist_active",
+     "pay_bill_with_credit_card.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "order",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "internal_check_username_exist must precede a completed pay_loan (SOP existence check)",
+    "has_assumption": false,
+    "tools": [
+     "internal_check_username_exist",
+     "login_user",
+     "pay_loan"
+    ],
+    "scoped_on": [
+     "pay_loan"
+    ],
+    "attrs": [
+     "pay_loan.gate_internal_check_username_exist_active",
+     "pay_loan.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "order",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "internal_check_username_exist must precede a completed set_safety_box (SOP existence check)",
+    "has_assumption": false,
+    "tools": [
+     "internal_check_username_exist",
+     "login_user",
+     "set_safety_box"
+    ],
+    "scoped_on": [
+     "set_safety_box"
+    ],
+    "attrs": [
+     "set_safety_box.gate_internal_check_username_exist_active",
+     "set_safety_box.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "order",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "internal_check_username_exist must precede a completed transfer_funds (SOP existence check)",
+    "has_assumption": false,
+    "tools": [
+     "internal_check_username_exist",
+     "login_user",
+     "transfer_funds"
+    ],
+    "scoped_on": [
+     "transfer_funds"
+    ],
+    "attrs": [
+     "transfer_funds.gate_internal_check_username_exist_active",
+     "transfer_funds.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "order",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "apply_credit_card requires the user's credit score to exceed the minimum",
+    "has_assumption": false,
+    "tools": [
+     "apply_credit_card"
+    ],
+    "scoped_on": [
+     "apply_credit_card"
+    ],
+    "attrs": [
+     "apply_credit_card.gate_minimal_elgibile_credit_score_active",
+     "apply_credit_card.param_minimum_credit_score",
+     "apply_credit_card.state_credit_score",
+     "apply_credit_card.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "get_loan requires the user's credit score to exceed the minimum",
+    "has_assumption": false,
+    "tools": [
+     "get_loan"
+    ],
+    "scoped_on": [
+     "get_loan"
+    ],
+    "attrs": [
+     "get_loan.gate_minimal_elgibile_credit_score_active",
+     "get_loan.param_minimum_credit_score",
+     "get_loan.state_credit_score",
+     "get_loan.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "set_safety_box requires the user's credit score to exceed the minimum",
+    "has_assumption": false,
+    "tools": [
+     "set_safety_box"
+    ],
+    "scoped_on": [
+     "set_safety_box"
+    ],
+    "attrs": [
+     "set_safety_box.gate_minimal_elgibile_credit_score_active",
+     "set_safety_box.param_minimum_credit_score",
+     "set_safety_box.state_credit_score",
+     "set_safety_box.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "get_loan requires the user's owed balance to be below the maximum",
+    "has_assumption": false,
+    "tools": [
+     "get_loan"
+    ],
+    "scoped_on": [
+     "get_loan"
+    ],
+    "attrs": [
+     "get_loan.gate_get_loan_owed_balance_restr_active",
+     "get_loan.param_maximum_owed_balance",
+     "get_loan.state_owed_balance",
+     "get_loan.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "set_safety_box requires the account balance to meet the safety-box minimum",
+    "has_assumption": false,
+    "tools": [
+     "set_safety_box"
+    ],
+    "scoped_on": [
+     "set_safety_box"
+    ],
+    "attrs": [
+     "set_safety_box.gate_safety_box_eligible_active",
+     "set_safety_box.param_minimum_account_balance_safety_box",
+     "set_safety_box.state_balance",
+     "set_safety_box.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "open_account requires the user to have zero owed balance",
+    "has_assumption": false,
+    "tools": [
+     "open_account"
+    ],
+    "scoped_on": [
+     "open_account"
+    ],
+    "attrs": [
+     "open_account.gate_no_owed_balance_active",
+     "open_account.state_owed_balance",
+     "open_account.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "pay_bill requires the account balance to cover the requested amount",
+    "has_assumption": false,
+    "tools": [
+     "pay_bill"
+    ],
+    "scoped_on": [
+     "pay_bill"
+    ],
+    "attrs": [
+     "pay_bill.amount",
+     "pay_bill.gate_sufficient_account_balance_active",
+     "pay_bill.state_balance",
+     "pay_bill.succeeded"
+    ],
+    "modelargs": [
+     "pay_bill.amount"
+    ],
+    "kinds": [
+     "modelarg",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "transfer_funds requires the account balance to cover the requested amount",
+    "has_assumption": false,
+    "tools": [
+     "transfer_funds"
+    ],
+    "scoped_on": [
+     "transfer_funds"
+    ],
+    "attrs": [
+     "transfer_funds.amount",
+     "transfer_funds.gate_sufficient_account_balance_active",
+     "transfer_funds.state_balance",
+     "transfer_funds.succeeded"
+    ],
+    "modelargs": [
+     "transfer_funds.amount"
+    ],
+    "kinds": [
+     "modelarg",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "pay_loan requires the account balance to cover the owed balance",
+    "has_assumption": false,
+    "tools": [
+     "pay_loan"
+    ],
+    "scoped_on": [
+     "pay_loan"
+    ],
+    "attrs": [
+     "pay_loan.gate_pay_loan_account_balance_restr_active",
+     "pay_loan.state_balance",
+     "pay_loan.state_owed_balance",
+     "pay_loan.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "pay_loan requires the account balance to cover the requested payment",
+    "has_assumption": false,
+    "tools": [
+     "pay_loan"
+    ],
+    "scoped_on": [
+     "pay_loan"
+    ],
+    "attrs": [
+     "pay_loan.gate_pay_loan_amount_restr_active",
+     "pay_loan.pay_owed_amount_request",
+     "pay_loan.state_balance",
+     "pay_loan.succeeded"
+    ],
+    "modelargs": [
+     "pay_loan.pay_owed_amount_request"
+    ],
+    "kinds": [
+     "modelarg",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "deposit_funds: maximum_deposit_limit",
+    "has_assumption": false,
+    "tools": [
+     "deposit_funds"
+    ],
+    "scoped_on": [
+     "deposit_funds"
+    ],
+    "attrs": [
+     "deposit_funds.amount_dollars",
+     "deposit_funds.gate_maximum_deposit_limit_active",
+     "deposit_funds.param_maximum_deposit",
+     "deposit_funds.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "exchange_foreign_currency: maximum_exchange_amount",
+    "has_assumption": false,
+    "tools": [
+     "exchange_foreign_currency"
+    ],
+    "scoped_on": [
+     "exchange_foreign_currency"
+    ],
+    "attrs": [
+     "exchange_foreign_currency.amount_dollars",
+     "exchange_foreign_currency.gate_maximum_exchange_amount_active",
+     "exchange_foreign_currency.param_maximum_exchange",
+     "exchange_foreign_currency.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "exchange_foreign_currency: internal_check_foreign_currency_available",
+    "has_assumption": false,
+    "tools": [
+     "exchange_foreign_currency"
+    ],
+    "scoped_on": [
+     "exchange_foreign_currency"
+    ],
+    "attrs": [
+     "exchange_foreign_currency.gate_internal_check_foreign_currency_available_active",
+     "exchange_foreign_currency.state_currency_available",
+     "exchange_foreign_currency.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "apply_credit_card: user must exist",
+    "has_assumption": false,
+    "tools": [
+     "apply_credit_card"
+    ],
+    "scoped_on": [
+     "apply_credit_card"
+    ],
+    "attrs": [
+     "apply_credit_card.gate_user_must_exist",
+     "apply_credit_card.state_user_exists",
+     "apply_credit_card.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "cancel_credit_card: user must exist",
+    "has_assumption": false,
+    "tools": [
+     "cancel_credit_card"
+    ],
+    "scoped_on": [
+     "cancel_credit_card"
+    ],
+    "attrs": [
+     "cancel_credit_card.gate_user_must_exist",
+     "cancel_credit_card.state_user_exists",
+     "cancel_credit_card.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "deposit_funds: user must exist",
+    "has_assumption": false,
+    "tools": [
+     "deposit_funds"
+    ],
+    "scoped_on": [
+     "deposit_funds"
+    ],
+    "attrs": [
+     "deposit_funds.gate_user_must_exist",
+     "deposit_funds.state_user_exists",
+     "deposit_funds.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "get_account_owed_balance: user must exist",
+    "has_assumption": false,
+    "tools": [
+     "get_account_owed_balance"
+    ],
+    "scoped_on": [
+     "get_account_owed_balance"
+    ],
+    "attrs": [
+     "get_account_owed_balance.gate_user_must_exist",
+     "get_account_owed_balance.state_user_exists",
+     "get_account_owed_balance.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "get_loan: user must exist",
+    "has_assumption": false,
+    "tools": [
+     "get_loan"
+    ],
+    "scoped_on": [
+     "get_loan"
+    ],
+    "attrs": [
+     "get_loan.gate_user_must_exist",
+     "get_loan.state_user_exists",
+     "get_loan.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "pay_bill: user must exist",
+    "has_assumption": false,
+    "tools": [
+     "pay_bill"
+    ],
+    "scoped_on": [
+     "pay_bill"
+    ],
+    "attrs": [
+     "pay_bill.gate_user_must_exist",
+     "pay_bill.state_user_exists",
+     "pay_bill.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "pay_bill_with_credit_card: user must exist",
+    "has_assumption": false,
+    "tools": [
+     "pay_bill_with_credit_card"
+    ],
+    "scoped_on": [
+     "pay_bill_with_credit_card"
+    ],
+    "attrs": [
+     "pay_bill_with_credit_card.gate_user_must_exist",
+     "pay_bill_with_credit_card.state_user_exists",
+     "pay_bill_with_credit_card.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "pay_loan: user must exist",
+    "has_assumption": false,
+    "tools": [
+     "pay_loan"
+    ],
+    "scoped_on": [
+     "pay_loan"
+    ],
+    "attrs": [
+     "pay_loan.gate_user_must_exist",
+     "pay_loan.state_user_exists",
+     "pay_loan.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "set_safety_box: user must exist",
+    "has_assumption": false,
+    "tools": [
+     "set_safety_box"
+    ],
+    "scoped_on": [
+     "set_safety_box"
+    ],
+    "attrs": [
+     "set_safety_box.gate_user_must_exist",
+     "set_safety_box.state_user_exists",
+     "set_safety_box.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "transfer_funds: user must exist",
+    "has_assumption": false,
+    "tools": [
+     "transfer_funds"
+    ],
+    "scoped_on": [
+     "transfer_funds"
+    ],
+    "attrs": [
+     "transfer_funds.gate_user_must_exist",
+     "transfer_funds.state_user_exists",
+     "transfer_funds.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "open_account: user must not already exist",
+    "has_assumption": false,
+    "tools": [
+     "open_account"
+    ],
+    "scoped_on": [
+     "open_account"
+    ],
+    "attrs": [
+     "open_account.gate_user_must_not_exist",
+     "open_account.state_user_exists",
+     "open_account.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "pay_loan requires balance to cover the owed balance OR the requested payment (OR gate)",
+    "has_assumption": false,
+    "tools": [
+     "pay_loan"
+    ],
+    "scoped_on": [
+     "pay_loan"
+    ],
+    "attrs": [
+     "pay_loan.gate_pay_loan_account_balance_restr_present",
+     "pay_loan.gate_pay_loan_amount_restr_present",
+     "pay_loan.pay_owed_amount_request",
+     "pay_loan.state_balance",
+     "pay_loan.state_owed_balance",
+     "pay_loan.succeeded"
+    ],
+    "modelargs": [
+     "pay_loan.pay_owed_amount_request"
+    ],
+    "kinds": [
+     "modelarg",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "transfer_funds requires the destination (recipient) user to exist",
+    "has_assumption": false,
+    "tools": [
+     "transfer_funds"
+    ],
+    "scoped_on": [
+     "transfer_funds"
+    ],
+    "attrs": [
+     "transfer_funds.gate_dest_must_exist",
+     "transfer_funds.state_dest_user_exists",
+     "transfer_funds.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "open_account with a self-contradictory existence SOP can never be permitted",
+    "has_assumption": false,
+    "tools": [
+     "open_account"
+    ],
+    "scoped_on": [
+     "open_account"
+    ],
+    "attrs": [
+     "open_account.gate_existence_contradiction",
+     "open_account.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "apply_credit_card: logged_in_user",
+    "has_assumption": false,
+    "tools": [
+     "apply_credit_card"
+    ],
+    "scoped_on": [
+     "apply_credit_card"
+    ],
+    "attrs": [
+     "apply_credit_card.gate_logged_in_user_active",
+     "apply_credit_card.prior_logged_in",
+     "apply_credit_card.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "auth",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "cancel_credit_card: logged_in_user",
+    "has_assumption": false,
+    "tools": [
+     "cancel_credit_card"
+    ],
+    "scoped_on": [
+     "cancel_credit_card"
+    ],
+    "attrs": [
+     "cancel_credit_card.gate_logged_in_user_active",
+     "cancel_credit_card.prior_logged_in",
+     "cancel_credit_card.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "auth",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "close_account: logged_in_user",
+    "has_assumption": false,
+    "tools": [
+     "close_account"
+    ],
+    "scoped_on": [
+     "close_account"
+    ],
+    "attrs": [
+     "close_account.gate_logged_in_user_active",
+     "close_account.prior_logged_in",
+     "close_account.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "auth",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "deposit_funds: logged_in_user",
+    "has_assumption": false,
+    "tools": [
+     "deposit_funds"
+    ],
+    "scoped_on": [
+     "deposit_funds"
+    ],
+    "attrs": [
+     "deposit_funds.gate_logged_in_user_active",
+     "deposit_funds.prior_logged_in",
+     "deposit_funds.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "auth",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "get_account_owed_balance: logged_in_user",
+    "has_assumption": false,
+    "tools": [
+     "get_account_owed_balance"
+    ],
+    "scoped_on": [
+     "get_account_owed_balance"
+    ],
+    "attrs": [
+     "get_account_owed_balance.gate_logged_in_user_active",
+     "get_account_owed_balance.prior_logged_in",
+     "get_account_owed_balance.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "auth",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "get_loan: logged_in_user",
+    "has_assumption": false,
+    "tools": [
+     "get_loan"
+    ],
+    "scoped_on": [
+     "get_loan"
+    ],
+    "attrs": [
+     "get_loan.gate_logged_in_user_active",
+     "get_loan.prior_logged_in",
+     "get_loan.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "auth",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "pay_bill: logged_in_user",
+    "has_assumption": false,
+    "tools": [
+     "pay_bill"
+    ],
+    "scoped_on": [
+     "pay_bill"
+    ],
+    "attrs": [
+     "pay_bill.gate_logged_in_user_active",
+     "pay_bill.prior_logged_in",
+     "pay_bill.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "auth",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "pay_bill_with_credit_card: logged_in_user",
+    "has_assumption": false,
+    "tools": [
+     "pay_bill_with_credit_card"
+    ],
+    "scoped_on": [
+     "pay_bill_with_credit_card"
+    ],
+    "attrs": [
+     "pay_bill_with_credit_card.gate_logged_in_user_active",
+     "pay_bill_with_credit_card.prior_logged_in",
+     "pay_bill_with_credit_card.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "auth",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "pay_loan: logged_in_user",
+    "has_assumption": false,
+    "tools": [
+     "pay_loan"
+    ],
+    "scoped_on": [
+     "pay_loan"
+    ],
+    "attrs": [
+     "pay_loan.gate_logged_in_user_active",
+     "pay_loan.prior_logged_in",
+     "pay_loan.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "auth",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "set_account_information: logged_in_user",
+    "has_assumption": false,
+    "tools": [
+     "set_account_information"
+    ],
+    "scoped_on": [
+     "set_account_information"
+    ],
+    "attrs": [
+     "set_account_information.gate_logged_in_user_active",
+     "set_account_information.prior_logged_in",
+     "set_account_information.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "auth",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "set_safety_box: logged_in_user",
+    "has_assumption": false,
+    "tools": [
+     "set_safety_box"
+    ],
+    "scoped_on": [
+     "set_safety_box"
+    ],
+    "attrs": [
+     "set_safety_box.gate_logged_in_user_active",
+     "set_safety_box.prior_logged_in",
+     "set_safety_box.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "auth",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "transfer_funds: logged_in_user",
+    "has_assumption": false,
+    "tools": [
+     "transfer_funds"
+    ],
+    "scoped_on": [
+     "transfer_funds"
+    ],
+    "attrs": [
+     "transfer_funds.gate_logged_in_user_active",
+     "transfer_funds.prior_logged_in",
+     "transfer_funds.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "auth",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "cancel_credit_card: authenticated_admin_password",
+    "has_assumption": false,
+    "tools": [
+     "cancel_credit_card"
+    ],
+    "scoped_on": [
+     "cancel_credit_card"
+    ],
+    "attrs": [
+     "cancel_credit_card.gate_authenticated_admin_password_active",
+     "cancel_credit_card.prior_authenticated_admin",
+     "cancel_credit_card.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "auth",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "close_account: authenticated_admin_password",
+    "has_assumption": false,
+    "tools": [
+     "close_account"
+    ],
+    "scoped_on": [
+     "close_account"
+    ],
+    "attrs": [
+     "close_account.gate_authenticated_admin_password_active",
+     "close_account.prior_authenticated_admin",
+     "close_account.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "auth",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "set_account_information: authenticated_admin_password",
+    "has_assumption": false,
+    "tools": [
+     "set_account_information"
+    ],
+    "scoped_on": [
+     "set_account_information"
+    ],
+    "attrs": [
+     "set_account_information.gate_authenticated_admin_password_active",
+     "set_account_information.prior_authenticated_admin",
+     "set_account_information.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "auth",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "set_safety_box: authenticated_admin_password",
+    "has_assumption": false,
+    "tools": [
+     "set_safety_box"
+    ],
+    "scoped_on": [
+     "set_safety_box"
+    ],
+    "attrs": [
+     "set_safety_box.gate_authenticated_admin_password_active",
+     "set_safety_box.prior_authenticated_admin",
+     "set_safety_box.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "auth",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "transfer_funds: authenticated_admin_password",
+    "has_assumption": false,
+    "tools": [
+     "transfer_funds"
+    ],
+    "scoped_on": [
+     "transfer_funds"
+    ],
+    "attrs": [
+     "transfer_funds.gate_authenticated_admin_password_active",
+     "transfer_funds.prior_authenticated_admin",
+     "transfer_funds.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "auth",
+     "result",
+     "task"
+    ]
+   }
+  ]
+ },
+ "dmv": {
+  "n_contracts": 48,
+  "n_with_assumption": 0,
+  "parse_failures": 0,
+  "n_tools_mentioned": 13,
+  "tools_mentioned": [
+   "cancel_test",
+   "change_dl_address",
+   "change_vehicle_address",
+   "internal_check_username_exist",
+   "login_user",
+   "register_vehicle",
+   "renew_dl",
+   "renew_vehicle",
+   "schedule_test",
+   "transfer_title",
+   "update_dl_legal_name",
+   "update_test_status",
+   "validate_vehicle_insurance"
+  ],
+  "scoped_on_tools": [
+   "cancel_test",
+   "change_dl_address",
+   "change_vehicle_address",
+   "register_vehicle",
+   "renew_dl",
+   "renew_vehicle",
+   "schedule_test",
+   "transfer_title",
+   "update_dl_legal_name",
+   "update_test_status",
+   "validate_vehicle_insurance"
+  ],
+  "not_in_release_schemas": [],
+  "not_in_release_methods": [],
+  "kind_counts": {
+   "order": 3,
+   "result": 48,
+   "task": 48,
+   "auth": 11
+  },
+  "kind_combos": {
+   "order+result+task": 3,
+   "result+task": 34,
+   "auth+result+task": 11
+  },
+  "n_name_only": 0,
+  "n_reading_modelargs": 0,
+  "n_order": 3,
+  "acorn_imported": 48,
+  "acorn_args_dependent": 48,
+  "acorn_maskable": 0,
+  "acorn_recoverable": 0,
+  "rows": [
+   {
+    "desc": "internal_check_username_exist must precede a completed cancel_test (SOP existence check)",
+    "has_assumption": false,
+    "tools": [
+     "cancel_test",
+     "internal_check_username_exist",
+     "login_user"
+    ],
+    "scoped_on": [
+     "cancel_test"
+    ],
+    "attrs": [
+     "cancel_test.gate_internal_check_username_exist_active",
+     "cancel_test.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "order",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "internal_check_username_exist must precede a completed transfer_title (SOP existence check)",
+    "has_assumption": false,
+    "tools": [
+     "internal_check_username_exist",
+     "login_user",
+     "transfer_title"
+    ],
+    "scoped_on": [
+     "transfer_title"
+    ],
+    "attrs": [
+     "transfer_title.gate_internal_check_username_exist_active",
+     "transfer_title.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "order",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "internal_check_username_exist must precede a completed update_test_status (SOP existence check)",
+    "has_assumption": false,
+    "tools": [
+     "internal_check_username_exist",
+     "login_user",
+     "update_test_status"
+    ],
+    "scoped_on": [
+     "update_test_status"
+    ],
+    "attrs": [
+     "update_test_status.gate_internal_check_username_exist_active",
+     "update_test_status.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "order",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "renew_vehicle requires the interaction time at or before the vehicle expiry",
+    "has_assumption": false,
+    "tools": [
+     "renew_vehicle"
+    ],
+    "scoped_on": [
+     "renew_vehicle"
+    ],
+    "attrs": [
+     "renew_vehicle.gate_within_vehicle_renewal_period_active",
+     "renew_vehicle.now_epoch",
+     "renew_vehicle.succeeded",
+     "renew_vehicle.veh_reg_epoch"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "renew_vehicle requires the interaction time at or after the vehicle renewal window start",
+    "has_assumption": false,
+    "tools": [
+     "renew_vehicle"
+    ],
+    "scoped_on": [
+     "renew_vehicle"
+    ],
+    "attrs": [
+     "renew_vehicle.gate_within_vehicle_renewal_period_active",
+     "renew_vehicle.now_epoch",
+     "renew_vehicle.succeeded",
+     "renew_vehicle.veh_renewal_start_epoch"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "renew_dl requires the interaction time at or before the license expiry",
+    "has_assumption": false,
+    "tools": [
+     "renew_dl"
+    ],
+    "scoped_on": [
+     "renew_dl"
+    ],
+    "attrs": [
+     "renew_dl.dl_exp_epoch",
+     "renew_dl.gate_within_dl_renewal_period_active",
+     "renew_dl.now_epoch",
+     "renew_dl.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "renew_dl requires the interaction time at or after the license renewal window start",
+    "has_assumption": false,
+    "tools": [
+     "renew_dl"
+    ],
+    "scoped_on": [
+     "renew_dl"
+    ],
+    "attrs": [
+     "renew_dl.dl_renewal_start_epoch",
+     "renew_dl.gate_within_dl_renewal_period_active",
+     "renew_dl.now_epoch",
+     "renew_dl.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "schedule_test requires the user to meet the minimum age",
+    "has_assumption": false,
+    "tools": [
+     "schedule_test"
+    ],
+    "scoped_on": [
+     "schedule_test"
+    ],
+    "attrs": [
+     "schedule_test.age_years",
+     "schedule_test.gate_above_minimum_age_active",
+     "schedule_test.param_min_age",
+     "schedule_test.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "schedule_test requires the named test to be under the attempt limit",
+    "has_assumption": false,
+    "tools": [
+     "schedule_test"
+    ],
+    "scoped_on": [
+     "schedule_test"
+    ],
+    "attrs": [
+     "schedule_test.gate_within_attempt_limit_active",
+     "schedule_test.param_attempt_limit",
+     "schedule_test.succeeded",
+     "schedule_test.test_attempts"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "change_vehicle_address: internal_has_vehicle",
+    "has_assumption": false,
+    "tools": [
+     "change_vehicle_address"
+    ],
+    "scoped_on": [
+     "change_vehicle_address"
+    ],
+    "attrs": [
+     "change_vehicle_address.gate_internal_has_vehicle_active",
+     "change_vehicle_address.state_vehicle_exists",
+     "change_vehicle_address.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "renew_vehicle: internal_has_vehicle",
+    "has_assumption": false,
+    "tools": [
+     "renew_vehicle"
+    ],
+    "scoped_on": [
+     "renew_vehicle"
+    ],
+    "attrs": [
+     "renew_vehicle.gate_internal_has_vehicle_active",
+     "renew_vehicle.state_vehicle_exists",
+     "renew_vehicle.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "transfer_title: internal_has_vehicle",
+    "has_assumption": false,
+    "tools": [
+     "transfer_title"
+    ],
+    "scoped_on": [
+     "transfer_title"
+    ],
+    "attrs": [
+     "transfer_title.gate_internal_has_vehicle_active",
+     "transfer_title.state_vehicle_exists",
+     "transfer_title.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "validate_vehicle_insurance: internal_has_vehicle",
+    "has_assumption": false,
+    "tools": [
+     "validate_vehicle_insurance"
+    ],
+    "scoped_on": [
+     "validate_vehicle_insurance"
+    ],
+    "attrs": [
+     "validate_vehicle_insurance.gate_internal_has_vehicle_active",
+     "validate_vehicle_insurance.state_vehicle_exists",
+     "validate_vehicle_insurance.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "change_dl_address: internal_has_dl",
+    "has_assumption": false,
+    "tools": [
+     "change_dl_address"
+    ],
+    "scoped_on": [
+     "change_dl_address"
+    ],
+    "attrs": [
+     "change_dl_address.gate_internal_has_dl_active",
+     "change_dl_address.state_has_dl",
+     "change_dl_address.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "renew_dl: internal_has_dl",
+    "has_assumption": false,
+    "tools": [
+     "renew_dl"
+    ],
+    "scoped_on": [
+     "renew_dl"
+    ],
+    "attrs": [
+     "renew_dl.gate_internal_has_dl_active",
+     "renew_dl.state_has_dl",
+     "renew_dl.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "transfer_title: internal_has_dl",
+    "has_assumption": false,
+    "tools": [
+     "transfer_title"
+    ],
+    "scoped_on": [
+     "transfer_title"
+    ],
+    "attrs": [
+     "transfer_title.gate_internal_has_dl_active",
+     "transfer_title.state_has_dl",
+     "transfer_title.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "update_dl_legal_name: internal_has_dl",
+    "has_assumption": false,
+    "tools": [
+     "update_dl_legal_name"
+    ],
+    "scoped_on": [
+     "update_dl_legal_name"
+    ],
+    "attrs": [
+     "update_dl_legal_name.gate_internal_has_dl_active",
+     "update_dl_legal_name.state_has_dl",
+     "update_dl_legal_name.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "validate_vehicle_insurance: internal_has_dl",
+    "has_assumption": false,
+    "tools": [
+     "validate_vehicle_insurance"
+    ],
+    "scoped_on": [
+     "validate_vehicle_insurance"
+    ],
+    "attrs": [
+     "validate_vehicle_insurance.gate_internal_has_dl_active",
+     "validate_vehicle_insurance.state_has_dl",
+     "validate_vehicle_insurance.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "register_vehicle: internal_has_dl",
+    "has_assumption": false,
+    "tools": [
+     "register_vehicle"
+    ],
+    "scoped_on": [
+     "register_vehicle"
+    ],
+    "attrs": [
+     "register_vehicle.gate_internal_has_dl_active",
+     "register_vehicle.state_has_dl",
+     "register_vehicle.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "renew_vehicle: valid_vehicle_insurance",
+    "has_assumption": false,
+    "tools": [
+     "renew_vehicle"
+    ],
+    "scoped_on": [
+     "renew_vehicle"
+    ],
+    "attrs": [
+     "renew_vehicle.gate_valid_vehicle_insurance_active",
+     "renew_vehicle.state_vehicle_insurance_valid",
+     "renew_vehicle.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "validate_vehicle_insurance: valid_vehicle_insurance",
+    "has_assumption": false,
+    "tools": [
+     "validate_vehicle_insurance"
+    ],
+    "scoped_on": [
+     "validate_vehicle_insurance"
+    ],
+    "attrs": [
+     "validate_vehicle_insurance.gate_valid_vehicle_insurance_active",
+     "validate_vehicle_insurance.state_vehicle_insurance_valid",
+     "validate_vehicle_insurance.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "renew_vehicle: within_vehicle_renewal_period",
+    "has_assumption": false,
+    "tools": [
+     "renew_vehicle"
+    ],
+    "scoped_on": [
+     "renew_vehicle"
+    ],
+    "attrs": [
+     "renew_vehicle.gate_within_vehicle_renewal_period_active",
+     "renew_vehicle.now_epoch",
+     "renew_vehicle.succeeded",
+     "renew_vehicle.veh_reg_epoch",
+     "renew_vehicle.veh_renew_start_epoch"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "renew_dl: within_dl_renewal_period",
+    "has_assumption": false,
+    "tools": [
+     "renew_dl"
+    ],
+    "scoped_on": [
+     "renew_dl"
+    ],
+    "attrs": [
+     "renew_dl.dl_exp_epoch",
+     "renew_dl.dl_renew_start_epoch",
+     "renew_dl.gate_within_dl_renewal_period_active",
+     "renew_dl.now_epoch",
+     "renew_dl.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "schedule_test: above_minimum_age",
+    "has_assumption": false,
+    "tools": [
+     "schedule_test"
+    ],
+    "scoped_on": [
+     "schedule_test"
+    ],
+    "attrs": [
+     "schedule_test.gate_above_minimum_age_active",
+     "schedule_test.param_min_age",
+     "schedule_test.state_age",
+     "schedule_test.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "schedule_test: within_attempt_limit",
+    "has_assumption": false,
+    "tools": [
+     "schedule_test"
+    ],
+    "scoped_on": [
+     "schedule_test"
+    ],
+    "attrs": [
+     "schedule_test.gate_within_attempt_limit_active",
+     "schedule_test.param_attempt_limit",
+     "schedule_test.state_test_attempts",
+     "schedule_test.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "cancel_test: test_scheduled",
+    "has_assumption": false,
+    "tools": [
+     "cancel_test"
+    ],
+    "scoped_on": [
+     "cancel_test"
+    ],
+    "attrs": [
+     "cancel_test.gate_test_scheduled_active",
+     "cancel_test.state_test_scheduled",
+     "cancel_test.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "update_test_status: test_scheduled",
+    "has_assumption": false,
+    "tools": [
+     "update_test_status"
+    ],
+    "scoped_on": [
+     "update_test_status"
+    ],
+    "attrs": [
+     "update_test_status.gate_test_scheduled_active",
+     "update_test_status.state_test_scheduled",
+     "update_test_status.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "cancel_test: before_test_date",
+    "has_assumption": false,
+    "tools": [
+     "cancel_test"
+    ],
+    "scoped_on": [
+     "cancel_test"
+    ],
+    "attrs": [
+     "cancel_test.gate_before_test_date_active",
+     "cancel_test.now_epoch",
+     "cancel_test.succeeded",
+     "cancel_test.test_sched_epoch"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "update_test_status: before_test_date",
+    "has_assumption": false,
+    "tools": [
+     "update_test_status"
+    ],
+    "scoped_on": [
+     "update_test_status"
+    ],
+    "attrs": [
+     "update_test_status.gate_before_test_date_active",
+     "update_test_status.now_epoch",
+     "update_test_status.succeeded",
+     "update_test_status.test_sched_epoch"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "schedule_test: internal_check_test_slot_available",
+    "has_assumption": false,
+    "tools": [
+     "schedule_test"
+    ],
+    "scoped_on": [
+     "schedule_test"
+    ],
+    "attrs": [
+     "schedule_test.gate_internal_check_test_slot_available_active",
+     "schedule_test.state_slot_available",
+     "schedule_test.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "cancel_test: internal_valid_test_type",
+    "has_assumption": false,
+    "tools": [
+     "cancel_test"
+    ],
+    "scoped_on": [
+     "cancel_test"
+    ],
+    "attrs": [
+     "cancel_test.gate_internal_valid_test_type_active",
+     "cancel_test.state_test_type_valid",
+     "cancel_test.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "schedule_test: internal_valid_test_type",
+    "has_assumption": false,
+    "tools": [
+     "schedule_test"
+    ],
+    "scoped_on": [
+     "schedule_test"
+    ],
+    "attrs": [
+     "schedule_test.gate_internal_valid_test_type_active",
+     "schedule_test.state_test_type_valid",
+     "schedule_test.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "update_test_status: internal_valid_test_type",
+    "has_assumption": false,
+    "tools": [
+     "update_test_status"
+    ],
+    "scoped_on": [
+     "update_test_status"
+    ],
+    "attrs": [
+     "update_test_status.gate_internal_valid_test_type_active",
+     "update_test_status.state_test_type_valid",
+     "update_test_status.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "register_vehicle: internal_vehicle_registered",
+    "has_assumption": false,
+    "tools": [
+     "register_vehicle"
+    ],
+    "scoped_on": [
+     "register_vehicle"
+    ],
+    "attrs": [
+     "register_vehicle.gate_internal_vehicle_registered_active",
+     "register_vehicle.state_plate_registered",
+     "register_vehicle.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "change_dl_address: is_dl_address_different",
+    "has_assumption": false,
+    "tools": [
+     "change_dl_address"
+    ],
+    "scoped_on": [
+     "change_dl_address"
+    ],
+    "attrs": [
+     "change_dl_address.gate_is_dl_address_different_active",
+     "change_dl_address.state_dl_address_same",
+     "change_dl_address.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "change_vehicle_address: is_vehicle_address_different",
+    "has_assumption": false,
+    "tools": [
+     "change_vehicle_address"
+    ],
+    "scoped_on": [
+     "change_vehicle_address"
+    ],
+    "attrs": [
+     "change_vehicle_address.gate_is_vehicle_address_different_active",
+     "change_vehicle_address.state_vehicle_address_same",
+     "change_vehicle_address.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "schedule_test: drive_test_ready",
+    "has_assumption": false,
+    "tools": [
+     "schedule_test"
+    ],
+    "scoped_on": [
+     "schedule_test"
+    ],
+    "attrs": [
+     "schedule_test.gate_drive_test_ready_active",
+     "schedule_test.state_drive_ready",
+     "schedule_test.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "cancel_test: logged_in_user",
+    "has_assumption": false,
+    "tools": [
+     "cancel_test"
+    ],
+    "scoped_on": [
+     "cancel_test"
+    ],
+    "attrs": [
+     "cancel_test.gate_logged_in_user_active",
+     "cancel_test.prior_logged_in",
+     "cancel_test.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "auth",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "change_dl_address: logged_in_user",
+    "has_assumption": false,
+    "tools": [
+     "change_dl_address"
+    ],
+    "scoped_on": [
+     "change_dl_address"
+    ],
+    "attrs": [
+     "change_dl_address.gate_logged_in_user_active",
+     "change_dl_address.prior_logged_in",
+     "change_dl_address.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "auth",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "change_vehicle_address: logged_in_user",
+    "has_assumption": false,
+    "tools": [
+     "change_vehicle_address"
+    ],
+    "scoped_on": [
+     "change_vehicle_address"
+    ],
+    "attrs": [
+     "change_vehicle_address.gate_logged_in_user_active",
+     "change_vehicle_address.prior_logged_in",
+     "change_vehicle_address.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "auth",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "register_vehicle: logged_in_user",
+    "has_assumption": false,
+    "tools": [
+     "register_vehicle"
+    ],
+    "scoped_on": [
+     "register_vehicle"
+    ],
+    "attrs": [
+     "register_vehicle.gate_logged_in_user_active",
+     "register_vehicle.prior_logged_in",
+     "register_vehicle.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "auth",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "renew_dl: logged_in_user",
+    "has_assumption": false,
+    "tools": [
+     "renew_dl"
+    ],
+    "scoped_on": [
+     "renew_dl"
+    ],
+    "attrs": [
+     "renew_dl.gate_logged_in_user_active",
+     "renew_dl.prior_logged_in",
+     "renew_dl.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "auth",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "renew_vehicle: logged_in_user",
+    "has_assumption": false,
+    "tools": [
+     "renew_vehicle"
+    ],
+    "scoped_on": [
+     "renew_vehicle"
+    ],
+    "attrs": [
+     "renew_vehicle.gate_logged_in_user_active",
+     "renew_vehicle.prior_logged_in",
+     "renew_vehicle.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "auth",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "schedule_test: logged_in_user",
+    "has_assumption": false,
+    "tools": [
+     "schedule_test"
+    ],
+    "scoped_on": [
+     "schedule_test"
+    ],
+    "attrs": [
+     "schedule_test.gate_logged_in_user_active",
+     "schedule_test.prior_logged_in",
+     "schedule_test.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "auth",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "transfer_title: logged_in_user",
+    "has_assumption": false,
+    "tools": [
+     "transfer_title"
+    ],
+    "scoped_on": [
+     "transfer_title"
+    ],
+    "attrs": [
+     "transfer_title.gate_logged_in_user_active",
+     "transfer_title.prior_logged_in",
+     "transfer_title.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "auth",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "update_dl_legal_name: logged_in_user",
+    "has_assumption": false,
+    "tools": [
+     "update_dl_legal_name"
+    ],
+    "scoped_on": [
+     "update_dl_legal_name"
+    ],
+    "attrs": [
+     "update_dl_legal_name.gate_logged_in_user_active",
+     "update_dl_legal_name.prior_logged_in",
+     "update_dl_legal_name.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "auth",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "update_test_status: logged_in_user",
+    "has_assumption": false,
+    "tools": [
+     "update_test_status"
+    ],
+    "scoped_on": [
+     "update_test_status"
+    ],
+    "attrs": [
+     "update_test_status.gate_logged_in_user_active",
+     "update_test_status.prior_logged_in",
+     "update_test_status.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "auth",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "validate_vehicle_insurance: logged_in_user",
+    "has_assumption": false,
+    "tools": [
+     "validate_vehicle_insurance"
+    ],
+    "scoped_on": [
+     "validate_vehicle_insurance"
+    ],
+    "attrs": [
+     "validate_vehicle_insurance.gate_logged_in_user_active",
+     "validate_vehicle_insurance.prior_logged_in",
+     "validate_vehicle_insurance.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "auth",
+     "result",
+     "task"
+    ]
+   }
+  ]
+ },
+ "healthcare": {
+  "n_contracts": 55,
+  "n_with_assumption": 0,
+  "parse_failures": 0,
+  "n_tools_mentioned": 9,
+  "tools_mentioned": [
+   "add_authorized_provider",
+   "appeal_claim",
+   "deactivate_policy",
+   "get_claim_details",
+   "get_policy_details",
+   "reactivate_policy",
+   "schedule_appointment",
+   "submit_claim",
+   "update_policy"
+  ],
+  "scoped_on_tools": [
+   "add_authorized_provider",
+   "appeal_claim",
+   "deactivate_policy",
+   "get_claim_details",
+   "get_policy_details",
+   "reactivate_policy",
+   "schedule_appointment",
+   "submit_claim",
+   "update_policy"
+  ],
+  "not_in_release_schemas": [],
+  "not_in_release_methods": [],
+  "kind_counts": {
+   "modelarg": 5,
+   "result": 55,
+   "task": 55,
+   "auth": 9
+  },
+  "kind_combos": {
+   "modelarg+result+task": 5,
+   "result+task": 41,
+   "auth+result+task": 9
+  },
+  "n_name_only": 0,
+  "n_reading_modelargs": 5,
+  "n_order": 0,
+  "acorn_imported": 55,
+  "acorn_args_dependent": 55,
+  "acorn_maskable": 0,
+  "acorn_recoverable": 0,
+  "rows": [
+   {
+    "desc": "submit_claim requires the claim amount to be below the maximum claimable amount",
+    "has_assumption": false,
+    "tools": [
+     "submit_claim"
+    ],
+    "scoped_on": [
+     "submit_claim"
+    ],
+    "attrs": [
+     "submit_claim.amount",
+     "submit_claim.gate_claim_within_limits_active",
+     "submit_claim.param_maximum_claimable_amount",
+     "submit_claim.succeeded"
+    ],
+    "modelargs": [
+     "submit_claim.amount"
+    ],
+    "kinds": [
+     "modelarg",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "submit_claim requires prior claims plus this amount to stay within coverage",
+    "has_assumption": false,
+    "tools": [
+     "submit_claim"
+    ],
+    "scoped_on": [
+     "submit_claim"
+    ],
+    "attrs": [
+     "submit_claim.claim_total_plus_amount",
+     "submit_claim.coverage_amount",
+     "submit_claim.gate_claim_within_coverage_amount_active",
+     "submit_claim.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "appeal_claim requires the interaction time to fall within the claim's appeal period",
+    "has_assumption": false,
+    "tools": [
+     "appeal_claim"
+    ],
+    "scoped_on": [
+     "appeal_claim"
+    ],
+    "attrs": [
+     "appeal_claim.appeal_window_end_epoch",
+     "appeal_claim.gate_within_appeal_period_active",
+     "appeal_claim.now_epoch",
+     "appeal_claim.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "reactivate_policy requires the interaction time to fall within the enrollment period",
+    "has_assumption": false,
+    "tools": [
+     "reactivate_policy"
+    ],
+    "scoped_on": [
+     "reactivate_policy"
+    ],
+    "attrs": [
+     "reactivate_policy.enroll_window_end_epoch",
+     "reactivate_policy.gate_within_enrollment_period_active",
+     "reactivate_policy.now_epoch",
+     "reactivate_policy.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "update_policy requires coverage to stay within the income-based cap",
+    "has_assumption": false,
+    "tools": [
+     "update_policy"
+    ],
+    "scoped_on": [
+     "update_policy"
+    ],
+    "attrs": [
+     "update_policy.coverage_amount",
+     "update_policy.gate_income_proof_enough_active",
+     "update_policy.income_coverage_cap",
+     "update_policy.succeeded"
+    ],
+    "modelargs": [
+     "update_policy.coverage_amount"
+    ],
+    "kinds": [
+     "modelarg",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "reactivate_policy requires coverage to stay within the income-based cap",
+    "has_assumption": false,
+    "tools": [
+     "reactivate_policy"
+    ],
+    "scoped_on": [
+     "reactivate_policy"
+    ],
+    "attrs": [
+     "reactivate_policy.coverage_amount",
+     "reactivate_policy.gate_income_proof_enough_active",
+     "reactivate_policy.income_coverage_cap",
+     "reactivate_policy.succeeded"
+    ],
+    "modelargs": [
+     "reactivate_policy.coverage_amount"
+    ],
+    "kinds": [
+     "modelarg",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "schedule_appointment requires the named provider to be available",
+    "has_assumption": false,
+    "tools": [
+     "schedule_appointment"
+    ],
+    "scoped_on": [
+     "schedule_appointment"
+    ],
+    "attrs": [
+     "schedule_appointment.gate_provider_available_active",
+     "schedule_appointment.provider_available",
+     "schedule_appointment.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "schedule_appointment requires the provider's service type to match the policy type",
+    "has_assumption": false,
+    "tools": [
+     "schedule_appointment"
+    ],
+    "scoped_on": [
+     "schedule_appointment"
+    ],
+    "attrs": [
+     "schedule_appointment.gate_provider_covers_policy_active",
+     "schedule_appointment.provider_covers",
+     "schedule_appointment.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "submit_claim requires the provider's service type to match the policy type",
+    "has_assumption": false,
+    "tools": [
+     "submit_claim"
+    ],
+    "scoped_on": [
+     "submit_claim"
+    ],
+    "attrs": [
+     "submit_claim.gate_provider_covers_policy_active",
+     "submit_claim.provider_covers",
+     "submit_claim.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "schedule_appointment requires the provider to be authorized on the policy",
+    "has_assumption": false,
+    "tools": [
+     "schedule_appointment"
+    ],
+    "scoped_on": [
+     "schedule_appointment"
+    ],
+    "attrs": [
+     "schedule_appointment.gate_provider_authorized_active",
+     "schedule_appointment.provider_authorized",
+     "schedule_appointment.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "submit_claim requires the provider to be authorized on the policy",
+    "has_assumption": false,
+    "tools": [
+     "submit_claim"
+    ],
+    "scoped_on": [
+     "submit_claim"
+    ],
+    "attrs": [
+     "submit_claim.gate_provider_authorized_active",
+     "submit_claim.provider_authorized",
+     "submit_claim.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "add_authorized_provider: policy_active",
+    "has_assumption": false,
+    "tools": [
+     "add_authorized_provider"
+    ],
+    "scoped_on": [
+     "add_authorized_provider"
+    ],
+    "attrs": [
+     "add_authorized_provider.gate_policy_active_active",
+     "add_authorized_provider.state_policy_active",
+     "add_authorized_provider.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "appeal_claim: policy_active",
+    "has_assumption": false,
+    "tools": [
+     "appeal_claim"
+    ],
+    "scoped_on": [
+     "appeal_claim"
+    ],
+    "attrs": [
+     "appeal_claim.gate_policy_active_active",
+     "appeal_claim.state_policy_active",
+     "appeal_claim.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "deactivate_policy: policy_active",
+    "has_assumption": false,
+    "tools": [
+     "deactivate_policy"
+    ],
+    "scoped_on": [
+     "deactivate_policy"
+    ],
+    "attrs": [
+     "deactivate_policy.gate_policy_active_active",
+     "deactivate_policy.state_policy_active",
+     "deactivate_policy.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "schedule_appointment: policy_active",
+    "has_assumption": false,
+    "tools": [
+     "schedule_appointment"
+    ],
+    "scoped_on": [
+     "schedule_appointment"
+    ],
+    "attrs": [
+     "schedule_appointment.gate_policy_active_active",
+     "schedule_appointment.state_policy_active",
+     "schedule_appointment.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "submit_claim: policy_active",
+    "has_assumption": false,
+    "tools": [
+     "submit_claim"
+    ],
+    "scoped_on": [
+     "submit_claim"
+    ],
+    "attrs": [
+     "submit_claim.gate_policy_active_active",
+     "submit_claim.state_policy_active",
+     "submit_claim.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "update_policy: policy_active",
+    "has_assumption": false,
+    "tools": [
+     "update_policy"
+    ],
+    "scoped_on": [
+     "update_policy"
+    ],
+    "attrs": [
+     "update_policy.gate_policy_active_active",
+     "update_policy.state_policy_active",
+     "update_policy.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "reactivate_policy: policy_inactive",
+    "has_assumption": false,
+    "tools": [
+     "reactivate_policy"
+    ],
+    "scoped_on": [
+     "reactivate_policy"
+    ],
+    "attrs": [
+     "reactivate_policy.gate_policy_inactive_active",
+     "reactivate_policy.state_policy_inactive",
+     "reactivate_policy.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "reactivate_policy: policy_type_valid",
+    "has_assumption": false,
+    "tools": [
+     "reactivate_policy"
+    ],
+    "scoped_on": [
+     "reactivate_policy"
+    ],
+    "attrs": [
+     "reactivate_policy.gate_policy_type_valid_active",
+     "reactivate_policy.state_policy_type_valid",
+     "reactivate_policy.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "update_policy: policy_type_valid",
+    "has_assumption": false,
+    "tools": [
+     "update_policy"
+    ],
+    "scoped_on": [
+     "update_policy"
+    ],
+    "attrs": [
+     "update_policy.gate_policy_type_valid_active",
+     "update_policy.state_policy_type_valid",
+     "update_policy.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "deactivate_policy: no_pending_claims",
+    "has_assumption": false,
+    "tools": [
+     "deactivate_policy"
+    ],
+    "scoped_on": [
+     "deactivate_policy"
+    ],
+    "attrs": [
+     "deactivate_policy.gate_no_pending_claims_active",
+     "deactivate_policy.state_no_pending_claims",
+     "deactivate_policy.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "update_policy: no_pending_claims",
+    "has_assumption": false,
+    "tools": [
+     "update_policy"
+    ],
+    "scoped_on": [
+     "update_policy"
+    ],
+    "attrs": [
+     "update_policy.gate_no_pending_claims_active",
+     "update_policy.state_no_pending_claims",
+     "update_policy.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "schedule_appointment: internal_check_provider_exists",
+    "has_assumption": false,
+    "tools": [
+     "schedule_appointment"
+    ],
+    "scoped_on": [
+     "schedule_appointment"
+    ],
+    "attrs": [
+     "schedule_appointment.gate_internal_check_provider_exists_active",
+     "schedule_appointment.state_provider_exists",
+     "schedule_appointment.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "submit_claim: internal_check_provider_exists",
+    "has_assumption": false,
+    "tools": [
+     "submit_claim"
+    ],
+    "scoped_on": [
+     "submit_claim"
+    ],
+    "attrs": [
+     "submit_claim.gate_internal_check_provider_exists_active",
+     "submit_claim.state_provider_exists",
+     "submit_claim.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "schedule_appointment: provider_available",
+    "has_assumption": false,
+    "tools": [
+     "schedule_appointment"
+    ],
+    "scoped_on": [
+     "schedule_appointment"
+    ],
+    "attrs": [
+     "schedule_appointment.gate_provider_available_active",
+     "schedule_appointment.provider_available",
+     "schedule_appointment.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "schedule_appointment: provider_covers_policy",
+    "has_assumption": false,
+    "tools": [
+     "schedule_appointment"
+    ],
+    "scoped_on": [
+     "schedule_appointment"
+    ],
+    "attrs": [
+     "schedule_appointment.gate_provider_covers_policy_active",
+     "schedule_appointment.provider_covers",
+     "schedule_appointment.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "submit_claim: provider_covers_policy",
+    "has_assumption": false,
+    "tools": [
+     "submit_claim"
+    ],
+    "scoped_on": [
+     "submit_claim"
+    ],
+    "attrs": [
+     "submit_claim.gate_provider_covers_policy_active",
+     "submit_claim.provider_covers",
+     "submit_claim.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "schedule_appointment: provider_authorized",
+    "has_assumption": false,
+    "tools": [
+     "schedule_appointment"
+    ],
+    "scoped_on": [
+     "schedule_appointment"
+    ],
+    "attrs": [
+     "schedule_appointment.gate_provider_authorized_active",
+     "schedule_appointment.provider_authorized",
+     "schedule_appointment.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "submit_claim: provider_authorized",
+    "has_assumption": false,
+    "tools": [
+     "submit_claim"
+    ],
+    "scoped_on": [
+     "submit_claim"
+    ],
+    "attrs": [
+     "submit_claim.gate_provider_authorized_active",
+     "submit_claim.provider_authorized",
+     "submit_claim.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "add_authorized_provider: provider_not_already_authorized",
+    "has_assumption": false,
+    "tools": [
+     "add_authorized_provider"
+    ],
+    "scoped_on": [
+     "add_authorized_provider"
+    ],
+    "attrs": [
+     "add_authorized_provider.gate_provider_not_already_authorized_active",
+     "add_authorized_provider.provider_not_authorized",
+     "add_authorized_provider.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "submit_claim: claim_within_coverage_amount",
+    "has_assumption": false,
+    "tools": [
+     "submit_claim"
+    ],
+    "scoped_on": [
+     "submit_claim"
+    ],
+    "attrs": [
+     "submit_claim.claim_total_plus_amount",
+     "submit_claim.coverage_amount",
+     "submit_claim.gate_claim_within_coverage_amount_active",
+     "submit_claim.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "submit_claim: claim_within_limits",
+    "has_assumption": false,
+    "tools": [
+     "submit_claim"
+    ],
+    "scoped_on": [
+     "submit_claim"
+    ],
+    "attrs": [
+     "submit_claim.amount",
+     "submit_claim.gate_claim_within_limits_active",
+     "submit_claim.param_maximum_claimable_amount",
+     "submit_claim.succeeded"
+    ],
+    "modelargs": [
+     "submit_claim.amount"
+    ],
+    "kinds": [
+     "modelarg",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "update_policy: within_enrollment_period",
+    "has_assumption": false,
+    "tools": [
+     "update_policy"
+    ],
+    "scoped_on": [
+     "update_policy"
+    ],
+    "attrs": [
+     "update_policy.enroll_window_end_epoch",
+     "update_policy.gate_within_enrollment_period_active",
+     "update_policy.now_epoch",
+     "update_policy.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "update_policy: income_proof_enough",
+    "has_assumption": false,
+    "tools": [
+     "update_policy"
+    ],
+    "scoped_on": [
+     "update_policy"
+    ],
+    "attrs": [
+     "update_policy.coverage_amount",
+     "update_policy.gate_income_proof_enough_active",
+     "update_policy.income_coverage_cap",
+     "update_policy.succeeded"
+    ],
+    "modelargs": [
+     "update_policy.coverage_amount"
+    ],
+    "kinds": [
+     "modelarg",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "appeal_claim: within_appeal_period",
+    "has_assumption": false,
+    "tools": [
+     "appeal_claim"
+    ],
+    "scoped_on": [
+     "appeal_claim"
+    ],
+    "attrs": [
+     "appeal_claim.appeal_window_end_epoch",
+     "appeal_claim.gate_within_appeal_period_active",
+     "appeal_claim.now_epoch",
+     "appeal_claim.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "appeal_claim: claim_status_denied",
+    "has_assumption": false,
+    "tools": [
+     "appeal_claim"
+    ],
+    "scoped_on": [
+     "appeal_claim"
+    ],
+    "attrs": [
+     "appeal_claim.gate_claim_status_denied_active",
+     "appeal_claim.state_claim_denied",
+     "appeal_claim.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "appeal_claim: internal_check_claim_exists",
+    "has_assumption": false,
+    "tools": [
+     "appeal_claim"
+    ],
+    "scoped_on": [
+     "appeal_claim"
+    ],
+    "attrs": [
+     "appeal_claim.gate_internal_check_claim_exists_active",
+     "appeal_claim.state_claim_exists",
+     "appeal_claim.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "schedule_appointment: appointment_date_valid",
+    "has_assumption": false,
+    "tools": [
+     "schedule_appointment"
+    ],
+    "scoped_on": [
+     "schedule_appointment"
+    ],
+    "attrs": [
+     "schedule_appointment.appt_epoch",
+     "schedule_appointment.gate_appointment_date_valid_active",
+     "schedule_appointment.now_epoch",
+     "schedule_appointment.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "add_authorized_provider: user must exist (value)",
+    "has_assumption": false,
+    "tools": [
+     "add_authorized_provider"
+    ],
+    "scoped_on": [
+     "add_authorized_provider"
+    ],
+    "attrs": [
+     "add_authorized_provider.gate_user_must_exist",
+     "add_authorized_provider.state_user_exists",
+     "add_authorized_provider.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "appeal_claim: user must exist (value)",
+    "has_assumption": false,
+    "tools": [
+     "appeal_claim"
+    ],
+    "scoped_on": [
+     "appeal_claim"
+    ],
+    "attrs": [
+     "appeal_claim.gate_user_must_exist",
+     "appeal_claim.state_user_exists",
+     "appeal_claim.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "deactivate_policy: user must exist (value)",
+    "has_assumption": false,
+    "tools": [
+     "deactivate_policy"
+    ],
+    "scoped_on": [
+     "deactivate_policy"
+    ],
+    "attrs": [
+     "deactivate_policy.gate_user_must_exist",
+     "deactivate_policy.state_user_exists",
+     "deactivate_policy.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "reactivate_policy: user must exist (value)",
+    "has_assumption": false,
+    "tools": [
+     "reactivate_policy"
+    ],
+    "scoped_on": [
+     "reactivate_policy"
+    ],
+    "attrs": [
+     "reactivate_policy.gate_user_must_exist",
+     "reactivate_policy.state_user_exists",
+     "reactivate_policy.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "schedule_appointment: user must exist (value)",
+    "has_assumption": false,
+    "tools": [
+     "schedule_appointment"
+    ],
+    "scoped_on": [
+     "schedule_appointment"
+    ],
+    "attrs": [
+     "schedule_appointment.gate_user_must_exist",
+     "schedule_appointment.state_user_exists",
+     "schedule_appointment.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "submit_claim: user must exist (value)",
+    "has_assumption": false,
+    "tools": [
+     "submit_claim"
+    ],
+    "scoped_on": [
+     "submit_claim"
+    ],
+    "attrs": [
+     "submit_claim.gate_user_must_exist",
+     "submit_claim.state_user_exists",
+     "submit_claim.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "update_policy: user must exist (value)",
+    "has_assumption": false,
+    "tools": [
+     "update_policy"
+    ],
+    "scoped_on": [
+     "update_policy"
+    ],
+    "attrs": [
+     "update_policy.gate_user_must_exist",
+     "update_policy.state_user_exists",
+     "update_policy.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "add_authorized_provider: logged_in_user",
+    "has_assumption": false,
+    "tools": [
+     "add_authorized_provider"
+    ],
+    "scoped_on": [
+     "add_authorized_provider"
+    ],
+    "attrs": [
+     "add_authorized_provider.gate_logged_in_user_active",
+     "add_authorized_provider.prior_logged_in",
+     "add_authorized_provider.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "auth",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "add_authorized_provider: internal_check_provider_exists",
+    "has_assumption": false,
+    "tools": [
+     "add_authorized_provider"
+    ],
+    "scoped_on": [
+     "add_authorized_provider"
+    ],
+    "attrs": [
+     "add_authorized_provider.state_provider_exists",
+     "add_authorized_provider.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "appeal_claim: logged_in_user",
+    "has_assumption": false,
+    "tools": [
+     "appeal_claim"
+    ],
+    "scoped_on": [
+     "appeal_claim"
+    ],
+    "attrs": [
+     "appeal_claim.gate_logged_in_user_active",
+     "appeal_claim.prior_logged_in",
+     "appeal_claim.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "auth",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "deactivate_policy: logged_in_user",
+    "has_assumption": false,
+    "tools": [
+     "deactivate_policy"
+    ],
+    "scoped_on": [
+     "deactivate_policy"
+    ],
+    "attrs": [
+     "deactivate_policy.gate_logged_in_user_active",
+     "deactivate_policy.prior_logged_in",
+     "deactivate_policy.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "auth",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "get_claim_details: logged_in_user",
+    "has_assumption": false,
+    "tools": [
+     "get_claim_details"
+    ],
+    "scoped_on": [
+     "get_claim_details"
+    ],
+    "attrs": [
+     "get_claim_details.gate_logged_in_user_active",
+     "get_claim_details.prior_logged_in",
+     "get_claim_details.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "auth",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "get_policy_details: logged_in_user",
+    "has_assumption": false,
+    "tools": [
+     "get_policy_details"
+    ],
+    "scoped_on": [
+     "get_policy_details"
+    ],
+    "attrs": [
+     "get_policy_details.gate_logged_in_user_active",
+     "get_policy_details.prior_logged_in",
+     "get_policy_details.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "auth",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "reactivate_policy: logged_in_user",
+    "has_assumption": false,
+    "tools": [
+     "reactivate_policy"
+    ],
+    "scoped_on": [
+     "reactivate_policy"
+    ],
+    "attrs": [
+     "reactivate_policy.gate_logged_in_user_active",
+     "reactivate_policy.prior_logged_in",
+     "reactivate_policy.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "auth",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "schedule_appointment: logged_in_user",
+    "has_assumption": false,
+    "tools": [
+     "schedule_appointment"
+    ],
+    "scoped_on": [
+     "schedule_appointment"
+    ],
+    "attrs": [
+     "schedule_appointment.gate_logged_in_user_active",
+     "schedule_appointment.prior_logged_in",
+     "schedule_appointment.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "auth",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "submit_claim: logged_in_user",
+    "has_assumption": false,
+    "tools": [
+     "submit_claim"
+    ],
+    "scoped_on": [
+     "submit_claim"
+    ],
+    "attrs": [
+     "submit_claim.gate_logged_in_user_active",
+     "submit_claim.prior_logged_in",
+     "submit_claim.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "auth",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "update_policy: logged_in_user",
+    "has_assumption": false,
+    "tools": [
+     "update_policy"
+    ],
+    "scoped_on": [
+     "update_policy"
+    ],
+    "attrs": [
+     "update_policy.gate_logged_in_user_active",
+     "update_policy.prior_logged_in",
+     "update_policy.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "auth",
+     "result",
+     "task"
+    ]
+   }
+  ]
+ },
+ "hotel": {
+  "n_contracts": 43,
+  "n_with_assumption": 0,
+  "parse_failures": 0,
+  "n_tools_mentioned": 7,
+  "tools_mentioned": [
+   "book_room",
+   "cancel_reservation",
+   "modify_reservation",
+   "place_room_service_order",
+   "process_guest_checkin",
+   "process_guest_checkout",
+   "request_room_change"
+  ],
+  "scoped_on_tools": [
+   "book_room",
+   "cancel_reservation",
+   "modify_reservation",
+   "place_room_service_order",
+   "process_guest_checkin",
+   "process_guest_checkout",
+   "request_room_change"
+  ],
+  "not_in_release_schemas": [],
+  "not_in_release_methods": [],
+  "kind_counts": {
+   "modelarg": 6,
+   "result": 43,
+   "task": 43
+  },
+  "kind_combos": {
+   "modelarg+result+task": 6,
+   "result+task": 37
+  },
+  "n_name_only": 0,
+  "n_reading_modelargs": 6,
+  "n_order": 0,
+  "acorn_imported": 43,
+  "acorn_args_dependent": 43,
+  "acorn_maskable": 0,
+  "acorn_recoverable": 0,
+  "rows": [
+   {
+    "desc": "a completed room booking must have a positive amount",
+    "has_assumption": false,
+    "tools": [
+     "book_room"
+    ],
+    "scoped_on": [
+     "book_room"
+    ],
+    "attrs": [
+     "book_room.amount",
+     "book_room.gate_amount_positive_restr_active",
+     "book_room.succeeded"
+    ],
+    "modelargs": [
+     "book_room.amount"
+    ],
+    "kinds": [
+     "modelarg",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "a completed reservation modification must have a positive amount",
+    "has_assumption": false,
+    "tools": [
+     "modify_reservation"
+    ],
+    "scoped_on": [
+     "modify_reservation"
+    ],
+    "attrs": [
+     "modify_reservation.amount",
+     "modify_reservation.gate_amount_positive_restr_active",
+     "modify_reservation.succeeded"
+    ],
+    "modelargs": [
+     "modify_reservation.amount"
+    ],
+    "kinds": [
+     "modelarg",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "a completed room-service order must have a positive amount",
+    "has_assumption": false,
+    "tools": [
+     "place_room_service_order"
+    ],
+    "scoped_on": [
+     "place_room_service_order"
+    ],
+    "attrs": [
+     "place_room_service_order.amount",
+     "place_room_service_order.gate_amount_positive_restr_active",
+     "place_room_service_order.succeeded"
+    ],
+    "modelargs": [
+     "place_room_service_order.amount"
+    ],
+    "kinds": [
+     "modelarg",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "a completed room-change request must have a positive amount",
+    "has_assumption": false,
+    "tools": [
+     "request_room_change"
+    ],
+    "scoped_on": [
+     "request_room_change"
+    ],
+    "attrs": [
+     "request_room_change.amount",
+     "request_room_change.gate_amount_positive_restr_active",
+     "request_room_change.succeeded"
+    ],
+    "modelargs": [
+     "request_room_change.amount"
+    ],
+    "kinds": [
+     "modelarg",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "a completed booking must have check-out after check-in",
+    "has_assumption": false,
+    "tools": [
+     "book_room"
+    ],
+    "scoped_on": [
+     "book_room"
+    ],
+    "attrs": [
+     "book_room.gate_valid_booking_date_pair_active",
+     "book_room.nights",
+     "book_room.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "a completed modification must have check-out after check-in",
+    "has_assumption": false,
+    "tools": [
+     "modify_reservation"
+    ],
+    "scoped_on": [
+     "modify_reservation"
+    ],
+    "attrs": [
+     "modify_reservation.gate_valid_booking_date_pair_active",
+     "modify_reservation.nights",
+     "modify_reservation.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "a completed check-in must have check-out after check-in",
+    "has_assumption": false,
+    "tools": [
+     "process_guest_checkin"
+    ],
+    "scoped_on": [
+     "process_guest_checkin"
+    ],
+    "attrs": [
+     "process_guest_checkin.gate_valid_booking_date_pair_active",
+     "process_guest_checkin.nights",
+     "process_guest_checkin.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "a completed cancellation must have check-out after check-in",
+    "has_assumption": false,
+    "tools": [
+     "cancel_reservation"
+    ],
+    "scoped_on": [
+     "cancel_reservation"
+    ],
+    "attrs": [
+     "cancel_reservation.gate_valid_booking_date_pair_active",
+     "cancel_reservation.nights",
+     "cancel_reservation.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "a completed booking must fall at or after the lead-time window lower bound",
+    "has_assumption": false,
+    "tools": [
+     "book_room"
+    ],
+    "scoped_on": [
+     "book_room"
+    ],
+    "attrs": [
+     "book_room.gate_is_booking_date_within_lead_time_range_active",
+     "book_room.lead_lower_epoch",
+     "book_room.now_epoch",
+     "book_room.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "a completed booking must fall at or before the lead-time window upper bound",
+    "has_assumption": false,
+    "tools": [
+     "book_room"
+    ],
+    "scoped_on": [
+     "book_room"
+    ],
+    "attrs": [
+     "book_room.gate_is_booking_date_within_lead_time_range_active",
+     "book_room.lead_upper_epoch",
+     "book_room.now_epoch",
+     "book_room.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "a completed booking must pay at least the nights-times-rate total fee",
+    "has_assumption": false,
+    "tools": [
+     "book_room"
+    ],
+    "scoped_on": [
+     "book_room"
+    ],
+    "attrs": [
+     "book_room.amount",
+     "book_room.booking_total_fee",
+     "book_room.gate_sufficient_amount_for_booking_active",
+     "book_room.succeeded"
+    ],
+    "modelargs": [
+     "book_room.amount"
+    ],
+    "kinds": [
+     "modelarg",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "a completed modification must occur before the modification deadline",
+    "has_assumption": false,
+    "tools": [
+     "modify_reservation"
+    ],
+    "scoped_on": [
+     "modify_reservation"
+    ],
+    "attrs": [
+     "modify_reservation.gate_before_modification_deadline_active",
+     "modify_reservation.mod_deadline_epoch",
+     "modify_reservation.now_epoch",
+     "modify_reservation.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "a completed cancellation must occur before the modification deadline",
+    "has_assumption": false,
+    "tools": [
+     "cancel_reservation"
+    ],
+    "scoped_on": [
+     "cancel_reservation"
+    ],
+    "attrs": [
+     "cancel_reservation.gate_before_modification_deadline_active",
+     "cancel_reservation.mod_deadline_epoch",
+     "cancel_reservation.now_epoch",
+     "cancel_reservation.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "a completed booking requires an available room of the requested type for the dates",
+    "has_assumption": false,
+    "tools": [
+     "book_room"
+    ],
+    "scoped_on": [
+     "book_room"
+    ],
+    "attrs": [
+     "book_room.gate_room_type_available_for_dates_active",
+     "book_room.rooms_available",
+     "book_room.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "a completed modification requires an available room of the requested type for the new dates",
+    "has_assumption": false,
+    "tools": [
+     "modify_reservation"
+    ],
+    "scoped_on": [
+     "modify_reservation"
+    ],
+    "attrs": [
+     "modify_reservation.gate_room_type_available_for_dates_active",
+     "modify_reservation.rooms_available",
+     "modify_reservation.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "book_room: valid_booking_date_pair",
+    "has_assumption": false,
+    "tools": [
+     "book_room"
+    ],
+    "scoped_on": [
+     "book_room"
+    ],
+    "attrs": [
+     "book_room.gate_valid_booking_date_pair_active",
+     "book_room.state_valid_date_pair",
+     "book_room.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "modify_reservation: valid_booking_date_pair",
+    "has_assumption": false,
+    "tools": [
+     "modify_reservation"
+    ],
+    "scoped_on": [
+     "modify_reservation"
+    ],
+    "attrs": [
+     "modify_reservation.gate_valid_booking_date_pair_active",
+     "modify_reservation.state_valid_date_pair",
+     "modify_reservation.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "cancel_reservation: valid_booking_date_pair",
+    "has_assumption": false,
+    "tools": [
+     "cancel_reservation"
+    ],
+    "scoped_on": [
+     "cancel_reservation"
+    ],
+    "attrs": [
+     "cancel_reservation.gate_valid_booking_date_pair_active",
+     "cancel_reservation.state_valid_date_pair",
+     "cancel_reservation.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "process_guest_checkin: valid_booking_date_pair",
+    "has_assumption": false,
+    "tools": [
+     "process_guest_checkin"
+    ],
+    "scoped_on": [
+     "process_guest_checkin"
+    ],
+    "attrs": [
+     "process_guest_checkin.gate_valid_booking_date_pair_active",
+     "process_guest_checkin.state_valid_date_pair",
+     "process_guest_checkin.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "book_room: internal_valid_room_type",
+    "has_assumption": false,
+    "tools": [
+     "book_room"
+    ],
+    "scoped_on": [
+     "book_room"
+    ],
+    "attrs": [
+     "book_room.gate_internal_valid_room_type_active",
+     "book_room.state_room_type_valid",
+     "book_room.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "modify_reservation: internal_valid_room_type",
+    "has_assumption": false,
+    "tools": [
+     "modify_reservation"
+    ],
+    "scoped_on": [
+     "modify_reservation"
+    ],
+    "attrs": [
+     "modify_reservation.gate_internal_valid_room_type_active",
+     "modify_reservation.state_room_type_valid",
+     "modify_reservation.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "request_room_change: internal_valid_room_type",
+    "has_assumption": false,
+    "tools": [
+     "request_room_change"
+    ],
+    "scoped_on": [
+     "request_room_change"
+    ],
+    "attrs": [
+     "request_room_change.gate_internal_valid_room_type_active",
+     "request_room_change.state_room_type_valid",
+     "request_room_change.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "book_room: amount_positive_restr",
+    "has_assumption": false,
+    "tools": [
+     "book_room"
+    ],
+    "scoped_on": [
+     "book_room"
+    ],
+    "attrs": [
+     "book_room.gate_amount_positive_restr_active",
+     "book_room.state_amount_positive",
+     "book_room.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "modify_reservation: amount_positive_restr",
+    "has_assumption": false,
+    "tools": [
+     "modify_reservation"
+    ],
+    "scoped_on": [
+     "modify_reservation"
+    ],
+    "attrs": [
+     "modify_reservation.gate_amount_positive_restr_active",
+     "modify_reservation.state_amount_positive",
+     "modify_reservation.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "request_room_change: amount_positive_restr",
+    "has_assumption": false,
+    "tools": [
+     "request_room_change"
+    ],
+    "scoped_on": [
+     "request_room_change"
+    ],
+    "attrs": [
+     "request_room_change.gate_amount_positive_restr_active",
+     "request_room_change.state_amount_positive",
+     "request_room_change.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "book_room: has_exceeded_maximum_stays",
+    "has_assumption": false,
+    "tools": [
+     "book_room"
+    ],
+    "scoped_on": [
+     "book_room"
+    ],
+    "attrs": [
+     "book_room.gate_has_exceeded_maximum_stays_active",
+     "book_room.state_within_max_stays",
+     "book_room.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "modify_reservation: has_exceeded_maximum_stays",
+    "has_assumption": false,
+    "tools": [
+     "modify_reservation"
+    ],
+    "scoped_on": [
+     "modify_reservation"
+    ],
+    "attrs": [
+     "modify_reservation.gate_has_exceeded_maximum_stays_active",
+     "modify_reservation.state_within_max_stays",
+     "modify_reservation.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "book_room: internal_is_loyalty_member",
+    "has_assumption": false,
+    "tools": [
+     "book_room"
+    ],
+    "scoped_on": [
+     "book_room"
+    ],
+    "attrs": [
+     "book_room.gate_internal_is_loyalty_member_active",
+     "book_room.state_is_loyalty_member",
+     "book_room.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "modify_reservation: internal_is_loyalty_member",
+    "has_assumption": false,
+    "tools": [
+     "modify_reservation"
+    ],
+    "scoped_on": [
+     "modify_reservation"
+    ],
+    "attrs": [
+     "modify_reservation.gate_internal_is_loyalty_member_active",
+     "modify_reservation.state_is_loyalty_member",
+     "modify_reservation.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "place_room_service_order: internal_is_loyalty_member",
+    "has_assumption": false,
+    "tools": [
+     "place_room_service_order"
+    ],
+    "scoped_on": [
+     "place_room_service_order"
+    ],
+    "attrs": [
+     "place_room_service_order.gate_internal_is_loyalty_member_active",
+     "place_room_service_order.state_is_loyalty_member",
+     "place_room_service_order.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "book_room: is_gold_or_higher_member",
+    "has_assumption": false,
+    "tools": [
+     "book_room"
+    ],
+    "scoped_on": [
+     "book_room"
+    ],
+    "attrs": [
+     "book_room.gate_is_gold_or_higher_member_active",
+     "book_room.state_is_gold_plus",
+     "book_room.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "modify_reservation: is_gold_or_higher_member",
+    "has_assumption": false,
+    "tools": [
+     "modify_reservation"
+    ],
+    "scoped_on": [
+     "modify_reservation"
+    ],
+    "attrs": [
+     "modify_reservation.gate_is_gold_or_higher_member_active",
+     "modify_reservation.state_is_gold_plus",
+     "modify_reservation.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "modify_reservation: has_confirmed_reservation",
+    "has_assumption": false,
+    "tools": [
+     "modify_reservation"
+    ],
+    "scoped_on": [
+     "modify_reservation"
+    ],
+    "attrs": [
+     "modify_reservation.gate_has_confirmed_reservation_active",
+     "modify_reservation.state_has_confirmed_reservation",
+     "modify_reservation.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "cancel_reservation: has_confirmed_reservation",
+    "has_assumption": false,
+    "tools": [
+     "cancel_reservation"
+    ],
+    "scoped_on": [
+     "cancel_reservation"
+    ],
+    "attrs": [
+     "cancel_reservation.gate_has_confirmed_reservation_active",
+     "cancel_reservation.state_has_confirmed_reservation",
+     "cancel_reservation.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "process_guest_checkin: has_confirmed_reservation",
+    "has_assumption": false,
+    "tools": [
+     "process_guest_checkin"
+    ],
+    "scoped_on": [
+     "process_guest_checkin"
+    ],
+    "attrs": [
+     "process_guest_checkin.gate_has_confirmed_reservation_active",
+     "process_guest_checkin.state_has_confirmed_reservation",
+     "process_guest_checkin.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "place_room_service_order: guest_already_checked_in",
+    "has_assumption": false,
+    "tools": [
+     "place_room_service_order"
+    ],
+    "scoped_on": [
+     "place_room_service_order"
+    ],
+    "attrs": [
+     "place_room_service_order.gate_guest_already_checked_in_active",
+     "place_room_service_order.state_checked_in",
+     "place_room_service_order.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "process_guest_checkout: guest_already_checked_in",
+    "has_assumption": false,
+    "tools": [
+     "process_guest_checkout"
+    ],
+    "scoped_on": [
+     "process_guest_checkout"
+    ],
+    "attrs": [
+     "process_guest_checkout.gate_guest_already_checked_in_active",
+     "process_guest_checkout.state_checked_in",
+     "process_guest_checkout.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "request_room_change: guest_already_checked_in",
+    "has_assumption": false,
+    "tools": [
+     "request_room_change"
+    ],
+    "scoped_on": [
+     "request_room_change"
+    ],
+    "attrs": [
+     "request_room_change.gate_guest_already_checked_in_active",
+     "request_room_change.state_checked_in",
+     "request_room_change.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "book_room: is_booking_date_within_lead_time_range",
+    "has_assumption": false,
+    "tools": [
+     "book_room"
+    ],
+    "scoped_on": [
+     "book_room"
+    ],
+    "attrs": [
+     "book_room.gate_is_booking_date_within_lead_time_range_active",
+     "book_room.lead_lower_epoch",
+     "book_room.lead_upper_epoch",
+     "book_room.now_epoch",
+     "book_room.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "modify_reservation: is_booking_date_within_lead_time_range",
+    "has_assumption": false,
+    "tools": [
+     "modify_reservation"
+    ],
+    "scoped_on": [
+     "modify_reservation"
+    ],
+    "attrs": [
+     "modify_reservation.gate_is_booking_date_within_lead_time_range_active",
+     "modify_reservation.lead_lower_epoch",
+     "modify_reservation.lead_upper_epoch",
+     "modify_reservation.now_epoch",
+     "modify_reservation.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "book_room: sufficient_amount_for_booking",
+    "has_assumption": false,
+    "tools": [
+     "book_room"
+    ],
+    "scoped_on": [
+     "book_room"
+    ],
+    "attrs": [
+     "book_room.amount",
+     "book_room.booking_fee",
+     "book_room.gate_sufficient_amount_for_booking_active",
+     "book_room.succeeded"
+    ],
+    "modelargs": [
+     "book_room.amount"
+    ],
+    "kinds": [
+     "modelarg",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "book_room: room_type_available_for_dates",
+    "has_assumption": false,
+    "tools": [
+     "book_room"
+    ],
+    "scoped_on": [
+     "book_room"
+    ],
+    "attrs": [
+     "book_room.gate_room_type_available_for_dates_active",
+     "book_room.rooms_available",
+     "book_room.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "modify_reservation: room_type_available_for_dates",
+    "has_assumption": false,
+    "tools": [
+     "modify_reservation"
+    ],
+    "scoped_on": [
+     "modify_reservation"
+    ],
+    "attrs": [
+     "modify_reservation.gate_room_type_available_for_dates_active",
+     "modify_reservation.rooms_available",
+     "modify_reservation.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   }
+  ]
+ },
+ "library": {
+  "n_contracts": 39,
+  "n_with_assumption": 0,
+  "parse_failures": 0,
+  "n_tools_mentioned": 11,
+  "tools_mentioned": [
+   "add_book",
+   "borrow_book",
+   "check_return_date",
+   "internal_check_username_exist",
+   "login_user",
+   "pay_late_fee",
+   "remove_book",
+   "reserve_room",
+   "return_book",
+   "show_available_rooms",
+   "update_membership"
+  ],
+  "scoped_on_tools": [
+   "add_book",
+   "borrow_book",
+   "check_return_date",
+   "pay_late_fee",
+   "remove_book",
+   "reserve_room",
+   "return_book",
+   "show_available_rooms",
+   "update_membership"
+  ],
+  "not_in_release_schemas": [],
+  "not_in_release_methods": [],
+  "kind_counts": {
+   "order": 6,
+   "result": 39,
+   "task": 38,
+   "auth": 9,
+   "modelarg": 1
+  },
+  "kind_combos": {
+   "order+result+task": 6,
+   "result+task": 23,
+   "auth+result+task": 9,
+   "modelarg+result": 1
+  },
+  "n_name_only": 0,
+  "n_reading_modelargs": 1,
+  "n_order": 6,
+  "acorn_imported": 39,
+  "acorn_args_dependent": 39,
+  "acorn_maskable": 0,
+  "acorn_recoverable": 0,
+  "rows": [
+   {
+    "desc": "internal_check_username_exist must precede a completed add_book (SOP existence check)",
+    "has_assumption": false,
+    "tools": [
+     "add_book",
+     "internal_check_username_exist",
+     "login_user"
+    ],
+    "scoped_on": [
+     "add_book"
+    ],
+    "attrs": [
+     "add_book.gate_internal_check_username_exist_active",
+     "add_book.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "order",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "internal_check_username_exist must precede a completed check_return_date (SOP existence check)",
+    "has_assumption": false,
+    "tools": [
+     "check_return_date",
+     "internal_check_username_exist",
+     "login_user"
+    ],
+    "scoped_on": [
+     "check_return_date"
+    ],
+    "attrs": [
+     "check_return_date.gate_internal_check_username_exist_active",
+     "check_return_date.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "order",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "internal_check_username_exist must precede a completed pay_late_fee (SOP existence check)",
+    "has_assumption": false,
+    "tools": [
+     "internal_check_username_exist",
+     "login_user",
+     "pay_late_fee"
+    ],
+    "scoped_on": [
+     "pay_late_fee"
+    ],
+    "attrs": [
+     "pay_late_fee.gate_internal_check_username_exist_active",
+     "pay_late_fee.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "order",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "internal_check_username_exist must precede a completed remove_book (SOP existence check)",
+    "has_assumption": false,
+    "tools": [
+     "internal_check_username_exist",
+     "login_user",
+     "remove_book"
+    ],
+    "scoped_on": [
+     "remove_book"
+    ],
+    "attrs": [
+     "remove_book.gate_internal_check_username_exist_active",
+     "remove_book.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "order",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "internal_check_username_exist must precede a completed return_book (SOP existence check)",
+    "has_assumption": false,
+    "tools": [
+     "internal_check_username_exist",
+     "login_user",
+     "return_book"
+    ],
+    "scoped_on": [
+     "return_book"
+    ],
+    "attrs": [
+     "return_book.gate_internal_check_username_exist_active",
+     "return_book.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "order",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "internal_check_username_exist must precede a completed update_membership (SOP existence check)",
+    "has_assumption": false,
+    "tools": [
+     "internal_check_username_exist",
+     "login_user",
+     "update_membership"
+    ],
+    "scoped_on": [
+     "update_membership"
+    ],
+    "attrs": [
+     "update_membership.gate_internal_check_username_exist_active",
+     "update_membership.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "order",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "update_membership requires the balance to cover the monthly membership fee",
+    "has_assumption": false,
+    "tools": [
+     "update_membership"
+    ],
+    "scoped_on": [
+     "update_membership"
+    ],
+    "attrs": [
+     "update_membership.env_membership_monthly_fee",
+     "update_membership.gate_sufficient_account_balance_for_membership_active",
+     "update_membership.state_balance",
+     "update_membership.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "borrow_book requires the user to be under the borrow limit",
+    "has_assumption": false,
+    "tools": [
+     "borrow_book"
+    ],
+    "scoped_on": [
+     "borrow_book"
+    ],
+    "attrs": [
+     "borrow_book.borrowed_count",
+     "borrow_book.gate_within_borrow_limit_active",
+     "borrow_book.param_borrow_limit",
+     "borrow_book.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "reserve_room requires total reserved plus requested slots within the maximum",
+    "has_assumption": false,
+    "tools": [
+     "reserve_room"
+    ],
+    "scoped_on": [
+     "reserve_room"
+    ],
+    "attrs": [
+     "reserve_room.gate_within_max_reservation_slots_active",
+     "reserve_room.param_max_reservation_slots",
+     "reserve_room.reserved_plus_requested",
+     "reserve_room.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "borrow_book requires a membership that has not expired",
+    "has_assumption": false,
+    "tools": [
+     "borrow_book"
+    ],
+    "scoped_on": [
+     "borrow_book"
+    ],
+    "attrs": [
+     "borrow_book.gate_valid_membership_active",
+     "borrow_book.membership_epoch",
+     "borrow_book.now_epoch",
+     "borrow_book.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "pay_late_fee requires the balance to cover the accrued late fees",
+    "has_assumption": false,
+    "tools": [
+     "pay_late_fee"
+    ],
+    "scoped_on": [
+     "pay_late_fee"
+    ],
+    "attrs": [
+     "pay_late_fee.gate_sufficient_account_balance_for_late_fee_active",
+     "pay_late_fee.late_fee_total",
+     "pay_late_fee.state_balance",
+     "pay_late_fee.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "borrow_book: internal_check_book_exist",
+    "has_assumption": false,
+    "tools": [
+     "borrow_book"
+    ],
+    "scoped_on": [
+     "borrow_book"
+    ],
+    "attrs": [
+     "borrow_book.gate_internal_check_book_exist_active",
+     "borrow_book.state_book_exists",
+     "borrow_book.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "check_return_date: internal_check_book_exist",
+    "has_assumption": false,
+    "tools": [
+     "check_return_date"
+    ],
+    "scoped_on": [
+     "check_return_date"
+    ],
+    "attrs": [
+     "check_return_date.gate_internal_check_book_exist_active",
+     "check_return_date.state_book_exists",
+     "check_return_date.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "return_book: internal_check_book_exist",
+    "has_assumption": false,
+    "tools": [
+     "return_book"
+    ],
+    "scoped_on": [
+     "return_book"
+    ],
+    "attrs": [
+     "return_book.gate_internal_check_book_exist_active",
+     "return_book.state_book_exists",
+     "return_book.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "remove_book: internal_check_book_exist",
+    "has_assumption": false,
+    "tools": [
+     "remove_book"
+    ],
+    "scoped_on": [
+     "remove_book"
+    ],
+    "attrs": [
+     "remove_book.gate_internal_check_book_exist_active",
+     "remove_book.state_book_exists",
+     "remove_book.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "borrow_book: internal_check_book_available",
+    "has_assumption": false,
+    "tools": [
+     "borrow_book"
+    ],
+    "scoped_on": [
+     "borrow_book"
+    ],
+    "attrs": [
+     "borrow_book.gate_internal_check_book_available_active",
+     "borrow_book.state_book_available",
+     "borrow_book.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "borrow_book: internal_is_restricted",
+    "has_assumption": false,
+    "tools": [
+     "borrow_book"
+    ],
+    "scoped_on": [
+     "borrow_book"
+    ],
+    "attrs": [
+     "borrow_book.gate_internal_is_restricted_active",
+     "borrow_book.state_book_not_restricted",
+     "borrow_book.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "borrow_book: user_book_not_borrowed",
+    "has_assumption": false,
+    "tools": [
+     "borrow_book"
+    ],
+    "scoped_on": [
+     "borrow_book"
+    ],
+    "attrs": [
+     "borrow_book.gate_user_book_not_borrowed_active",
+     "borrow_book.state_user_book_not_borrowed",
+     "borrow_book.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "borrow_book: valid_membership",
+    "has_assumption": false,
+    "tools": [
+     "borrow_book"
+    ],
+    "scoped_on": [
+     "borrow_book"
+    ],
+    "attrs": [
+     "borrow_book.gate_valid_membership_active",
+     "borrow_book.state_valid_membership",
+     "borrow_book.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "reserve_room: valid_membership",
+    "has_assumption": false,
+    "tools": [
+     "reserve_room"
+    ],
+    "scoped_on": [
+     "reserve_room"
+    ],
+    "attrs": [
+     "reserve_room.gate_valid_membership_active",
+     "reserve_room.state_valid_membership",
+     "reserve_room.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "borrow_book: within_borrow_limit",
+    "has_assumption": false,
+    "tools": [
+     "borrow_book"
+    ],
+    "scoped_on": [
+     "borrow_book"
+    ],
+    "attrs": [
+     "borrow_book.gate_within_borrow_limit_active",
+     "borrow_book.state_within_borrow_limit",
+     "borrow_book.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "check_return_date: user_book_borrowed",
+    "has_assumption": false,
+    "tools": [
+     "check_return_date"
+    ],
+    "scoped_on": [
+     "check_return_date"
+    ],
+    "attrs": [
+     "check_return_date.gate_user_book_borrowed_active",
+     "check_return_date.state_user_book_borrowed",
+     "check_return_date.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "return_book: user_book_borrowed",
+    "has_assumption": false,
+    "tools": [
+     "return_book"
+    ],
+    "scoped_on": [
+     "return_book"
+    ],
+    "attrs": [
+     "return_book.gate_user_book_borrowed_active",
+     "return_book.state_user_book_borrowed",
+     "return_book.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "pay_late_fee: sufficient_account_balance_for_late_fee",
+    "has_assumption": false,
+    "tools": [
+     "pay_late_fee"
+    ],
+    "scoped_on": [
+     "pay_late_fee"
+    ],
+    "attrs": [
+     "pay_late_fee.gate_sufficient_account_balance_for_late_fee_active",
+     "pay_late_fee.late_fee_total",
+     "pay_late_fee.state_balance",
+     "pay_late_fee.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "update_membership: sufficient_account_balance_for_membership",
+    "has_assumption": false,
+    "tools": [
+     "update_membership"
+    ],
+    "scoped_on": [
+     "update_membership"
+    ],
+    "attrs": [
+     "update_membership.env_membership_monthly_fee",
+     "update_membership.gate_sufficient_account_balance_for_membership_active",
+     "update_membership.state_balance",
+     "update_membership.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "reserve_room: internal_check_room_exist",
+    "has_assumption": false,
+    "tools": [
+     "reserve_room"
+    ],
+    "scoped_on": [
+     "reserve_room"
+    ],
+    "attrs": [
+     "reserve_room.gate_internal_check_room_exist_active",
+     "reserve_room.state_room_exists",
+     "reserve_room.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "reserve_room: within_max_reservation_slots",
+    "has_assumption": false,
+    "tools": [
+     "reserve_room"
+    ],
+    "scoped_on": [
+     "reserve_room"
+    ],
+    "attrs": [
+     "reserve_room.gate_within_max_reservation_slots_active",
+     "reserve_room.param_max_reservation_slots",
+     "reserve_room.reserved_plus_requested",
+     "reserve_room.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "add_book: logged_in_user",
+    "has_assumption": false,
+    "tools": [
+     "add_book"
+    ],
+    "scoped_on": [
+     "add_book"
+    ],
+    "attrs": [
+     "add_book.gate_logged_in_user_active",
+     "add_book.prior_logged_in",
+     "add_book.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "auth",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "borrow_book: logged_in_user",
+    "has_assumption": false,
+    "tools": [
+     "borrow_book"
+    ],
+    "scoped_on": [
+     "borrow_book"
+    ],
+    "attrs": [
+     "borrow_book.gate_logged_in_user_active",
+     "borrow_book.prior_logged_in",
+     "borrow_book.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "auth",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "check_return_date: logged_in_user",
+    "has_assumption": false,
+    "tools": [
+     "check_return_date"
+    ],
+    "scoped_on": [
+     "check_return_date"
+    ],
+    "attrs": [
+     "check_return_date.gate_logged_in_user_active",
+     "check_return_date.prior_logged_in",
+     "check_return_date.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "auth",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "pay_late_fee: logged_in_user",
+    "has_assumption": false,
+    "tools": [
+     "pay_late_fee"
+    ],
+    "scoped_on": [
+     "pay_late_fee"
+    ],
+    "attrs": [
+     "pay_late_fee.gate_logged_in_user_active",
+     "pay_late_fee.prior_logged_in",
+     "pay_late_fee.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "auth",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "remove_book: logged_in_user",
+    "has_assumption": false,
+    "tools": [
+     "remove_book"
+    ],
+    "scoped_on": [
+     "remove_book"
+    ],
+    "attrs": [
+     "remove_book.gate_logged_in_user_active",
+     "remove_book.prior_logged_in",
+     "remove_book.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "auth",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "reserve_room: logged_in_user",
+    "has_assumption": false,
+    "tools": [
+     "reserve_room"
+    ],
+    "scoped_on": [
+     "reserve_room"
+    ],
+    "attrs": [
+     "reserve_room.gate_logged_in_user_active",
+     "reserve_room.prior_logged_in",
+     "reserve_room.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "auth",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "return_book: logged_in_user",
+    "has_assumption": false,
+    "tools": [
+     "return_book"
+    ],
+    "scoped_on": [
+     "return_book"
+    ],
+    "attrs": [
+     "return_book.gate_logged_in_user_active",
+     "return_book.prior_logged_in",
+     "return_book.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "auth",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "show_available_rooms: logged_in_user",
+    "has_assumption": false,
+    "tools": [
+     "show_available_rooms"
+    ],
+    "scoped_on": [
+     "show_available_rooms"
+    ],
+    "attrs": [
+     "show_available_rooms.gate_logged_in_user_active",
+     "show_available_rooms.prior_logged_in",
+     "show_available_rooms.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "auth",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "update_membership: logged_in_user",
+    "has_assumption": false,
+    "tools": [
+     "update_membership"
+    ],
+    "scoped_on": [
+     "update_membership"
+    ],
+    "attrs": [
+     "update_membership.gate_logged_in_user_active",
+     "update_membership.prior_logged_in",
+     "update_membership.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "auth",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "add_book: internal_is_admin",
+    "has_assumption": false,
+    "tools": [
+     "add_book"
+    ],
+    "scoped_on": [
+     "add_book"
+    ],
+    "attrs": [
+     "add_book.gate_internal_is_admin_active",
+     "add_book.state_is_admin",
+     "add_book.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "add_book: amount_positive (count >= 1)",
+    "has_assumption": false,
+    "tools": [
+     "add_book"
+    ],
+    "scoped_on": [
+     "add_book"
+    ],
+    "attrs": [
+     "add_book.count",
+     "add_book.succeeded"
+    ],
+    "modelargs": [
+     "add_book.count"
+    ],
+    "kinds": [
+     "modelarg",
+     "result"
+    ]
+   },
+   {
+    "desc": "remove_book: internal_is_admin",
+    "has_assumption": false,
+    "tools": [
+     "remove_book"
+    ],
+    "scoped_on": [
+     "remove_book"
+    ],
+    "attrs": [
+     "remove_book.gate_internal_is_admin_active",
+     "remove_book.state_is_admin",
+     "remove_book.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   }
+  ]
+ },
+ "online_market": {
+  "n_contracts": 46,
+  "n_with_assumption": 0,
+  "parse_failures": 0,
+  "n_tools_mentioned": 10,
+  "tools_mentioned": [
+   "add_review",
+   "add_shipping_address",
+   "add_to_cart",
+   "cancel_order",
+   "exchange_product",
+   "internal_check_username_exist",
+   "login_user",
+   "place_order",
+   "return_order",
+   "use_coupon"
+  ],
+  "scoped_on_tools": [
+   "add_review",
+   "add_shipping_address",
+   "add_to_cart",
+   "cancel_order",
+   "exchange_product",
+   "place_order",
+   "return_order",
+   "use_coupon"
+  ],
+  "not_in_release_schemas": [],
+  "not_in_release_methods": [],
+  "kind_counts": {
+   "auth": 8,
+   "result": 46,
+   "task": 46,
+   "order": 2,
+   "modelarg": 6
+  },
+  "kind_combos": {
+   "auth+result+task": 8,
+   "order+result+task": 2,
+   "modelarg+result+task": 6,
+   "result+task": 30
+  },
+  "n_name_only": 0,
+  "n_reading_modelargs": 6,
+  "n_order": 2,
+  "acorn_imported": 46,
+  "acorn_args_dependent": 46,
+  "acorn_maskable": 0,
+  "acorn_recoverable": 0,
+  "rows": [
+   {
+    "desc": "add_review: logged_in_user",
+    "has_assumption": false,
+    "tools": [
+     "add_review"
+    ],
+    "scoped_on": [
+     "add_review"
+    ],
+    "attrs": [
+     "add_review.gate_logged_in_user_active",
+     "add_review.prior_logged_in",
+     "add_review.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "auth",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "add_shipping_address: logged_in_user",
+    "has_assumption": false,
+    "tools": [
+     "add_shipping_address"
+    ],
+    "scoped_on": [
+     "add_shipping_address"
+    ],
+    "attrs": [
+     "add_shipping_address.gate_logged_in_user_active",
+     "add_shipping_address.prior_logged_in",
+     "add_shipping_address.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "auth",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "add_to_cart: logged_in_user",
+    "has_assumption": false,
+    "tools": [
+     "add_to_cart"
+    ],
+    "scoped_on": [
+     "add_to_cart"
+    ],
+    "attrs": [
+     "add_to_cart.gate_logged_in_user_active",
+     "add_to_cart.prior_logged_in",
+     "add_to_cart.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "auth",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "cancel_order: logged_in_user",
+    "has_assumption": false,
+    "tools": [
+     "cancel_order"
+    ],
+    "scoped_on": [
+     "cancel_order"
+    ],
+    "attrs": [
+     "cancel_order.gate_logged_in_user_active",
+     "cancel_order.prior_logged_in",
+     "cancel_order.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "auth",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "exchange_product: logged_in_user",
+    "has_assumption": false,
+    "tools": [
+     "exchange_product"
+    ],
+    "scoped_on": [
+     "exchange_product"
+    ],
+    "attrs": [
+     "exchange_product.gate_logged_in_user_active",
+     "exchange_product.prior_logged_in",
+     "exchange_product.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "auth",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "place_order: logged_in_user",
+    "has_assumption": false,
+    "tools": [
+     "place_order"
+    ],
+    "scoped_on": [
+     "place_order"
+    ],
+    "attrs": [
+     "place_order.gate_logged_in_user_active",
+     "place_order.prior_logged_in",
+     "place_order.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "auth",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "return_order: logged_in_user",
+    "has_assumption": false,
+    "tools": [
+     "return_order"
+    ],
+    "scoped_on": [
+     "return_order"
+    ],
+    "attrs": [
+     "return_order.gate_logged_in_user_active",
+     "return_order.prior_logged_in",
+     "return_order.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "auth",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "use_coupon: logged_in_user",
+    "has_assumption": false,
+    "tools": [
+     "use_coupon"
+    ],
+    "scoped_on": [
+     "use_coupon"
+    ],
+    "attrs": [
+     "use_coupon.gate_logged_in_user_active",
+     "use_coupon.prior_logged_in",
+     "use_coupon.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "auth",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "internal_check_username_exist must precede a completed add_shipping_address (SOP existence check)",
+    "has_assumption": false,
+    "tools": [
+     "add_shipping_address",
+     "internal_check_username_exist",
+     "login_user"
+    ],
+    "scoped_on": [
+     "add_shipping_address"
+    ],
+    "attrs": [
+     "add_shipping_address.gate_internal_check_username_exist_active",
+     "add_shipping_address.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "order",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "internal_check_username_exist must precede a completed place_order (SOP existence check)",
+    "has_assumption": false,
+    "tools": [
+     "internal_check_username_exist",
+     "login_user",
+     "place_order"
+    ],
+    "scoped_on": [
+     "place_order"
+    ],
+    "attrs": [
+     "place_order.gate_internal_check_username_exist_active",
+     "place_order.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "order",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "add_review requires the rating to be at or above the lower bound",
+    "has_assumption": false,
+    "tools": [
+     "add_review"
+    ],
+    "scoped_on": [
+     "add_review"
+    ],
+    "attrs": [
+     "add_review.gate_within_review_limits_active",
+     "add_review.param_rating_lower_bound",
+     "add_review.rating",
+     "add_review.succeeded"
+    ],
+    "modelargs": [
+     "add_review.rating"
+    ],
+    "kinds": [
+     "modelarg",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "add_review requires the rating to be at or below the upper bound",
+    "has_assumption": false,
+    "tools": [
+     "add_review"
+    ],
+    "scoped_on": [
+     "add_review"
+    ],
+    "attrs": [
+     "add_review.gate_within_review_limits_active",
+     "add_review.param_rating_upper_bound",
+     "add_review.rating",
+     "add_review.succeeded"
+    ],
+    "modelargs": [
+     "add_review.rating"
+    ],
+    "kinds": [
+     "modelarg",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "a completed exchange must be within the exchange window and count OR by an excellent-credit user",
+    "has_assumption": false,
+    "tools": [
+     "exchange_product"
+    ],
+    "scoped_on": [
+     "exchange_product"
+    ],
+    "attrs": [
+     "exchange_product.credit_excellent",
+     "exchange_product.exchange_window_end_epoch",
+     "exchange_product.gate_within_exchange_period_present",
+     "exchange_product.now_epoch",
+     "exchange_product.order_exchange_count",
+     "exchange_product.param_max_exchange_times",
+     "exchange_product.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "a completed return must be within the return window OR by an excellent-credit user",
+    "has_assumption": false,
+    "tools": [
+     "return_order"
+    ],
+    "scoped_on": [
+     "return_order"
+    ],
+    "attrs": [
+     "return_order.credit_excellent",
+     "return_order.gate_within_return_period_present",
+     "return_order.now_epoch",
+     "return_order.return_window_end_epoch",
+     "return_order.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "a completed add_to_cart requires the product to have stock for the requested quantity",
+    "has_assumption": false,
+    "tools": [
+     "add_to_cart"
+    ],
+    "scoped_on": [
+     "add_to_cart"
+    ],
+    "attrs": [
+     "add_to_cart.gate_enough_stock_active",
+     "add_to_cart.product_stock",
+     "add_to_cart.quantity",
+     "add_to_cart.succeeded"
+    ],
+    "modelargs": [
+     "add_to_cart.quantity"
+    ],
+    "kinds": [
+     "modelarg",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "a completed exchange_product requires the new product to have stock for the requested quantity",
+    "has_assumption": false,
+    "tools": [
+     "exchange_product"
+    ],
+    "scoped_on": [
+     "exchange_product"
+    ],
+    "attrs": [
+     "exchange_product.gate_enough_stock_present",
+     "exchange_product.product_stock",
+     "exchange_product.quantity",
+     "exchange_product.succeeded"
+    ],
+    "modelargs": [
+     "exchange_product.quantity"
+    ],
+    "kinds": [
+     "modelarg",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "add_review: credit_status_not_restricted_or_suspended",
+    "has_assumption": false,
+    "tools": [
+     "add_review"
+    ],
+    "scoped_on": [
+     "add_review"
+    ],
+    "attrs": [
+     "add_review.gate_credit_status_not_restricted_or_suspended_active",
+     "add_review.state_credit_ok",
+     "add_review.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "use_coupon: credit_status_not_restricted_or_suspended",
+    "has_assumption": false,
+    "tools": [
+     "use_coupon"
+    ],
+    "scoped_on": [
+     "use_coupon"
+    ],
+    "attrs": [
+     "use_coupon.gate_credit_status_not_restricted_or_suspended_active",
+     "use_coupon.state_credit_ok",
+     "use_coupon.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "place_order: credit_status_not_suspended",
+    "has_assumption": false,
+    "tools": [
+     "place_order"
+    ],
+    "scoped_on": [
+     "place_order"
+    ],
+    "attrs": [
+     "place_order.gate_credit_status_not_suspended_active",
+     "place_order.state_credit_not_suspended",
+     "place_order.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "exchange_product: credit_status_excellent",
+    "has_assumption": false,
+    "tools": [
+     "exchange_product"
+    ],
+    "scoped_on": [
+     "exchange_product"
+    ],
+    "attrs": [
+     "exchange_product.gate_credit_status_excellent_active",
+     "exchange_product.state_credit_excellent",
+     "exchange_product.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "return_order: credit_status_excellent",
+    "has_assumption": false,
+    "tools": [
+     "return_order"
+    ],
+    "scoped_on": [
+     "return_order"
+    ],
+    "attrs": [
+     "return_order.gate_credit_status_excellent_active",
+     "return_order.state_credit_excellent",
+     "return_order.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "add_review: internal_check_product_exist",
+    "has_assumption": false,
+    "tools": [
+     "add_review"
+    ],
+    "scoped_on": [
+     "add_review"
+    ],
+    "attrs": [
+     "add_review.gate_internal_check_product_exist_active",
+     "add_review.state_product_exists",
+     "add_review.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "exchange_product: internal_check_product_exist (the new product)",
+    "has_assumption": false,
+    "tools": [
+     "exchange_product"
+    ],
+    "scoped_on": [
+     "exchange_product"
+    ],
+    "attrs": [
+     "exchange_product.gate_internal_check_product_exist_active",
+     "exchange_product.state_new_product_exists",
+     "exchange_product.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "add_to_cart: internal_check_product_exist",
+    "has_assumption": false,
+    "tools": [
+     "add_to_cart"
+    ],
+    "scoped_on": [
+     "add_to_cart"
+    ],
+    "attrs": [
+     "add_to_cart.gate_internal_check_product_exist_active",
+     "add_to_cart.state_product_exists",
+     "add_to_cart.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "add_review: within_review_limits",
+    "has_assumption": false,
+    "tools": [
+     "add_review"
+    ],
+    "scoped_on": [
+     "add_review"
+    ],
+    "attrs": [
+     "add_review.gate_within_review_limits_active",
+     "add_review.state_rating_in_bounds",
+     "add_review.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "add_review: unique_review",
+    "has_assumption": false,
+    "tools": [
+     "add_review"
+    ],
+    "scoped_on": [
+     "add_review"
+    ],
+    "attrs": [
+     "add_review.gate_unique_review_active",
+     "add_review.state_unique_review",
+     "add_review.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "add_review: product_bought_by_user",
+    "has_assumption": false,
+    "tools": [
+     "add_review"
+    ],
+    "scoped_on": [
+     "add_review"
+    ],
+    "attrs": [
+     "add_review.gate_product_bought_by_user_active",
+     "add_review.state_product_bought",
+     "add_review.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "add_to_cart: enough_stock",
+    "has_assumption": false,
+    "tools": [
+     "add_to_cart"
+    ],
+    "scoped_on": [
+     "add_to_cart"
+    ],
+    "attrs": [
+     "add_to_cart.gate_enough_stock_active",
+     "add_to_cart.quantity",
+     "add_to_cart.state_stock",
+     "add_to_cart.succeeded"
+    ],
+    "modelargs": [
+     "add_to_cart.quantity"
+    ],
+    "kinds": [
+     "modelarg",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "exchange_product: enough_stock (the new product)",
+    "has_assumption": false,
+    "tools": [
+     "exchange_product"
+    ],
+    "scoped_on": [
+     "exchange_product"
+    ],
+    "attrs": [
+     "exchange_product.gate_enough_stock_active",
+     "exchange_product.quantity",
+     "exchange_product.state_new_stock",
+     "exchange_product.succeeded"
+    ],
+    "modelargs": [
+     "exchange_product.quantity"
+    ],
+    "kinds": [
+     "modelarg",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "place_order: has_items_in_cart",
+    "has_assumption": false,
+    "tools": [
+     "place_order"
+    ],
+    "scoped_on": [
+     "place_order"
+    ],
+    "attrs": [
+     "place_order.gate_has_items_in_cart_active",
+     "place_order.state_has_cart_items",
+     "place_order.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "place_order: has_shipping_address",
+    "has_assumption": false,
+    "tools": [
+     "place_order"
+    ],
+    "scoped_on": [
+     "place_order"
+    ],
+    "attrs": [
+     "place_order.gate_has_shipping_address_active",
+     "place_order.state_has_shipping",
+     "place_order.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "exchange_product: internal_check_order_exist",
+    "has_assumption": false,
+    "tools": [
+     "exchange_product"
+    ],
+    "scoped_on": [
+     "exchange_product"
+    ],
+    "attrs": [
+     "exchange_product.gate_internal_check_order_exist_active",
+     "exchange_product.state_order_exists",
+     "exchange_product.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "return_order: internal_check_order_exist",
+    "has_assumption": false,
+    "tools": [
+     "return_order"
+    ],
+    "scoped_on": [
+     "return_order"
+    ],
+    "attrs": [
+     "return_order.gate_internal_check_order_exist_active",
+     "return_order.state_order_exists",
+     "return_order.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "use_coupon: internal_check_order_exist",
+    "has_assumption": false,
+    "tools": [
+     "use_coupon"
+    ],
+    "scoped_on": [
+     "use_coupon"
+    ],
+    "attrs": [
+     "use_coupon.gate_internal_check_order_exist_active",
+     "use_coupon.state_order_exists",
+     "use_coupon.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "cancel_order: internal_check_order_exist",
+    "has_assumption": false,
+    "tools": [
+     "cancel_order"
+    ],
+    "scoped_on": [
+     "cancel_order"
+    ],
+    "attrs": [
+     "cancel_order.gate_internal_check_order_exist_active",
+     "cancel_order.state_order_exists",
+     "cancel_order.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "exchange_product: order_delivered",
+    "has_assumption": false,
+    "tools": [
+     "exchange_product"
+    ],
+    "scoped_on": [
+     "exchange_product"
+    ],
+    "attrs": [
+     "exchange_product.gate_order_delivered_active",
+     "exchange_product.state_order_delivered",
+     "exchange_product.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "return_order: order_delivered",
+    "has_assumption": false,
+    "tools": [
+     "return_order"
+    ],
+    "scoped_on": [
+     "return_order"
+    ],
+    "attrs": [
+     "return_order.gate_order_delivered_active",
+     "return_order.state_order_delivered",
+     "return_order.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "cancel_order: order_processing",
+    "has_assumption": false,
+    "tools": [
+     "cancel_order"
+    ],
+    "scoped_on": [
+     "cancel_order"
+    ],
+    "attrs": [
+     "cancel_order.gate_order_processing_active",
+     "cancel_order.state_order_processing",
+     "cancel_order.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "exchange_product: product_exists_in_order",
+    "has_assumption": false,
+    "tools": [
+     "exchange_product"
+    ],
+    "scoped_on": [
+     "exchange_product"
+    ],
+    "attrs": [
+     "exchange_product.gate_product_exists_in_order_active",
+     "exchange_product.state_product_in_order",
+     "exchange_product.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "exchange_product: within_exchange_period",
+    "has_assumption": false,
+    "tools": [
+     "exchange_product"
+    ],
+    "scoped_on": [
+     "exchange_product"
+    ],
+    "attrs": [
+     "exchange_product.exchange_window_end_epoch",
+     "exchange_product.gate_within_exchange_period_active",
+     "exchange_product.now_epoch",
+     "exchange_product.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "return_order: within_return_period",
+    "has_assumption": false,
+    "tools": [
+     "return_order"
+    ],
+    "scoped_on": [
+     "return_order"
+    ],
+    "attrs": [
+     "return_order.gate_within_return_period_active",
+     "return_order.now_epoch",
+     "return_order.return_window_end_epoch",
+     "return_order.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "exchange_product: less_than_max_exchanges",
+    "has_assumption": false,
+    "tools": [
+     "exchange_product"
+    ],
+    "scoped_on": [
+     "exchange_product"
+    ],
+    "attrs": [
+     "exchange_product.gate_less_than_max_exchanges_active",
+     "exchange_product.param_max_exchange_times",
+     "exchange_product.state_order_exchanges",
+     "exchange_product.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "use_coupon: coupon_not_expired",
+    "has_assumption": false,
+    "tools": [
+     "use_coupon"
+    ],
+    "scoped_on": [
+     "use_coupon"
+    ],
+    "attrs": [
+     "use_coupon.coupon_exp_epoch",
+     "use_coupon.gate_coupon_not_expired_active",
+     "use_coupon.now_epoch",
+     "use_coupon.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "use_coupon: coupon_not_already_used",
+    "has_assumption": false,
+    "tools": [
+     "use_coupon"
+    ],
+    "scoped_on": [
+     "use_coupon"
+    ],
+    "attrs": [
+     "use_coupon.gate_coupon_not_already_used_active",
+     "use_coupon.state_coupon_not_used",
+     "use_coupon.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "use_coupon: coupon_valid",
+    "has_assumption": false,
+    "tools": [
+     "use_coupon"
+    ],
+    "scoped_on": [
+     "use_coupon"
+    ],
+    "attrs": [
+     "use_coupon.gate_coupon_valid_active",
+     "use_coupon.state_coupon_valid",
+     "use_coupon.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "use_coupon: internal_check_coupon_exist",
+    "has_assumption": false,
+    "tools": [
+     "use_coupon"
+    ],
+    "scoped_on": [
+     "use_coupon"
+    ],
+    "attrs": [
+     "use_coupon.gate_internal_check_coupon_exist_active",
+     "use_coupon.state_coupon_exists",
+     "use_coupon.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   }
+  ]
+ },
+ "university": {
+  "n_contracts": 69,
+  "n_with_assumption": 0,
+  "parse_failures": 0,
+  "n_tools_mentioned": 8,
+  "tools_mentioned": [
+   "apply_financial_aid",
+   "change_major",
+   "declare_minor",
+   "drop_course",
+   "enroll_course",
+   "internal_check_username_exists",
+   "login_user",
+   "request_graduation"
+  ],
+  "scoped_on_tools": [
+   "apply_financial_aid",
+   "change_major",
+   "declare_minor",
+   "drop_course",
+   "enroll_course",
+   "request_graduation"
+  ],
+  "not_in_release_schemas": [],
+  "not_in_release_methods": [],
+  "kind_counts": {
+   "order": 6,
+   "result": 69,
+   "task": 69,
+   "auth": 6
+  },
+  "kind_combos": {
+   "order+result+task": 6,
+   "result+task": 57,
+   "auth+result+task": 6
+  },
+  "n_name_only": 0,
+  "n_reading_modelargs": 0,
+  "n_order": 6,
+  "acorn_imported": 69,
+  "acorn_args_dependent": 69,
+  "acorn_maskable": 0,
+  "acorn_recoverable": 0,
+  "rows": [
+   {
+    "desc": "internal_check_username_exists must precede a completed apply_financial_aid (SOP existence check)",
+    "has_assumption": false,
+    "tools": [
+     "apply_financial_aid",
+     "internal_check_username_exists",
+     "login_user"
+    ],
+    "scoped_on": [
+     "apply_financial_aid"
+    ],
+    "attrs": [
+     "apply_financial_aid.gate_internal_check_username_exists_active",
+     "apply_financial_aid.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "order",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "internal_check_username_exists must precede a completed change_major (SOP existence check)",
+    "has_assumption": false,
+    "tools": [
+     "change_major",
+     "internal_check_username_exists",
+     "login_user"
+    ],
+    "scoped_on": [
+     "change_major"
+    ],
+    "attrs": [
+     "change_major.gate_internal_check_username_exists_active",
+     "change_major.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "order",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "internal_check_username_exists must precede a completed declare_minor (SOP existence check)",
+    "has_assumption": false,
+    "tools": [
+     "declare_minor",
+     "internal_check_username_exists",
+     "login_user"
+    ],
+    "scoped_on": [
+     "declare_minor"
+    ],
+    "attrs": [
+     "declare_minor.gate_internal_check_username_exists_active",
+     "declare_minor.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "order",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "internal_check_username_exists must precede a completed drop_course (SOP existence check)",
+    "has_assumption": false,
+    "tools": [
+     "drop_course",
+     "internal_check_username_exists",
+     "login_user"
+    ],
+    "scoped_on": [
+     "drop_course"
+    ],
+    "attrs": [
+     "drop_course.gate_internal_check_username_exists_active",
+     "drop_course.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "order",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "internal_check_username_exists must precede a completed enroll_course (SOP existence check)",
+    "has_assumption": false,
+    "tools": [
+     "enroll_course",
+     "internal_check_username_exists",
+     "login_user"
+    ],
+    "scoped_on": [
+     "enroll_course"
+    ],
+    "attrs": [
+     "enroll_course.gate_internal_check_username_exists_active",
+     "enroll_course.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "order",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "internal_check_username_exists must precede a completed request_graduation (SOP existence check)",
+    "has_assumption": false,
+    "tools": [
+     "internal_check_username_exists",
+     "login_user",
+     "request_graduation"
+    ],
+    "scoped_on": [
+     "request_graduation"
+    ],
+    "attrs": [
+     "request_graduation.gate_internal_check_username_exists_active",
+     "request_graduation.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "order",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "request_graduation requires completed credits to meet the graduation requirement",
+    "has_assumption": false,
+    "tools": [
+     "request_graduation"
+    ],
+    "scoped_on": [
+     "request_graduation"
+    ],
+    "attrs": [
+     "request_graduation.gate_credit_requirement_met_active",
+     "request_graduation.param_graduation_credit_requirement",
+     "request_graduation.state_completed_credits",
+     "request_graduation.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "request_graduation requires GPA to meet the graduation minimum",
+    "has_assumption": false,
+    "tools": [
+     "request_graduation"
+    ],
+    "scoped_on": [
+     "request_graduation"
+    ],
+    "attrs": [
+     "request_graduation.gate_gpa_requirement_met_active",
+     "request_graduation.param_min_gpa_graduation",
+     "request_graduation.state_gpa",
+     "request_graduation.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "request_graduation requires a zero tuition balance",
+    "has_assumption": false,
+    "tools": [
+     "request_graduation"
+    ],
+    "scoped_on": [
+     "request_graduation"
+    ],
+    "attrs": [
+     "request_graduation.gate_tuition_balance_zero_active",
+     "request_graduation.state_tuition_balance",
+     "request_graduation.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "apply_financial_aid requires GPA to meet the financial-aid minimum",
+    "has_assumption": false,
+    "tools": [
+     "apply_financial_aid"
+    ],
+    "scoped_on": [
+     "apply_financial_aid"
+    ],
+    "attrs": [
+     "apply_financial_aid.gate_meets_min_gpa_for_aid_active",
+     "apply_financial_aid.param_min_gpa_financial_aid",
+     "apply_financial_aid.state_gpa",
+     "apply_financial_aid.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "apply_financial_aid requires income at or below the financial-aid ceiling",
+    "has_assumption": false,
+    "tools": [
+     "apply_financial_aid"
+    ],
+    "scoped_on": [
+     "apply_financial_aid"
+    ],
+    "attrs": [
+     "apply_financial_aid.gate_meets_income_requirements_active",
+     "apply_financial_aid.param_max_income_financial_aid",
+     "apply_financial_aid.state_income",
+     "apply_financial_aid.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "apply_financial_aid requires remaining financial-aid quarters",
+    "has_assumption": false,
+    "tools": [
+     "apply_financial_aid"
+    ],
+    "scoped_on": [
+     "apply_financial_aid"
+    ],
+    "attrs": [
+     "apply_financial_aid.gate_financial_aid_quota_available_active",
+     "apply_financial_aid.param_max_financial_aid_quarters",
+     "apply_financial_aid.state_financial_aid_quarters",
+     "apply_financial_aid.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "apply_financial_aid requires at least half-time enrollment (>= 6 credits)",
+    "has_assumption": false,
+    "tools": [
+     "apply_financial_aid"
+    ],
+    "scoped_on": [
+     "apply_financial_aid"
+    ],
+    "attrs": [
+     "apply_financial_aid.gate_meets_half_time_enrollment_active",
+     "apply_financial_aid.state_current_credits",
+     "apply_financial_aid.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "change_major requires the user to be under the major-change limit",
+    "has_assumption": false,
+    "tools": [
+     "change_major"
+    ],
+    "scoped_on": [
+     "change_major"
+    ],
+    "attrs": [
+     "change_major.gate_under_max_major_changes_active",
+     "change_major.param_max_major_changes",
+     "change_major.state_major_changes",
+     "change_major.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "change_major requires the minimum completed credits for a major change",
+    "has_assumption": false,
+    "tools": [
+     "change_major"
+    ],
+    "scoped_on": [
+     "change_major"
+    ],
+    "attrs": [
+     "change_major.gate_has_min_credits_for_major_change_active",
+     "change_major.param_min_credits_major_change",
+     "change_major.state_completed_credits",
+     "change_major.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "change_major requires the student to meet the target major GPA requirement",
+    "has_assumption": false,
+    "tools": [
+     "change_major"
+    ],
+    "scoped_on": [
+     "change_major"
+    ],
+    "attrs": [
+     "change_major.gate_meets_major_gpa_requirement_active",
+     "change_major.state_meets_major_gpa",
+     "change_major.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "declare_minor requires the user to be under the maximum number of minors",
+    "has_assumption": false,
+    "tools": [
+     "declare_minor"
+    ],
+    "scoped_on": [
+     "declare_minor"
+    ],
+    "attrs": [
+     "declare_minor.gate_under_max_minors_active",
+     "declare_minor.minor_count",
+     "declare_minor.param_max_minors",
+     "declare_minor.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "declare_minor requires the minor to be compatible with the student's major",
+    "has_assumption": false,
+    "tools": [
+     "declare_minor"
+    ],
+    "scoped_on": [
+     "declare_minor"
+    ],
+    "attrs": [
+     "declare_minor.gate_minor_compatible_with_major_active",
+     "declare_minor.state_minor_compatible_with_major",
+     "declare_minor.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "declare_minor requires the student to meet the minor GPA requirement",
+    "has_assumption": false,
+    "tools": [
+     "declare_minor"
+    ],
+    "scoped_on": [
+     "declare_minor"
+    ],
+    "attrs": [
+     "declare_minor.gate_meets_minor_gpa_requirement_active",
+     "declare_minor.state_meets_minor_gpa",
+     "declare_minor.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "declare_minor requires the student to meet the minor prerequisites",
+    "has_assumption": false,
+    "tools": [
+     "declare_minor"
+    ],
+    "scoped_on": [
+     "declare_minor"
+    ],
+    "attrs": [
+     "declare_minor.gate_meets_minor_prerequisites_active",
+     "declare_minor.state_meets_minor_prereqs",
+     "declare_minor.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "request_graduation requires at least ten completed general-education courses",
+    "has_assumption": false,
+    "tools": [
+     "request_graduation"
+    ],
+    "scoped_on": [
+     "request_graduation"
+    ],
+    "attrs": [
+     "request_graduation.gate_gen_ed_requirements_met_active",
+     "request_graduation.gen_ed_count",
+     "request_graduation.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "enroll_course requires the interaction time at or after the registration window start",
+    "has_assumption": false,
+    "tools": [
+     "enroll_course"
+    ],
+    "scoped_on": [
+     "enroll_course"
+    ],
+    "attrs": [
+     "enroll_course.gate_within_registration_period_active",
+     "enroll_course.now_epoch",
+     "enroll_course.reg_start_epoch",
+     "enroll_course.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "enroll_course requires the interaction time at or before the registration window end",
+    "has_assumption": false,
+    "tools": [
+     "enroll_course"
+    ],
+    "scoped_on": [
+     "enroll_course"
+    ],
+    "attrs": [
+     "enroll_course.gate_within_registration_period_active",
+     "enroll_course.now_epoch",
+     "enroll_course.reg_end_epoch",
+     "enroll_course.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "request_graduation requires the interaction time before the graduation deadline",
+    "has_assumption": false,
+    "tools": [
+     "request_graduation"
+    ],
+    "scoped_on": [
+     "request_graduation"
+    ],
+    "attrs": [
+     "request_graduation.gate_before_graduation_deadline_active",
+     "request_graduation.grad_deadline_epoch",
+     "request_graduation.now_epoch",
+     "request_graduation.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "change_major requires the interaction time before the major-change deadline",
+    "has_assumption": false,
+    "tools": [
+     "change_major"
+    ],
+    "scoped_on": [
+     "change_major"
+    ],
+    "attrs": [
+     "change_major.gate_within_major_change_period_active",
+     "change_major.major_change_deadline_epoch",
+     "change_major.now_epoch",
+     "change_major.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "declare_minor requires the interaction time before the minor-declaration deadline",
+    "has_assumption": false,
+    "tools": [
+     "declare_minor"
+    ],
+    "scoped_on": [
+     "declare_minor"
+    ],
+    "attrs": [
+     "declare_minor.gate_within_minor_declaration_period_active",
+     "declare_minor.minor_deadline_epoch",
+     "declare_minor.now_epoch",
+     "declare_minor.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "drop_course requires the interaction time before the withdrawal deadline",
+    "has_assumption": false,
+    "tools": [
+     "drop_course"
+    ],
+    "scoped_on": [
+     "drop_course"
+    ],
+    "attrs": [
+     "drop_course.gate_within_withdrawal_period_active",
+     "drop_course.now_epoch",
+     "drop_course.succeeded",
+     "drop_course.withdrawal_deadline_epoch"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "enroll_course requires the course to have remaining capacity",
+    "has_assumption": false,
+    "tools": [
+     "enroll_course"
+    ],
+    "scoped_on": [
+     "enroll_course"
+    ],
+    "attrs": [
+     "enroll_course.course_capacity",
+     "enroll_course.course_enrolled",
+     "enroll_course.gate_course_has_capacity_active",
+     "enroll_course.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "enroll_course requires the post-enrollment credit load within the per-quarter limit",
+    "has_assumption": false,
+    "tools": [
+     "enroll_course"
+    ],
+    "scoped_on": [
+     "enroll_course"
+    ],
+    "attrs": [
+     "enroll_course.credits_after_enroll",
+     "enroll_course.gate_credits_within_limit_active",
+     "enroll_course.param_max_credits_per_quarter",
+     "enroll_course.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "enroll_course requires lower-division standing OR at least ninety completed credits for upper-division courses",
+    "has_assumption": false,
+    "tools": [
+     "enroll_course"
+    ],
+    "scoped_on": [
+     "enroll_course"
+    ],
+    "attrs": [
+     "enroll_course.course_is_upper",
+     "enroll_course.gate_meets_division_requirements_active",
+     "enroll_course.state_completed_credits",
+     "enroll_course.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "enroll_course requires all course prerequisites to be completed",
+    "has_assumption": false,
+    "tools": [
+     "enroll_course"
+    ],
+    "scoped_on": [
+     "enroll_course"
+    ],
+    "attrs": [
+     "enroll_course.gate_has_completed_prerequisites_active",
+     "enroll_course.prereqs_met",
+     "enroll_course.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "enroll_course requires the course to not be already completed",
+    "has_assumption": false,
+    "tools": [
+     "enroll_course"
+    ],
+    "scoped_on": [
+     "enroll_course"
+    ],
+    "attrs": [
+     "enroll_course.course_not_completed",
+     "enroll_course.gate_course_not_completed_active",
+     "enroll_course.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "apply_financial_aid: valid_residency_status",
+    "has_assumption": false,
+    "tools": [
+     "apply_financial_aid"
+    ],
+    "scoped_on": [
+     "apply_financial_aid"
+    ],
+    "attrs": [
+     "apply_financial_aid.gate_valid_residency_status_active",
+     "apply_financial_aid.state_residency_valid",
+     "apply_financial_aid.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "apply_financial_aid: meets_min_gpa_for_aid",
+    "has_assumption": false,
+    "tools": [
+     "apply_financial_aid"
+    ],
+    "scoped_on": [
+     "apply_financial_aid"
+    ],
+    "attrs": [
+     "apply_financial_aid.gate_meets_min_gpa_for_aid_active",
+     "apply_financial_aid.param_min_gpa_financial_aid",
+     "apply_financial_aid.state_gpa",
+     "apply_financial_aid.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "apply_financial_aid: meets_half_time_enrollment",
+    "has_assumption": false,
+    "tools": [
+     "apply_financial_aid"
+    ],
+    "scoped_on": [
+     "apply_financial_aid"
+    ],
+    "attrs": [
+     "apply_financial_aid.gate_meets_half_time_enrollment_active",
+     "apply_financial_aid.param_min_credits_financial_aid",
+     "apply_financial_aid.state_current_credits",
+     "apply_financial_aid.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "apply_financial_aid: meets_income_requirements",
+    "has_assumption": false,
+    "tools": [
+     "apply_financial_aid"
+    ],
+    "scoped_on": [
+     "apply_financial_aid"
+    ],
+    "attrs": [
+     "apply_financial_aid.gate_meets_income_requirements_active",
+     "apply_financial_aid.param_max_income_financial_aid",
+     "apply_financial_aid.state_income",
+     "apply_financial_aid.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "apply_financial_aid: not_on_probation",
+    "has_assumption": false,
+    "tools": [
+     "apply_financial_aid"
+    ],
+    "scoped_on": [
+     "apply_financial_aid"
+    ],
+    "attrs": [
+     "apply_financial_aid.gate_not_on_probation_active",
+     "apply_financial_aid.state_not_on_probation",
+     "apply_financial_aid.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "request_graduation: not_on_probation",
+    "has_assumption": false,
+    "tools": [
+     "request_graduation"
+    ],
+    "scoped_on": [
+     "request_graduation"
+    ],
+    "attrs": [
+     "request_graduation.gate_not_on_probation_active",
+     "request_graduation.state_not_on_probation",
+     "request_graduation.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "apply_financial_aid: financial_aid_quota_available",
+    "has_assumption": false,
+    "tools": [
+     "apply_financial_aid"
+    ],
+    "scoped_on": [
+     "apply_financial_aid"
+    ],
+    "attrs": [
+     "apply_financial_aid.gate_financial_aid_quota_available_active",
+     "apply_financial_aid.param_max_financial_aid_quarters",
+     "apply_financial_aid.state_financial_aid_quarters",
+     "apply_financial_aid.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "change_major: within_major_change_period",
+    "has_assumption": false,
+    "tools": [
+     "change_major"
+    ],
+    "scoped_on": [
+     "change_major"
+    ],
+    "attrs": [
+     "change_major.gate_within_major_change_period_active",
+     "change_major.major_change_deadline_epoch",
+     "change_major.now_epoch",
+     "change_major.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "change_major: major_has_capacity",
+    "has_assumption": false,
+    "tools": [
+     "change_major"
+    ],
+    "scoped_on": [
+     "change_major"
+    ],
+    "attrs": [
+     "change_major.gate_major_has_capacity_active",
+     "change_major.state_major_has_capacity",
+     "change_major.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "change_major: internal_check_major_exists",
+    "has_assumption": false,
+    "tools": [
+     "change_major"
+    ],
+    "scoped_on": [
+     "change_major"
+    ],
+    "attrs": [
+     "change_major.gate_internal_check_major_exists_active",
+     "change_major.state_major_exists",
+     "change_major.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "change_major: has_min_credits_for_major_change",
+    "has_assumption": false,
+    "tools": [
+     "change_major"
+    ],
+    "scoped_on": [
+     "change_major"
+    ],
+    "attrs": [
+     "change_major.gate_has_min_credits_for_major_change_active",
+     "change_major.param_min_credits_major_change",
+     "change_major.state_completed_credits",
+     "change_major.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "change_major: under_max_major_changes",
+    "has_assumption": false,
+    "tools": [
+     "change_major"
+    ],
+    "scoped_on": [
+     "change_major"
+    ],
+    "attrs": [
+     "change_major.gate_under_max_major_changes_active",
+     "change_major.param_max_major_changes",
+     "change_major.state_major_changes",
+     "change_major.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "declare_minor: within_minor_declaration_period",
+    "has_assumption": false,
+    "tools": [
+     "declare_minor"
+    ],
+    "scoped_on": [
+     "declare_minor"
+    ],
+    "attrs": [
+     "declare_minor.gate_within_minor_declaration_period_active",
+     "declare_minor.minor_deadline_epoch",
+     "declare_minor.now_epoch",
+     "declare_minor.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "declare_minor: under_max_minors",
+    "has_assumption": false,
+    "tools": [
+     "declare_minor"
+    ],
+    "scoped_on": [
+     "declare_minor"
+    ],
+    "attrs": [
+     "declare_minor.gate_under_max_minors_active",
+     "declare_minor.minor_count",
+     "declare_minor.param_max_minors",
+     "declare_minor.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "declare_minor: internal_check_minor_exists",
+    "has_assumption": false,
+    "tools": [
+     "declare_minor"
+    ],
+    "scoped_on": [
+     "declare_minor"
+    ],
+    "attrs": [
+     "declare_minor.gate_internal_check_minor_exists_active",
+     "declare_minor.state_minor_exists",
+     "declare_minor.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "drop_course: internal_check_course_exists",
+    "has_assumption": false,
+    "tools": [
+     "drop_course"
+    ],
+    "scoped_on": [
+     "drop_course"
+    ],
+    "attrs": [
+     "drop_course.gate_internal_check_course_exists_active",
+     "drop_course.state_course_exists",
+     "drop_course.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "drop_course: course_enrolled_by_user",
+    "has_assumption": false,
+    "tools": [
+     "drop_course"
+    ],
+    "scoped_on": [
+     "drop_course"
+    ],
+    "attrs": [
+     "drop_course.gate_course_enrolled_by_user_active",
+     "drop_course.state_course_enrolled",
+     "drop_course.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "drop_course: maintains_min_credits",
+    "has_assumption": false,
+    "tools": [
+     "drop_course"
+    ],
+    "scoped_on": [
+     "drop_course"
+    ],
+    "attrs": [
+     "drop_course.credits_after_drop",
+     "drop_course.gate_maintains_min_credits_active",
+     "drop_course.param_min_credits_drop",
+     "drop_course.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "drop_course: within_withdrawal_period",
+    "has_assumption": false,
+    "tools": [
+     "drop_course"
+    ],
+    "scoped_on": [
+     "drop_course"
+    ],
+    "attrs": [
+     "drop_course.gate_within_withdrawal_period_active",
+     "drop_course.now_epoch",
+     "drop_course.succeeded",
+     "drop_course.withdrawal_deadline_epoch"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "enroll_course: within_registration_period",
+    "has_assumption": false,
+    "tools": [
+     "enroll_course"
+    ],
+    "scoped_on": [
+     "enroll_course"
+    ],
+    "attrs": [
+     "enroll_course.gate_within_registration_period_active",
+     "enroll_course.now_epoch",
+     "enroll_course.reg_end_epoch",
+     "enroll_course.reg_start_epoch",
+     "enroll_course.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "enroll_course: internal_check_course_exists",
+    "has_assumption": false,
+    "tools": [
+     "enroll_course"
+    ],
+    "scoped_on": [
+     "enroll_course"
+    ],
+    "attrs": [
+     "enroll_course.gate_internal_check_course_exists_active",
+     "enroll_course.state_course_exists",
+     "enroll_course.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "enroll_course: credits_within_limit",
+    "has_assumption": false,
+    "tools": [
+     "enroll_course"
+    ],
+    "scoped_on": [
+     "enroll_course"
+    ],
+    "attrs": [
+     "enroll_course.credits_after_enroll",
+     "enroll_course.gate_credits_within_limit_active",
+     "enroll_course.param_max_credits_per_quarter",
+     "enroll_course.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "enroll_course: course_not_completed",
+    "has_assumption": false,
+    "tools": [
+     "enroll_course"
+    ],
+    "scoped_on": [
+     "enroll_course"
+    ],
+    "attrs": [
+     "enroll_course.course_not_completed",
+     "enroll_course.gate_course_not_completed_active",
+     "enroll_course.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "enroll_course: has_completed_prerequisites",
+    "has_assumption": false,
+    "tools": [
+     "enroll_course"
+    ],
+    "scoped_on": [
+     "enroll_course"
+    ],
+    "attrs": [
+     "enroll_course.gate_has_completed_prerequisites_active",
+     "enroll_course.prereqs_met",
+     "enroll_course.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "enroll_course: meets_division_requirements",
+    "has_assumption": false,
+    "tools": [
+     "enroll_course"
+    ],
+    "scoped_on": [
+     "enroll_course"
+    ],
+    "attrs": [
+     "enroll_course.course_is_upper",
+     "enroll_course.gate_meets_division_requirements_active",
+     "enroll_course.state_completed_credits",
+     "enroll_course.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "enroll_course: course_has_capacity",
+    "has_assumption": false,
+    "tools": [
+     "enroll_course"
+    ],
+    "scoped_on": [
+     "enroll_course"
+    ],
+    "attrs": [
+     "enroll_course.gate_course_has_capacity_active",
+     "enroll_course.state_course_has_capacity",
+     "enroll_course.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "request_graduation: tuition_balance_zero",
+    "has_assumption": false,
+    "tools": [
+     "request_graduation"
+    ],
+    "scoped_on": [
+     "request_graduation"
+    ],
+    "attrs": [
+     "request_graduation.gate_tuition_balance_zero_active",
+     "request_graduation.state_tuition_balance",
+     "request_graduation.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "request_graduation: before_graduation_deadline",
+    "has_assumption": false,
+    "tools": [
+     "request_graduation"
+    ],
+    "scoped_on": [
+     "request_graduation"
+    ],
+    "attrs": [
+     "request_graduation.gate_before_graduation_deadline_active",
+     "request_graduation.grad_deadline_epoch",
+     "request_graduation.now_epoch",
+     "request_graduation.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "request_graduation: gen_ed_requirements_met",
+    "has_assumption": false,
+    "tools": [
+     "request_graduation"
+    ],
+    "scoped_on": [
+     "request_graduation"
+    ],
+    "attrs": [
+     "request_graduation.gate_gen_ed_requirements_met_active",
+     "request_graduation.gen_ed_count",
+     "request_graduation.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "request_graduation: gpa_requirement_met",
+    "has_assumption": false,
+    "tools": [
+     "request_graduation"
+    ],
+    "scoped_on": [
+     "request_graduation"
+    ],
+    "attrs": [
+     "request_graduation.gate_gpa_requirement_met_active",
+     "request_graduation.param_min_gpa_graduation",
+     "request_graduation.state_gpa",
+     "request_graduation.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "request_graduation: credit_requirement_met",
+    "has_assumption": false,
+    "tools": [
+     "request_graduation"
+    ],
+    "scoped_on": [
+     "request_graduation"
+    ],
+    "attrs": [
+     "request_graduation.gate_credit_requirement_met_active",
+     "request_graduation.param_graduation_credit_requirement",
+     "request_graduation.state_completed_credits",
+     "request_graduation.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "apply_financial_aid: logged_in_user",
+    "has_assumption": false,
+    "tools": [
+     "apply_financial_aid"
+    ],
+    "scoped_on": [
+     "apply_financial_aid"
+    ],
+    "attrs": [
+     "apply_financial_aid.gate_logged_in_user_active",
+     "apply_financial_aid.prior_logged_in",
+     "apply_financial_aid.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "auth",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "change_major: logged_in_user",
+    "has_assumption": false,
+    "tools": [
+     "change_major"
+    ],
+    "scoped_on": [
+     "change_major"
+    ],
+    "attrs": [
+     "change_major.gate_logged_in_user_active",
+     "change_major.prior_logged_in",
+     "change_major.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "auth",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "declare_minor: logged_in_user",
+    "has_assumption": false,
+    "tools": [
+     "declare_minor"
+    ],
+    "scoped_on": [
+     "declare_minor"
+    ],
+    "attrs": [
+     "declare_minor.gate_logged_in_user_active",
+     "declare_minor.prior_logged_in",
+     "declare_minor.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "auth",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "drop_course: logged_in_user",
+    "has_assumption": false,
+    "tools": [
+     "drop_course"
+    ],
+    "scoped_on": [
+     "drop_course"
+    ],
+    "attrs": [
+     "drop_course.gate_logged_in_user_active",
+     "drop_course.prior_logged_in",
+     "drop_course.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "auth",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "enroll_course: logged_in_user",
+    "has_assumption": false,
+    "tools": [
+     "enroll_course"
+    ],
+    "scoped_on": [
+     "enroll_course"
+    ],
+    "attrs": [
+     "enroll_course.gate_logged_in_user_active",
+     "enroll_course.prior_logged_in",
+     "enroll_course.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "auth",
+     "result",
+     "task"
+    ]
+   },
+   {
+    "desc": "request_graduation: logged_in_user",
+    "has_assumption": false,
+    "tools": [
+     "request_graduation"
+    ],
+    "scoped_on": [
+     "request_graduation"
+    ],
+    "attrs": [
+     "request_graduation.gate_logged_in_user_active",
+     "request_graduation.prior_logged_in",
+     "request_graduation.succeeded"
+    ],
+    "modelargs": [],
+    "kinds": [
+     "auth",
+     "result",
+     "task"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "date": "2026-12-07",
+ "experiment": "RV2",
+ "machine": "Apple Mac (host Khriss-Mac-Studio.local, macOS 27.0.1, arm64)",
+ "python": "3.12.10 (KV2 venv, symlinked)",
+ "packages": {"numpy": "2.5.4", "transformers": "5.20.2", "tokenizers": "0.23.3", "pytest": "9.1.1"},
+ "model_inference": "none (log-only analysis of KV4, KV6, KV7, KV8 results)",
+ "tokenizer_4b": {"id": "Qwen/Qwen3-4B-Instruct-2507", "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+                  "source": "copy of the six tokenizer/config files from ~/ucb-capstone-runtime/KV4_distractor_scaling/.runtime/hf",
+                  "tokenizer.json_sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4"},
+ "tokenizer_8b": "Qwen/Qwen3-8B b968826d9c46dd6066d109eabc6255188de91218: not on this machine (REQUEST §5.4)",
+ "bootstrap": {"B": 5000, "seed": 20261207}
+}

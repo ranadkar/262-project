@@ -1,0 +1,10 @@
+{
+ "cell": "4b_H_BARE_native_mps",
+ "episodes": 96,
+ "decisions": 685,
+ "cap_hits": 0,
+ "unparseable": 0,
+ "errors": 0,
+ "triggered": false,
+ "reasons": []
+}

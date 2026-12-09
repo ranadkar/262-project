@@ -1,0 +1,27 @@
+
+==================================== ERRORS ====================================
+__ ERROR collecting Experiments/KV1_tool_pic_pilot/tests/test_data_scoring.py __
+ImportError while importing test module '<capstone>/Experiments/KV1_tool_pic_pilot/tests/test_data_scoring.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/opt/homebrew/Cellar/python@3.12/3.12.10_1/Frameworks/Python.framework/Versions/3.12/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Experiments/KV1_tool_pic_pilot/tests/test_data_scoring.py:5: in <module>
+    from scripts.common import ROOT, read_jsonl
+E   ModuleNotFoundError: No module named 'scripts'
+_____ ERROR collecting Experiments/KV1_tool_pic_pilot/tests/test_engine.py _____
+ImportError while importing test module '<capstone>/Experiments/KV1_tool_pic_pilot/tests/test_engine.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/opt/homebrew/Cellar/python@3.12/3.12.10_1/Frameworks/Python.framework/Versions/3.12/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Experiments/KV1_tool_pic_pilot/tests/test_engine.py:2: in <module>
+    from scripts.engine import compile_layout, link_layout, recompute_indices
+E   ModuleNotFoundError: No module named 'scripts'
+=========================== short test summary info ============================
+ERROR Experiments/KV1_tool_pic_pilot/tests/test_data_scoring.py
+ERROR Experiments/KV1_tool_pic_pilot/tests/test_engine.py
+!!!!!!!!!!!!!!!!!!! Interrupted: 2 errors during collection !!!!!!!!!!!!!!!!!!!!
+2 errors in 3.48s

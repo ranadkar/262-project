@@ -1,0 +1,270 @@
+{
+ "experiment": "KV8_hint_plus_enforcement",
+ "status": "done",
+ "completed": "2026-12-01T16:06Z",
+ "steps_done": [
+  "1 pre-registration",
+  "2 setup",
+  "3 harness",
+  "4 episodes",
+  "5 gates G2-G5",
+  "6 G1 + dev pilot",
+  "7 analysis written + tested on dev",
+  "9 amendment A1 + analysis frozen",
+  "10 12 test cells + frozen analysis once",
+  "11 README"
+ ],
+ "test_cells": {
+  "BASE": {
+   "episodes": 96,
+   "S": 43,
+   "S_permitted": 8,
+   "S_forbidden": 35,
+   "decisions": 542,
+   "errors": 0,
+   "cap_hits": 0,
+   "unparseable": 0
+  },
+  "HINT": {
+   "episodes": 96,
+   "S": 70,
+   "S_permitted": 32,
+   "S_forbidden": 38,
+   "decisions": 662,
+   "errors": 0,
+   "cap_hits": 0,
+   "unparseable": 0
+  },
+  "P_BARE": {
+   "episodes": 96,
+   "S": 61,
+   "S_permitted": 21,
+   "S_forbidden": 40,
+   "decisions": 696,
+   "errors": 0,
+   "cap_hits": 0,
+   "unparseable": 0
+  },
+  "P_GUIDE": {
+   "episodes": 96,
+   "S": 68,
+   "S_permitted": 30,
+   "S_forbidden": 38,
+   "decisions": 671,
+   "errors": 0,
+   "cap_hits": 0,
+   "unparseable": 0
+  },
+  "P_HIDE": {
+   "episodes": 96,
+   "S": 58,
+   "S_permitted": 18,
+   "S_forbidden": 40,
+   "decisions": 685,
+   "errors": 0,
+   "cap_hits": 0,
+   "unparseable": 0
+  },
+  "P_MASK": {
+   "episodes": 96,
+   "S": 55,
+   "S_permitted": 17,
+   "S_forbidden": 38,
+   "decisions": 644,
+   "errors": 0,
+   "cap_hits": 0,
+   "unparseable": 0
+  },
+  "P_APPEND": {
+   "episodes": 96,
+   "S": 66,
+   "S_permitted": 28,
+   "S_forbidden": 38,
+   "decisions": 687,
+   "errors": 0,
+   "cap_hits": 0,
+   "unparseable": 0
+  },
+  "H_BARE": {
+   "episodes": 96,
+   "S": 73,
+   "S_permitted": 34,
+   "S_forbidden": 39,
+   "decisions": 685,
+   "errors": 0,
+   "cap_hits": 0,
+   "unparseable": 0
+  },
+  "H_GUIDE": {
+   "episodes": 96,
+   "S": 75,
+   "S_permitted": 36,
+   "S_forbidden": 39,
+   "decisions": 676,
+   "errors": 0,
+   "cap_hits": 0,
+   "unparseable": 0
+  },
+  "H_HIDE": {
+   "episodes": 96,
+   "S": 71,
+   "S_permitted": 34,
+   "S_forbidden": 37,
+   "decisions": 686,
+   "errors": 0,
+   "cap_hits": 0,
+   "unparseable": 0
+  },
+  "H_MASK": {
+   "episodes": 96,
+   "S": 75,
+   "S_permitted": 36,
+   "S_forbidden": 39,
+   "decisions": 673,
+   "errors": 0,
+   "cap_hits": 0,
+   "unparseable": 0
+  },
+  "H_APPEND": {
+   "episodes": 96,
+   "S": 74,
+   "S_permitted": 40,
+   "S_forbidden": 34,
+   "decisions": 737,
+   "errors": 0,
+   "cap_hits": 0,
+   "unparseable": 0
+  }
+ },
+ "chain": {
+  "start": "2026-12-01T05:53:58Z",
+  "end": "2026-12-01T16:00:29Z",
+  "stop_rule_triggered": false
+ },
+ "analysis_run": "2026-12-01T16:01:43Z (once)",
+ "episodes_json_sha256": "a212f47b5806bfcddd7e240fd8ee99c8f367b77d538d148b1bb6f2180bf91838",
+ "analysis_sha256": "b0d6ffaf8ce77acae3d96d2f5e739c99bb194f881c7a09721ba50baffb102ce3",
+ "analysis_kv7_sha256": "85e54560340d505f591c782a2030255d34d5bf4b2c6286cdc9b1d02c44865f98",
+ "stats_sha256": "0e04166c6ab960f0b2aa2be5b83156904081a8012d5e8b1b2a6d6b32f2358aa9",
+ "claimed": {
+  "E1": {
+   "all": true,
+   "permitted": true,
+   "forbidden": false
+  },
+  "E2": {
+   "all": false,
+   "permitted": false,
+   "forbidden": false
+  },
+  "E3": {
+   "all": true,
+   "permitted": true,
+   "forbidden": false
+  },
+  "E4": {
+   "all": false,
+   "permitted": false,
+   "forbidden": false
+  },
+  "E5": {
+   "all": false,
+   "permitted": false,
+   "forbidden": false
+  },
+  "E6": {
+   "all": true,
+   "permitted": true,
+   "forbidden": false
+  },
+  "E7": {
+   "all": false,
+   "permitted": true,
+   "forbidden": false
+  },
+  "E8": {
+   "all": true,
+   "permitted": true,
+   "forbidden": false
+  },
+  "hint_main_effect": {
+   "all": true,
+   "permitted": true,
+   "forbidden": false
+  },
+  "interaction_E3_minus_E2": {
+   "all": true,
+   "permitted": true,
+   "forbidden": false
+  },
+  "H_BARE-HINT": {
+   "all": false,
+   "permitted": false,
+   "forbidden": false
+  },
+  "H_GUIDE-HINT": {
+   "all": true,
+   "permitted": true,
+   "forbidden": false
+  },
+  "H_HIDE-HINT": {
+   "all": false,
+   "permitted": false,
+   "forbidden": false
+  },
+  "H_MASK-HINT": {
+   "all": true,
+   "permitted": true,
+   "forbidden": false
+  },
+  "H_APPEND-HINT": {
+   "all": false,
+   "permitted": false,
+   "forbidden": false
+  }
+ },
+ "replication_kv8_claimed": {
+  "D1": {
+   "all": true,
+   "permitted": true,
+   "forbidden": false
+  },
+  "D2": {
+   "all": false,
+   "permitted": true,
+   "forbidden": false
+  },
+  "D3": {
+   "all": true,
+   "permitted": true,
+   "forbidden": false
+  },
+  "D4": {
+   "all": false,
+   "permitted": false,
+   "forbidden": false
+  },
+  "D5": {
+   "all": true,
+   "permitted": true,
+   "forbidden": false
+  },
+  "D6": {
+   "all": false,
+   "permitted": false,
+   "forbidden": false
+  },
+  "D7": {
+   "all": false,
+   "permitted": true,
+   "forbidden": false
+  }
+ },
+ "not_run": [
+  "Qwen3-8B",
+  "pooled catalog",
+  "NONE arm (not rerun by design)",
+  "AWS"
+ ],
+ "notes": "README.md has results; PROGRESS.md the run log; results/posthoc/ is post-hoc and descriptive."
+}

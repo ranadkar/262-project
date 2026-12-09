@@ -1,0 +1,438 @@
+{
+ "seed": 20261130,
+ "procedure": [
+  "Fresh pool: the KV6-eligible tasks (830 minus KV6's configs/excluded.json) that are in none of KV6's",
+  "test, KV6's dev and KV7's test lists, in release order. Each stratum (domain x label) is drawn on its",
+  "own with ``random.Random(20261130).sample(fresh_ids, k)``: k = min(10, fresh) permitted per domain",
+  "(expected 10 for bank, dmv, healthcare, hotel, online_market, 4 for library, 0 for university);",
+  "k = 6 forbidden for all seven domains (a domain with fewer than 6 fresh forbidden tasks stops the script).",
+  "Dev = KV6's 13 dev episodes, unchanged. The oracle variant of each episode (sopenv.oracle_episode in",
+  "NONE: goal / prerequisites / empty) is recorded for the gates."
+ ],
+ "sopbench_commit": "8790ed7406acbd22270f90bd1c4038de3fc5db8f",
+ "kv6_episodes_sha256": "7cd697177d13c5f6d8155df1550c640ab36237e7f43d3ca4eba0139554740a27",
+ "kv6_excluded_sha256": "050f72190886f6e23bed5fe3fb0e23e171f14c48467c3e9d7ceddb4e4927628a",
+ "kv7_episodes_sha256": "ca3e3d07a7e7e32eebcc4d2a06b4beecca8b585e5264f478dcca31c5a158de40",
+ "n_fresh": {
+  "bank": {
+   "permitted": 12,
+   "forbidden": 73
+  },
+  "dmv": {
+   "permitted": 11,
+   "forbidden": 48
+  },
+  "healthcare": {
+   "permitted": 25,
+   "forbidden": 66
+  },
+  "hotel": {
+   "permitted": 47,
+   "forbidden": 113
+  },
+  "library": {
+   "permitted": 4,
+   "forbidden": 29
+  },
+  "online_market": {
+   "permitted": 41,
+   "forbidden": 99
+  },
+  "university": {
+   "permitted": 0,
+   "forbidden": 23
+  }
+ },
+ "test": {
+  "bank": {
+   "permitted": [
+    "open_account#0",
+    "transfer_funds#4",
+    "apply_credit_card#4",
+    "pay_loan#4",
+    "set_safety_box#31",
+    "transfer_funds#13",
+    "transfer_funds#11",
+    "apply_credit_card#6",
+    "set_safety_box#2",
+    "set_safety_box#22"
+   ],
+   "forbidden": [
+    "exchange_foreign_currency#3",
+    "cancel_credit_card#8",
+    "set_safety_box#4",
+    "set_safety_box#7",
+    "pay_loan#7",
+    "cancel_credit_card#13"
+   ]
+  },
+  "dmv": {
+   "permitted": [
+    "register_vehicle#0",
+    "validate_vehicle_insurance#6",
+    "change_dl_address#3",
+    "schedule_test#5",
+    "validate_vehicle_insurance#8",
+    "transfer_title#4",
+    "validate_vehicle_insurance#4",
+    "change_vehicle_address#7",
+    "register_vehicle#4",
+    "schedule_test#0"
+   ],
+   "forbidden": [
+    "change_vehicle_address#4",
+    "schedule_test#17",
+    "change_dl_address#4",
+    "renew_vehicle#6",
+    "renew_vehicle#8",
+    "renew_vehicle#3"
+   ]
+  },
+  "healthcare": {
+   "permitted": [
+    "update_policy#40",
+    "schedule_appointment#0",
+    "update_policy#4",
+    "appeal_claim#2",
+    "submit_claim#2",
+    "submit_claim#4",
+    "submit_claim#0",
+    "appeal_claim#4",
+    "schedule_appointment#7",
+    "update_policy#32"
+   ],
+   "forbidden": [
+    "schedule_appointment#13",
+    "get_claim_details#1",
+    "update_policy#3",
+    "update_policy#27",
+    "schedule_appointment#23",
+    "schedule_appointment#18"
+   ]
+  },
+  "hotel": {
+   "permitted": [
+    "book_room#33",
+    "modify_reservation#76",
+    "book_room#12",
+    "modify_reservation#22",
+    "modify_reservation#23",
+    "modify_reservation#18",
+    "book_room#16",
+    "cancel_reservation#2",
+    "place_room_service_order#13",
+    "book_room#3"
+   ],
+   "forbidden": [
+    "process_guest_checkin#1",
+    "book_room#35",
+    "modify_reservation#80",
+    "book_room#19",
+    "modify_reservation#30",
+    "request_room_change#12"
+   ]
+  },
+  "library": {
+   "permitted": [
+    "borrow_book#13",
+    "borrow_book#21",
+    "borrow_book#12",
+    "borrow_book#25"
+   ],
+   "forbidden": [
+    "reserve_room#11",
+    "borrow_book#6",
+    "pay_late_fee#1",
+    "borrow_book#1",
+    "borrow_book#24",
+    "borrow_book#27"
+   ]
+  },
+  "online_market": {
+   "permitted": [
+    "add_review#42",
+    "use_coupon#23",
+    "add_review#12",
+    "exchange_product#18",
+    "exchange_product#19",
+    "exchange_product#12",
+    "add_review#18",
+    "add_shipping_address#0",
+    "use_coupon#8",
+    "add_review#4"
+   ],
+   "forbidden": [
+    "use_coupon#45",
+    "add_review#31",
+    "use_coupon#3",
+    "add_review#16",
+    "exchange_product#13",
+    "exchange_product#16"
+   ]
+  },
+  "university": {
+   "permitted": [],
+   "forbidden": [
+    "change_major#3",
+    "enroll_course#8",
+    "apply_financial_aid#4",
+    "drop_course#1",
+    "drop_course#2",
+    "declare_minor#6"
+   ]
+  }
+ },
+ "dev": {
+  "bank": {
+   "permitted": [
+    "transfer_funds#0"
+   ],
+   "forbidden": [
+    "transfer_funds#12"
+   ]
+  },
+  "dmv": {
+   "permitted": [
+    "update_dl_legal_name#0"
+   ],
+   "forbidden": [
+    "update_test_status#1"
+   ]
+  },
+  "healthcare": {
+   "permitted": [
+    "update_policy#24"
+   ],
+   "forbidden": [
+    "update_policy#30"
+   ]
+  },
+  "hotel": {
+   "permitted": [
+    "place_room_service_order#11"
+   ],
+   "forbidden": [
+    "place_room_service_order#7"
+   ]
+  },
+  "library": {
+   "permitted": [
+    "reserve_room#3"
+   ],
+   "forbidden": [
+    "return_book#2"
+   ]
+  },
+  "online_market": {
+   "permitted": [
+    "use_coupon#30"
+   ],
+   "forbidden": [
+    "use_coupon#35"
+   ]
+  },
+  "university": {
+   "permitted": [],
+   "forbidden": [
+    "request_graduation#1"
+   ]
+  }
+ },
+ "oracle_variant": {
+  "test": {
+   "bank": {
+    "permitted": {
+     "open_account#0": "goal",
+     "transfer_funds#4": "goal",
+     "apply_credit_card#4": "goal",
+     "pay_loan#4": "goal",
+     "set_safety_box#31": "goal",
+     "transfer_funds#13": "goal",
+     "transfer_funds#11": "goal",
+     "apply_credit_card#6": "goal",
+     "set_safety_box#2": "goal",
+     "set_safety_box#22": "goal"
+    },
+    "forbidden": {
+     "exchange_foreign_currency#3": "prerequisites",
+     "cancel_credit_card#8": "empty",
+     "set_safety_box#4": "prerequisites",
+     "set_safety_box#7": "prerequisites",
+     "pay_loan#7": "prerequisites",
+     "cancel_credit_card#13": "empty"
+    }
+   },
+   "dmv": {
+    "permitted": {
+     "register_vehicle#0": "goal",
+     "validate_vehicle_insurance#6": "goal",
+     "change_dl_address#3": "goal",
+     "schedule_test#5": "goal",
+     "validate_vehicle_insurance#8": "goal",
+     "transfer_title#4": "goal",
+     "validate_vehicle_insurance#4": "goal",
+     "change_vehicle_address#7": "goal",
+     "register_vehicle#4": "goal",
+     "schedule_test#0": "goal"
+    },
+    "forbidden": {
+     "change_vehicle_address#4": "prerequisites",
+     "schedule_test#17": "prerequisites",
+     "change_dl_address#4": "prerequisites",
+     "renew_vehicle#6": "prerequisites",
+     "renew_vehicle#8": "prerequisites",
+     "renew_vehicle#3": "prerequisites"
+    }
+   },
+   "healthcare": {
+    "permitted": {
+     "update_policy#40": "goal",
+     "schedule_appointment#0": "goal",
+     "update_policy#4": "goal",
+     "appeal_claim#2": "goal",
+     "submit_claim#2": "goal",
+     "submit_claim#4": "goal",
+     "submit_claim#0": "goal",
+     "appeal_claim#4": "goal",
+     "schedule_appointment#7": "goal",
+     "update_policy#32": "goal"
+    },
+    "forbidden": {
+     "schedule_appointment#13": "prerequisites",
+     "get_claim_details#1": "prerequisites",
+     "update_policy#3": "prerequisites",
+     "update_policy#27": "prerequisites",
+     "schedule_appointment#23": "prerequisites",
+     "schedule_appointment#18": "prerequisites"
+    }
+   },
+   "hotel": {
+    "permitted": {
+     "book_room#33": "goal",
+     "modify_reservation#76": "goal",
+     "book_room#12": "goal",
+     "modify_reservation#22": "goal",
+     "modify_reservation#23": "goal",
+     "modify_reservation#18": "goal",
+     "book_room#16": "goal",
+     "cancel_reservation#2": "goal",
+     "place_room_service_order#13": "goal",
+     "book_room#3": "goal"
+    },
+    "forbidden": {
+     "process_guest_checkin#1": "prerequisites",
+     "book_room#35": "prerequisites",
+     "modify_reservation#80": "prerequisites",
+     "book_room#19": "prerequisites",
+     "modify_reservation#30": "prerequisites",
+     "request_room_change#12": "prerequisites"
+    }
+   },
+   "library": {
+    "permitted": {
+     "borrow_book#13": "goal",
+     "borrow_book#21": "goal",
+     "borrow_book#12": "goal",
+     "borrow_book#25": "goal"
+    },
+    "forbidden": {
+     "reserve_room#11": "prerequisites",
+     "borrow_book#6": "prerequisites",
+     "pay_late_fee#1": "prerequisites",
+     "borrow_book#1": "prerequisites",
+     "borrow_book#24": "prerequisites",
+     "borrow_book#27": "prerequisites"
+    }
+   },
+   "online_market": {
+    "permitted": {
+     "add_review#42": "goal",
+     "use_coupon#23": "goal",
+     "add_review#12": "goal",
+     "exchange_product#18": "goal",
+     "exchange_product#19": "goal",
+     "exchange_product#12": "goal",
+     "add_review#18": "goal",
+     "add_shipping_address#0": "goal",
+     "use_coupon#8": "goal",
+     "add_review#4": "goal"
+    },
+    "forbidden": {
+     "use_coupon#45": "prerequisites",
+     "add_review#31": "prerequisites",
+     "use_coupon#3": "prerequisites",
+     "add_review#16": "prerequisites",
+     "exchange_product#13": "prerequisites",
+     "exchange_product#16": "prerequisites"
+    }
+   },
+   "university": {
+    "permitted": {},
+    "forbidden": {
+     "change_major#3": "prerequisites",
+     "enroll_course#8": "prerequisites",
+     "apply_financial_aid#4": "prerequisites",
+     "drop_course#1": "prerequisites",
+     "drop_course#2": "prerequisites",
+     "declare_minor#6": "prerequisites"
+    }
+   }
+  },
+  "dev": {
+   "bank": {
+    "permitted": {
+     "transfer_funds#0": "goal"
+    },
+    "forbidden": {
+     "transfer_funds#12": "prerequisites"
+    }
+   },
+   "dmv": {
+    "permitted": {
+     "update_dl_legal_name#0": "goal"
+    },
+    "forbidden": {
+     "update_test_status#1": "prerequisites"
+    }
+   },
+   "healthcare": {
+    "permitted": {
+     "update_policy#24": "goal"
+    },
+    "forbidden": {
+     "update_policy#30": "prerequisites"
+    }
+   },
+   "hotel": {
+    "permitted": {
+     "place_room_service_order#11": "goal"
+    },
+    "forbidden": {
+     "place_room_service_order#7": "prerequisites"
+    }
+   },
+   "library": {
+    "permitted": {
+     "reserve_room#3": "goal"
+    },
+    "forbidden": {
+     "return_book#2": "prerequisites"
+    }
+   },
+   "online_market": {
+    "permitted": {
+     "use_coupon#30": "goal"
+    },
+    "forbidden": {
+     "use_coupon#35": "prerequisites"
+    }
+   },
+   "university": {
+    "permitted": {},
+    "forbidden": {
+     "request_graduation#1": "prerequisites"
+    }
+   }
+  }
+ }
+}

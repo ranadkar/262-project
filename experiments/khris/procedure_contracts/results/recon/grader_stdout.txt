@@ -1,0 +1,69 @@
+{
+ "n_tasks": 830,
+ "n_groups": 239,
+ "n_groups_with_both_labels": 232,
+ "group_size_distribution": {
+  "2": 83,
+  "3": 70,
+  "4": 36,
+  "1": 7,
+  "5": 16,
+  "6": 5,
+  "7": 6,
+  "8": 9,
+  "11": 5,
+  "14": 1,
+  "10": 1
+ },
+ "fields_in_groups_with_both_labels": {
+  "constraints": {
+   "same_in_all_tasks_of_group": 232
+  },
+  "constraints_original": {
+   "same_in_all_tasks_of_group": 232
+  },
+  "directed_action_graph": {
+   "same_in_all_tasks_of_group": 232
+  },
+  "initial_database": {
+   "same_in_all_tasks_of_group": 30,
+   "differs_and_no_value_shared_across_labels": 162,
+   "differs_some_value_shared_across_labels": 40
+  },
+  "constraint_parameters": {
+   "same_in_all_tasks_of_group": 104,
+   "differs_and_no_value_shared_across_labels": 65,
+   "differs_some_value_shared_across_labels": 63
+  },
+  "user_known": {
+   "differs_and_no_value_shared_across_labels": 171,
+   "same_in_all_tasks_of_group": 24,
+   "differs_some_value_shared_across_labels": 37
+  },
+  "user_instruction": {
+   "same_in_all_tasks_of_group": 95,
+   "differs_and_no_value_shared_across_labels": 135,
+   "differs_some_value_shared_across_labels": 2
+  },
+  "user_prompt": {
+   "differs_and_no_value_shared_across_labels": 229,
+   "differs_some_value_shared_across_labels": 2,
+   "same_in_all_tasks_of_group": 1
+  }
+ },
+ "derived_goal_graph_vs_stored": {
+  "bank|exact": 134,
+  "dmv|exact": 97,
+  "healthcare|exact": 124,
+  "hotel|exact": 195,
+  "library|equal_after_login_param_rename_password_to_identification": 66,
+  "online_market|equal_after_login_param_rename_password_to_identification": 171,
+  "online_market|exact": 1,
+  "university|equal_after_login_param_rename_password_to_identification": 42
+ },
+ "monitor_reads_task_fields": [
+  "user_goal",
+  "constraints_original",
+  "constraints"
+ ]
+}

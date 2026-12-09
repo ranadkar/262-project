@@ -1,0 +1,7 @@
+bank           contracts=55 obligations=0 extractors=0 fact_predicates=0 | mask: kind=StepKind.NEURAL_CHOICE exposed=26 symbolic_action=None | full: kind=StepKind.NEURAL_CHOICE exposed=26 symbolic_action=None
+dmv            contracts=48 obligations=0 extractors=0 fact_predicates=0 | mask: kind=StepKind.NEURAL_CHOICE exposed=30 symbolic_action=None | full: kind=StepKind.NEURAL_CHOICE exposed=30 symbolic_action=None
+healthcare     contracts=55 obligations=0 extractors=0 fact_predicates=0 | mask: kind=StepKind.NEURAL_CHOICE exposed=18 symbolic_action=None | full: kind=StepKind.NEURAL_CHOICE exposed=18 symbolic_action=None
+hotel          contracts=43 obligations=0 extractors=0 fact_predicates=0 | mask: kind=StepKind.NEURAL_CHOICE exposed=26 symbolic_action=None | full: kind=StepKind.NEURAL_CHOICE exposed=26 symbolic_action=None
+library        contracts=39 obligations=0 extractors=0 fact_predicates=0 | mask: kind=StepKind.NEURAL_CHOICE exposed=32 symbolic_action=None | full: kind=StepKind.NEURAL_CHOICE exposed=32 symbolic_action=None
+online_market  contracts=46 obligations=0 extractors=0 fact_predicates=0 | mask: kind=StepKind.NEURAL_CHOICE exposed=24 symbolic_action=None | full: kind=StepKind.NEURAL_CHOICE exposed=24 symbolic_action=None
+university     contracts=69 obligations=0 extractors=0 fact_predicates=0 | mask: kind=StepKind.NEURAL_CHOICE exposed=20 symbolic_action=None | full: kind=StepKind.NEURAL_CHOICE exposed=20 symbolic_action=None

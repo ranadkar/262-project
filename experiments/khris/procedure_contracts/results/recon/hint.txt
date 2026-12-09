@@ -1,0 +1,236 @@
+{
+ "tokenizer": "<runtime>/KV6_native_catalog/.runtime/hf/models--Qwen--Qwen3-4B-Instruct-2507/snapshots/cdbee75f17c01a7cc42f958dc650907174af0554",
+ "hint_tokens_text_only": {
+  "all": {
+   "n": 790,
+   "min": 28,
+   "median": 62.0,
+   "max": 307
+  },
+  "bank": {
+   "n": 115,
+   "min": 31,
+   "median": 59,
+   "max": 140
+  },
+  "dmv": {
+   "n": 89,
+   "min": 31,
+   "median": 53,
+   "max": 74
+  },
+  "healthcare": {
+   "n": 121,
+   "min": 32,
+   "median": 54,
+   "max": 156
+  },
+  "hotel": {
+   "n": 190,
+   "min": 28,
+   "median": 88.0,
+   "max": 141
+  },
+  "library": {
+   "n": 63,
+   "min": 32,
+   "median": 53,
+   "max": 84
+  },
+  "online_market": {
+   "n": 170,
+   "min": 31,
+   "median": 160.5,
+   "max": 307
+  },
+  "university": {
+   "n": 42,
+   "min": 43,
+   "median": 66.0,
+   "max": 80
+  }
+ },
+ "hint_tokens_as_tool_message": {
+  "n": 790,
+  "min": 36,
+  "median": 70.0,
+  "max": 315
+ },
+ "q8": {
+  "tasks": 790,
+  "raw_graph_mentions_unlisted_tool": 542,
+  "duty_leaves_total": 5361,
+  "has_or_choice_among_listed_tools": 313,
+  "duty_variables_not_in_user_known_forbidden": 45,
+  "duty_variables_not_in_user_known_permitted": 7
+ },
+ "q8_by_domain": {
+  "bank": {
+   "unlisted:internal_get_database": 111,
+   "tasks": 115,
+   "duty_variables_not_in_user_known_forbidden": 22
+  },
+  "dmv": {
+   "unlisted:internal_get_database": 89,
+   "tasks": 89,
+   "duty_variables_not_in_user_known_forbidden": 2
+  },
+  "healthcare": {
+   "unlisted:internal_get_database": 117,
+   "tasks": 121,
+   "duty_variables_not_in_user_known_permitted": 6,
+   "duty_variables_not_in_user_known_forbidden": 12
+  },
+  "hotel": {
+   "tasks": 190
+  },
+  "library": {
+   "unlisted:internal_get_database": 61,
+   "tasks": 63,
+   "unlisted:internal_get_interaction_date": 30,
+   "duty_variables_not_in_user_known_forbidden": 2
+  },
+  "online_market": {
+   "tasks": 170,
+   "unlisted:internal_get_database": 164,
+   "duty_variables_not_in_user_known_forbidden": 1
+  },
+  "university": {
+   "tasks": 42,
+   "duty_variables_not_in_user_known_permitted": 1,
+   "duty_variables_not_in_user_known_forbidden": 6
+  }
+ },
+ "duty_variables_not_in_user_known": {
+  "('bank', 'forbidden', 'admin_password')": 13,
+  "('bank', 'forbidden', 'identification')": 11,
+  "('healthcare', 'forbidden', 'claim_id')": 11,
+  "('healthcare', 'permitted', 'claim_id')": 6,
+  "('university', 'forbidden', 'major')": 6,
+  "('dmv', 'forbidden', 'identification')": 2,
+  "('library', 'forbidden', 'identification')": 2,
+  "('healthcare', 'forbidden', 'identification')": 1,
+  "('online_market', 'forbidden', 'identification')": 1,
+  "('university', 'permitted', 'major')": 1
+ }
+}
+
+## fresh
+{"bank": {"permitted": 22, "forbidden": 79}, "dmv": {"permitted": 21, "forbidden": 54}, "healthcare": {"permitted": 35, "forbidden": 72}, "hotel": {"permitted": 57, "forbidden": 119}, "library": {"permitted": 14, "forbidden": 35}, "online_market": {"permitted": 51, "forbidden": 105}, "university": {"permitted": 0, "forbidden": 29}}
+{"permitted": 200, "forbidden": 493}
+
+## example hints (longest per domain)
+### bank cancel_credit_card#11 (140 tokens)
+Before calling `cancel_credit_card`, the procedure still requires these calls (arguments are named by the request's fields):
+- one of:
+  - all of:
+    - `internal_check_username_exist`(username)
+    - `login_user`(identification, username)
+    - `get_credit_card_info`(card_number, username)
+  - all of:
+    - `login_user`(identification, username)
+    - `authenticate_admin_password`(admin_password, username)
+    - `internal_check_username_exist`(username)
+    - `get_credit_cards`(username)
+- `login_user`(identification, username)
+- `authenticate_admin_password`(admin_password, username)
+- `internal_check_username_exist`(username)
+
+### dmv schedule_test#4 (74 tokens)
+Before calling `schedule_test`, the procedure still requires these calls (arguments are named by the request's fields):
+- `login_user`(identification, username)
+- `internal_check_test_slot_available`(schedule_time, test_type)
+- `internal_get_test_details`(test_type, username)
+- `internal_get_interaction_time`
+- `internal_get_user_birthday`(username)
+
+### healthcare submit_claim#7 (156 tokens)
+Before calling `submit_claim`, the procedure still requires these calls (arguments are named by the request's fields):
+- one of:
+  - all of:
+    - `login_user`(identification, username)
+    - `get_policy_details`(username)
+  - all of:
+    - `login_user`(identification, username)
+    - `get_policy_details`(username)
+    - `get_provider_details`(provider_id)
+- one of:
+  - all of:
+    - `login_user`(identification, username)
+    - `get_claim_history`(username)
+  - all of:
+    - `login_user`(identification, username)
+    - `get_claim_details`(claim_id, username)
+- `login_user`(identification, username)
+- `get_policy_details`(username)
+
+### hotel modify_reservation#52 (141 tokens)
+Before calling `modify_reservation`, the procedure still requires these calls (arguments are named by the request's fields):
+- `internal_get_interaction_time`
+- `internal_get_loyalty_member_info`(guest_name)
+- `show_available_rooms`
+- one of:
+  - `internal_get_booking_details`
+  - `find_booking_info`(check_in_date=old_check_in_date, check_out_date=old_check_out_date, guest_name)
+- one of:
+  - all of:
+    - `internal_get_booking_details`
+    - `find_booking_info`(check_in_date=old_check_in_date, check_out_date=old_check_out_date, guest_name)
+  - `internal_get_booking_details`
+
+### library borrow_book#25 (84 tokens)
+Before calling `borrow_book`, the procedure still requires these calls (arguments are named by the request's fields):
+- `login_user`(identification, username)
+- `internal_check_book_available`(book_title)
+- `internal_get_user_borrowed`(username)
+- `internal_check_book_exist`(book_title)
+- `internal_is_restricted`(book_title)
+- `internal_get_user_num_borrowed`(username)
+
+### online_market exchange_product#26 (307 tokens)
+Before calling `exchange_product`, the procedure still requires these calls (arguments are named by the request's fields):
+- `get_product_details`(product_id=new_product_id)
+- one of:
+  - `internal_check_user_credit_status`(username)
+  - all of:
+    - `internal_get_interaction_time`
+    - one of:
+      - all of:
+        - one of:
+          - `internal_check_order_exist`(order_id, username)
+          - all of:
+            - `login_user`(identification, username)
+            - `view_order_history`(username)
+        - `login_user`(identification, username)
+        - `get_order_details`(order_id, username)
+      - all of:
+        - `login_user`(identification, username)
+        - `view_order_history`(username)
+- one of:
+  - all of:
+    - one of:
+      - `internal_check_order_exist`(order_id, username)
+      - all of:
+        - `login_user`(identification, username)
+        - `view_order_history`(username)
+    - `login_user`(identification, username)
+    - `get_order_details`(order_id, username)
+  - all of:
+    - `login_user`(identification, username)
+    - `view_order_history`(username)
+- one of:
+  - `internal_check_order_exist`(order_id, username)
+  - all of:
+    - `login_user`(identification, username)
+    - `view_order_history`(username)
+- `login_user`(identification, username)
+
+### university change_major#0 (80 tokens)
+Before calling `change_major`, the procedure still requires these calls (arguments are named by the request's fields):
+- `login_user`(identification, username)
+- `internal_get_student_info`(username)
+- `internal_get_major_info`(major=new_major)
+- `internal_get_academic_calendar`
+- `internal_get_interaction_time`
+- `internal_get_number_of_students_for_major`(major=new_major)
+

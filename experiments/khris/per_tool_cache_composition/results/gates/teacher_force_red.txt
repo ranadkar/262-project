@@ -1,0 +1,32 @@
+F                                                                        [100%]
+=================================== FAILURES ===================================
+_____ test_teacher_forcing_replays_reference_prefix_for_divergence_logits ______
+
+    def test_teacher_forcing_replays_reference_prefix_for_divergence_logits():
+        e=tiny_engine(); p={'token_ids':[2,3,4,5,6,7,8,9],'segments':[0,0,1,1,2,2,3,3]}
+        forced=[12,13,14]
+>       native=e.plain(p,forced_prefix=forced)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_model_routine.py:34: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+scripts/watchdog.py:28: in guarded
+    try: return fn(self,*args,**kwargs)
+                ^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+args = (<scripts.engine.Engine object at 0x107081b50>, {'token_ids': [2, 3, 4, 5, 6, 7, ...], 'segments': [0, 0, 1, 1, 2, 2, ...]})
+kwargs = {'forced_prefix': [12, 13, 14]}
+
+    @functools.wraps(func)
+    def decorate_context(*args, **kwargs):
+        # pyrefly: ignore [bad-context-manager]
+        with ctx_factory():
+>           return func(*args, **kwargs)
+                   ^^^^^^^^^^^^^^^^^^^^^
+E           TypeError: Engine.plain() got an unexpected keyword argument 'forced_prefix'
+
+.runtime/venv/lib/python3.12/site-packages/torch/utils/_contextlib.py:124: TypeError
+=========================== short test summary info ============================
+FAILED tests/test_model_routine.py::test_teacher_forcing_replays_reference_prefix_for_divergence_logits
+1 failed in 1.96s

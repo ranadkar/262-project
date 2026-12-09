@@ -1,0 +1,97 @@
+{
+ "experiment": "KV7_procedure_duties",
+ "status": "done",
+ "completed": "2026-11-24T18:20Z",
+ "steps_done": [
+  "0 recon",
+  "2 harness",
+  "3 episodes + gates G2-G5",
+  "4 G1 + dev pilot",
+  "6 analysis frozen + 8 test cells",
+  "7 analysis, README"
+ ],
+ "test_cells": {
+  "NONE": {
+   "episodes": 102,
+   "S": 25
+  },
+  "BASE": {
+   "episodes": 102,
+   "S": 50
+  },
+  "HINT": {
+   "episodes": 102,
+   "S": 76
+  },
+  "P_BARE": {
+   "episodes": 102,
+   "S": 60
+  },
+  "P_GUIDE": {
+   "episodes": 102,
+   "S": 72
+  },
+  "P_HIDE": {
+   "episodes": 102,
+   "S": 63
+  },
+  "P_MASK": {
+   "episodes": 102,
+   "S": 56
+  },
+  "P_APPEND": {
+   "episodes": 102,
+   "S": 65
+  }
+ },
+ "chain": {
+  "start": "2026-11-24T11:09:26Z",
+  "end": "2026-11-24T18:12:38Z",
+  "stop_rule_triggered": false
+ },
+ "episodes_json_sha256": "ca3e3d07a7e7e32eebcc4d2a06b4beecca8b585e5264f478dcca31c5a158de40",
+ "analysis_sha256": "85e54560340d505f591c782a2030255d34d5bf4b2c6286cdc9b1d02c44865f98",
+ "claimed": {
+  "D1": {
+   "all": true,
+   "permitted": true,
+   "forbidden": false
+  },
+  "D2": {
+   "all": true,
+   "permitted": true,
+   "forbidden": false
+  },
+  "D3": {
+   "all": true,
+   "permitted": true,
+   "forbidden": false
+  },
+  "D4": {
+   "all": false,
+   "permitted": false,
+   "forbidden": false
+  },
+  "D5": {
+   "all": true,
+   "permitted": true,
+   "forbidden": false
+  },
+  "D6": {
+   "all": false,
+   "permitted": false,
+   "forbidden": false
+  },
+  "D7": {
+   "all": false,
+   "permitted": false,
+   "forbidden": false
+  }
+ },
+ "not_run": [
+  "Qwen3-8B",
+  "pooled catalog",
+  "AWS"
+ ],
+ "notes": "README.md has results; PROGRESS.md the run log."
+}

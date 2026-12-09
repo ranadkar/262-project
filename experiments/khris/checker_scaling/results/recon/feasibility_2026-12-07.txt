@@ -1,0 +1,21 @@
+recon feasibility probe, single runs, not a measurement
+K= 16 T= 16 AC     setup     0.10 ms  build       2.4 ms  verify     0.085 ms (True)  admissible      2.69 ms (26/32)
+K= 16 T= 16 AC_LTL setup     0.33 ms  build       2.4 ms  verify     0.098 ms (True)  admissible      3.07 ms (26/32)
+K= 16 T= 16 CA_G   setup     6.31 ms  build       3.3 ms  verify     0.210 ms (True)  admissible     36.95 ms (26/32)
+K= 16 T= 16 CA_L   setup     3.89 ms  build      23.9 ms  verify     3.365 ms (True)  admissible    106.03 ms (26/32)
+K=256 T= 16 AC     setup     1.13 ms  build      24.0 ms  verify     0.759 ms (True)  admissible     24.06 ms (16/32)
+K=256 T= 16 AC_LTL setup     4.68 ms  build      24.2 ms  verify     0.848 ms (True)  admissible     26.82 ms (16/32)
+K=256 T= 16 CA_G   setup    21.88 ms  build      46.8 ms  verify     2.741 ms (True)  admissible    438.14 ms (16/32)
+K=256 T= 16 CA_L   setup    22.07 ms  build     377.1 ms  verify    51.602 ms (True)  admissible   1663.52 ms (16/32)
+K= 16 T=256 AC     setup     0.09 ms  build      41.6 ms  verify     0.096 ms (True)  admissible      3.01 ms (25/32)
+K= 16 T=256 AC_LTL setup     0.29 ms  build      62.4 ms  verify     0.169 ms (True)  admissible      5.31 ms (25/32)
+K= 16 T=256 CA_G   setup     1.61 ms  build      65.8 ms  verify     0.278 ms (True)  admissible    842.94 ms (25/32)
+K= 16 T=256 CA_L   setup     1.64 ms  build    9951.9 ms  verify    81.742 ms (True)  admissible   2610.97 ms (25/32)
+K=256 T=256 AC     setup     1.14 ms  build     354.5 ms  verify     0.704 ms (True)  admissible     22.80 ms (16/32)
+K=256 T=256 AC_LTL setup     4.68 ms  build     638.8 ms  verify     1.754 ms (True)  admissible     55.66 ms (16/32)
+K=256 T=256 CA_G   setup    22.03 ms  build     915.8 ms  verify     3.741 ms (True)  admissible   9504.31 ms (16/32)
+(CA_L rerun with unchecked commit; the CA_L build times above include a check per commit)
+K=256 T=256 CA_L verify   1279.39 ms /   1276.28 ms
+K= 64 T= 64 CA_L verify     68.40 ms /     68.18 ms
+K= 16 T= 64 CA_L verify     17.43 ms /     17.43 ms
+K= 64 T= 16 CA_L verify     13.05 ms /     13.05 ms

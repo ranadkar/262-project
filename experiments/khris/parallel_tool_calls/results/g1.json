@@ -1,0 +1,146 @@
+{
+ "4b_STEP_M_native_na_mps": {
+  "episodes": 60,
+  "skipped_error_records": 0,
+  "identical": 60,
+  "classify_pass_identical": 60,
+  "pass": true,
+  "first_diffs": []
+ },
+ "4b_STEP_M_native_na_cuda": {
+  "episodes": 60,
+  "skipped_error_records": 0,
+  "identical": 60,
+  "classify_pass_identical": 60,
+  "pass": true,
+  "first_diffs": []
+ },
+ "4b_FULLINV_native_far_mps": {
+  "episodes": 60,
+  "skipped_error_records": 0,
+  "identical": 60,
+  "classify_pass_identical": 60,
+  "pass": true,
+  "first_diffs": []
+ },
+ "4b_STABLE_native_far_cuda": {
+  "episodes": 60,
+  "skipped_error_records": 0,
+  "identical": 60,
+  "classify_pass_identical": 60,
+  "pass": true,
+  "first_diffs": []
+ },
+ "4b_HINT_native_na_mps": {
+  "episodes": 60,
+  "skipped_error_records": 0,
+  "identical": 60,
+  "classify_pass_identical": 60,
+  "pass": true,
+  "first_diffs": []
+ },
+ "8b_STEP_native_na_cuda": {
+  "episodes": 60,
+  "skipped_error_records": 0,
+  "identical": 60,
+  "classify_pass_identical": 60,
+  "pass": true,
+  "first_diffs": []
+ },
+ "8b_STEP_M_native_na_cuda": {
+  "episodes": 60,
+  "skipped_error_records": 0,
+  "identical": 60,
+  "classify_pass_identical": 60,
+  "pass": true,
+  "first_diffs": []
+ },
+ "8b_FULLINV_native_far_cuda": {
+  "episodes": 60,
+  "skipped_error_records": 0,
+  "identical": 60,
+  "classify_pass_identical": 60,
+  "pass": true,
+  "first_diffs": []
+ },
+ "8b_STABLE_native_far_cuda": {
+  "episodes": 60,
+  "skipped_error_records": 0,
+  "identical": 60,
+  "classify_pass_identical": 60,
+  "pass": true,
+  "first_diffs": []
+ },
+ "8b_HINT_native_na_cuda": {
+  "episodes": 60,
+  "skipped_error_records": 0,
+  "identical": 60,
+  "classify_pass_identical": 60,
+  "pass": true,
+  "first_diffs": []
+ },
+ "4b_STEP_native_na_mps_ffoff": {
+  "episodes": 60,
+  "skipped_error_records": 0,
+  "identical": 60,
+  "classify_pass_identical": 60,
+  "pass": true,
+  "first_diffs": []
+ },
+ "4b_STEP_M_native_na_mps_ffoff": {
+  "episodes": 60,
+  "skipped_error_records": 0,
+  "identical": 60,
+  "classify_pass_identical": 60,
+  "pass": true,
+  "first_diffs": []
+ },
+ "4b_FULLINV_native_far_mps_ffoff": {
+  "episodes": 60,
+  "skipped_error_records": 0,
+  "identical": 60,
+  "classify_pass_identical": 60,
+  "pass": true,
+  "first_diffs": []
+ },
+ "4b_STABLE_native_far_mps_ffoff": {
+  "episodes": 60,
+  "skipped_error_records": 0,
+  "identical": 60,
+  "classify_pass_identical": 60,
+  "pass": true,
+  "first_diffs": []
+ },
+ "8b_STEP_native_na_cuda_ffoff": {
+  "episodes": 60,
+  "skipped_error_records": 0,
+  "identical": 60,
+  "classify_pass_identical": 60,
+  "pass": true,
+  "first_diffs": []
+ },
+ "8b_STEP_M_native_na_cuda_ffoff": {
+  "episodes": 60,
+  "skipped_error_records": 0,
+  "identical": 60,
+  "classify_pass_identical": 60,
+  "pass": true,
+  "first_diffs": []
+ },
+ "8b_FULLINV_native_far_cuda_ffoff": {
+  "episodes": 60,
+  "skipped_error_records": 0,
+  "identical": 60,
+  "classify_pass_identical": 60,
+  "pass": true,
+  "first_diffs": []
+ },
+ "8b_STABLE_native_far_cuda_ffoff": {
+  "episodes": 60,
+  "skipped_error_records": 0,
+  "identical": 60,
+  "classify_pass_identical": 60,
+  "pass": true,
+  "first_diffs": []
+ }
+}

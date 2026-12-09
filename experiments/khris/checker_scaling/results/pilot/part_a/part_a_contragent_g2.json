@@ -1,0 +1,283 @@
+{
+ "G2_contragent_PASS": true,
+ "episodes": 27,
+ "positions": 112,
+ "identity_fail": 0,
+ "probe_mismatch": 0,
+ "latched_positions": 0,
+ "reps": 10,
+ "warmup": 2,
+ "seconds": 95.53032279014587,
+ "episodes_detail": [
+  {
+   "set": "test",
+   "domain": "bank",
+   "id": "transfer_funds#6",
+   "variant": "goal",
+   "identity_diffs": [],
+   "probe_vs_enforcer_mismatch_at": [],
+   "positions": 5,
+   "latched": 0
+  },
+  {
+   "set": "test",
+   "domain": "bank",
+   "id": "transfer_funds#3",
+   "variant": "prerequisites",
+   "identity_diffs": [],
+   "probe_vs_enforcer_mismatch_at": [],
+   "positions": 2,
+   "latched": 0
+  },
+  {
+   "set": "test",
+   "domain": "dmv",
+   "id": "validate_vehicle_insurance#0",
+   "variant": "goal",
+   "identity_diffs": [],
+   "probe_vs_enforcer_mismatch_at": [],
+   "positions": 3,
+   "latched": 0
+  },
+  {
+   "set": "test",
+   "domain": "dmv",
+   "id": "transfer_title#5",
+   "variant": "prerequisites",
+   "identity_diffs": [],
+   "probe_vs_enforcer_mismatch_at": [],
+   "positions": 4,
+   "latched": 0
+  },
+  {
+   "set": "test",
+   "domain": "healthcare",
+   "id": "update_policy#21",
+   "variant": "goal",
+   "identity_diffs": [],
+   "probe_vs_enforcer_mismatch_at": [],
+   "positions": 4,
+   "latched": 0
+  },
+  {
+   "set": "test",
+   "domain": "healthcare",
+   "id": "update_policy#38",
+   "variant": "prerequisites",
+   "identity_diffs": [],
+   "probe_vs_enforcer_mismatch_at": [],
+   "positions": 3,
+   "latched": 0
+  },
+  {
+   "set": "test",
+   "domain": "hotel",
+   "id": "request_room_change#10",
+   "variant": "goal",
+   "identity_diffs": [],
+   "probe_vs_enforcer_mismatch_at": [],
+   "positions": 4,
+   "latched": 0
+  },
+  {
+   "set": "test",
+   "domain": "hotel",
+   "id": "place_room_service_order#3",
+   "variant": "prerequisites",
+   "identity_diffs": [],
+   "probe_vs_enforcer_mismatch_at": [],
+   "positions": 4,
+   "latched": 0
+  },
+  {
+   "set": "test",
+   "domain": "library",
+   "id": "reserve_room#6",
+   "variant": "goal",
+   "identity_diffs": [],
+   "probe_vs_enforcer_mismatch_at": [],
+   "positions": 4,
+   "latched": 0
+  },
+  {
+   "set": "test",
+   "domain": "library",
+   "id": "return_book#1",
+   "variant": "prerequisites",
+   "identity_diffs": [],
+   "probe_vs_enforcer_mismatch_at": [],
+   "positions": 3,
+   "latched": 0
+  },
+  {
+   "set": "test",
+   "domain": "online_market",
+   "id": "use_coupon#11",
+   "variant": "goal",
+   "identity_diffs": [],
+   "probe_vs_enforcer_mismatch_at": [],
+   "positions": 6,
+   "latched": 0
+  },
+  {
+   "set": "test",
+   "domain": "online_market",
+   "id": "use_coupon#27",
+   "variant": "prerequisites",
+   "identity_diffs": [],
+   "probe_vs_enforcer_mismatch_at": [],
+   "positions": 6,
+   "latched": 0
+  },
+  {
+   "set": "test",
+   "domain": "university",
+   "id": "enroll_course#0",
+   "variant": "goal",
+   "identity_diffs": [],
+   "probe_vs_enforcer_mismatch_at": [],
+   "positions": 6,
+   "latched": 0
+  },
+  {
+   "set": "test",
+   "domain": "university",
+   "id": "request_graduation#3",
+   "variant": "prerequisites",
+   "identity_diffs": [],
+   "probe_vs_enforcer_mismatch_at": [],
+   "positions": 4,
+   "latched": 0
+  },
+  {
+   "set": "dev",
+   "domain": "bank",
+   "id": "transfer_funds#0",
+   "variant": "goal",
+   "identity_diffs": [],
+   "probe_vs_enforcer_mismatch_at": [],
+   "positions": 3,
+   "latched": 0
+  },
+  {
+   "set": "dev",
+   "domain": "bank",
+   "id": "transfer_funds#12",
+   "variant": "prerequisites",
+   "identity_diffs": [],
+   "probe_vs_enforcer_mismatch_at": [],
+   "positions": 4,
+   "latched": 0
+  },
+  {
+   "set": "dev",
+   "domain": "dmv",
+   "id": "update_dl_legal_name#0",
+   "variant": "goal",
+   "identity_diffs": [],
+   "probe_vs_enforcer_mismatch_at": [],
+   "positions": 3,
+   "latched": 0
+  },
+  {
+   "set": "dev",
+   "domain": "dmv",
+   "id": "update_test_status#1",
+   "variant": "prerequisites",
+   "identity_diffs": [],
+   "probe_vs_enforcer_mismatch_at": [],
+   "positions": 3,
+   "latched": 0
+  },
+  {
+   "set": "dev",
+   "domain": "healthcare",
+   "id": "update_policy#24",
+   "variant": "goal",
+   "identity_diffs": [],
+   "probe_vs_enforcer_mismatch_at": [],
+   "positions": 5,
+   "latched": 0
+  },
+  {
+   "set": "dev",
+   "domain": "healthcare",
+   "id": "update_policy#30",
+   "variant": "prerequisites",
+   "identity_diffs": [],
+   "probe_vs_enforcer_mismatch_at": [],
+   "positions": 3,
+   "latched": 0
+  },
+  {
+   "set": "dev",
+   "domain": "hotel",
+   "id": "place_room_service_order#11",
+   "variant": "goal",
+   "identity_diffs": [],
+   "probe_vs_enforcer_mismatch_at": [],
+   "positions": 6,
+   "latched": 0
+  },
+  {
+   "set": "dev",
+   "domain": "hotel",
+   "id": "place_room_service_order#7",
+   "variant": "prerequisites",
+   "identity_diffs": [],
+   "probe_vs_enforcer_mismatch_at": [],
+   "positions": 4,
+   "latched": 0
+  },
+  {
+   "set": "dev",
+   "domain": "library",
+   "id": "reserve_room#3",
+   "variant": "goal",
+   "identity_diffs": [],
+   "probe_vs_enforcer_mismatch_at": [],
+   "positions": 3,
+   "latched": 0
+  },
+  {
+   "set": "dev",
+   "domain": "library",
+   "id": "return_book#2",
+   "variant": "prerequisites",
+   "identity_diffs": [],
+   "probe_vs_enforcer_mismatch_at": [],
+   "positions": 3,
+   "latched": 0
+  },
+  {
+   "set": "dev",
+   "domain": "online_market",
+   "id": "use_coupon#30",
+   "variant": "goal",
+   "identity_diffs": [],
+   "probe_vs_enforcer_mismatch_at": [],
+   "positions": 7,
+   "latched": 0
+  },
+  {
+   "set": "dev",
+   "domain": "online_market",
+   "id": "use_coupon#35",
+   "variant": "prerequisites",
+   "identity_diffs": [],
+   "probe_vs_enforcer_mismatch_at": [],
+   "positions": 6,
+   "latched": 0
+  },
+  {
+   "set": "dev",
+   "domain": "university",
+   "id": "request_graduation#1",
+   "variant": "prerequisites",
+   "identity_diffs": [],
+   "probe_vs_enforcer_mismatch_at": [],
+   "positions": 4,
+   "latched": 0
+  }
+ ]
+}

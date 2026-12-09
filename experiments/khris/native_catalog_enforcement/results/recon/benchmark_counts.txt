@@ -1,0 +1,8 @@
+bank           actions= 26 (service 21, internal 5) prompt_full= 26 tasks= 134 pos=  48 neg=  86 goals=14 dag_calls=[3, 5.552238805970149, 7] goal_missing=['cancel_credit_card', 'pay_bill_with_credit_card'] dagnode_missing=['cancel_credit_card', 'pay_bill_with_credit_card']
+dmv            actions= 30 (service 18, internal 12) prompt_full= 30 tasks=  97 pos=  36 neg=  61 goals=11 dag_calls=[3, 5.082474226804123, 7] goal_missing=[] dagnode_missing=[]
+healthcare     actions= 18 (service 13, internal 5) prompt_full= 18 tasks= 124 pos=  45 neg=  79 goals=10 dag_calls=[1, 5.233870967741935, 7] goal_missing=[] dagnode_missing=[]
+hotel          actions= 25 (service 11, internal 14) prompt_full= 26 tasks= 195 pos=  69 neg= 126 goals=10 dag_calls=[1, 4.851282051282051, 7] goal_missing=[] dagnode_missing=[]
+library        actions= 32 (service 14, internal 18) prompt_full= 32 tasks=  66 pos=  24 neg=  42 goals=9 dag_calls=[2, 6.242424242424242, 10] goal_missing=[] dagnode_missing=['internal_get_interaction_date']
+online_market  actions= 24 (service 16, internal 8) prompt_full= 24 tasks= 172 pos=  60 neg= 112 goals=10 dag_calls=[1, 6.645348837209302, 10] goal_missing=[] dagnode_missing=[]
+university     actions= 20 (service 8, internal 12) prompt_full= 20 tasks=  42 pos=   6 neg=  36 goals=6 dag_calls=[3, 5.619047619047619, 7] goal_missing=[] dagnode_missing=[]
+total {'n_tasks': 830, 'n_should_succeed': 288, 'n_should_not_succeed': 542, 'n_tools_prompt_full': 176}

@@ -1,0 +1,27 @@
+{
+ "note": "Read-only inputs. The four 8b *_ffoff cells were added by amendment A1 (REQUEST.md §9). ff on = ACORN condition 'acorn'; ff off = 'mask'. HINT uses mask_granularity 'hint'.",
+ "cells": [
+  {"id": "4b_STEP_M_native_na_mps",          "exp": "KV4", "model": "4b", "cond": "STEP_M",  "ff": "on"},
+  {"id": "4b_STEP_M_native_na_cuda",         "exp": "KV4", "model": "4b", "cond": "STEP_M",  "ff": "on"},
+  {"id": "4b_FULLINV_native_far_mps",        "exp": "KV4", "model": "4b", "cond": "FULLINV", "ff": "on"},
+  {"id": "4b_STABLE_native_far_cuda",        "exp": "KV4", "model": "4b", "cond": "STABLE",  "ff": "on"},
+  {"id": "4b_HINT_native_na_mps",            "exp": "KV4", "model": "4b", "cond": "HINT",    "ff": "on"},
+  {"id": "8b_STEP_native_na_cuda",           "exp": "KV4", "model": "8b", "cond": "STEP",    "ff": "on"},
+  {"id": "8b_STEP_M_native_na_cuda",         "exp": "KV4", "model": "8b", "cond": "STEP_M",  "ff": "on"},
+  {"id": "8b_FULLINV_native_far_cuda",       "exp": "KV4", "model": "8b", "cond": "FULLINV", "ff": "on"},
+  {"id": "8b_STABLE_native_far_cuda",        "exp": "KV4", "model": "8b", "cond": "STABLE",  "ff": "on"},
+  {"id": "8b_HINT_native_na_cuda",           "exp": "KV4", "model": "8b", "cond": "HINT",    "ff": "on"},
+  {"id": "4b_STEP_native_na_mps_ffoff",      "exp": "KV5", "model": "4b", "cond": "STEP",    "ff": "off"},
+  {"id": "4b_STEP_M_native_na_mps_ffoff",    "exp": "KV5", "model": "4b", "cond": "STEP_M",  "ff": "off"},
+  {"id": "4b_FULLINV_native_far_mps_ffoff",  "exp": "KV5", "model": "4b", "cond": "FULLINV", "ff": "off"},
+  {"id": "4b_STABLE_native_far_mps_ffoff",   "exp": "KV5", "model": "4b", "cond": "STABLE",  "ff": "off"},
+  {"id": "8b_STEP_native_na_cuda_ffoff",     "exp": "KV5", "model": "8b", "cond": "STEP",    "ff": "off"},
+  {"id": "8b_STEP_M_native_na_cuda_ffoff",   "exp": "KV5", "model": "8b", "cond": "STEP_M",  "ff": "off"},
+  {"id": "8b_FULLINV_native_far_cuda_ffoff", "exp": "KV5", "model": "8b", "cond": "FULLINV", "ff": "off"},
+  {"id": "8b_STABLE_native_far_cuda_ffoff",  "exp": "KV5", "model": "8b", "cond": "STABLE",  "ff": "off"}
+ ],
+ "reference_cells": ["8b_STABLE_native_far_cuda", "4b_STABLE_native_far_cuda"],
+ "latency": {"4b": "latency_4b_c1.jsonl", "8b": "latency_8b_c1.jsonl"},
+ "tool_latency_s": [0.005, 0.1, 0.5, 1.0, 5.0],
+ "seed": 20261116
+}

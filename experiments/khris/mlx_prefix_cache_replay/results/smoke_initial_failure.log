@@ -1,0 +1,14 @@
+Loading native MLX Qwen3-4B checkpoint
+8t_2k dynamic primed 2318 tokens in 2.021s
+8t_2k stable_mask primed 2538 tokens in 0.460s
+Traceback (most recent call last):
+  File "<capstone>/Experiments/E5_2026-10-05/scripts/run_e5.py", line 117, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "<capstone>/Experiments/E5_2026-10-05/scripts/run_e5.py", line 112, in main
+    row=measurement(engine,tok,info,n,k,cond,kind,trial,primers[cond],caches[cond],compiled)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<capstone>/Experiments/E5_2026-10-05/scripts/run_e5.py", line 66, in measurement
+    allowed=decode_bitmask(bitmask[0].tolist(),info.vocab_size);assert token in allowed
+                                                                       ^^^^^^^^^^^^^^^^
+AssertionError

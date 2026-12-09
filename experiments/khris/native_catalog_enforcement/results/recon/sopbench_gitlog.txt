@@ -1,0 +1,14 @@
+8790ed7 2026-09-13 update readme
+d262200 2026-08-31 Open-source release: complete trajectories, generated domain reference, cleanup
+ef4bd15 2026-08-24 Camera-ready release: restructure repo, refresh results, add licenses
+b30bb29 2025-11-17 add more results
+e786bed 2025-09-25 update
+6b17fbb 2025-09-25 Update
+8cd4327 2025-06-03 update readme
+9fe6c3f 2025-06-03 update readme
+60af9b5 2025-06-01 update Readme
+d45f33b 2025-05-31 clean
+5020196 2025-05-22 update name
+25ef5e2 2025-05-22 update generation
+e79135b 2025-05-16 update
+edffefa 2025-05-16 first commit

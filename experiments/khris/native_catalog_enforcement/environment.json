@@ -1,0 +1,57 @@
+{
+ "experiment": "KV6",
+ "date": "2026-11-24",
+ "sopbench": {
+  "url": "https://github.com/Leezekun/SOPBench",
+  "commit": "8790ed7406acbd22270f90bd1c4038de3fc5db8f",
+  "license": "code MIT, data CC BY 4.0"
+ },
+ "contragent_commit": "e517b35963bb405923fc627a8c3e49a8084011af",
+ "acorn_commit": "416bf9918025e98470d99da3180fe91b3cd37ee3 (vendored, not used at run time)",
+ "models": {
+  "4b": [
+   "Qwen/Qwen3-4B-Instruct-2507",
+   "cdbee75f17c01a7cc42f958dc650907174af0554"
+  ],
+  "8b": [
+   "Qwen/Qwen3-8B",
+   "b968826d9c46dd6066d109eabc6255188de91218"
+  ]
+ },
+ "settings": {
+  "dtype": "float32",
+  "attention": "eager (KV5 engine.py explicit cache)",
+  "tf32": "off",
+  "decoding": "greedy",
+  "max_new": 1024,
+  "prefix_reuse": true,
+  "8b_template": "enable_thinking=False",
+  "one_call_per_turn": true
+ },
+ "seeds": {
+  "episodes": 20261123,
+  "bootstrap": 20261123,
+  "B": 5000
+ },
+ "test_cells_machine": {
+  "aws": "g6e.xlarge <instance-id> us-west-2b, on-demand",
+  "gpu": "NVIDIA L40S 46068 MiB",
+  "driver": "595.112.07",
+  "cuda": "13.0",
+  "python": "3.12.3",
+  "torch": "2.14.1+cu130",
+  "transformers": "5.20.2",
+  "numpy": "2.5.4",
+  "venv": "KV4's ~/kv4venv on the box"
+ },
+ "mac": {
+  "machine": "Apple M5 Max 48 GB",
+  "python": "3.12.10",
+  "torch": "2.14.1",
+  "transformers": "5.20.2",
+  "venv": "KV2's venv (read-only, via .runtime/venv)",
+  "used_for": "harness, tests, gates G1-G5, dev pilot (MPS fp32), analysis"
+ },
+ "episodes_sha256": "7cd697177d13c5f6d8155df1550c640ab36237e7f43d3ca4eba0139554740a27",
+ "analysis_sha256": "51296e3f429d347ec6820fe65f223f11fc9aaa7f6e5cb5119b07203797ac8bd6"
+}

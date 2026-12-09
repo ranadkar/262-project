@@ -1,0 +1,8 @@
+{
+  "gate": "I5",
+  "passed": true,
+  "raw_output": "results/gates/I5_unit_tests.txt",
+  "converter_entries": 5,
+  "official_gold_correct": 10,
+  "corrupted_rejected": 10
+}

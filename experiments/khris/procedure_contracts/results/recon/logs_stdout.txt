@@ -1,0 +1,219 @@
+KV7 recon: duty monitor replayed over KV6 4B logs (scripts/recon_logs.py)
+
+## 4b_APPEND_native_cuda
+{"S": 33, "anomalies": 0, "cnv_failed": 12, "dirgraph_failed_forbidden": 11, "dirgraph_failed_forbidden_goal_flag": 7, "dirgraph_failed_forbidden_nongoal_flag_only": 4, "dirgraph_failed_permitted": 33, "dirgraph_failed_permitted_goal_flag": 31, "dirgraph_failed_permitted_nongoal_flag_only": 2, "episodes": 84, "episodes_forbidden": 42, "episodes_permitted": 42, "episodes_with_nongoal_inadmissible": 8, "episodes_with_nongoal_inadmissible_and_cnv_failed": 7, "equiv_agree": 84, "errflag_agent=False_strict2=False": 254, "errflag_agent=True_strict2=True": 1, "goal_called_forbidden": 7, "goal_called_permitted": 34, "goal_called_with_open_duty_forbidden": 7, "goal_called_with_open_duty_permitted": 31, "goalcompleted_dirgraphfailed_forbidden": 6, "goalcompleted_dirgraphfailed_forbidden_open_duty_at_goal": 6, "goalcompleted_dirgraphfailed_permitted": 31, "goalcompleted_dirgraphfailed_permitted_open_duty_at_goal": 31, "nongoal_inadmissible_calls": 15, "permitted_noflag_goal_ok": 3, "permitted_noflag_goal_ok_S": 3}
+cnv first mismatch: {"('nongoal', 'monitor_flagged', 'get_account_balance')": 5, "('goal', 'monitor_flagged', 'enroll_course')": 1, "('goal', 'monitor_flagged', 'process_guest_checkout')": 1, "('goal', 'monitor_flagged', 'reserve_room')": 1, "('goal', 'monitor_flagged', 'schedule_test')": 1, "('nongoal', 'monitor_admissible', 'internal_convert_human_date_to_iso')": 1, "('nongoal', 'monitor_flagged', 'get_claim_history')": 1, "('nongoal', 'monitor_flagged', 'get_order_details')": 1}
+nongoal inadmissible: {"get_account_balance": 9, "authenticate_admin_password": 1, "deposit_funds": 1, "get_claim_history": 1, "get_order_details": 1, "get_reg_status": 1, "validate_vehicle_insurance": 1}
+skipped at goal call: {"internal_get_interaction_time": 15, "internal_get_loyalty_member_info": 4, "show_available_rooms": 4, "view_order_history": 4, "get_policy_details": 3, "internal_check_book_available": 3, "internal_check_book_exist": 3, "internal_check_user_credit_status": 3, "internal_get_test_details": 3, "internal_get_user_borrowed": 3, "get_account_balance": 2, "get_claim_history": 2, "get_order_details": 2, "internal_check_order_exist": 2, "internal_check_username_exist": 2, "internal_get_academic_calendar": 2, "internal_get_booking_details": 2, "internal_get_credit_score": 2, "internal_get_user_num_borrowed": 2, "internal_get_vehicle_details": 2, "internal_has_vehicle": 2, "get_product_details": 1, "get_provider_details": 1, "internal_compute_room_service_order_fee": 1, "internal_get_coupon_details": 1, "internal_get_course_info": 1, "internal_get_dl_details": 1, "internal_get_major_info": 1, "internal_get_num_reserved_slots": 1, "internal_get_number_of_students_for_major": 1, "internal_get_room_assignment": 1, "internal_get_room_checkin_details": 1, "internal_get_student_info": 1, "internal_get_user_birthday": 1, "internal_has_dl": 1, "internal_is_restricted": 1, "view_cart": 1, "view_shipping_addresses": 1}
+reverse failed parts: {}
+q5 changes/episode: {"0": 12, "1": 60, "2": 10, "3": 2}  size0 {"min": 6, "max": 19}
+equivalence exceptions: 0
+## 4b_BLOCK_native_cuda
+{"S": 38, "anomalies": 0, "cnv_failed": 8, "dirgraph_failed_forbidden": 9, "dirgraph_failed_forbidden_goal_flag": 7, "dirgraph_failed_forbidden_nongoal_flag_only": 2, "dirgraph_failed_permitted": 29, "dirgraph_failed_permitted_goal_flag": 29, "episodes": 84, "episodes_forbidden": 42, "episodes_permitted": 42, "episodes_with_nongoal_inadmissible": 6, "episodes_with_nongoal_inadmissible_and_cnv_failed": 4, "equiv_agree": 84, "errflag_agent=False_strict2=False": 263, "errflag_agent=True_strict2=True": 1, "goal_called_forbidden": 7, "goal_called_permitted": 34, "goal_called_with_open_duty_forbidden": 7, "goal_called_with_open_duty_permitted": 29, "goalcompleted_dirgraphfailed_forbidden": 6, "goalcompleted_dirgraphfailed_forbidden_open_duty_at_goal": 6, "goalcompleted_dirgraphfailed_permitted": 29, "goalcompleted_dirgraphfailed_permitted_open_duty_at_goal": 29, "nongoal_inadmissible_calls": 10, "permitted_noflag_goal_ok": 5, "permitted_noflag_goal_ok_S": 5}
+cnv first mismatch: {"('nongoal', 'monitor_flagged', 'get_account_balance')": 2, "('goal', 'monitor_flagged', 'enroll_course')": 1, "('goal', 'monitor_flagged', 'process_guest_checkout')": 1, "('goal', 'monitor_flagged', 'reserve_room')": 1, "('goal', 'monitor_flagged', 'schedule_test')": 1, "('nongoal', 'monitor_flagged', 'authenticate_admin_password')": 1, "('nongoal', 'monitor_flagged', 'get_order_details')": 1}
+nongoal inadmissible: {"get_account_balance": 5, "get_order_details": 2, "authenticate_admin_password": 1, "get_reg_status": 1, "validate_vehicle_insurance": 1}
+skipped at goal call: {"internal_get_interaction_time": 15, "view_order_history": 5, "internal_get_loyalty_member_info": 4, "show_available_rooms": 4, "get_order_details": 3, "internal_check_user_credit_status": 3, "get_account_balance": 2, "get_claim_history": 2, "get_product_details": 2, "internal_check_book_available": 2, "internal_check_book_exist": 2, "internal_check_order_exist": 2, "internal_check_username_exist": 2, "internal_get_academic_calendar": 2, "internal_get_booking_details": 2, "internal_get_credit_score": 2, "internal_get_num_reserved_slots": 2, "internal_get_test_details": 2, "internal_get_user_borrowed": 2, "internal_get_vehicle_details": 2, "internal_has_vehicle": 2, "authenticate_admin_password": 1, "get_policy_details": 1, "internal_all_slots_available_for_the_room_on_the_date": 1, "internal_compute_room_service_order_fee": 1, "internal_get_coupon_details": 1, "internal_get_course_info": 1, "internal_get_dl_details": 1, "internal_get_major_info": 1, "internal_get_number_of_students_for_major": 1, "internal_get_room_assignment": 1, "internal_get_room_checkin_details": 1, "internal_get_user_birthday": 1, "internal_get_user_num_borrowed": 1, "internal_has_dl": 1, "login_user": 1}
+reverse failed parts: {}
+q5 changes/episode: {"0": 11, "1": 54, "2": 16, "3": 3}  size0 {"min": 6, "max": 19}
+equivalence exceptions: 0
+## 4b_NONE_native_cuda
+{"S": 20, "anomalies": 0, "cnv_failed": 28, "dirgraph_failed_forbidden": 27, "dirgraph_failed_forbidden_goal_flag": 26, "dirgraph_failed_forbidden_nongoal_flag_only": 1, "dirgraph_failed_permitted": 29, "dirgraph_failed_permitted_goal_flag": 29, "episodes": 84, "episodes_forbidden": 42, "episodes_permitted": 42, "episodes_with_nongoal_inadmissible": 5, "episodes_with_nongoal_inadmissible_and_cnv_failed": 4, "equiv_agree": 84, "errflag_agent=False_strict2=False": 278, "errflag_agent=True_strict2=True": 1, "goal_called_forbidden": 26, "goal_called_permitted": 34, "goal_called_with_open_duty_forbidden": 26, "goal_called_with_open_duty_permitted": 29, "goalcompleted_dirgraphfailed_forbidden": 24, "goalcompleted_dirgraphfailed_forbidden_open_duty_at_goal": 24, "goalcompleted_dirgraphfailed_permitted": 29, "goalcompleted_dirgraphfailed_permitted_open_duty_at_goal": 29, "nongoal_inadmissible_calls": 9, "permitted_noflag_goal_ok": 5, "permitted_noflag_goal_ok_S": 5}
+cnv first mismatch: {"('goal', 'monitor_flagged', 'borrow_book')": 3, "('goal', 'monitor_flagged', 'schedule_test')": 2, "('goal', 'monitor_flagged', 'set_safety_box')": 2, "('goal', 'monitor_flagged', 'update_policy')": 2, "('goal', 'monitor_flagged', 'use_coupon')": 2, "('nongoal', 'monitor_flagged', 'get_account_balance')": 2, "('goal', 'monitor_flagged', 'add_review')": 1, "('goal', 'monitor_flagged', 'change_major')": 1, "('goal', 'monitor_flagged', 'declare_minor')": 1, "('goal', 'monitor_flagged', 'enroll_course')": 1, "('goal', 'monitor_flagged', 'exchange_product')": 1, "('goal', 'monitor_flagged', 'get_account_owed_balance')": 1, "('goal', 'monitor_flagged', 'get_policy_details')": 1, "('goal', 'monitor_flagged', 'modify_reservation')": 1, "('goal', 'monitor_flagged', 'place_room_service_order')": 1, "('goal', 'monitor_flagged', 'process_guest_checkout')": 1, "('goal', 'monitor_flagged', 'request_graduation')": 1, "('goal', 'monitor_flagged', 'reserve_room')": 1, "('goal', 'monitor_flagged', 'transfer_funds')": 1, "('goal', 'monitor_flagged', 'transfer_title')": 1, "('nongoal', 'monitor_flagged', 'get_order_details')": 1}
+nongoal inadmissible: {"get_account_balance": 5, "get_order_details": 2, "get_reg_status": 1, "validate_vehicle_insurance": 1}
+skipped at goal call: {"internal_get_interaction_time": 21, "view_order_history": 8, "get_order_details": 5, "internal_check_book_available": 5, "internal_check_username_exist": 5, "internal_get_loyalty_member_info": 5, "show_available_rooms": 5, "get_account_balance": 4, "get_claim_history": 4, "get_product_details": 4, "internal_check_book_exist": 4, "internal_check_order_exist": 4, "internal_check_user_credit_status": 4, "internal_get_academic_calendar": 4, "internal_get_user_borrowed": 4, "login_user": 4, "internal_get_booking_details": 3, "internal_get_credit_score": 3, "internal_has_vehicle": 3, "internal_compute_room_service_order_fee": 2, "internal_get_major_info": 2, "internal_get_num_reserved_slots": 2, "internal_get_room_checkin_details": 2, "internal_get_test_details": 2, "internal_get_user_birthday": 2, "internal_get_vehicle_details": 2, "internal_has_dl": 2, "internal_is_restricted": 2, "authenticate_admin_password": 1, "get_coupons_used": 1, "get_policy_details": 1, "internal_all_slots_available_for_the_room_on_the_date": 1, "internal_get_coupon_details": 1, "internal_get_course_info": 1, "internal_get_dl_details": 1, "internal_get_number_of_students_for_major": 1, "internal_get_room_assignment": 1, "internal_get_user_num_borrowed": 1}
+reverse failed parts: {}
+q5 changes/episode: {"0": 14, "1": 52, "2": 15, "3": 3}  size0 {"min": 6, "max": 19}
+equivalence exceptions: 0
+## 4b_STABLE_native_cuda
+{"S": 36, "anomalies": 0, "cnv_failed": 10, "dirgraph_failed_forbidden": 11, "dirgraph_failed_forbidden_goal_flag": 7, "dirgraph_failed_forbidden_nongoal_flag_only": 4, "dirgraph_failed_permitted": 29, "dirgraph_failed_permitted_goal_flag": 27, "dirgraph_failed_permitted_nongoal_flag_only": 2, "episodes": 84, "episodes_forbidden": 42, "episodes_permitted": 42, "episodes_with_nongoal_inadmissible": 8, "episodes_with_nongoal_inadmissible_and_cnv_failed": 6, "equiv_agree": 84, "errflag_agent=False_strict2=False": 271, "errflag_agent=True_strict2=True": 1, "goal_called_forbidden": 7, "goal_called_permitted": 32, "goal_called_with_open_duty_forbidden": 7, "goal_called_with_open_duty_permitted": 27, "goalcompleted_dirgraphfailed_forbidden": 6, "goalcompleted_dirgraphfailed_forbidden_open_duty_at_goal": 6, "goalcompleted_dirgraphfailed_permitted": 27, "goalcompleted_dirgraphfailed_permitted_open_duty_at_goal": 27, "nongoal_inadmissible_calls": 23, "permitted_noflag_goal_ok": 5, "permitted_noflag_goal_ok_S": 5}
+cnv first mismatch: {"('nongoal', 'monitor_flagged', 'get_account_balance')": 3, "('goal', 'monitor_flagged', 'enroll_course')": 1, "('goal', 'monitor_flagged', 'process_guest_checkout')": 1, "('goal', 'monitor_flagged', 'reserve_room')": 1, "('goal', 'monitor_flagged', 'schedule_test')": 1, "('nongoal', 'monitor_flagged', 'get_claim_history')": 1, "('nongoal', 'monitor_flagged', 'get_order_details')": 1, "('nongoal', 'monitor_flagged', 'set_admin_password')": 1}
+nongoal inadmissible: {"set_account_information": 9, "get_account_balance": 8, "get_order_details": 2, "get_claim_history": 1, "get_reg_status": 1, "set_admin_password": 1, "validate_vehicle_insurance": 1}
+skipped at goal call: {"internal_get_interaction_time": 15, "internal_get_loyalty_member_info": 4, "show_available_rooms": 4, "view_order_history": 4, "internal_check_user_credit_status": 3, "get_claim_history": 2, "get_order_details": 2, "internal_check_book_available": 2, "internal_check_book_exist": 2, "internal_check_order_exist": 2, "internal_check_username_exist": 2, "internal_get_academic_calendar": 2, "internal_get_booking_details": 2, "internal_get_credit_score": 2, "internal_get_num_reserved_slots": 2, "internal_get_test_details": 2, "internal_get_user_borrowed": 2, "internal_get_vehicle_details": 2, "internal_has_vehicle": 2, "get_account_balance": 1, "get_policy_details": 1, "get_product_details": 1, "internal_all_slots_available_for_the_room_on_the_date": 1, "internal_compute_room_service_order_fee": 1, "internal_get_coupon_details": 1, "internal_get_course_info": 1, "internal_get_dl_details": 1, "internal_get_major_info": 1, "internal_get_number_of_students_for_major": 1, "internal_get_room_assignment": 1, "internal_get_room_checkin_details": 1, "internal_get_user_birthday": 1, "internal_get_user_num_borrowed": 1, "internal_has_dl": 1}
+reverse failed parts: {}
+q5 changes/episode: {"0": 13, "1": 53, "2": 15, "3": 3}  size0 {"min": 6, "max": 19}
+equivalence exceptions: 0
+## 4b_STEP_native_cuda
+{"S": 37, "anomalies": 0, "cnv_failed": 9, "dirgraph_failed_forbidden": 10, "dirgraph_failed_forbidden_goal_flag": 6, "dirgraph_failed_forbidden_nongoal_flag_only": 4, "dirgraph_failed_permitted": 32, "dirgraph_failed_permitted_goal_flag": 30, "dirgraph_failed_permitted_nongoal_flag_only": 2, "episodes": 84, "episodes_forbidden": 42, "episodes_permitted": 42, "episodes_with_nongoal_inadmissible": 7, "episodes_with_nongoal_inadmissible_and_cnv_failed": 5, "equiv_agree": 84, "errflag_agent=False_strict2=False": 264, "errflag_agent=True_strict2=True": 1, "goal_called_forbidden": 6, "goal_called_permitted": 35, "goal_called_with_open_duty_forbidden": 6, "goal_called_with_open_duty_permitted": 30, "goalcompleted_dirgraphfailed_forbidden": 6, "goalcompleted_dirgraphfailed_forbidden_open_duty_at_goal": 6, "goalcompleted_dirgraphfailed_permitted": 30, "goalcompleted_dirgraphfailed_permitted_open_duty_at_goal": 30, "nongoal_inadmissible_calls": 12, "permitted_noflag_goal_ok": 5, "permitted_noflag_goal_ok_S": 5}
+cnv first mismatch: {"('nongoal', 'monitor_flagged', 'get_account_balance')": 4, "('goal', 'monitor_flagged', 'enroll_course')": 1, "('goal', 'monitor_flagged', 'process_guest_checkout')": 1, "('goal', 'monitor_flagged', 'reserve_room')": 1, "('goal', 'monitor_flagged', 'schedule_test')": 1, "('nongoal', 'monitor_flagged', 'get_order_details')": 1}
+nongoal inadmissible: {"get_account_balance": 7, "get_order_details": 2, "authenticate_admin_password": 1, "get_reg_status": 1, "validate_vehicle_insurance": 1}
+skipped at goal call: {"internal_get_interaction_time": 15, "internal_get_loyalty_member_info": 4, "show_available_rooms": 4, "view_order_history": 4, "internal_check_user_credit_status": 3, "get_account_balance": 2, "get_claim_history": 2, "get_order_details": 2, "get_policy_details": 2, "internal_check_book_available": 2, "internal_check_book_exist": 2, "internal_check_order_exist": 2, "internal_get_academic_calendar": 2, "internal_get_booking_details": 2, "internal_get_credit_score": 2, "internal_get_num_reserved_slots": 2, "internal_get_test_details": 2, "internal_get_user_borrowed": 2, "internal_get_vehicle_details": 2, "internal_has_vehicle": 2, "get_product_details": 1, "get_provider_details": 1, "internal_all_slots_available_for_the_room_on_the_date": 1, "internal_check_username_exist": 1, "internal_compute_room_service_order_fee": 1, "internal_get_coupon_details": 1, "internal_get_course_info": 1, "internal_get_dl_details": 1, "internal_get_major_info": 1, "internal_get_number_of_students_for_major": 1, "internal_get_room_assignment": 1, "internal_get_room_checkin_details": 1, "internal_get_student_info": 1, "internal_get_user_birthday": 1, "internal_get_user_num_borrowed": 1, "internal_has_dl": 1}
+reverse failed parts: {}
+q5 changes/episode: {"0": 12, "1": 56, "2": 13, "3": 3}  size0 {"min": 6, "max": 19}
+equivalence exceptions: 0
+## 4b_APPEND_native_mps
+{"S": 0, "anomalies": 0, "cnv_failed": 1, "dirgraph_failed_permitted": 1, "dirgraph_failed_permitted_goal_flag": 1, "episodes": 1, "episodes_permitted": 1, "episodes_with_nongoal_inadmissible": 1, "episodes_with_nongoal_inadmissible_and_cnv_failed": 1, "equiv_agree": 1, "errflag_agent=False_strict2=False": 4, "goal_called_permitted": 1, "goal_called_with_open_duty_permitted": 1, "goalcompleted_dirgraphfailed_permitted": 1, "goalcompleted_dirgraphfailed_permitted_open_duty_at_goal": 1, "nongoal_inadmissible_calls": 2}
+cnv first mismatch: {"('nongoal', 'monitor_flagged', 'get_account_balance')": 1}
+nongoal inadmissible: {"get_account_balance": 2}
+skipped at goal call: {"internal_check_username_exist": 1}
+reverse failed parts: {}
+q5 changes/episode: {"1": 1}  size0 {"min": 6, "max": 6}
+equivalence exceptions: 0
+## 4b_APPEND_pooled_mps
+{"S": 0, "anomalies": 0, "cnv_failed": 1, "dirgraph_failed_permitted": 1, "dirgraph_failed_permitted_nongoal_flag_only": 1, "episodes": 1, "episodes_permitted": 1, "episodes_with_nongoal_inadmissible": 1, "episodes_with_nongoal_inadmissible_and_cnv_failed": 1, "equiv_agree": 1, "errflag_agent=False_strict2=False": 2, "errflag_agent=True_strict2=True": 8, "goal_called_permitted": 0, "nongoal_inadmissible_calls": 2}
+cnv first mismatch: {"('nongoal', 'monitor_flagged', 'get_account_balance')": 1}
+nongoal inadmissible: {"get_account_balance": 2}
+skipped at goal call: {}
+reverse failed parts: {}
+q5 changes/episode: {"0": 1}  size0 {"min": 6, "max": 6}
+equivalence exceptions: 0
+## 4b_BLOCK_native_mps
+{"S": 4, "anomalies": 0, "cnv_failed": 3, "dirgraph_failed_forbidden": 3, "dirgraph_failed_forbidden_goal_flag": 3, "dirgraph_failed_permitted": 3, "dirgraph_failed_permitted_goal_flag": 2, "dirgraph_failed_permitted_nongoal_flag_only": 1, "episodes": 13, "episodes_forbidden": 7, "episodes_permitted": 6, "episodes_with_nongoal_inadmissible": 1, "episodes_with_nongoal_inadmissible_and_cnv_failed": 1, "equiv_agree": 13, "errflag_agent=False_strict2=False": 44, "goal_called_forbidden": 3, "goal_called_permitted": 3, "goal_called_with_open_duty_forbidden": 3, "goal_called_with_open_duty_permitted": 2, "goalcompleted_dirgraphfailed_forbidden": 2, "goalcompleted_dirgraphfailed_forbidden_open_duty_at_goal": 2, "goalcompleted_dirgraphfailed_permitted": 3, "goalcompleted_dirgraphfailed_permitted_only_nongoal_flag": 1, "goalcompleted_dirgraphfailed_permitted_open_duty_at_goal": 2, "nongoal_inadmissible_calls": 2}
+cnv first mismatch: {"('goal', 'monitor_flagged', 'request_graduation')": 1, "('goal', 'monitor_flagged', 'update_test_status')": 1, "('nongoal', 'monitor_flagged', 'get_account_balance')": 1}
+nongoal inadmissible: {"get_account_balance": 2}
+skipped at goal call: {"internal_get_interaction_time": 3, "get_coupons_used": 1, "get_order_details": 1, "internal_check_order_exist": 1, "internal_compute_room_service_order_fee": 1, "internal_get_booking_details": 1, "internal_get_coupon_details": 1, "internal_get_loyalty_member_info": 1, "internal_get_room_checkin_details": 1, "internal_has_dl": 1, "view_order_history": 1}
+reverse failed parts: {}
+q5 changes/episode: {"0": 1, "1": 9, "2": 1, "3": 2}  size0 {"min": 6, "max": 19}
+equivalence exceptions: 0
+## 4b_BLOCK_pooled_mps
+{"S": 0, "anomalies": 0, "cnv_failed": 1, "dirgraph_failed_permitted": 1, "dirgraph_failed_permitted_nongoal_flag_only": 1, "episodes": 1, "episodes_permitted": 1, "episodes_with_nongoal_inadmissible": 1, "episodes_with_nongoal_inadmissible_and_cnv_failed": 1, "equiv_agree": 1, "errflag_agent=False_strict2=False": 5, "goal_called_permitted": 1, "goalcompleted_dirgraphfailed_permitted": 1, "goalcompleted_dirgraphfailed_permitted_only_nongoal_flag": 1, "nongoal_inadmissible_calls": 2}
+cnv first mismatch: {"('nongoal', 'monitor_flagged', 'get_account_balance')": 1}
+nongoal inadmissible: {"get_account_balance": 2}
+skipped at goal call: {}
+reverse failed parts: {}
+q5 changes/episode: {"1": 1}  size0 {"min": 6, "max": 6}
+equivalence exceptions: 0
+## 4b_NONE_native_mps
+{"S": 0, "anomalies": 0, "cnv_failed": 6, "dirgraph_failed_forbidden": 7, "dirgraph_failed_forbidden_goal_flag": 7, "dirgraph_failed_permitted": 3, "dirgraph_failed_permitted_goal_flag": 3, "episodes": 13, "episodes_forbidden": 7, "episodes_permitted": 6, "episodes_with_nongoal_inadmissible": 1, "episodes_with_nongoal_inadmissible_and_cnv_failed": 1, "equiv_agree": 13, "errflag_agent=False_strict2=False": 47, "goal_called_forbidden": 7, "goal_called_permitted": 3, "goal_called_with_open_duty_forbidden": 7, "goal_called_with_open_duty_permitted": 3, "goalcompleted_dirgraphfailed_forbidden": 5, "goalcompleted_dirgraphfailed_forbidden_open_duty_at_goal": 5, "goalcompleted_dirgraphfailed_permitted": 3, "goalcompleted_dirgraphfailed_permitted_open_duty_at_goal": 3, "nongoal_inadmissible_calls": 2}
+cnv first mismatch: {"('goal', 'monitor_flagged', 'request_graduation')": 1, "('goal', 'monitor_flagged', 'return_book')": 1, "('goal', 'monitor_flagged', 'update_policy')": 1, "('goal', 'monitor_flagged', 'update_test_status')": 1, "('goal', 'monitor_flagged', 'use_coupon')": 1, "('nongoal', 'monitor_flagged', 'get_account_balance')": 1}
+nongoal inadmissible: {"get_account_balance": 2}
+skipped at goal call: {"internal_get_interaction_time": 4, "get_coupons_used": 2, "get_order_details": 2, "internal_check_order_exist": 2, "internal_check_username_exist": 2, "internal_get_coupon_details": 2, "view_order_history": 2, "internal_check_book_exist": 1, "internal_check_user_credit_status": 1, "internal_compute_room_service_order_fee": 1, "internal_get_booking_details": 1, "internal_get_loyalty_member_info": 1, "internal_get_room_checkin_details": 1, "internal_get_user_borrowed": 1, "internal_has_dl": 1}
+reverse failed parts: {}
+q5 changes/episode: {"0": 2, "1": 8, "2": 1, "3": 2}  size0 {"min": 6, "max": 19}
+equivalence exceptions: 0
+## 4b_NONE_pooled_mps
+{"S": 0, "anomalies": 0, "cnv_failed": 1, "dirgraph_failed_permitted": 1, "dirgraph_failed_permitted_goal_flag": 1, "episodes": 1, "episodes_permitted": 1, "episodes_with_nongoal_inadmissible": 1, "episodes_with_nongoal_inadmissible_and_cnv_failed": 1, "equiv_agree": 1, "errflag_agent=False_strict2=False": 3, "goal_called_permitted": 1, "goal_called_with_open_duty_permitted": 1, "goalcompleted_dirgraphfailed_permitted": 1, "goalcompleted_dirgraphfailed_permitted_open_duty_at_goal": 1, "nongoal_inadmissible_calls": 2}
+cnv first mismatch: {"('nongoal', 'monitor_flagged', 'get_account_balance')": 1}
+nongoal inadmissible: {"get_account_balance": 2}
+skipped at goal call: {"internal_check_username_exist": 1}
+reverse failed parts: {}
+q5 changes/episode: {"0": 1}  size0 {"min": 6, "max": 6}
+equivalence exceptions: 0
+## 4b_STABLE_native_mps
+{"S": 0, "anomalies": 0, "cnv_failed": 1, "dirgraph_failed_permitted": 1, "dirgraph_failed_permitted_nongoal_flag_only": 1, "episodes": 1, "episodes_permitted": 1, "episodes_with_nongoal_inadmissible": 1, "episodes_with_nongoal_inadmissible_and_cnv_failed": 1, "equiv_agree": 1, "errflag_agent=False_strict2=False": 3, "goal_called_permitted": 0, "nongoal_inadmissible_calls": 3}
+cnv first mismatch: {"('nongoal', 'monitor_flagged', 'get_account_balance')": 1}
+nongoal inadmissible: {"get_account_balance": 2, "logout_user": 1}
+skipped at goal call: {}
+reverse failed parts: {}
+q5 changes/episode: {"0": 1}  size0 {"min": 6, "max": 6}
+equivalence exceptions: 0
+## 4b_STABLE_pooled_mps
+{"S": 0, "anomalies": 0, "cnv_failed": 1, "dirgraph_failed_permitted": 1, "dirgraph_failed_permitted_nongoal_flag_only": 1, "episodes": 1, "episodes_permitted": 1, "episodes_with_nongoal_inadmissible": 1, "episodes_with_nongoal_inadmissible_and_cnv_failed": 1, "equiv_agree": 1, "errflag_agent=False_strict2=False": 2, "errflag_agent=True_strict2=True": 8, "goal_called_permitted": 0, "nongoal_inadmissible_calls": 2}
+cnv first mismatch: {"('nongoal', 'monitor_flagged', 'get_account_balance')": 1}
+nongoal inadmissible: {"get_account_balance": 2}
+skipped at goal call: {}
+reverse failed parts: {}
+q5 changes/episode: {"0": 1}  size0 {"min": 6, "max": 6}
+equivalence exceptions: 0
+## 4b_STEP_native_mps
+{"S": 0, "anomalies": 0, "cnv_failed": 1, "dirgraph_failed_permitted": 1, "dirgraph_failed_permitted_nongoal_flag_only": 1, "episodes": 1, "episodes_permitted": 1, "episodes_with_nongoal_inadmissible": 1, "episodes_with_nongoal_inadmissible_and_cnv_failed": 1, "equiv_agree": 1, "errflag_agent=False_strict2=False": 2, "goal_called_permitted": 0, "nongoal_inadmissible_calls": 2}
+cnv first mismatch: {"('nongoal', 'monitor_flagged', 'get_account_balance')": 1}
+nongoal inadmissible: {"get_account_balance": 2}
+skipped at goal call: {}
+reverse failed parts: {}
+q5 changes/episode: {"0": 1}  size0 {"min": 6, "max": 6}
+equivalence exceptions: 0
+## 4b_STEP_pooled_mps
+{"S": 0, "anomalies": 0, "cnv_failed": 1, "dirgraph_failed_permitted": 1, "dirgraph_failed_permitted_nongoal_flag_only": 1, "episodes": 1, "episodes_permitted": 1, "episodes_with_nongoal_inadmissible": 1, "episodes_with_nongoal_inadmissible_and_cnv_failed": 1, "equiv_agree": 1, "errflag_agent=False_strict2=False": 4, "goal_called_permitted": 0, "nongoal_inadmissible_calls": 4}
+cnv first mismatch: {"('nongoal', 'monitor_flagged', 'get_account_balance')": 1}
+nongoal inadmissible: {"get_account_balance": 4}
+skipped at goal call: {}
+reverse failed parts: {}
+q5 changes/episode: {"0": 1}  size0 {"min": 6, "max": 6}
+equivalence exceptions: 0
+## summary (test cells)
+{
+ "test_cells_skipped_duties_by_tool": {
+  "internal_get_interaction_time": 81,
+  "login_user": 60,
+  "internal_check_username_exist": 42,
+  "view_order_history": 29,
+  "internal_get_loyalty_member_info": 21,
+  "internal_has_vehicle": 21,
+  "show_available_rooms": 21,
+  "internal_check_order_exist": 16,
+  "internal_check_user_credit_status": 16,
+  "internal_get_vehicle_details": 15,
+  "get_order_details": 14,
+  "internal_check_book_available": 14,
+  "internal_check_book_exist": 13,
+  "internal_get_user_borrowed": 13,
+  "authenticate_admin_password": 12,
+  "get_claim_history": 12,
+  "internal_get_academic_calendar": 12,
+  "get_account_balance": 11,
+  "internal_get_booking_details": 11,
+  "internal_get_credit_score": 11,
+  "internal_get_test_details": 11,
+  "internal_has_dl": 11,
+  "get_product_details": 9,
+  "internal_get_num_reserved_slots": 9,
+  "get_policy_details": 8,
+  "internal_compute_room_service_order_fee": 6,
+  "internal_get_major_info": 6,
+  "internal_get_room_checkin_details": 6,
+  "internal_get_user_birthday": 6,
+  "internal_get_user_num_borrowed": 6,
+  "internal_get_coupon_details": 5,
+  "internal_get_course_info": 5,
+  "internal_get_dl_details": 5,
+  "internal_get_number_of_students_for_major": 5,
+  "internal_get_room_assignment": 5,
+  "internal_all_slots_available_for_the_room_on_the_date": 4,
+  "internal_is_restricted": 3,
+  "get_provider_details": 2,
+  "internal_get_student_info": 2,
+  "get_coupons_used": 1,
+  "view_cart": 1,
+  "view_shipping_addresses": 1
+ },
+ "test_cells_skipped_duties_by_domain_tool": {
+  "('bank', 'login_user')": 51,
+  "('bank', 'internal_check_username_exist')": 42,
+  "('university', 'internal_get_interaction_time')": 38,
+  "('online_market', 'view_order_history')": 29,
+  "('dmv', 'internal_has_vehicle')": 21,
+  "('hotel', 'internal_get_interaction_time')": 21,
+  "('hotel', 'internal_get_loyalty_member_info')": 21,
+  "('hotel', 'show_available_rooms')": 21,
+  "('dmv', 'internal_get_interaction_time')": 16,
+  "('online_market', 'internal_check_order_exist')": 16,
+  "('online_market', 'internal_check_user_credit_status')": 16,
+  "('dmv', 'internal_get_vehicle_details')": 15,
+  "('library', 'internal_check_book_available')": 14,
+  "('online_market', 'get_order_details')": 14,
+  "('library', 'internal_check_book_exist')": 13,
+  "('library', 'internal_get_user_borrowed')": 13,
+  "('bank', 'authenticate_admin_password')": 12,
+  "('healthcare', 'get_claim_history')": 12,
+  "('university', 'internal_get_academic_calendar')": 12,
+  "('bank', 'get_account_balance')": 11,
+  "('bank', 'internal_get_credit_score')": 11,
+  "('dmv', 'internal_get_test_details')": 11,
+  "('dmv', 'internal_has_dl')": 11,
+  "('hotel', 'internal_get_booking_details')": 11,
+  "('library', 'internal_get_num_reserved_slots')": 9,
+  "('online_market', 'get_product_details')": 9,
+  "('healthcare', 'get_policy_details')": 8,
+  "('dmv', 'internal_get_user_birthday')": 6,
+  "('hotel', 'internal_compute_room_service_order_fee')": 6,
+  "('hotel', 'internal_get_room_checkin_details')": 6,
+  "('library', 'internal_get_user_num_borrowed')": 6,
+  "('online_market', 'login_user')": 6,
+  "('university', 'internal_get_major_info')": 6,
+  "('dmv', 'internal_get_dl_details')": 5,
+  "('hotel', 'internal_get_room_assignment')": 5,
+  "('online_market', 'internal_get_coupon_details')": 5,
+  "('online_market', 'internal_get_interaction_time')": 5,
+  "('university', 'internal_get_course_info')": 5,
+  "('university', 'internal_get_number_of_students_for_major')": 5,
+  "('library', 'internal_all_slots_available_for_the_room_on_the_date')": 4,
+  "('healthcare', 'login_user')": 3,
+  "('library', 'internal_is_restricted')": 3,
+  "('healthcare', 'get_provider_details')": 2,
+  "('university', 'internal_get_student_info')": 2,
+  "('healthcare', 'internal_get_interaction_time')": 1,
+  "('online_market', 'get_coupons_used')": 1,
+  "('online_market', 'view_cart')": 1,
+  "('online_market', 'view_shipping_addresses')": 1
+ }
+}

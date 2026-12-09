@@ -1,0 +1,4 @@
+# Mac (tests, analysis): Python 3.11.8, stdlib only + pytest==8.3.5 (runtime venv .runtime/venv)
+pytest==8.3.5
+# Box (client + server): ~/kvllm venv from KV4 (uv, --exclude-newer 2026-10-15), Python 3.12.3:
+#   vllm==0.31.0, torch==2.13.0+cu130 (CUDA 13.0), ninja (for flashinfer JIT). RV3 code itself is stdlib only.

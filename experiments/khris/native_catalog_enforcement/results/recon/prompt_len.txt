@@ -1,0 +1,7 @@
+bank           system prompt tokens (SOP included): min=2360 median=2449.0 max=2511 over 134 tasks
+dmv            system prompt tokens (SOP included): min=2135 median=2420 max=2472 over 97 tasks
+healthcare     system prompt tokens (SOP included): min=2095 median=2179.0 max=2363 over 124 tasks
+hotel          system prompt tokens (SOP included): min=2033 median=2218 max=2524 over 195 tasks
+library        system prompt tokens (SOP included): min=1686 median=1799.0 max=1931 over 66 tasks
+online_market  system prompt tokens (SOP included): min=2086 median=2323.0 max=2508 over 172 tasks
+university     system prompt tokens (SOP included): min=2144 median=2296.5 max=2320 over 42 tasks

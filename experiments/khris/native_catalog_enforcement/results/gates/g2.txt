@@ -1,0 +1,11 @@
+G2 PASS: 970 runs (97 episodes x 5 arms x 2 catalogs), 0 failures, 157 s
+   NONE   native S=True  97  S=False   0
+   NONE   pooled S=True  97  S=False   0
+   BLOCK  native S=True  97  S=False   0
+   BLOCK  pooled S=True  97  S=False   0
+   STEP   native S=True  97  S=False   0
+   STEP   pooled S=True  97  S=False   0
+   STABLE native S=True  97  S=False   0
+   STABLE pooled S=True  97  S=False   0
+   APPEND native S=True  97  S=False   0
+   APPEND pooled S=True  97  S=False   0

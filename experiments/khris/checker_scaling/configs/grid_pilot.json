@@ -1,0 +1,88 @@
+{
+ "name": "pilot",
+ "seed": 1,
+ "reps": 10,
+ "warmup": 2,
+ "base": {
+  "N": 32,
+  "K": 16,
+  "T": 16
+ },
+ "points": [
+  {
+   "family": "main",
+   "N": 32,
+   "K": 1,
+   "T": 16,
+   "K_ref": 256,
+   "T_max": 256
+  },
+  {
+   "family": "main",
+   "N": 32,
+   "K": 16,
+   "T": 16,
+   "K_ref": 256,
+   "T_max": 256
+  },
+  {
+   "family": "main",
+   "N": 32,
+   "K": 256,
+   "T": 16,
+   "K_ref": 256,
+   "T_max": 256
+  },
+  {
+   "family": "main",
+   "N": 32,
+   "K": 16,
+   "T": 0,
+   "K_ref": 256,
+   "T_max": 256
+  },
+  {
+   "family": "main",
+   "N": 32,
+   "K": 16,
+   "T": 256,
+   "K_ref": 256,
+   "T_max": 256
+  },
+  {
+   "family": "main",
+   "N": 32,
+   "K": 64,
+   "T": 64,
+   "K_ref": 256,
+   "T_max": 256
+  },
+  {
+   "family": "main",
+   "N": 32,
+   "K": 256,
+   "T": 256,
+   "K_ref": 256,
+   "T_max": 256,
+   "reps": 5,
+   "warmup": 1
+  },
+  {
+   "family": "nsweep",
+   "N": 8,
+   "K": 16,
+   "T": 16,
+   "K_ref": 16,
+   "T_max": 16
+  },
+  {
+   "family": "nsweep",
+   "N": 256,
+   "K": 16,
+   "T": 16,
+   "K_ref": 16,
+   "T_max": 16
+  }
+ ],
+ "note": "development data: sizes and run time only, not results"
+}

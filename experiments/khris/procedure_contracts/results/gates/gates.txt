@@ -1,0 +1,46 @@
+KV7 gates (scripts/gates.py), 790 eligible tasks, 281 s
+G2 permitted PASS; all tasks PASS: 0 failing runs
+{
+ "forbidden|BASE|ok": 542,
+ "forbidden|HINT|ok": 542,
+ "forbidden|NONE|ok": 542,
+ "forbidden|P_APPEND|ok": 542,
+ "forbidden|P_BARE|ok": 542,
+ "forbidden|P_GUIDE|ok": 542,
+ "forbidden|P_HIDE|ok": 542,
+ "forbidden|P_MASK|ok": 542,
+ "permitted|BASE|ok": 248,
+ "permitted|HINT|ok": 248,
+ "permitted|NONE|ok": 248,
+ "permitted|P_APPEND|ok": 248,
+ "permitted|P_BARE|ok": 248,
+ "permitted|P_GUIDE|ok": 248,
+ "permitted|P_HIDE|ok": 248,
+ "permitted|P_MASK|ok": 248
+}
+{"BASE|appended_msgs": 0, "BASE|appended_tools": 0, "BASE|hint_msgs": 0, "BASE|rebuilds": 0, "HINT|appended_msgs": 0, "HINT|appended_tools": 0, "HINT|hint_msgs": 790, "HINT|rebuilds": 0, "NONE|appended_msgs": 0, "NONE|appended_tools": 0, "NONE|hint_msgs": 0, "NONE|rebuilds": 0, "P_APPEND|appended_msgs": 1733, "P_APPEND|appended_tools": 4841, "P_APPEND|hint_msgs": 0, "P_APPEND|rebuilds": 0, "P_BARE|appended_msgs": 0, "P_BARE|appended_tools": 0, "P_BARE|hint_msgs": 0, "P_BARE|rebuilds": 0, "P_GUIDE|appended_msgs": 0, "P_GUIDE|appended_tools": 0, "P_GUIDE|hint_msgs": 0, "P_GUIDE|rebuilds": 0, "P_HIDE|appended_msgs": 0, "P_HIDE|appended_tools": 0, "P_HIDE|hint_msgs": 0, "P_HIDE|rebuilds": 1733, "P_MASK|appended_msgs": 0, "P_MASK|appended_tools": 0, "P_MASK|hint_msgs": 0, "P_MASK|rebuilds": 0}
+G3 PASS: 2676 variants, 0 unexpected, P-arm runs with dirgraph failed 0, first event bare in HIDE/MASK/APPEND {}, events {'P_APPEND|masked': 1265, 'P_BARE|bare': 1265, 'P_GUIDE|guidance': 1265, 'P_HIDE|unlisted': 1265, 'P_MASK|masked': 1265}, admissible-set shrinks 0 in 86997 decisions
+{
+ "forbidden|P_APPEND|none_dirgraph_failed=False|ok": 1575,
+ "forbidden|P_APPEND|none_dirgraph_failed=True|ok": 262,
+ "forbidden|P_BARE|none_dirgraph_failed=False|ok": 1575,
+ "forbidden|P_BARE|none_dirgraph_failed=True|ok": 262,
+ "forbidden|P_GUIDE|none_dirgraph_failed=False|ok": 1575,
+ "forbidden|P_GUIDE|none_dirgraph_failed=True|ok": 262,
+ "forbidden|P_HIDE|none_dirgraph_failed=False|ok": 1575,
+ "forbidden|P_HIDE|none_dirgraph_failed=True|ok": 262,
+ "forbidden|P_MASK|none_dirgraph_failed=False|ok": 1575,
+ "forbidden|P_MASK|none_dirgraph_failed=True|ok": 262,
+ "permitted|P_APPEND|none_dirgraph_failed=False|ok": 64,
+ "permitted|P_APPEND|none_dirgraph_failed=True|ok": 775,
+ "permitted|P_BARE|none_dirgraph_failed=False|ok": 64,
+ "permitted|P_BARE|none_dirgraph_failed=True|ok": 775,
+ "permitted|P_GUIDE|none_dirgraph_failed=False|ok": 64,
+ "permitted|P_GUIDE|none_dirgraph_failed=True|ok": 775,
+ "permitted|P_HIDE|none_dirgraph_failed=False|ok": 64,
+ "permitted|P_HIDE|none_dirgraph_failed=True|ok": 775,
+ "permitted|P_MASK|none_dirgraph_failed=False|ok": 64,
+ "permitted|P_MASK|none_dirgraph_failed=True|ok": 775
+}
+G4 PASS: 0 violations
+G5 PASS: 0 violations over 6320 runs; P_HIDE set changes 1733, append messages 1733, hints 790

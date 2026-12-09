@@ -1,0 +1,14 @@
+{
+ "8b_STABLE_native_far_cuda": {
+  "episodes": 60,
+  "invalid_or_order_dependent": 0,
+  "pass": true,
+  "first": []
+ },
+ "4b_STABLE_native_far_cuda": {
+  "episodes": 60,
+  "invalid_or_order_dependent": 0,
+  "pass": true,
+  "first": []
+ }
+}

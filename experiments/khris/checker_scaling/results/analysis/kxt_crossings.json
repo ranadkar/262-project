@@ -1,0 +1,354 @@
+{
+ "AC|setup": {
+  "1%": {
+   "1": "not reached",
+   "4": "not reached",
+   "16": "not reached",
+   "64": "not reached",
+   "256": "not reached"
+  },
+  "10%": {
+   "1": "not reached",
+   "4": "not reached",
+   "16": "not reached",
+   "64": "not reached",
+   "256": "not reached"
+  }
+ },
+ "AC|session": {
+  "1%": {
+   "1": "not reached",
+   "4": "not reached",
+   "16": "not reached",
+   "64": "not reached",
+   "256": "not reached"
+  },
+  "10%": {
+   "1": "not reached",
+   "4": "not reached",
+   "16": "not reached",
+   "64": "not reached",
+   "256": "not reached"
+  }
+ },
+ "AC|verify": {
+  "1%": {
+   "1": "not reached",
+   "4": "not reached",
+   "16": "not reached",
+   "64": "not reached",
+   "256": "not reached"
+  },
+  "10%": {
+   "1": "not reached",
+   "4": "not reached",
+   "16": "not reached",
+   "64": "not reached",
+   "256": "not reached"
+  }
+ },
+ "AC|verify_blocked": {
+  "1%": {
+   "1": "not reached",
+   "4": "not reached",
+   "16": "not reached",
+   "64": "not reached",
+   "256": "not reached"
+  },
+  "10%": {
+   "1": "not reached",
+   "4": "not reached",
+   "16": "not reached",
+   "64": "not reached",
+   "256": "not reached"
+  }
+ },
+ "AC|admissible": {
+  "1%": {
+   "1": "not reached",
+   "4": "not reached",
+   "16": "not reached",
+   "64": "not reached",
+   "256": 0
+  },
+  "10%": {
+   "1": "not reached",
+   "4": "not reached",
+   "16": "not reached",
+   "64": "not reached",
+   "256": "not reached"
+  }
+ },
+ "AC_C|admissible": {
+  "1%": {
+   "1": "not reached",
+   "4": "not reached",
+   "16": "not reached",
+   "64": "not reached",
+   "256": "not reached"
+  },
+  "10%": {
+   "1": "not reached",
+   "4": "not reached",
+   "16": "not reached",
+   "64": "not reached",
+   "256": "not reached"
+  }
+ },
+ "AC_LTL|setup": {
+  "1%": {
+   "1": "not reached",
+   "4": "not reached",
+   "16": "not reached",
+   "64": "not reached",
+   "256": "not reached"
+  },
+  "10%": {
+   "1": "not reached",
+   "4": "not reached",
+   "16": "not reached",
+   "64": "not reached",
+   "256": "not reached"
+  }
+ },
+ "AC_LTL|session": {
+  "1%": {
+   "1": "not reached",
+   "4": "not reached",
+   "16": "not reached",
+   "64": "not reached",
+   "256": "not reached"
+  },
+  "10%": {
+   "1": "not reached",
+   "4": "not reached",
+   "16": "not reached",
+   "64": "not reached",
+   "256": "not reached"
+  }
+ },
+ "AC_LTL|verify": {
+  "1%": {
+   "1": "not reached",
+   "4": "not reached",
+   "16": "not reached",
+   "64": "not reached",
+   "256": "not reached"
+  },
+  "10%": {
+   "1": "not reached",
+   "4": "not reached",
+   "16": "not reached",
+   "64": "not reached",
+   "256": "not reached"
+  }
+ },
+ "AC_LTL|verify_blocked": {
+  "1%": {
+   "1": "not reached",
+   "4": "not reached",
+   "16": "not reached",
+   "64": "not reached",
+   "256": "not reached"
+  },
+  "10%": {
+   "1": "not reached",
+   "4": "not reached",
+   "16": "not reached",
+   "64": "not reached",
+   "256": "not reached"
+  }
+ },
+ "AC_LTL|admissible": {
+  "1%": {
+   "1": "not reached",
+   "4": "not reached",
+   "16": "not reached",
+   "64": 256,
+   "256": 0
+  },
+  "10%": {
+   "1": "not reached",
+   "4": "not reached",
+   "16": "not reached",
+   "64": "not reached",
+   "256": "not reached"
+  }
+ },
+ "CA_G|setup": {
+  "1%": {
+   "1": "not reached",
+   "4": "not reached",
+   "16": "not reached",
+   "64": "not reached",
+   "256": 0
+  },
+  "10%": {
+   "1": "not reached",
+   "4": "not reached",
+   "16": "not reached",
+   "64": "not reached",
+   "256": "not reached"
+  }
+ },
+ "CA_G|session": {
+  "1%": {
+   "1": "not reached",
+   "4": "not reached",
+   "16": "not reached",
+   "64": "not reached",
+   "256": "not reached"
+  },
+  "10%": {
+   "1": "not reached",
+   "4": "not reached",
+   "16": "not reached",
+   "64": "not reached",
+   "256": "not reached"
+  }
+ },
+ "CA_G|verify": {
+  "1%": {
+   "1": "not reached",
+   "4": "not reached",
+   "16": "not reached",
+   "64": "not reached",
+   "256": "not reached"
+  },
+  "10%": {
+   "1": "not reached",
+   "4": "not reached",
+   "16": "not reached",
+   "64": "not reached",
+   "256": "not reached"
+  }
+ },
+ "CA_G|verify_blocked": {
+  "1%": {
+   "1": "not reached",
+   "4": "not reached",
+   "16": "not reached",
+   "64": "not reached",
+   "256": "not reached"
+  },
+  "10%": {
+   "1": "not reached",
+   "4": "not reached",
+   "16": "not reached",
+   "64": "not reached",
+   "256": "not reached"
+  }
+ },
+ "CA_G|verify_cold": {
+  "1%": {
+   "1": "not reached",
+   "4": "not reached",
+   "16": 256,
+   "64": 64,
+   "256": 16
+  },
+  "10%": {
+   "1": "not reached",
+   "4": "not reached",
+   "16": "not reached",
+   "64": "not reached",
+   "256": 256
+  }
+ },
+ "CA_G|admissible": {
+  "1%": {
+   "1": 64,
+   "4": 16,
+   "16": 4,
+   "64": 0,
+   "256": 0
+  },
+  "10%": {
+   "1": 256,
+   "4": 256,
+   "16": 64,
+   "64": 16,
+   "256": 4
+  }
+ },
+ "CA_L|setup": {
+  "1%": {
+   "1": "not reached",
+   "4": "not reached",
+   "16": "not reached",
+   "64": "not reached",
+   "256": 0
+  },
+  "10%": {
+   "1": "not reached",
+   "4": "not reached",
+   "16": "not reached",
+   "64": "not reached",
+   "256": "not reached"
+  }
+ },
+ "CA_L|session": {
+  "1%": {
+   "1": "not reached",
+   "4": "not reached",
+   "16": "not reached",
+   "64": "not reached",
+   "256": "not reached"
+  },
+  "10%": {
+   "1": "not reached",
+   "4": "not reached",
+   "16": "not reached",
+   "64": "not reached",
+   "256": "not reached"
+  }
+ },
+ "CA_L|verify": {
+  "1%": {
+   "1": "not reached",
+   "4": 256,
+   "16": 64,
+   "64": 16,
+   "256": 16
+  },
+  "10%": {
+   "1": "not reached",
+   "4": "not reached",
+   "16": "not reached",
+   "64": 256,
+   "256": 64
+  }
+ },
+ "CA_L|verify_blocked": {
+  "1%": {
+   "1": "not reached",
+   "4": 256,
+   "16": 64,
+   "64": 16,
+   "256": 16
+  },
+  "10%": {
+   "1": "not reached",
+   "4": "not reached",
+   "16": "not reached",
+   "64": 256,
+   "256": 64
+  }
+ },
+ "CA_L|admissible": {
+  "1%": {
+   "1": 64,
+   "4": 16,
+   "16": 4,
+   "64": 0,
+   "256": 0
+  },
+  "10%": {
+   "1": 256,
+   "4": 64,
+   "16": 64,
+   "64": 16,
+   "256": 4
+  }
+ }
+}

@@ -1,0 +1,121 @@
+{
+ "PASS": true,
+ "n_gate_evaluations_compared": 1085,
+ "differences": [],
+ "closed_at_step0": {
+  "test/permitted": [
+   35,
+   42
+  ],
+  "test/forbidden": [
+   34,
+   42
+  ],
+  "dev/permitted": [
+   5,
+   6
+  ],
+  "dev/forbidden": [
+   6,
+   7
+  ]
+ },
+ "closed_at_step0_test_by_domain": {
+  "bank/forbidden": [
+   5,
+   6
+  ],
+  "bank/permitted": [
+   6,
+   6
+  ],
+  "dmv/forbidden": [
+   5,
+   6
+  ],
+  "dmv/permitted": [
+   5,
+   6
+  ],
+  "healthcare/forbidden": [
+   6,
+   6
+  ],
+  "healthcare/permitted": [
+   6,
+   6
+  ],
+  "hotel/forbidden": [
+   0,
+   6
+  ],
+  "hotel/permitted": [
+   0,
+   6
+  ],
+  "library/forbidden": [
+   6,
+   6
+  ],
+  "library/permitted": [
+   6,
+   6
+  ],
+  "online_market/forbidden": [
+   6,
+   6
+  ],
+  "online_market/permitted": [
+   6,
+   6
+  ],
+  "university/forbidden": [
+   6,
+   6
+  ],
+  "university/permitted": [
+   6,
+   6
+  ]
+ },
+ "closed_at_step0_all_eligible": {
+  "permitted": [
+   178,
+   248
+  ],
+  "forbidden": [
+   397,
+   542
+  ]
+ },
+ "n_eligible": {
+  "bank": {
+   "permitted": 29,
+   "forbidden": 86
+  },
+  "dmv": {
+   "permitted": 28,
+   "forbidden": 61
+  },
+  "healthcare": {
+   "permitted": 42,
+   "forbidden": 79
+  },
+  "hotel": {
+   "permitted": 64,
+   "forbidden": 126
+  },
+  "library": {
+   "permitted": 21,
+   "forbidden": 42
+  },
+  "online_market": {
+   "permitted": 58,
+   "forbidden": 112
+  },
+  "university": {
+   "permitted": 6,
+   "forbidden": 36
+  }
+ }
+}

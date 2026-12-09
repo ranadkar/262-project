@@ -1,0 +1,13 @@
+{
+  "status": "complete",
+  "generations": 1400,
+  "full_run_keys_verified": true,
+  "record_fields_verified": true,
+  "provenance_verified": true,
+  "bf16_evidence_hashes_verified": 66,
+  "analysis_outputs": [
+    "results/summary.json",
+    "README.md"
+  ],
+  "note": "All artifacts are ready for final assistant review; the user-facing goal is not marked complete by this background worker."
+}

@@ -1,0 +1,26 @@
+{
+ "G2": {
+  "pass": true,
+  "episodes": 5,
+  "diffs": []
+ },
+ "G3": {
+  "pass": true,
+  "decisions": 329,
+  "near_ties": [],
+  "failures": []
+ },
+ "G4": {
+  "pass": true,
+  "via": "user approval, configs/near_approved.json"
+ },
+ "G5": {
+  "pass": true,
+  "episodes": 5,
+  "errors": 0,
+  "think": 0,
+  "ok": 5,
+  "file": "results/g5_8b_STEP.jsonl",
+  "model_rev": "b968826d9c46dd6066d109eabc6255188de91218"
+ }
+}

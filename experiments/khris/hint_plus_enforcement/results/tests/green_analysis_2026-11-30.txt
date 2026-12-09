@@ -1,0 +1,8 @@
+2026-12-01T05:50:40Z
+green run after scripts/analysis.py and the dev pilot (results/pilot): KV8 tests, then KV7's suite
+........................................................................ [ 98%]
+..                                                                       [100%]
+146 passed in 93.15s (0:01:33)
+KV7 suite (tests/kv7):
+.....................................................................    [100%]
+69 passed in 13.06s

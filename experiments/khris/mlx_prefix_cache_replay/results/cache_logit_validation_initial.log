@@ -1,0 +1,27 @@
+[
+  {
+    "condition": "dynamic",
+    "cached_tokens": 93,
+    "max_absolute_logit_difference": 0.3125,
+    "rms_difference": 0.06696801632642746,
+    "relative_rms": 0.02078789734109409,
+    "argmax_match": true,
+    "snapshot_offsets_unchanged": true,
+    "passed": false
+  },
+  {
+    "condition": "stable_mask",
+    "cached_tokens": 10002,
+    "max_absolute_logit_difference": 0.0,
+    "rms_difference": 0.0,
+    "relative_rms": 0.0,
+    "argmax_match": true,
+    "snapshot_offsets_unchanged": true,
+    "passed": true
+  }
+]
+Traceback (most recent call last):
+  File "<capstone>/Experiments/E5_2026-10-05/scripts/validate_cache_logits.py", line 21, in <module>
+    (ROOT/'results/cache_logit_validation.json').write_text(json.dumps(results,indent=2));print(json.dumps(results,indent=2));assert all(r['passed'] for r in results)
+                                                                                                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

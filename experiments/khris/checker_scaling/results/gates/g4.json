@@ -1,0 +1,169 @@
+{
+ "PASS": true,
+ "processes": [
+  {
+   "file": "results/gates/g3_run1/AC.jsonl",
+   "start_ns": 42.0,
+   "end_ns": 42.0,
+   "ok": true
+  },
+  {
+   "file": "results/gates/g3_run1/AC_LTL.jsonl",
+   "start_ns": 83.0,
+   "end_ns": 42.0,
+   "ok": true
+  },
+  {
+   "file": "results/gates/g3_run1/CA_G.jsonl",
+   "start_ns": 83.0,
+   "end_ns": 83.0,
+   "ok": true
+  },
+  {
+   "file": "results/gates/g3_run1/CA_L.jsonl",
+   "start_ns": 42.0,
+   "end_ns": 42.0,
+   "ok": true
+  },
+  {
+   "file": "results/gates/g3_run2/AC.jsonl",
+   "start_ns": 83.0,
+   "end_ns": 83.0,
+   "ok": true
+  },
+  {
+   "file": "results/gates/g3_run2/AC_LTL.jsonl",
+   "start_ns": 83.0,
+   "end_ns": 83.0,
+   "ok": true
+  },
+  {
+   "file": "results/gates/g3_run2/CA_G.jsonl",
+   "start_ns": 83.0,
+   "end_ns": 42.0,
+   "ok": true
+  },
+  {
+   "file": "results/gates/g3_run2/CA_L.jsonl",
+   "start_ns": 42.0,
+   "end_ns": 42.0,
+   "ok": true
+  },
+  {
+   "file": "results/pilot/AC.jsonl",
+   "start_ns": 42.0,
+   "end_ns": 42.0,
+   "ok": true
+  },
+  {
+   "file": "results/pilot/AC_LTL.jsonl",
+   "start_ns": 83.0,
+   "end_ns": 42.0,
+   "ok": true
+  },
+  {
+   "file": "results/pilot/CA_G.jsonl",
+   "start_ns": 42.0,
+   "end_ns": 42.0,
+   "ok": true
+  },
+  {
+   "file": "results/pilot/CA_L.jsonl",
+   "start_ns": 42.0,
+   "end_ns": 83.0,
+   "ok": true
+  }
+ ],
+ "flagged": [
+  {
+   "file": "results/pilot/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 1,
+   "T": 16,
+   "median_ns": 729.5,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/pilot/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 16,
+   "T": 16,
+   "median_ns": 624.5,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/pilot/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 256,
+   "T": 16,
+   "median_ns": 791.5,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/pilot/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 16,
+   "T": 0,
+   "median_ns": 625.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/pilot/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 16,
+   "T": 256,
+   "median_ns": 604.5,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/pilot/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 64,
+   "T": 64,
+   "median_ns": 708.5,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/pilot/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 32,
+   "K": 256,
+   "T": 256,
+   "median_ns": 750.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/pilot/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 8,
+   "K": 16,
+   "T": 16,
+   "median_ns": 604.0,
+   "floor_ns": 83.0
+  },
+  {
+   "file": "results/pilot/CA_L.jsonl",
+   "variant": "CA_L",
+   "op": "session",
+   "N": 256,
+   "K": 16,
+   "T": 16,
+   "median_ns": 645.5,
+   "floor_ns": 83.0
+  }
+ ]
+}

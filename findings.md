@@ -47,3 +47,70 @@ The original refund pilot used 20 tasks once per condition across sequential, na
 ### Reconciliation
 
 The linked aggregate tables reproduced byte-for-byte from the archived measurements. The reports round values to their display precision. For example, the speculation report displays guided minus result-aware parallel as +0.000 s, while the saved paired estimate is approximately +0.00037 s. The substantive headline results above have saved measurements.
+
+# Findings from Khris’s saved measurements
+
+The [offline checks](docs/verify_findings_khris.py) recompute the headline numbers below from saved records. Times are medians unless marked otherwise. A “check” is one call to the code that decides whether a tool call is allowed by the contracts. The studies and the labels used in their data are listed in the [index](experiments/khris/README.md).
+
+## Cost of one contract check
+
+The [checker scaling sweep](experiments/khris/checker_scaling/README.md) timed one check, and the computation of the allowed tool list, against the number of contracts (1 to 256, ACORN to 1,024), trace length (0 to 256 calls) and tool count (8 to 256). It ran on CPU with no model, on generated rule sets with three seeds and on the contract libraries of two earlier studies. Two checkers and an independent oracle agreed on 433,152 verdicts.
+
+| Checker | One check at 16 contracts, 16 calls, 32 tools | At trace length 256 | At 256 contracts | At 256 contracts and 256 calls |
+| --- | ---: | ---: | ---: | ---: |
+| ACORN | 0.095 ms | 0.105 ms | 0.73 ms | 0.72 ms |
+| ContrAgent, incremental interface | 0.22 ms | 0.30 ms | 2.8 ms | 3.8 ms |
+| ContrAgent, `LiveEnforcer` | 3.2 ms | 81 ms | 50 ms | 1,262 ms |
+
+- **An incremental checker stays flat as the trace grows.** ACORN’s check time has a log-log slope of **0.04** in trace length. `LiveEnforcer` re-evaluates the whole trace on every check and is linear in both contracts (**0.98**) and trace length (**1.06**). At 256 contracts and 256 calls it takes **1.26 s**, about one LLM decision. [Slopes](experiments/khris/checker_scaling/results/analysis/slopes.json), [per-axis tables](experiments/khris/checker_scaling/results/analysis/csv/).
+- **Computing the allowed tool list costs about one check per tool.** At 16 contracts, 16 calls and 32 tools it takes **2.6 ms** for ACORN, **35 ms** for ContrAgent’s incremental interface and **102 ms** for `LiveEnforcer`. At 256 contracts and 256 calls it takes **23 ms, 9.5 s and 40 s**.
+- **Neither checker builds an explicit automaton.** Both progress formulas lazily over the trace.
+- **Limits.** Generated rule templates, one machine, Python implementations.
+
+## Where the time of one decision goes
+
+The [cost accounting](experiments/khris/cost_accounting/README.md) recomputes three quantities from the saved logs of earlier studies, with no model.
+
+- **Decoding dominates.** In the four native-size cells of the [tool-count scaling study](experiments/khris/tool_count_scaling/README.md) (one L40S, Qwen3-4B and 8B), decode takes **90.5–95.6%** of wall time, prefill **4.3–9.4%**, and everything else, the contract check included, **0.11–0.13%**, or **4.8–6.0 ms** per executed call. Prefill rises to **19.8%** at 200 tools. [Time split](experiments/khris/cost_accounting/results/fig_a_time.csv).
+- **A refused call costs generation time.** In the [procedure-contract study](experiments/khris/procedure_contracts/README.md), decisions that the checker then refused took **19.0%** of generation time with a bare refusal, **14.0%** with a refusal that names the owed calls, **11.6%** when the tool is hidden, and **0.8%** with a decode-time mask. Only the refused decision is counted, not the turns it causes. [Refusal shares](experiments/khris/cost_accounting/results/fig_b_refusals.csv), [paired contrasts](experiments/khris/cost_accounting/results/fig_b_contrasts.csv).
+- **Output tokens a grammar could fix.** Call scaffold, tool names and argument keys make up **43.9–57.7%** of output tokens; without tool names, **40.1–52.7%**. [Token classes](experiments/khris/cost_accounting/results/fig_c_tokens.csv).
+
+## Changing and stable tool lists on a live vLLM server
+
+The [live vLLM run](experiments/khris/live_vllm_tool_lists/README.md) replayed the logged prompts of 60 SOP-Bench episodes through vLLM 0.31.0 with Qwen3-4B on one L40S, with output lengths forced to the logged ones. The changing list holds only the tools the contracts allow at each step. The stable list shows every tool at every step.
+
+| Tool list | Cached share of prompt tokens | Time to first token, cache on / off | Total per decision, cache on / off |
+| --- | ---: | ---: | ---: |
+| Changing | 0.76 | 36 / 92 ms | 922 / 980 ms |
+| Stable | 0.93 | 27 / 177 ms | 1,085 / 1,248 ms |
+| Stable, 200 tools | 0.98 | 78 / 3,453 ms | 1,566 / 5,026 ms |
+| Changing, 8 concurrent agents | | 65 / 124 ms | 1,200 / 1,653 ms |
+| Stable, 8 concurrent agents | | 56 / 231 ms | 1,382 / 2,740 ms |
+
+Time to first token is the median over later decisions of an episode. [Per-cell table](experiments/khris/live_vllm_tool_lists/results/analysis/csv/cells.csv), [per-request records](experiments/khris/live_vllm_tool_lists/results/analysis/csv/requests.csv), [paired contrasts](experiments/khris/live_vllm_tool_lists/results/analysis/csv/contrasts.csv).
+
+- **With the cache on, a changing list costs little.** It adds **7.4 ms** of time to first token against the stable list (95% interval 6.0 to 8.8 ms), under 1% of a decision.
+- **The cache matters most for long prompts and under load.** It cuts total time per decision by **4.6%** (changing) and **7.0%** (stable) on one stream, by **57%** at 200 tools, and by **28%** and **40%** with 8 concurrent agents.
+- **The stable list is slower per decision but not per episode.** It takes 548 ms longer per decision (95% interval 391 to 705 ms) because turns are longer; per episode the difference is 1.5% and its interval includes zero.
+- **Limits.** Replay with forced output lengths, no decode-time mask on vLLM, Qwen3-4B only, one run per 8-agent cell, prompts of 2,000 to 5,000 tokens.
+
+## Tool count and load
+
+In the [tool-count scaling study](experiments/khris/tool_count_scaling/README.md), unrelated tools were added to the list up to 200 without changing any contract. On a vLLM replay on one L40S, the stable list ties the changing list per episode up to about 50 tools on one stream and costs **1.35 to 3.3 times** as much at 100 to 200 tools or under load.
+
+## Approximate KV reuse
+
+- **Composing per-tool caches fails without training.** In the [per-tool cache composition pilot](experiments/khris/per_tool_cache_composition/README.md) (Qwen3-4B, 1,400 generations), reordering tools alone keeps about 94% of correct calls. Composing separately computed tool caches keeps **1.3%**, **4.0%** with local positions and **8.1%** with a 16-token repair.
+- **Reusing the history looks fine in replay and fails in the closed loop.** In the [approximate KV reuse study](experiments/khris/approximate_kv_reuse/README.md), Prompt Cache, CacheBlend and EPIC matched the full-prefill decision on 85–90% of replayed decisions. Run as an agent on 60 episodes, Prompt Cache reached the final report step in **33/60** and CacheBlend in **39/60**, against **47/60** for the reference. A stable full list with a decode-time name mask reached it in **60/60** at **149** token-equivalents of prefill per decision, against 1,988 for full prefill and 709 for an exact prefix cache.
+- **The loss comes from chaining composed caches.** In the [chained-reuse error study](experiments/khris/kv_reuse_chain_errors/README.md), the agent’s own history with an exact, one-step-stale cache kept the reference result (47, 47 and 51 of 60 for the three methods). Chaining the composed cache lost 7 to 14 episodes.
+- **What “reached the final report step” means.** These three studies ran ACORN with fast-forwarding on, so the final report call was written by the controller. The counts measure reaching that step with all contracts met, not a correct report.
+- **Native prefix reuse.** In the [MLX prefix-cache replay](experiments/khris/mlx_prefix_cache_replay/README.md) (960 requests), stable tool definitions kept the prefix cache and lowered warm latency, while longer stable prompts raised cold prefill.
+
+## Check and tool time against LLM time
+
+- In the [parallel tool call study](experiments/khris/parallel_tool_calls/README.md), a replay of 1,080 logged episodes, contract checking took **0.41–0.50 ms** per call and the simulated tools 0.002 ms, against about 1 s of LLM time. Tool latency would have to reach **0.9–1.5 s** per call to equal LLM time. Running calls in parallel gave 1.07–1.12 times at 1 s of injected tool latency.
+- In the [grammar mask study](experiments/khris/grammar_mask_cost/README.md), an exact grammar gave 0 false allows on 6,593 checks at about 1 µs per token for the mask.
+
+### Corrections to earlier numbers
+
+The cost accounting corrected two numbers quoted in the earlier studies: the residual per call is 4.8–6.0 ms, not “under 5 ms”, and the grammar-fixable share is 43.9–57.7% or 40.1–52.7% depending on the definition, not “40–58%”. Its README also lists four rounding errors in earlier READMEs. The earlier READMEs are kept as written.

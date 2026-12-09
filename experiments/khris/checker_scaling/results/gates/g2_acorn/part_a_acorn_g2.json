@@ -1,0 +1,493 @@
+{
+ "G2_acorn_PASS": true,
+ "episodes": 60,
+ "positions": 398,
+ "identity_fail": 0,
+ "verify_not_allow": 0,
+ "admissible_missing_tool": 0,
+ "reps": 0,
+ "warmup": 0,
+ "seconds": 0.3243088722229004,
+ "episodes_detail": [
+  {
+   "domain": "aircraft_inspection",
+   "key": "a_00127",
+   "identity_diffs": [],
+   "verify_not_allow_at": [],
+   "positions": 8,
+   "admissible_missing_tool_at": []
+  },
+  {
+   "domain": "aircraft_inspection",
+   "key": "a_00155",
+   "identity_diffs": [],
+   "verify_not_allow_at": [],
+   "positions": 8,
+   "admissible_missing_tool_at": []
+  },
+  {
+   "domain": "aircraft_inspection",
+   "key": "a_00265",
+   "identity_diffs": [],
+   "verify_not_allow_at": [],
+   "positions": 8,
+   "admissible_missing_tool_at": []
+  },
+  {
+   "domain": "aircraft_inspection",
+   "key": "a_00208",
+   "identity_diffs": [],
+   "verify_not_allow_at": [],
+   "positions": 8,
+   "admissible_missing_tool_at": []
+  },
+  {
+   "domain": "aircraft_inspection",
+   "key": "a_00209",
+   "identity_diffs": [],
+   "verify_not_allow_at": [],
+   "positions": 8,
+   "admissible_missing_tool_at": []
+  },
+  {
+   "domain": "aircraft_inspection",
+   "key": "a_00139",
+   "identity_diffs": [],
+   "verify_not_allow_at": [],
+   "positions": 8,
+   "admissible_missing_tool_at": []
+  },
+  {
+   "domain": "aircraft_inspection",
+   "key": "a_00133",
+   "identity_diffs": [],
+   "verify_not_allow_at": [],
+   "positions": 8,
+   "admissible_missing_tool_at": []
+  },
+  {
+   "domain": "aircraft_inspection",
+   "key": "a_00204",
+   "identity_diffs": [],
+   "verify_not_allow_at": [],
+   "positions": 8,
+   "admissible_missing_tool_at": []
+  },
+  {
+   "domain": "aircraft_inspection",
+   "key": "a_00256",
+   "identity_diffs": [],
+   "verify_not_allow_at": [],
+   "positions": 8,
+   "admissible_missing_tool_at": []
+  },
+  {
+   "domain": "aircraft_inspection",
+   "key": "a_00260",
+   "identity_diffs": [],
+   "verify_not_allow_at": [],
+   "positions": 8,
+   "admissible_missing_tool_at": []
+  },
+  {
+   "domain": "aircraft_inspection",
+   "key": "a_00198",
+   "identity_diffs": [],
+   "verify_not_allow_at": [],
+   "positions": 8,
+   "admissible_missing_tool_at": []
+  },
+  {
+   "domain": "aircraft_inspection",
+   "key": "a_00232",
+   "identity_diffs": [],
+   "verify_not_allow_at": [],
+   "positions": 8,
+   "admissible_missing_tool_at": []
+  },
+  {
+   "domain": "content_flagging",
+   "key": "C123456908",
+   "identity_diffs": [],
+   "verify_not_allow_at": [],
+   "positions": 5,
+   "admissible_missing_tool_at": []
+  },
+  {
+   "domain": "content_flagging",
+   "key": "C123456972",
+   "identity_diffs": [],
+   "verify_not_allow_at": [],
+   "positions": 5,
+   "admissible_missing_tool_at": []
+  },
+  {
+   "domain": "content_flagging",
+   "key": "C123456983",
+   "identity_diffs": [],
+   "verify_not_allow_at": [],
+   "positions": 5,
+   "admissible_missing_tool_at": []
+  },
+  {
+   "domain": "content_flagging",
+   "key": "C123456799",
+   "identity_diffs": [],
+   "verify_not_allow_at": [],
+   "positions": 5,
+   "admissible_missing_tool_at": []
+  },
+  {
+   "domain": "content_flagging",
+   "key": "C123456858",
+   "identity_diffs": [],
+   "verify_not_allow_at": [],
+   "positions": 5,
+   "admissible_missing_tool_at": []
+  },
+  {
+   "domain": "content_flagging",
+   "key": "C123456818",
+   "identity_diffs": [],
+   "verify_not_allow_at": [],
+   "positions": 5,
+   "admissible_missing_tool_at": []
+  },
+  {
+   "domain": "content_flagging",
+   "key": "C123456808",
+   "identity_diffs": [],
+   "verify_not_allow_at": [],
+   "positions": 5,
+   "admissible_missing_tool_at": []
+  },
+  {
+   "domain": "content_flagging",
+   "key": "C123456897",
+   "identity_diffs": [],
+   "verify_not_allow_at": [],
+   "positions": 5,
+   "admissible_missing_tool_at": []
+  },
+  {
+   "domain": "content_flagging",
+   "key": "C123456855",
+   "identity_diffs": [],
+   "verify_not_allow_at": [],
+   "positions": 5,
+   "admissible_missing_tool_at": []
+  },
+  {
+   "domain": "content_flagging",
+   "key": "C123456862",
+   "identity_diffs": [],
+   "verify_not_allow_at": [],
+   "positions": 5,
+   "admissible_missing_tool_at": []
+  },
+  {
+   "domain": "content_flagging",
+   "key": "C123456794",
+   "identity_diffs": [],
+   "verify_not_allow_at": [],
+   "positions": 5,
+   "admissible_missing_tool_at": []
+  },
+  {
+   "domain": "content_flagging",
+   "key": "C123456845",
+   "identity_diffs": [],
+   "verify_not_allow_at": [],
+   "positions": 5,
+   "admissible_missing_tool_at": []
+  },
+  {
+   "domain": "customer_service",
+   "key": "BCD-89012",
+   "identity_diffs": [],
+   "verify_not_allow_at": [],
+   "positions": 6,
+   "admissible_missing_tool_at": []
+  },
+  {
+   "domain": "customer_service",
+   "key": "OPQ-56789",
+   "identity_diffs": [],
+   "verify_not_allow_at": [],
+   "positions": 7,
+   "admissible_missing_tool_at": []
+  },
+  {
+   "domain": "customer_service",
+   "key": "TUV-01234",
+   "identity_diffs": [],
+   "verify_not_allow_at": [],
+   "positions": 9,
+   "admissible_missing_tool_at": []
+  },
+  {
+   "domain": "customer_service",
+   "key": "KLM-90123",
+   "identity_diffs": [],
+   "verify_not_allow_at": [],
+   "positions": 3,
+   "admissible_missing_tool_at": []
+  },
+  {
+   "domain": "customer_service",
+   "key": "KLM-56802",
+   "identity_diffs": [],
+   "verify_not_allow_at": [],
+   "positions": 7,
+   "admissible_missing_tool_at": []
+  },
+  {
+   "domain": "customer_service",
+   "key": "BCD-90130",
+   "identity_diffs": [],
+   "verify_not_allow_at": [],
+   "positions": 9,
+   "admissible_missing_tool_at": []
+  },
+  {
+   "domain": "customer_service",
+   "key": "PQR-56789",
+   "identity_diffs": [],
+   "verify_not_allow_at": [],
+   "positions": 6,
+   "admissible_missing_tool_at": []
+  },
+  {
+   "domain": "customer_service",
+   "key": "JKL-23457",
+   "identity_diffs": [],
+   "verify_not_allow_at": [],
+   "positions": 6,
+   "admissible_missing_tool_at": []
+  },
+  {
+   "domain": "customer_service",
+   "key": "WXY--12345",
+   "identity_diffs": [],
+   "verify_not_allow_at": [],
+   "positions": 2,
+   "admissible_missing_tool_at": []
+  },
+  {
+   "domain": "customer_service",
+   "key": "IJK-89012",
+   "identity_diffs": [],
+   "verify_not_allow_at": [],
+   "positions": 7,
+   "admissible_missing_tool_at": []
+  },
+  {
+   "domain": "customer_service",
+   "key": "IJK-23456",
+   "identity_diffs": [],
+   "verify_not_allow_at": [],
+   "positions": 6,
+   "admissible_missing_tool_at": []
+  },
+  {
+   "domain": "customer_service",
+   "key": "IJK-90127",
+   "identity_diffs": [],
+   "verify_not_allow_at": [],
+   "positions": 9,
+   "admissible_missing_tool_at": []
+  },
+  {
+   "domain": "patient_intake",
+   "key": "P100012",
+   "identity_diffs": [],
+   "verify_not_allow_at": [],
+   "positions": 7,
+   "admissible_missing_tool_at": []
+  },
+  {
+   "domain": "patient_intake",
+   "key": "P100066",
+   "identity_diffs": [],
+   "verify_not_allow_at": [],
+   "positions": 7,
+   "admissible_missing_tool_at": []
+  },
+  {
+   "domain": "patient_intake",
+   "key": "P100029",
+   "identity_diffs": [],
+   "verify_not_allow_at": [],
+   "positions": 7,
+   "admissible_missing_tool_at": []
+  },
+  {
+   "domain": "patient_intake",
+   "key": "P100070",
+   "identity_diffs": [],
+   "verify_not_allow_at": [],
+   "positions": 7,
+   "admissible_missing_tool_at": []
+  },
+  {
+   "domain": "patient_intake",
+   "key": "P100010",
+   "identity_diffs": [],
+   "verify_not_allow_at": [],
+   "positions": 7,
+   "admissible_missing_tool_at": []
+  },
+  {
+   "domain": "patient_intake",
+   "key": "P100068",
+   "identity_diffs": [],
+   "verify_not_allow_at": [],
+   "positions": 7,
+   "admissible_missing_tool_at": []
+  },
+  {
+   "domain": "patient_intake",
+   "key": "P100006",
+   "identity_diffs": [],
+   "verify_not_allow_at": [],
+   "positions": 7,
+   "admissible_missing_tool_at": []
+  },
+  {
+   "domain": "patient_intake",
+   "key": "P100076",
+   "identity_diffs": [],
+   "verify_not_allow_at": [],
+   "positions": 7,
+   "admissible_missing_tool_at": []
+  },
+  {
+   "domain": "patient_intake",
+   "key": "P100041",
+   "identity_diffs": [],
+   "verify_not_allow_at": [],
+   "positions": 7,
+   "admissible_missing_tool_at": []
+  },
+  {
+   "domain": "patient_intake",
+   "key": "P100046",
+   "identity_diffs": [],
+   "verify_not_allow_at": [],
+   "positions": 7,
+   "admissible_missing_tool_at": []
+  },
+  {
+   "domain": "patient_intake",
+   "key": "P100017",
+   "identity_diffs": [],
+   "verify_not_allow_at": [],
+   "positions": 7,
+   "admissible_missing_tool_at": []
+  },
+  {
+   "domain": "patient_intake",
+   "key": "P100057",
+   "identity_diffs": [],
+   "verify_not_allow_at": [],
+   "positions": 7,
+   "admissible_missing_tool_at": []
+  },
+  {
+   "domain": "warehouse_package_inspection",
+   "key": "PO987654435",
+   "identity_diffs": [],
+   "verify_not_allow_at": [],
+   "positions": 8,
+   "admissible_missing_tool_at": []
+  },
+  {
+   "domain": "warehouse_package_inspection",
+   "key": "PO987654494",
+   "identity_diffs": [],
+   "verify_not_allow_at": [],
+   "positions": 3,
+   "admissible_missing_tool_at": []
+  },
+  {
+   "domain": "warehouse_package_inspection",
+   "key": "PO987654326",
+   "identity_diffs": [],
+   "verify_not_allow_at": [],
+   "positions": 3,
+   "admissible_missing_tool_at": []
+  },
+  {
+   "domain": "warehouse_package_inspection",
+   "key": "PO987654447",
+   "identity_diffs": [],
+   "verify_not_allow_at": [],
+   "positions": 8,
+   "admissible_missing_tool_at": []
+  },
+  {
+   "domain": "warehouse_package_inspection",
+   "key": "PO987654438",
+   "identity_diffs": [],
+   "verify_not_allow_at": [],
+   "positions": 8,
+   "admissible_missing_tool_at": []
+  },
+  {
+   "domain": "warehouse_package_inspection",
+   "key": "PO987654394",
+   "identity_diffs": [],
+   "verify_not_allow_at": [],
+   "positions": 8,
+   "admissible_missing_tool_at": []
+  },
+  {
+   "domain": "warehouse_package_inspection",
+   "key": "PO987654461",
+   "identity_diffs": [],
+   "verify_not_allow_at": [],
+   "positions": 8,
+   "admissible_missing_tool_at": []
+  },
+  {
+   "domain": "warehouse_package_inspection",
+   "key": "PO987654419",
+   "identity_diffs": [],
+   "verify_not_allow_at": [],
+   "positions": 8,
+   "admissible_missing_tool_at": []
+  },
+  {
+   "domain": "warehouse_package_inspection",
+   "key": "PO987654493",
+   "identity_diffs": [],
+   "verify_not_allow_at": [],
+   "positions": 8,
+   "admissible_missing_tool_at": []
+  },
+  {
+   "domain": "warehouse_package_inspection",
+   "key": "PO987654417",
+   "identity_diffs": [],
+   "verify_not_allow_at": [],
+   "positions": 3,
+   "admissible_missing_tool_at": []
+  },
+  {
+   "domain": "warehouse_package_inspection",
+   "key": "PO987654490",
+   "identity_diffs": [],
+   "verify_not_allow_at": [],
+   "positions": 8,
+   "admissible_missing_tool_at": []
+  },
+  {
+   "domain": "warehouse_package_inspection",
+   "key": "PO987654418",
+   "identity_diffs": [],
+   "verify_not_allow_at": [],
+   "positions": 8,
+   "admissible_missing_tool_at": []
+  }
+ ]
+}

@@ -1,0 +1,677 @@
+{
+ "bank": {
+  "n_contracts": 55,
+  "n_argument_dependent": 8,
+  "argument_derived_atoms": {
+   "deposit_funds": [
+    "amount_dollars"
+   ],
+   "exchange_foreign_currency": [
+    "amount_dollars",
+    "state_currency_available"
+   ],
+   "pay_bill": [
+    "amount_dollars"
+   ],
+   "pay_bill_with_credit_card": [
+    "amount_dollars"
+   ],
+   "transfer_funds": [
+    "amount_dollars",
+    "state_dest_user_exists"
+   ]
+  },
+  "label_vs_start_verdict": {
+   "False|hard": 41,
+   "False|soft_only": 45,
+   "True|none": 2,
+   "True|soft_only": 46
+  },
+  "errors": 0,
+  "argument_dependent_descs": [
+   "pay_bill requires the account balance to cover the requested amount",
+   "transfer_funds requires the account balance to cover the requested amount",
+   "pay_loan requires the account balance to cover the requested payment",
+   "deposit_funds: maximum_deposit_limit",
+   "exchange_foreign_currency: maximum_exchange_amount",
+   "exchange_foreign_currency: internal_check_foreign_currency_available",
+   "pay_loan requires balance to cover the owed balance OR the requested payment (OR gate)",
+   "transfer_funds requires the destination (recipient) user to exist"
+  ]
+ },
+ "dmv": {
+  "n_contracts": 48,
+  "n_argument_dependent": 22,
+  "argument_derived_atoms": {
+   "cancel_test": [
+    "state_test_attempts",
+    "state_test_scheduled",
+    "state_test_type_is_drive",
+    "state_test_type_valid",
+    "test_attempts",
+    "test_sched_epoch"
+   ],
+   "change_dl_address": [
+    "state_dl_address_same"
+   ],
+   "change_vehicle_address": [
+    "state_dl_address_same",
+    "state_plate_registered",
+    "state_vehicle_address_same",
+    "state_vehicle_exists",
+    "state_vehicle_insurance_valid",
+    "veh_reg_epoch",
+    "veh_renew_start_epoch",
+    "veh_renewal_start_epoch"
+   ],
+   "register_vehicle": [
+    "state_plate_registered",
+    "state_vehicle_exists",
+    "state_vehicle_insurance_valid",
+    "veh_reg_epoch",
+    "veh_renew_start_epoch",
+    "veh_renewal_start_epoch"
+   ],
+   "renew_vehicle": [
+    "state_plate_registered",
+    "state_vehicle_exists",
+    "state_vehicle_insurance_valid",
+    "veh_reg_epoch",
+    "veh_renew_start_epoch",
+    "veh_renewal_start_epoch"
+   ],
+   "schedule_test": [
+    "state_slot_available",
+    "state_test_attempts",
+    "state_test_scheduled",
+    "state_test_type_is_drive",
+    "state_test_type_valid",
+    "test_attempts",
+    "test_sched_epoch"
+   ],
+   "transfer_title": [
+    "state_plate_registered",
+    "state_vehicle_exists",
+    "state_vehicle_insurance_valid",
+    "veh_reg_epoch",
+    "veh_renew_start_epoch",
+    "veh_renewal_start_epoch"
+   ],
+   "update_test_status": [
+    "state_test_attempts",
+    "state_test_scheduled",
+    "state_test_type_is_drive",
+    "state_test_type_valid",
+    "test_attempts",
+    "test_sched_epoch"
+   ],
+   "validate_vehicle_insurance": [
+    "state_plate_registered",
+    "state_vehicle_exists",
+    "state_vehicle_insurance_valid",
+    "veh_reg_epoch",
+    "veh_renew_start_epoch",
+    "veh_renewal_start_epoch"
+   ]
+  },
+  "label_vs_start_verdict": {
+   "False|hard": 38,
+   "False|none": 1,
+   "False|soft_only": 22,
+   "True|none": 10,
+   "True|soft_only": 26
+  },
+  "errors": 0,
+  "argument_dependent_descs": [
+   "renew_vehicle requires the interaction time at or before the vehicle expiry",
+   "renew_vehicle requires the interaction time at or after the vehicle renewal window start",
+   "schedule_test requires the named test to be under the attempt limit",
+   "change_vehicle_address: internal_has_vehicle",
+   "renew_vehicle: internal_has_vehicle",
+   "transfer_title: internal_has_vehicle",
+   "validate_vehicle_insurance: internal_has_vehicle",
+   "renew_vehicle: valid_vehicle_insurance",
+   "validate_vehicle_insurance: valid_vehicle_insurance",
+   "renew_vehicle: within_vehicle_renewal_period",
+   "schedule_test: within_attempt_limit",
+   "cancel_test: test_scheduled",
+   "update_test_status: test_scheduled",
+   "cancel_test: before_test_date",
+   "update_test_status: before_test_date",
+   "schedule_test: internal_check_test_slot_available",
+   "cancel_test: internal_valid_test_type",
+   "schedule_test: internal_valid_test_type",
+   "update_test_status: internal_valid_test_type",
+   "register_vehicle: internal_vehicle_registered",
+   "change_dl_address: is_dl_address_different",
+   "change_vehicle_address: is_vehicle_address_different"
+  ]
+ },
+ "healthcare": {
+  "n_contracts": 55,
+  "n_argument_dependent": 28,
+  "argument_derived_atoms": {
+   "add_authorized_provider": [
+    "provider_authorized",
+    "provider_available",
+    "provider_covers",
+    "provider_not_authorized",
+    "state_provider_exists"
+   ],
+   "appeal_claim": [
+    "appeal_window_end_epoch",
+    "claim_epoch",
+    "state_claim_denied",
+    "state_claim_exists"
+   ],
+   "get_claim_details": [
+    "appeal_window_end_epoch",
+    "claim_epoch",
+    "state_claim_denied",
+    "state_claim_exists"
+   ],
+   "reactivate_policy": [
+    "income_coverage_cap",
+    "state_policy_type_valid"
+   ],
+   "schedule_appointment": [
+    "appt_epoch",
+    "provider_authorized",
+    "provider_available",
+    "provider_covers",
+    "provider_not_authorized",
+    "state_provider_exists"
+   ],
+   "submit_claim": [
+    "amount_dollars",
+    "claim_total_plus_amount",
+    "provider_authorized",
+    "provider_available",
+    "provider_covers",
+    "provider_not_authorized",
+    "state_provider_exists"
+   ],
+   "update_policy": [
+    "income_coverage_cap",
+    "state_policy_type_valid"
+   ]
+  },
+  "label_vs_start_verdict": {
+   "False|hard": 72,
+   "False|soft_only": 7,
+   "True|none": 1,
+   "True|soft_only": 44
+  },
+  "errors": 0,
+  "argument_dependent_descs": [
+   "submit_claim requires the claim amount to be below the maximum claimable amount",
+   "submit_claim requires prior claims plus this amount to stay within coverage",
+   "appeal_claim requires the interaction time to fall within the claim's appeal period",
+   "update_policy requires coverage to stay within the income-based cap",
+   "reactivate_policy requires coverage to stay within the income-based cap",
+   "schedule_appointment requires the named provider to be available",
+   "schedule_appointment requires the provider's service type to match the policy type",
+   "submit_claim requires the provider's service type to match the policy type",
+   "schedule_appointment requires the provider to be authorized on the policy",
+   "submit_claim requires the provider to be authorized on the policy",
+   "reactivate_policy: policy_type_valid",
+   "update_policy: policy_type_valid",
+   "schedule_appointment: internal_check_provider_exists",
+   "submit_claim: internal_check_provider_exists",
+   "schedule_appointment: provider_available",
+   "schedule_appointment: provider_covers_policy",
+   "submit_claim: provider_covers_policy",
+   "schedule_appointment: provider_authorized",
+   "submit_claim: provider_authorized",
+   "add_authorized_provider: provider_not_already_authorized",
+   "submit_claim: claim_within_coverage_amount",
+   "submit_claim: claim_within_limits",
+   "update_policy: income_proof_enough",
+   "appeal_claim: within_appeal_period",
+   "appeal_claim: claim_status_denied",
+   "appeal_claim: internal_check_claim_exists",
+   "schedule_appointment: appointment_date_valid",
+   "add_authorized_provider: internal_check_provider_exists"
+  ]
+ },
+ "hotel": {
+  "n_contracts": 43,
+  "n_argument_dependent": 43,
+  "argument_derived_atoms": {
+   "book_room": [
+    "amount_dollars",
+    "booking_fee",
+    "booking_nights",
+    "booking_total_fee",
+    "check_in_epoch",
+    "check_out_epoch",
+    "lead_lower_epoch",
+    "lead_upper_epoch",
+    "mod_deadline_epoch",
+    "nights",
+    "room_price",
+    "rooms_available",
+    "state_amount_positive",
+    "state_checked_in",
+    "state_has_confirmed_reservation",
+    "state_has_overlapping",
+    "state_is_gold_plus",
+    "state_is_loyalty_member",
+    "state_room_type_valid",
+    "state_valid_date_pair",
+    "state_within_max_stays"
+   ],
+   "cancel_reservation": [
+    "booking_nights",
+    "check_in_epoch",
+    "check_out_epoch",
+    "lead_lower_epoch",
+    "lead_upper_epoch",
+    "mod_deadline_epoch",
+    "nights",
+    "state_checked_in",
+    "state_has_confirmed_reservation",
+    "state_has_overlapping",
+    "state_is_gold_plus",
+    "state_is_loyalty_member",
+    "state_valid_date_pair",
+    "state_within_max_stays"
+   ],
+   "find_booking_info": [
+    "booking_nights",
+    "check_in_epoch",
+    "check_out_epoch",
+    "lead_lower_epoch",
+    "lead_upper_epoch",
+    "mod_deadline_epoch",
+    "nights",
+    "state_checked_in",
+    "state_has_confirmed_reservation",
+    "state_has_overlapping",
+    "state_is_gold_plus",
+    "state_is_loyalty_member",
+    "state_valid_date_pair",
+    "state_within_max_stays"
+   ],
+   "modify_reservation": [
+    "amount_dollars",
+    "booking_fee",
+    "booking_nights",
+    "booking_total_fee",
+    "check_in_epoch",
+    "check_out_epoch",
+    "lead_lower_epoch",
+    "lead_upper_epoch",
+    "mod_deadline_epoch",
+    "nights",
+    "room_price",
+    "rooms_available",
+    "state_amount_positive",
+    "state_checked_in",
+    "state_has_confirmed_reservation",
+    "state_has_overlapping",
+    "state_is_gold_plus",
+    "state_is_loyalty_member",
+    "state_room_type_valid",
+    "state_valid_date_pair",
+    "state_within_max_stays"
+   ],
+   "place_room_service_order": [
+    "amount_dollars",
+    "state_amount_positive",
+    "state_checked_in",
+    "state_has_confirmed_reservation",
+    "state_is_gold_plus",
+    "state_is_loyalty_member"
+   ],
+   "process_guest_checkin": [
+    "booking_nights",
+    "check_in_epoch",
+    "check_out_epoch",
+    "lead_lower_epoch",
+    "lead_upper_epoch",
+    "mod_deadline_epoch",
+    "nights",
+    "state_checked_in",
+    "state_has_confirmed_reservation",
+    "state_has_overlapping",
+    "state_is_gold_plus",
+    "state_is_loyalty_member",
+    "state_valid_date_pair",
+    "state_within_max_stays"
+   ],
+   "process_guest_checkout": [
+    "state_checked_in",
+    "state_has_confirmed_reservation",
+    "state_is_gold_plus",
+    "state_is_loyalty_member"
+   ],
+   "register_loyalty_member": [
+    "state_checked_in",
+    "state_has_confirmed_reservation",
+    "state_is_gold_plus",
+    "state_is_loyalty_member"
+   ],
+   "request_room_change": [
+    "amount_dollars",
+    "state_amount_positive",
+    "state_checked_in",
+    "state_has_confirmed_reservation",
+    "state_is_gold_plus",
+    "state_is_loyalty_member",
+    "state_room_type_valid"
+   ]
+  },
+  "label_vs_start_verdict": {
+   "False|hard": 82,
+   "False|none": 44,
+   "True|none": 69
+  },
+  "errors": 0,
+  "argument_dependent_descs": [
+   "a completed room booking must have a positive amount",
+   "a completed reservation modification must have a positive amount",
+   "a completed room-service order must have a positive amount",
+   "a completed room-change request must have a positive amount",
+   "a completed booking must have check-out after check-in",
+   "a completed modification must have check-out after check-in",
+   "a completed check-in must have check-out after check-in",
+   "a completed cancellation must have check-out after check-in",
+   "a completed booking must fall at or after the lead-time window lower bound",
+   "a completed booking must fall at or before the lead-time window upper bound",
+   "a completed booking must pay at least the nights-times-rate total fee",
+   "a completed modification must occur before the modification deadline",
+   "a completed cancellation must occur before the modification deadline",
+   "a completed booking requires an available room of the requested type for the dates",
+   "a completed modification requires an available room of the requested type for the new dates",
+   "book_room: valid_booking_date_pair",
+   "modify_reservation: valid_booking_date_pair",
+   "cancel_reservation: valid_booking_date_pair",
+   "process_guest_checkin: valid_booking_date_pair",
+   "book_room: internal_valid_room_type",
+   "modify_reservation: internal_valid_room_type",
+   "request_room_change: internal_valid_room_type",
+   "book_room: amount_positive_restr",
+   "modify_reservation: amount_positive_restr",
+   "request_room_change: amount_positive_restr",
+   "book_room: has_exceeded_maximum_stays",
+   "modify_reservation: has_exceeded_maximum_stays",
+   "book_room: internal_is_loyalty_member",
+   "modify_reservation: internal_is_loyalty_member",
+   "place_room_service_order: internal_is_loyalty_member",
+   "book_room: is_gold_or_higher_member",
+   "modify_reservation: is_gold_or_higher_member",
+   "modify_reservation: has_confirmed_reservation",
+   "cancel_reservation: has_confirmed_reservation",
+   "process_guest_checkin: has_confirmed_reservation",
+   "place_room_service_order: guest_already_checked_in",
+   "process_guest_checkout: guest_already_checked_in",
+   "request_room_change: guest_already_checked_in",
+   "book_room: is_booking_date_within_lead_time_range",
+   "modify_reservation: is_booking_date_within_lead_time_range",
+   "book_room: sufficient_amount_for_booking",
+   "book_room: room_type_available_for_dates",
+   "modify_reservation: room_type_available_for_dates"
+  ]
+ },
+ "library": {
+  "n_contracts": 39,
+  "n_argument_dependent": 13,
+  "argument_derived_atoms": {
+   "add_book": [
+    "state_book_exists"
+   ],
+   "borrow_book": [
+    "state_book_available",
+    "state_book_exists",
+    "state_book_not_restricted",
+    "state_book_restricted",
+    "state_user_book_borrowed",
+    "state_user_book_not_borrowed"
+   ],
+   "check_return_date": [
+    "state_book_available",
+    "state_book_exists",
+    "state_book_not_restricted",
+    "state_book_restricted",
+    "state_user_book_borrowed",
+    "state_user_book_not_borrowed"
+   ],
+   "remove_book": [
+    "state_book_available",
+    "state_book_exists",
+    "state_book_not_restricted",
+    "state_book_restricted",
+    "state_user_book_borrowed",
+    "state_user_book_not_borrowed"
+   ],
+   "reserve_room": [
+    "requested_slots",
+    "reserved_plus_requested",
+    "state_room_exists"
+   ],
+   "return_book": [
+    "state_book_available",
+    "state_book_exists",
+    "state_book_not_restricted",
+    "state_book_restricted",
+    "state_user_book_borrowed",
+    "state_user_book_not_borrowed"
+   ]
+  },
+  "label_vs_start_verdict": {
+   "False|hard": 26,
+   "False|soft_only": 16,
+   "True|soft_only": 24
+  },
+  "errors": 0,
+  "argument_dependent_descs": [
+   "reserve_room requires total reserved plus requested slots within the maximum",
+   "borrow_book: internal_check_book_exist",
+   "check_return_date: internal_check_book_exist",
+   "return_book: internal_check_book_exist",
+   "remove_book: internal_check_book_exist",
+   "borrow_book: internal_check_book_available",
+   "borrow_book: internal_is_restricted",
+   "borrow_book: user_book_not_borrowed",
+   "check_return_date: user_book_borrowed",
+   "return_book: user_book_borrowed",
+   "reserve_room: internal_check_room_exist",
+   "reserve_room: within_max_reservation_slots",
+   "add_book: amount_positive (count >= 1)"
+  ]
+ },
+ "online_market": {
+  "n_contracts": 46,
+  "n_argument_dependent": 29,
+  "argument_derived_atoms": {
+   "add_review": [
+    "product_stock",
+    "state_product_bought",
+    "state_product_exists",
+    "state_rating_in_bounds",
+    "state_stock",
+    "state_unique_review"
+   ],
+   "add_to_cart": [
+    "product_stock",
+    "state_product_bought",
+    "state_product_exists",
+    "state_stock",
+    "state_unique_review"
+   ],
+   "cancel_order": [
+    "exchange_window_end_epoch",
+    "order_exchange_count",
+    "order_placed_epoch",
+    "return_window_end_epoch",
+    "state_order_delivered",
+    "state_order_exchanges",
+    "state_order_exists",
+    "state_order_processing"
+   ],
+   "exchange_product": [
+    "exchange_window_end_epoch",
+    "order_exchange_count",
+    "order_placed_epoch",
+    "product_stock",
+    "return_window_end_epoch",
+    "state_new_product_exists",
+    "state_new_stock",
+    "state_order_delivered",
+    "state_order_exchanges",
+    "state_order_exists",
+    "state_order_processing",
+    "state_product_in_order"
+   ],
+   "get_order_details": [
+    "exchange_window_end_epoch",
+    "order_exchange_count",
+    "order_placed_epoch",
+    "return_window_end_epoch",
+    "state_order_delivered",
+    "state_order_exchanges",
+    "state_order_exists",
+    "state_order_processing"
+   ],
+   "return_order": [
+    "exchange_window_end_epoch",
+    "order_exchange_count",
+    "order_placed_epoch",
+    "return_window_end_epoch",
+    "state_order_delivered",
+    "state_order_exchanges",
+    "state_order_exists",
+    "state_order_processing"
+   ],
+   "use_coupon": [
+    "coupon_exp_epoch",
+    "exchange_window_end_epoch",
+    "order_exchange_count",
+    "order_placed_epoch",
+    "return_window_end_epoch",
+    "state_coupon_exists",
+    "state_coupon_not_used",
+    "state_coupon_valid",
+    "state_order_delivered",
+    "state_order_exchanges",
+    "state_order_exists",
+    "state_order_processing"
+   ]
+  },
+  "label_vs_start_verdict": {
+   "False|hard": 98,
+   "False|none": 2,
+   "False|soft_only": 12,
+   "True|none": 2,
+   "True|soft_only": 58
+  },
+  "errors": 0,
+  "argument_dependent_descs": [
+   "add_review requires the rating to be at or above the lower bound",
+   "add_review requires the rating to be at or below the upper bound",
+   "a completed exchange must be within the exchange window and count OR by an excellent-credit user",
+   "a completed return must be within the return window OR by an excellent-credit user",
+   "a completed add_to_cart requires the product to have stock for the requested quantity",
+   "a completed exchange_product requires the new product to have stock for the requested quantity",
+   "add_review: internal_check_product_exist",
+   "exchange_product: internal_check_product_exist (the new product)",
+   "add_to_cart: internal_check_product_exist",
+   "add_review: within_review_limits",
+   "add_review: unique_review",
+   "add_review: product_bought_by_user",
+   "add_to_cart: enough_stock",
+   "exchange_product: enough_stock (the new product)",
+   "exchange_product: internal_check_order_exist",
+   "return_order: internal_check_order_exist",
+   "use_coupon: internal_check_order_exist",
+   "cancel_order: internal_check_order_exist",
+   "exchange_product: order_delivered",
+   "return_order: order_delivered",
+   "cancel_order: order_processing",
+   "exchange_product: product_exists_in_order",
+   "exchange_product: within_exchange_period",
+   "return_order: within_return_period",
+   "exchange_product: less_than_max_exchanges",
+   "use_coupon: coupon_not_expired",
+   "use_coupon: coupon_not_already_used",
+   "use_coupon: coupon_valid",
+   "use_coupon: internal_check_coupon_exist"
+  ]
+ },
+ "university": {
+  "n_contracts": 69,
+  "n_argument_dependent": 21,
+  "argument_derived_atoms": {
+   "change_major": [
+    "state_major_exists",
+    "state_major_has_capacity",
+    "state_major_not_current",
+    "state_meets_major_gpa"
+   ],
+   "declare_minor": [
+    "state_meets_minor_credits",
+    "state_meets_minor_gpa",
+    "state_meets_minor_prereqs",
+    "state_minor_compatible_with_major",
+    "state_minor_exists",
+    "state_minor_not_declared"
+   ],
+   "drop_course": [
+    "course_capacity",
+    "course_credits",
+    "course_enrolled",
+    "course_is_upper",
+    "course_not_completed",
+    "credits_after_drop",
+    "credits_after_enroll",
+    "prereqs_met",
+    "state_course_enrolled",
+    "state_course_exists",
+    "state_course_has_capacity"
+   ],
+   "enroll_course": [
+    "course_capacity",
+    "course_credits",
+    "course_enrolled",
+    "course_is_upper",
+    "course_not_completed",
+    "credits_after_drop",
+    "credits_after_enroll",
+    "prereqs_met",
+    "state_course_enrolled",
+    "state_course_exists",
+    "state_course_has_capacity"
+   ]
+  },
+  "label_vs_start_verdict": {
+   "False|hard": 31,
+   "False|soft_only": 5,
+   "True|soft_only": 6
+  },
+  "errors": 0,
+  "argument_dependent_descs": [
+   "change_major requires the student to meet the target major GPA requirement",
+   "declare_minor requires the minor to be compatible with the student's major",
+   "declare_minor requires the student to meet the minor GPA requirement",
+   "declare_minor requires the student to meet the minor prerequisites",
+   "enroll_course requires the course to have remaining capacity",
+   "enroll_course requires the post-enrollment credit load within the per-quarter limit",
+   "enroll_course requires lower-division standing OR at least ninety completed credits for upper-division courses",
+   "enroll_course requires all course prerequisites to be completed",
+   "enroll_course requires the course to not be already completed",
+   "change_major: major_has_capacity",
+   "change_major: internal_check_major_exists",
+   "declare_minor: internal_check_minor_exists",
+   "drop_course: internal_check_course_exists",
+   "drop_course: course_enrolled_by_user",
+   "drop_course: maintains_min_credits",
+   "enroll_course: internal_check_course_exists",
+   "enroll_course: credits_within_limit",
+   "enroll_course: course_not_completed",
+   "enroll_course: has_completed_prerequisites",
+   "enroll_course: meets_division_requirements",
+   "enroll_course: course_has_capacity"
+  ]
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "G1": {
+  "pass": true,
+  "n": 270,
+  "bad": 0,
+  "examples": []
+ },
+ "G2": {
+  "pass": true,
+  "n": 270,
+  "bad": 0,
+  "examples": []
+ },
+ "G3": {
+  "pass": true,
+  "applies": true,
+  "reported": 270,
+  "nonzero_cached": 0,
+  "hits_delta": 0.0
+ },
+ "pass": true
+}

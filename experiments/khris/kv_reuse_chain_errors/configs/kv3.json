@@ -1,0 +1,18 @@
+{
+  "methods": {"PC_H": ["H", "none"], "CB15_H": ["H", "cb:0.15"], "EPIC128_H": ["H", "epic:128"]},
+  "cells": {
+    "TF-EXACT": "KV2 results/phaseB_decisions.jsonl (read-only)",
+    "TF-CHAIN": "results/tfchain.jsonl",
+    "OWN-EXACT": "results/ownexact_<method>.jsonl",
+    "OWN-CHAIN": {"PC_H": "KV2 results/phaseC_PC_H.jsonl", "CB15_H": "KV2 results/phaseC_CB15_H.jsonl",
+                  "EPIC128_H": "results/ownchain_EPIC128_H.jsonl"}
+  },
+  "reference": "KV2 results/phaseA_episodes.jsonl",
+  "domains": ["aircraft_inspection", "content_flagging", "customer_service", "patient_intake", "warehouse_package_inspection"],
+  "rows_per_domain": 12,
+  "max_new_tokens": 256,
+  "acorn": {"commit": "416bf9918025e98470d99da3180fe91b3cd37ee3", "condition": "acorn", "mask_granularity": "step"},
+  "bootstrap": {"resamples": 5000, "seed": 20261026, "cluster": "episode"},
+  "depth_bins": ["0", "1", "2", "3", ">=4"],
+  "step_bins": ["1", "2", "3", "4", ">=5"]
+}

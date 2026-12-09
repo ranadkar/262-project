@@ -1,0 +1,21 @@
+{
+ "name": "g3_base",
+ "seed": 1,
+ "reps": 30,
+ "warmup": 3,
+ "base": {
+  "N": 32,
+  "K": 16,
+  "T": 16
+ },
+ "points": [
+  {
+   "family": "main",
+   "N": 32,
+   "K": 16,
+   "T": 16,
+   "K_ref": 256,
+   "T_max": 256
+  }
+ ]
+}

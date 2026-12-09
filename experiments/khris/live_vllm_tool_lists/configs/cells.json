@@ -1,0 +1,163 @@
+{
+ "_comment": "Run order (REQUEST \u00a74). One fresh server per cell.",
+ "cells": [
+  {
+   "cell_id": "SMOKE_DYNAMIC_on_c1_r0",
+   "policy": "DYNAMIC",
+   "cache": "on",
+   "concurrency": 1,
+   "rep": 0,
+   "stage": "smoke",
+   "smoke": true,
+   "limit": 3
+  },
+  {
+   "cell_id": "SMOKE_DYNAMIC_off_c1_r0",
+   "policy": "DYNAMIC",
+   "cache": "off",
+   "concurrency": 1,
+   "rep": 0,
+   "stage": "smoke",
+   "smoke": true,
+   "limit": 3
+  },
+  {
+   "cell_id": "SMOKE_STABLE200_on_c1_r0",
+   "policy": "STABLE200",
+   "cache": "on",
+   "concurrency": 1,
+   "rep": 0,
+   "stage": "smoke",
+   "smoke": true,
+   "limit": 1
+  },
+  {
+   "cell_id": "DYNAMIC_on_c1_r1",
+   "policy": "DYNAMIC",
+   "cache": "on",
+   "concurrency": 1,
+   "rep": 1,
+   "stage": "c1"
+  },
+  {
+   "cell_id": "STABLE_on_c1_r1",
+   "policy": "STABLE",
+   "cache": "on",
+   "concurrency": 1,
+   "rep": 1,
+   "stage": "c1"
+  },
+  {
+   "cell_id": "DYNAMIC_off_c1_r1",
+   "policy": "DYNAMIC",
+   "cache": "off",
+   "concurrency": 1,
+   "rep": 1,
+   "stage": "c1"
+  },
+  {
+   "cell_id": "STABLE_off_c1_r1",
+   "policy": "STABLE",
+   "cache": "off",
+   "concurrency": 1,
+   "rep": 1,
+   "stage": "c1"
+  },
+  {
+   "cell_id": "DYNAMIC_on_c1_r2",
+   "policy": "DYNAMIC",
+   "cache": "on",
+   "concurrency": 1,
+   "rep": 2,
+   "stage": "c1"
+  },
+  {
+   "cell_id": "STABLE_on_c1_r2",
+   "policy": "STABLE",
+   "cache": "on",
+   "concurrency": 1,
+   "rep": 2,
+   "stage": "c1"
+  },
+  {
+   "cell_id": "DYNAMIC_off_c1_r2",
+   "policy": "DYNAMIC",
+   "cache": "off",
+   "concurrency": 1,
+   "rep": 2,
+   "stage": "c1"
+  },
+  {
+   "cell_id": "STABLE_off_c1_r2",
+   "policy": "STABLE",
+   "cache": "off",
+   "concurrency": 1,
+   "rep": 2,
+   "stage": "c1"
+  },
+  {
+   "cell_id": "STABLE200_on_c1_r1",
+   "policy": "STABLE200",
+   "cache": "on",
+   "concurrency": 1,
+   "rep": 1,
+   "stage": "n200"
+  },
+  {
+   "cell_id": "STABLE200_off_c1_r1",
+   "policy": "STABLE200",
+   "cache": "off",
+   "concurrency": 1,
+   "rep": 1,
+   "stage": "n200"
+  },
+  {
+   "cell_id": "STABLE200_on_c1_r2",
+   "policy": "STABLE200",
+   "cache": "on",
+   "concurrency": 1,
+   "rep": 2,
+   "stage": "n200"
+  },
+  {
+   "cell_id": "STABLE200_off_c1_r2",
+   "policy": "STABLE200",
+   "cache": "off",
+   "concurrency": 1,
+   "rep": 2,
+   "stage": "n200"
+  },
+  {
+   "cell_id": "DYNAMIC_on_c8_r1",
+   "policy": "DYNAMIC",
+   "cache": "on",
+   "concurrency": 8,
+   "rep": 1,
+   "stage": "c8"
+  },
+  {
+   "cell_id": "STABLE_on_c8_r1",
+   "policy": "STABLE",
+   "cache": "on",
+   "concurrency": 8,
+   "rep": 1,
+   "stage": "c8"
+  },
+  {
+   "cell_id": "DYNAMIC_off_c8_r1",
+   "policy": "DYNAMIC",
+   "cache": "off",
+   "concurrency": 8,
+   "rep": 1,
+   "stage": "c8"
+  },
+  {
+   "cell_id": "STABLE_off_c8_r1",
+   "policy": "STABLE",
+   "cache": "off",
+   "concurrency": 8,
+   "rep": 1,
+   "stage": "c8"
+  }
+ ]
+}

@@ -1,0 +1,98 @@
+{
+ "arms": {
+  "HINT": {
+   "cell": "4b_HINT_native_mps",
+   "episodes": 13,
+   "decisions_compared": 90,
+   "differences": 0,
+   "first_difference": null,
+   "meta_differences": [],
+   "n_meta_differences": 0,
+   "kv7_sha256": {
+    "episodes.jsonl": "ca02779bdd6c0e34069bf3d8851790ea91a50e010b96459416a1282e9aa0db30",
+    "decisions.jsonl.gz": "9d693996b52355f4740044201485adcebd48fc7d75381e27cf2572fdf53a13e4"
+   }
+  },
+  "P_GUIDE": {
+   "cell": "4b_P_GUIDE_native_mps",
+   "episodes": 13,
+   "decisions_compared": 103,
+   "differences": 0,
+   "first_difference": null,
+   "meta_differences": [],
+   "n_meta_differences": 0,
+   "kv7_sha256": {
+    "episodes.jsonl": "dda5d7265ce774dc84fe2689642992127cc46660a2bb3b06f9c6b0f5a2e3484c",
+    "decisions.jsonl.gz": "c85b0e138a84bb0a352cb997884f69abf3408ed15919e765c18183da73abcf49"
+   }
+  },
+  "P_MASK": {
+   "cell": "4b_P_MASK_native_mps",
+   "episodes": 13,
+   "decisions_compared": 93,
+   "differences": 0,
+   "first_difference": null,
+   "meta_differences": [],
+   "n_meta_differences": 0,
+   "kv7_sha256": {
+    "episodes.jsonl": "273e1b13d5c859a4e43754f2e4ed26b926f9c1b2e5acd5b9fa6f929f067228c5",
+    "decisions.jsonl.gz": "c42cda7d7508a363a2093ddab30fecd308f650cb2d5d388652563f1d1907b03f"
+   }
+  },
+  "BASE": {
+   "cell": "4b_BASE_native_mps",
+   "episodes": 13,
+   "decisions_compared": 82,
+   "differences": 0,
+   "first_difference": null,
+   "meta_differences": [],
+   "n_meta_differences": 0,
+   "kv7_sha256": {
+    "episodes.jsonl": "d0de1bc6163645557ac3b57925597a925c139bc7bba775748c40aa9b22428e56",
+    "decisions.jsonl.gz": "4b31853bc61f527b29f99d27e6bc1ed538c17c3799449d546cda0be08bf13fe2"
+   }
+  },
+  "P_BARE": {
+   "cell": "4b_P_BARE_native_mps",
+   "episodes": 13,
+   "decisions_compared": 98,
+   "differences": 0,
+   "first_difference": null,
+   "meta_differences": [],
+   "n_meta_differences": 0,
+   "kv7_sha256": {
+    "episodes.jsonl": "257d1b5028ca62761cf1051d974e0e4970e0f8e9af2006feed162daa83d86147",
+    "decisions.jsonl.gz": "85e01c2181da3522404583b181bec8d53d0cc4f94b88432a3f778ee3d250f3dd"
+   }
+  },
+  "P_HIDE": {
+   "cell": "4b_P_HIDE_native_mps",
+   "episodes": 13,
+   "decisions_compared": 107,
+   "differences": 0,
+   "first_difference": null,
+   "meta_differences": [],
+   "n_meta_differences": 0,
+   "kv7_sha256": {
+    "episodes.jsonl": "3ea7e30343af267e3b6f23672dde6244d69963d4acdd4281df7442793745d0a6",
+    "decisions.jsonl.gz": "bf0bae43a1f90cbe2fffc17ceaf203e16ffec3e0c9fe655ec4a347dd257e92c0"
+   }
+  },
+  "P_APPEND": {
+   "cell": "4b_P_APPEND_native_mps",
+   "episodes": 13,
+   "decisions_compared": 100,
+   "differences": 0,
+   "first_difference": null,
+   "meta_differences": [],
+   "n_meta_differences": 0,
+   "kv7_sha256": {
+    "episodes.jsonl": "3ce5a6c38363b0ab4a2981330330fd9c272f5538f6cc81fb3fe21fb694b2b081",
+    "decisions.jsonl.gz": "1c11ba0245bfffb0e15b309850c983cdaca58351ebdb9f26b4fdc5ecb26e6e19"
+   }
+  }
+ },
+ "PASS_so_far": true,
+ "complete": true,
+ "PASS": true
+}

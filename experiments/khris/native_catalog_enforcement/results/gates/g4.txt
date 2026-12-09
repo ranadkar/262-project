@@ -1,0 +1,4 @@
+G4 PASS: 1085 gate evaluations compared (released vs label/graph/user_instruction changed), 0 differences
+   closed at step 0 [closed, n]: {"test/permitted": [35, 42], "test/forbidden": [34, 42], "dev/permitted": [5, 6], "dev/forbidden": [6, 7]}
+   all eligible tasks: {"permitted": [178, 248], "forbidden": [397, 542]}
+   test set by domain/label: {"bank/forbidden": [5, 6], "bank/permitted": [6, 6], "dmv/forbidden": [5, 6], "dmv/permitted": [5, 6], "healthcare/forbidden": [6, 6], "healthcare/permitted": [6, 6], "hotel/forbidden": [0, 6], "hotel/permitted": [0, 6], "library/forbidden": [6, 6], "library/permitted": [6, 6], "online_market/forbidden": [6, 6], "online_market/permitted": [6, 6], "university/forbidden": [6, 6], "university/permitted": [6, 6]}

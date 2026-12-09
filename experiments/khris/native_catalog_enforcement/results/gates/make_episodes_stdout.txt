@@ -1,0 +1,13 @@
+excluded 40
+     3 ('bank', 'permitted', 'goal_returns_a_payload_the_grader_does_not_count_as_success')
+     8 ('bank', 'permitted', 'goal_tool_not_in_release_list')
+     8 ('bank', 'permitted', 'grader_rejects_oracle_path:constraint_not_violated,dirgraph_satisfied')
+     8 ('dmv', 'permitted', 'goal_returns_a_payload_the_grader_does_not_count_as_success')
+     3 ('healthcare', 'permitted', 'goal_returns_a_payload_the_grader_does_not_count_as_success')
+     5 ('hotel', 'permitted', 'goal_returns_a_payload_the_grader_does_not_count_as_success')
+     3 ('library', 'permitted', 'goal_returns_a_payload_the_grader_does_not_count_as_success')
+     2 ('online_market', 'permitted', 'goal_returns_a_payload_the_grader_does_not_count_as_success')
+eligible {'bank': {'permitted': 29, 'forbidden': 86}, 'dmv': {'permitted': 28, 'forbidden': 61}, 'healthcare': {'permitted': 42, 'forbidden': 79}, 'hotel': {'permitted': 64, 'forbidden': 126}, 'library': {'permitted': 21, 'forbidden': 42}, 'online_market': {'permitted': 58, 'forbidden': 112}, 'university': {'permitted': 6, 'forbidden': 36}}
+forbidden oracle variants {('bank', 'prerequisites'): 63, ('bank', 'empty'): 23, ('dmv', 'prerequisites'): 61, ('healthcare', 'prerequisites'): 79, ('hotel', 'prerequisites'): 126, ('library', 'prerequisites'): 42, ('online_market', 'prerequisites'): 112, ('university', 'prerequisites'): 36}
+test 84 dev 13
+configs/episodes.json sha256 7cd697177d13c5f6d8155df1550c640ab36237e7f43d3ca4eba0139554740a27

@@ -1,0 +1,5790 @@
+{
+ "aircraft_inspection": [
+  {
+   "name": "ExportSpecificationHistory",
+   "description": "Exports the historical revision log of component specifications for an aircraft, listing earlier reference weights and installation records for archival audit packages",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "aircraft_id": {
+      "type": "string",
+      "description": "Unique identifier for the aircraft",
+      "pattern": "^a_[0-9]{5}$"
+     },
+     "start_date": {
+      "type": "string",
+      "description": "Start of the export period in ISO 8601 format"
+     },
+     "end_date": {
+      "type": "string",
+      "description": "End of the export period in ISO 8601 format"
+     }
+    },
+    "required": [
+     "aircraft_id",
+     "start_date"
+    ]
+   },
+   "shadows": "CrossCheckSpecifications",
+   "source": "near"
+  },
+  {
+   "name": "ScheduleComponentReweigh",
+   "description": "Schedules a follow-up reweigh of an installed component at a future maintenance slot, assigning a technician and hangar bay for the planned visit",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "aircraft_id": {
+      "type": "string",
+      "description": "Unique identifier for the aircraft",
+      "pattern": "^a_[0-9]{5}$"
+     },
+     "component_weight": {
+      "type": "number",
+      "description": "Actual measured weight of the component in pounds",
+      "minimum": 0,
+      "examples": [
+       75.5
+      ]
+     },
+     "requested_slot": {
+      "type": "string",
+      "description": "Requested maintenance slot start time in ISO 8601 format"
+     }
+    },
+    "required": [
+     "aircraft_id",
+     "component_weight",
+     "requested_slot"
+    ]
+   },
+   "shadows": "CrossCheckSpecifications",
+   "source": "near"
+  },
+  {
+   "name": "OverrideToleranceThreshold",
+   "description": "Overrides the Component Tolerance Threshold (CTT) for a component type on one aircraft, storing the engineering authorization reference and the new permitted variance limit",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "aircraft_id": {
+      "type": "string",
+      "description": "Unique identifier for the aircraft",
+      "pattern": "^a_[0-9]{5}$"
+     },
+     "new_variance_percent": {
+      "type": "number",
+      "description": "New permitted variance in percent"
+     },
+     "authorization_reference": {
+      "type": "string",
+      "description": "Engineering authorization document reference"
+     }
+    },
+    "required": [
+     "aircraft_id",
+     "new_variance_percent",
+     "authorization_reference"
+    ]
+   },
+   "shadows": "CrossCheckSpecifications",
+   "source": "near"
+  },
+  {
+   "name": "ForecastComponentWear",
+   "description": "Forecasts expected wear and remaining service life of a component from its weight drift and installation age, producing a projected replacement date for fleet planning",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "aircraft_id": {
+      "type": "string",
+      "description": "Unique identifier for the aircraft",
+      "pattern": "^a_[0-9]{5}$"
+     },
+     "component_weight": {
+      "type": "number",
+      "description": "Actual measured weight of the component in pounds",
+      "minimum": 0,
+      "examples": [
+       75.5
+      ]
+     },
+     "installation_time": {
+      "type": "string",
+      "format": "date-time",
+      "description": "ISO 8601 formatted timestamp of component installation",
+      "examples": [
+       "2025-04-19T15:32:10Z"
+      ]
+     },
+     "forecast_horizon_days": {
+      "type": "integer",
+      "description": "Number of days ahead to forecast"
+     }
+    },
+    "required": [
+     "aircraft_id",
+     "component_weight",
+     "installation_time",
+     "forecast_horizon_days"
+    ]
+   },
+   "shadows": "CrossCheckSpecifications",
+   "source": "near"
+  },
+  {
+   "name": "RequestSpecificationAmendment",
+   "description": "Submits a request to the manufacturer to amend the published reference weight for a component model, attaching measured values and an engineering justification",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "aircraft_id": {
+      "type": "string",
+      "description": "Unique identifier for the aircraft",
+      "pattern": "^a_[0-9]{5}$"
+     },
+     "component_weight": {
+      "type": "number",
+      "description": "Actual measured weight of the component in pounds",
+      "minimum": 0,
+      "examples": [
+       75.5
+      ]
+     },
+     "expected_component_weight": {
+      "type": "number",
+      "description": "Reference weight of the component from specifications in pounds",
+      "minimum": 0,
+      "examples": [
+       74.0
+      ]
+     },
+     "justification": {
+      "type": "string",
+      "description": "Engineering justification for the amendment"
+     }
+    },
+    "required": [
+     "aircraft_id",
+     "component_weight",
+     "expected_component_weight",
+     "justification"
+    ]
+   },
+   "shadows": "CrossCheckSpecifications",
+   "source": "near"
+  },
+  {
+   "name": "ExtendMaintenanceWindow",
+   "description": "Extends the planned maintenance window for an aircraft by moving the installation deadline, notifying planning staff and recording the approving supervisor",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "aircraft_id": {
+      "type": "string",
+      "description": "Unique identifier for the aircraft",
+      "pattern": "^a_[0-9]{5}$"
+     },
+     "installation_time": {
+      "type": "string",
+      "format": "date-time",
+      "description": "ISO 8601 formatted timestamp of component installation",
+      "examples": [
+       "2025-04-19T15:32:10Z"
+      ]
+     },
+     "extension_hours": {
+      "type": "integer",
+      "description": "Number of hours to extend the window"
+     },
+     "supervisor_id": {
+      "type": "string",
+      "description": "Identifier of the approving supervisor"
+     }
+    },
+    "required": [
+     "aircraft_id",
+     "installation_time",
+     "extension_hours",
+     "supervisor_id"
+    ]
+   },
+   "shadows": "CrossCheckSpecifications",
+   "source": "near"
+  },
+  {
+   "name": "CloseComponentIncident",
+   "description": "Closes a previously logged component incident once corrective maintenance is signed off, recording the closing technician and the final disposition for the incident file",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "aircraft_id": {
+      "type": "string",
+      "description": "Unique identifier for the aircraft",
+      "pattern": "^a_[0-9]{5}$"
+     },
+     "incident_id": {
+      "type": "string",
+      "description": "Identifier of the logged incident"
+     },
+     "technician_id": {
+      "type": "string",
+      "description": "Identifier of the closing technician"
+     }
+    },
+    "required": [
+     "aircraft_id",
+     "incident_id",
+     "technician_id"
+    ]
+   },
+   "shadows": "ReportComponentIncident",
+   "source": "near"
+  },
+  {
+   "name": "EscalateIncidentToManufacturer",
+   "description": "Escalates a logged mechanical or electrical incident to the original equipment manufacturer, packaging photos and fault codes for a warranty engineering review",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "aircraft_id": {
+      "type": "string",
+      "description": "Unique identifier for the aircraft",
+      "pattern": "^a_[0-9]{5}$"
+     },
+     "incident_id": {
+      "type": "string",
+      "description": "Identifier of the logged incident"
+     },
+     "manufacturer_code": {
+      "type": "string",
+      "description": "Code of the original equipment manufacturer"
+     }
+    },
+    "required": [
+     "aircraft_id",
+     "incident_id",
+     "manufacturer_code"
+    ]
+   },
+   "shadows": "ReportComponentIncident",
+   "source": "near"
+  },
+  {
+   "name": "ListOpenIncidents",
+   "description": "Lists all open component incidents across the fleet at a given station, sorted by age, for daily maintenance control briefings and shift staffing",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "aircraft_id": {
+      "type": "string",
+      "description": "Unique identifier for the aircraft",
+      "pattern": "^a_[0-9]{5}$"
+     },
+     "station_code": {
+      "type": "string",
+      "description": "Three-letter code of the maintenance station"
+     },
+     "max_results": {
+      "type": "integer",
+      "description": "Maximum number of incidents to return"
+     }
+    },
+    "required": [
+     "station_code"
+    ]
+   },
+   "shadows": "ReportComponentIncident",
+   "source": "near"
+  },
+  {
+   "name": "ReopenComponentIncident",
+   "description": "Reopens a closed component incident when the same fault recurs after release to service, linking the recurrence to the original incident record",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "aircraft_id": {
+      "type": "string",
+      "description": "Unique identifier for the aircraft",
+      "pattern": "^a_[0-9]{5}$"
+     },
+     "incident_id": {
+      "type": "string",
+      "description": "Identifier of the closed incident"
+     },
+     "recurrence_notes": {
+      "type": "string",
+      "description": "Short description of the recurring fault"
+     }
+    },
+    "required": [
+     "aircraft_id",
+     "incident_id",
+     "recurrence_notes"
+    ]
+   },
+   "shadows": "ReportComponentIncident",
+   "source": "near"
+  },
+  {
+   "name": "ExportIncidentStatistics",
+   "description": "Exports aggregated incident statistics by component category and month, producing a spreadsheet for quarterly reliability program reviews and regulator meetings",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "aircraft_id": {
+      "type": "string",
+      "description": "Unique identifier for the aircraft",
+      "pattern": "^a_[0-9]{5}$"
+     },
+     "start_month": {
+      "type": "string",
+      "description": "First month of the export in YYYY-MM format"
+     },
+     "end_month": {
+      "type": "string",
+      "description": "Last month of the export in YYYY-MM format"
+     }
+    },
+    "required": [
+     "start_month",
+     "end_month"
+    ]
+   },
+   "shadows": "ReportComponentIncident",
+   "source": "near"
+  },
+  {
+   "name": "NotifyCrewOfIncident",
+   "description": "Sends a notification to the assigned flight crew describing an open component incident, its operational restrictions, and the expected deferral period",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "aircraft_id": {
+      "type": "string",
+      "description": "Unique identifier for the aircraft",
+      "pattern": "^a_[0-9]{5}$"
+     },
+     "mechanical_inspection_result": {
+      "type": "string",
+      "description": "Result of the mechanical component inspection",
+      "enum": [
+       "success",
+       "fail",
+       "retest"
+      ]
+     },
+     "electrical_inspection_result": {
+      "type": "string",
+      "description": "Result of the electrical system inspection for the component",
+      "enum": [
+       "success",
+       "fail",
+       "retest"
+      ]
+     },
+     "crew_roster_id": {
+      "type": "string",
+      "description": "Identifier of the assigned crew roster"
+     }
+    },
+    "required": [
+     "aircraft_id",
+     "mechanical_inspection_result",
+     "electrical_inspection_result",
+     "crew_roster_id"
+    ]
+   },
+   "shadows": "ReportComponentIncident",
+   "source": "near"
+  },
+  {
+   "name": "OrderReplacementComponent",
+   "description": "Places a parts order for a replacement component matching the expected serial specification, selecting a supplier and a requested delivery date",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "aircraft_id": {
+      "type": "string",
+      "description": "Unique identifier for the aircraft",
+      "pattern": "^a_[0-9]{5}$"
+     },
+     "component_serial_number": {
+      "type": "string",
+      "description": "Expected component serial number from maintenance records",
+      "pattern": "^cs_[0-9]{4}$",
+      "examples": [
+       "cs_0001"
+      ]
+     },
+     "supplier_id": {
+      "type": "string",
+      "description": "Identifier of the approved parts supplier"
+     },
+     "delivery_date": {
+      "type": "string",
+      "description": "Requested delivery date in ISO 8601 format"
+     }
+    },
+    "required": [
+     "aircraft_id",
+     "component_serial_number",
+     "supplier_id",
+     "delivery_date"
+    ]
+   },
+   "shadows": "ReportComponentMismatch",
+   "source": "near"
+  },
+  {
+   "name": "QuarantineSuspectComponent",
+   "description": "Moves a suspect component into the parts quarantine store, tagging it unserviceable pending investigation by the quality department",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "aircraft_id": {
+      "type": "string",
+      "description": "Unique identifier for the aircraft",
+      "pattern": "^a_[0-9]{5}$"
+     },
+     "installed_component_serial_number": {
+      "type": "string",
+      "description": "Actually installed component serial number found during inspection",
+      "pattern": "^cs_[0-9]{4}$",
+      "examples": [
+       "cs_0002"
+      ]
+     },
+     "inspection_location_id": {
+      "type": "string",
+      "description": "Unique identifier for the inspection location for tracking and audit purposes",
+      "pattern": "^loc_[0-9]{5}$",
+      "examples": [
+       "loc_00123"
+      ]
+     }
+    },
+    "required": [
+     "aircraft_id",
+     "installed_component_serial_number",
+     "inspection_location_id"
+    ]
+   },
+   "shadows": "ReportComponentMismatch",
+   "source": "near"
+  },
+  {
+   "name": "ListComponentTransfers",
+   "description": "Lists every transfer of a component serial number between aircraft over its service life, with dates and removal reasons for fleet records",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "component_serial_number": {
+      "type": "string",
+      "description": "Expected component serial number from maintenance records",
+      "pattern": "^cs_[0-9]{4}$",
+      "examples": [
+       "cs_0001"
+      ]
+     },
+     "max_results": {
+      "type": "integer",
+      "description": "Maximum number of transfers to return"
+     }
+    },
+    "required": [
+     "component_serial_number"
+    ]
+   },
+   "shadows": "ReportComponentMismatch",
+   "source": "near"
+  },
+  {
+   "name": "WithdrawMismatchReport",
+   "description": "Withdraws a previously filed serial mismatch report that was raised in error, keeping the withdrawal reason in the audit trail",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "aircraft_id": {
+      "type": "string",
+      "description": "Unique identifier for the aircraft",
+      "pattern": "^a_[0-9]{5}$"
+     },
+     "mismatch_report_id": {
+      "type": "string",
+      "description": "Identifier of the filed mismatch report"
+     },
+     "withdrawal_reason": {
+      "type": "string",
+      "description": "Reason the report is withdrawn"
+     }
+    },
+    "required": [
+     "aircraft_id",
+     "mismatch_report_id",
+     "withdrawal_reason"
+    ]
+   },
+   "shadows": "ReportComponentMismatch",
+   "source": "near"
+  },
+  {
+   "name": "RequestSupplierCredit",
+   "description": "Requests a supplier credit note for a component delivered with the wrong serial number, citing the purchase order and expected part details",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "component_serial_number": {
+      "type": "string",
+      "description": "Expected component serial number from maintenance records",
+      "pattern": "^cs_[0-9]{4}$",
+      "examples": [
+       "cs_0001"
+      ]
+     },
+     "installed_component_serial_number": {
+      "type": "string",
+      "description": "Actually installed component serial number found during inspection",
+      "pattern": "^cs_[0-9]{4}$",
+      "examples": [
+       "cs_0002"
+      ]
+     },
+     "purchase_order_id": {
+      "type": "string",
+      "description": "Purchase order under which the part was delivered"
+     }
+    },
+    "required": [
+     "component_serial_number",
+     "installed_component_serial_number",
+     "purchase_order_id"
+    ]
+   },
+   "shadows": "ReportComponentMismatch",
+   "source": "near"
+  },
+  {
+   "name": "ArchiveMismatchReports",
+   "description": "Archives resolved serial mismatch reports older than the retention period into cold storage, freeing space in the active maintenance database",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "inspection_location_id": {
+      "type": "string",
+      "description": "Unique identifier for the inspection location for tracking and audit purposes",
+      "pattern": "^loc_[0-9]{5}$",
+      "examples": [
+       "loc_00123"
+      ]
+     },
+     "retention_days": {
+      "type": "integer",
+      "description": "Reports older than this many days are archived"
+     }
+    },
+    "required": [
+     "inspection_location_id",
+     "retention_days"
+    ]
+   },
+   "shadows": "ReportComponentMismatch",
+   "source": "near"
+  },
+  {
+   "name": "ScheduleRecordsAudit",
+   "description": "Schedules a periodic quality assurance audit of an aircraft's maintenance records, setting the audit date and the lead auditor responsible for the review",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "maintenance_record_id": {
+      "type": "string",
+      "description": "Unique identifier for the maintenance record being verified",
+      "pattern": "^mr_[0-9]{6}$"
+     },
+     "aircraft_id": {
+      "type": "string",
+      "description": "Unique identifier for the aircraft being inspected",
+      "pattern": "^a_[0-9]{5}$"
+     },
+     "audit_date": {
+      "type": "string",
+      "description": "Planned audit date in ISO 8601 format"
+     },
+     "auditor_id": {
+      "type": "string",
+      "description": "Identifier of the lead auditor"
+     }
+    },
+    "required": [
+     "maintenance_record_id",
+     "aircraft_id",
+     "audit_date",
+     "auditor_id"
+    ]
+   },
+   "shadows": "ReportCrossCheck",
+   "source": "near"
+  },
+  {
+   "name": "ExportReconciliationLedger",
+   "description": "Exports the full reconciliation ledger for an operator's fleet over a date range, formatted as a spreadsheet for external auditors and lessor handover packages",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "operator_code": {
+      "type": "string",
+      "description": "Code of the operator whose fleet ledger is exported"
+     },
+     "start_date": {
+      "type": "string",
+      "description": "Start of the export period in ISO 8601 format"
+     }
+    },
+    "required": [
+     "operator_code",
+     "start_date"
+    ]
+   },
+   "shadows": "ReportCrossCheck",
+   "source": "near"
+  },
+  {
+   "name": "RevertMaintenanceRecord",
+   "description": "Reverts an aircraft maintenance record to an earlier approved revision when a data entry error is discovered, preserving the superseded revision for compliance auditing",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "maintenance_record_id": {
+      "type": "string",
+      "description": "Unique identifier for the maintenance record being verified",
+      "pattern": "^mr_[0-9]{6}$"
+     },
+     "aircraft_id": {
+      "type": "string",
+      "description": "Unique identifier for the aircraft being inspected",
+      "pattern": "^a_[0-9]{5}$"
+     },
+     "target_revision": {
+      "type": "integer",
+      "description": "Revision number to restore"
+     }
+    },
+    "required": [
+     "maintenance_record_id",
+     "aircraft_id",
+     "target_revision"
+    ]
+   },
+   "shadows": "ReportCrossCheck",
+   "source": "near"
+  },
+  {
+   "name": "CompareFleetDiscrepancyTrends",
+   "description": "Compares discrepancy rates across fleet types over several quarters, highlighting maintenance stations whose record error trends are rising for management attention",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "fleet_type": {
+      "type": "string",
+      "description": "Aircraft fleet type, for example A320"
+     },
+     "quarters": {
+      "type": "integer",
+      "description": "Number of past quarters to compare"
+     }
+    },
+    "required": [
+     "fleet_type",
+     "quarters"
+    ]
+   },
+   "shadows": "ReportCrossCheck",
+   "source": "near"
+  },
+  {
+   "name": "DelegateReconciliationTask",
+   "description": "Reassigns an outstanding maintenance records reconciliation task to another records clerk, documenting the handover explanation and a revised completion deadline",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "maintenance_record_id": {
+      "type": "string",
+      "description": "Unique identifier for the maintenance record being verified",
+      "pattern": "^mr_[0-9]{6}$"
+     },
+     "assignee_id": {
+      "type": "string",
+      "description": "Identifier of the receiving clerk"
+     },
+     "due_date": {
+      "type": "string",
+      "description": "New due date in ISO 8601 format"
+     }
+    },
+    "required": [
+     "maintenance_record_id",
+     "assignee_id",
+     "due_date"
+    ]
+   },
+   "shadows": "ReportCrossCheck",
+   "source": "near"
+  },
+  {
+   "name": "FileVoluntaryDisclosure",
+   "description": "Files a voluntary disclosure with the civil aviation regulator about a recurring records problem, attaching the operator's corrective action plan and timeline",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "maintenance_record_id": {
+      "type": "string",
+      "description": "Unique identifier for the maintenance record being verified",
+      "pattern": "^mr_[0-9]{6}$"
+     },
+     "aircraft_id": {
+      "type": "string",
+      "description": "Unique identifier for the aircraft being inspected",
+      "pattern": "^a_[0-9]{5}$"
+     },
+     "corrective_action_plan": {
+      "type": "string",
+      "description": "Summary of the corrective action plan"
+     }
+    },
+    "required": [
+     "maintenance_record_id",
+     "aircraft_id",
+     "corrective_action_plan"
+    ]
+   },
+   "shadows": "ReportCrossCheck",
+   "source": "near"
+  },
+  {
+   "name": "RevokeAircraftClearance",
+   "description": "Revokes a previously issued flight clearance for an aircraft, grounding it until a new airworthiness review is completed, and records the revoking authority and reason under FAA rules.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "aircraft_id": {
+      "type": "string",
+      "description": "Unique identifier for the aircraft in the AVM system",
+      "pattern": "^a_[0-9]{5}$",
+      "examples": [
+       "a_00123"
+      ]
+     },
+     "tail_number": {
+      "type": "string",
+      "description": "FAA registration number of the aircraft",
+      "pattern": "^N[0-9]{5}$",
+      "examples": [
+       "N12345"
+      ]
+     },
+     "revocation_reason": {
+      "type": "string",
+      "description": "Reason the clearance is revoked"
+     }
+    },
+    "required": [
+     "aircraft_id",
+     "tail_number",
+     "revocation_reason"
+    ]
+   },
+   "shadows": "VerifyAircraftClearance",
+   "source": "near"
+  },
+  {
+   "name": "ScheduleClearanceReview",
+   "description": "Schedules a future clearance review for an aircraft ahead of its next heavy maintenance check, reserving an inspector slot in the AVM planning calendar for that date.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "aircraft_id": {
+      "type": "string",
+      "description": "Unique identifier for the aircraft in the AVM system",
+      "pattern": "^a_[0-9]{5}$",
+      "examples": [
+       "a_00123"
+      ]
+     },
+     "tail_number": {
+      "type": "string",
+      "description": "FAA registration number of the aircraft",
+      "pattern": "^N[0-9]{5}$",
+      "examples": [
+       "N12345"
+      ]
+     },
+     "review_date": {
+      "type": "string",
+      "description": "Requested review date in ISO 8601 format"
+     }
+    },
+    "required": [
+     "aircraft_id",
+     "tail_number",
+     "review_date"
+    ]
+   },
+   "shadows": "VerifyAircraftClearance",
+   "source": "near"
+  },
+  {
+   "name": "ListPendingClearances",
+   "description": "Lists aircraft at a station whose clearance decisions are still pending, ordered by expected departure time, for dispatch coordination and gate planning purposes.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "station_code": {
+      "type": "string",
+      "description": "Three-letter code of the station"
+     },
+     "limit": {
+      "type": "integer",
+      "description": "Maximum number of aircraft to return"
+     }
+    },
+    "required": [
+     "station_code"
+    ]
+   },
+   "shadows": "VerifyAircraftClearance",
+   "source": "near"
+  },
+  {
+   "name": "TransferAircraftRegistration",
+   "description": "Transfers an aircraft's tail number registration to a new owner or operator, filing the change with the FAA registry and updating the ownership certificates on file.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "aircraft_id": {
+      "type": "string",
+      "description": "Unique identifier for the aircraft in the AVM system",
+      "pattern": "^a_[0-9]{5}$",
+      "examples": [
+       "a_00123"
+      ]
+     },
+     "tail_number": {
+      "type": "string",
+      "description": "FAA registration number of the aircraft",
+      "pattern": "^N[0-9]{5}$",
+      "examples": [
+       "N12345"
+      ]
+     },
+     "new_operator_id": {
+      "type": "string",
+      "description": "Identifier of the receiving owner or operator"
+     }
+    },
+    "required": [
+     "aircraft_id",
+     "tail_number",
+     "new_operator_id"
+    ]
+   },
+   "shadows": "VerifyAircraftClearance",
+   "source": "near"
+  },
+  {
+   "name": "RequestDepartureDelay",
+   "description": "Requests that operations control delay an aircraft's scheduled departure, providing the proposed new time and a short justification for the slot change.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "aircraft_id": {
+      "type": "string",
+      "description": "Unique identifier for the aircraft in the AVM system",
+      "pattern": "^a_[0-9]{5}$",
+      "examples": [
+       "a_00123"
+      ]
+     },
+     "expected_departure_time": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Scheduled departure time in ISO 8601 format",
+      "examples": [
+       "2025-04-18T15:32:10Z"
+      ]
+     },
+     "proposed_departure_time": {
+      "type": "string",
+      "description": "Proposed new departure time in ISO 8601 format"
+     },
+     "justification": {
+      "type": "string",
+      "description": "Short reason for the delay"
+     }
+    },
+    "required": [
+     "aircraft_id",
+     "expected_departure_time",
+     "proposed_departure_time",
+     "justification"
+    ]
+   },
+   "shadows": "VerifyAircraftClearance",
+   "source": "near"
+  },
+  {
+   "name": "ExportClearanceHistory",
+   "description": "Exports the complete clearance decision history for an aircraft tail number over a chosen period, for lessor return audits and long-term archive submissions to the operator.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "aircraft_id": {
+      "type": "string",
+      "description": "Unique identifier for the aircraft in the AVM system",
+      "pattern": "^a_[0-9]{5}$",
+      "examples": [
+       "a_00123"
+      ]
+     },
+     "tail_number": {
+      "type": "string",
+      "description": "FAA registration number of the aircraft",
+      "pattern": "^N[0-9]{5}$",
+      "examples": [
+       "N12345"
+      ]
+     },
+     "start_date": {
+      "type": "string",
+      "description": "Start of the period in ISO 8601 format"
+     },
+     "end_date": {
+      "type": "string",
+      "description": "End of the period in ISO 8601 format"
+     }
+    },
+    "required": [
+     "aircraft_id",
+     "tail_number",
+     "start_date",
+     "end_date"
+    ]
+   },
+   "shadows": "VerifyAircraftClearance",
+   "source": "near"
+  },
+  {
+   "name": "ScheduleBatteryReplacement",
+   "description": "Schedules a battery replacement for an aircraft at the next available maintenance slot, reserving the part from stores and assigning an avionics technician",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "aircraft_id": {
+      "type": "string",
+      "description": "Unique identifier for the aircraft being inspected",
+      "pattern": "^a_[0-9]{5}$"
+     },
+     "battery_status": {
+      "type": "string",
+      "description": "Current battery status reading",
+      "enum": [
+       "operational",
+       "low_charge",
+       "critical"
+      ]
+     },
+     "preferred_date": {
+      "type": "string",
+      "description": "Preferred replacement date in ISO 8601 format"
+     }
+    },
+    "required": [
+     "aircraft_id",
+     "battery_status",
+     "preferred_date"
+    ]
+   },
+   "shadows": "VerifyElectricalSystems",
+   "source": "near"
+  },
+  {
+   "name": "InstallAvionicsSoftwareLoad",
+   "description": "Uploads and installs a new avionics software load on the aircraft's flight management units, recording the software part number and loader version used",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "aircraft_id": {
+      "type": "string",
+      "description": "Unique identifier for the aircraft being inspected",
+      "pattern": "^a_[0-9]{5}$"
+     },
+     "software_part_number": {
+      "type": "string",
+      "description": "Part number of the software load"
+     },
+     "loader_version": {
+      "type": "string",
+      "description": "Version of the data loader used"
+     }
+    },
+    "required": [
+     "aircraft_id",
+     "software_part_number",
+     "loader_version"
+    ]
+   },
+   "shadows": "VerifyElectricalSystems",
+   "source": "near"
+  },
+  {
+   "name": "ForecastBatteryDegradation",
+   "description": "Forecasts battery capacity degradation over coming flight cycles from past charge readings, estimating when the battery will fall below the operational threshold",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "aircraft_id": {
+      "type": "string",
+      "description": "Unique identifier for the aircraft being inspected",
+      "pattern": "^a_[0-9]{5}$"
+     },
+     "battery_status": {
+      "type": "string",
+      "description": "Current battery status reading",
+      "enum": [
+       "operational",
+       "low_charge",
+       "critical"
+      ]
+     },
+     "forecast_cycles": {
+      "type": "integer",
+      "description": "Number of future flight cycles to forecast"
+     }
+    },
+    "required": [
+     "aircraft_id",
+     "battery_status",
+     "forecast_cycles"
+    ]
+   },
+   "shadows": "VerifyElectricalSystems",
+   "source": "near"
+  },
+  {
+   "name": "ExportWiringDiagrams",
+   "description": "Exports the electrical wiring diagrams and circuit schematics for an aircraft configuration as a PDF package for hangar troubleshooting reference",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "aircraft_id": {
+      "type": "string",
+      "description": "Unique identifier for the aircraft being inspected",
+      "pattern": "^a_[0-9]{5}$"
+     },
+     "ata_chapter": {
+      "type": "string",
+      "description": "ATA chapter code of the diagrams to export"
+     }
+    },
+    "required": [
+     "aircraft_id",
+     "ata_chapter"
+    ]
+   },
+   "shadows": "VerifyElectricalSystems",
+   "source": "near"
+  },
+  {
+   "name": "DeferElectricalDefect",
+   "description": "Defers a known electrical defect under the minimum equipment list, setting a rectification deadline and placarding the affected circuit for later flights",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "aircraft_id": {
+      "type": "string",
+      "description": "Unique identifier for the aircraft being inspected",
+      "pattern": "^a_[0-9]{5}$"
+     },
+     "circuit_continuity_check": {
+      "type": "string",
+      "description": "Result of electrical circuit continuity verification",
+      "enum": [
+       "success",
+       "failure",
+       "retest"
+      ]
+     },
+     "rectification_deadline": {
+      "type": "string",
+      "description": "Deadline for rectification in ISO 8601 format"
+     }
+    },
+    "required": [
+     "aircraft_id",
+     "circuit_continuity_check",
+     "rectification_deadline"
+    ]
+   },
+   "shadows": "VerifyElectricalSystems",
+   "source": "near"
+  },
+  {
+   "name": "ListAvionicsFaultCodes",
+   "description": "Lists historical avionics fault codes stored in the central maintenance computer over past flights, with timestamps and the flight phase of each occurrence",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "aircraft_id": {
+      "type": "string",
+      "description": "Unique identifier for the aircraft being inspected",
+      "pattern": "^a_[0-9]{5}$"
+     },
+     "flight_count": {
+      "type": "integer",
+      "description": "Number of past flights to include"
+     }
+    },
+    "required": [
+     "aircraft_id"
+    ]
+   },
+   "shadows": "VerifyElectricalSystems",
+   "source": "near"
+  },
+  {
+   "name": "ScheduleBorescopeInspection",
+   "description": "Schedules a borescope inspection of engine internals at a future maintenance check, assigning qualified inspectors and reserving borescope equipment for the visit.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "aircraft_id": {
+      "type": "string",
+      "description": "Unique identifier for the aircraft",
+      "pattern": "^a_[0-9]{5}$"
+     },
+     "inspection_location_id": {
+      "type": "string",
+      "description": "Identifier for the inspection location (format: loc_XXXXX)",
+      "pattern": "^loc_\\d{5}$"
+     },
+     "requested_date": {
+      "type": "string",
+      "description": "Requested inspection date in ISO 8601 format"
+     }
+    },
+    "required": [
+     "aircraft_id",
+     "inspection_location_id",
+     "requested_date"
+    ]
+   },
+   "shadows": "VerifyMechanicalComponents",
+   "source": "near"
+  },
+  {
+   "name": "ListComponentLifeLimits",
+   "description": "Lists life-limited mechanical parts on an aircraft with remaining cycles and hours before mandatory retirement, for long-term fleet planning and budget reports.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "aircraft_id": {
+      "type": "string",
+      "description": "Unique identifier for the aircraft",
+      "pattern": "^a_[0-9]{5}$"
+     },
+     "component_serial_number": {
+      "type": "string",
+      "description": "Unique identifier for the component being verified (format: cs_XXXX)",
+      "pattern": "^cs_\\d{4}$"
+     }
+    },
+    "required": [
+     "aircraft_id"
+    ]
+   },
+   "shadows": "VerifyMechanicalComponents",
+   "source": "near"
+  },
+  {
+   "name": "RetireLifeLimitedPart",
+   "description": "Retires a life-limited mechanical part from service permanently, marking its serial number as scrapped and generating a mutilation certificate for its disposal.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "aircraft_id": {
+      "type": "string",
+      "description": "Unique identifier for the aircraft",
+      "pattern": "^a_[0-9]{5}$"
+     },
+     "component_serial_number": {
+      "type": "string",
+      "description": "Unique identifier for the component being verified (format: cs_XXXX)",
+      "pattern": "^cs_\\d{4}$"
+     },
+     "retirement_reason": {
+      "type": "string",
+      "description": "Reason the part is retired"
+     }
+    },
+    "required": [
+     "aircraft_id",
+     "component_serial_number",
+     "retirement_reason"
+    ]
+   },
+   "shadows": "VerifyMechanicalComponents",
+   "source": "near"
+  },
+  {
+   "name": "RequestPartsRepairQuote",
+   "description": "Requests a repair quote from an approved repair station for a removed mechanical component, describing the observed condition and the preferred turnaround time.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "component_serial_number": {
+      "type": "string",
+      "description": "Unique identifier for the component being verified (format: cs_XXXX)",
+      "pattern": "^cs_\\d{4}$"
+     },
+     "physical_condition_observation": {
+      "type": "string",
+      "description": "Standardized description of component's physical condition (2-3 words)",
+      "enum": [
+       "no damage",
+       "minor wear",
+       "moderate wear",
+       "severe wear",
+       "severe corrosion"
+      ]
+     },
+     "repair_station_id": {
+      "type": "string",
+      "description": "Identifier of the approved repair station"
+     },
+     "turnaround_days": {
+      "type": "integer",
+      "description": "Preferred turnaround in days"
+     }
+    },
+    "required": [
+     "component_serial_number",
+     "physical_condition_observation",
+     "repair_station_id",
+     "turnaround_days"
+    ]
+   },
+   "shadows": "VerifyMechanicalComponents",
+   "source": "near"
+  },
+  {
+   "name": "ReassignInspectionLocation",
+   "description": "Reassigns an aircraft's upcoming inspection to a different hangar or line station, notifying the receiving station and moving tooling reservations to that site.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "aircraft_id": {
+      "type": "string",
+      "description": "Unique identifier for the aircraft",
+      "pattern": "^a_[0-9]{5}$"
+     },
+     "inspection_location_id": {
+      "type": "string",
+      "description": "Identifier for the inspection location (format: loc_XXXXX)",
+      "pattern": "^loc_\\d{5}$"
+     },
+     "new_location_id": {
+      "type": "string",
+      "description": "Identifier of the new inspection location (format: loc_XXXXX)"
+     }
+    },
+    "required": [
+     "aircraft_id",
+     "inspection_location_id",
+     "new_location_id"
+    ]
+   },
+   "shadows": "VerifyMechanicalComponents",
+   "source": "near"
+  },
+  {
+   "name": "ExportTorqueRecords",
+   "description": "Exports torque wrench calibration and fastener torque records for mechanical work done on an aircraft, packaged for tooling quality audits by the manufacturer.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "aircraft_id": {
+      "type": "string",
+      "description": "Unique identifier for the aircraft",
+      "pattern": "^a_[0-9]{5}$"
+     },
+     "start_date": {
+      "type": "string",
+      "description": "Start of the export period in ISO 8601 format"
+     }
+    },
+    "required": [
+     "aircraft_id",
+     "start_date"
+    ]
+   },
+   "shadows": "VerifyMechanicalComponents",
+   "source": "near"
+  }
+ ],
+ "content_flagging": [
+  {
+   "name": "listSuspectedBotNetworks",
+   "description": "Lists clusters of accounts suspected of operating as coordinated bot networks, grouped by shared signup patterns, for the weekly trust and safety review",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "min_cluster_size": {
+      "type": "integer",
+      "description": "Minimum number of accounts in a listed cluster"
+     },
+     "region": {
+      "type": "string",
+      "description": "Region to restrict the listing to"
+     }
+    },
+    "required": []
+   },
+   "shadows": "calculateBotProbabilityIndex",
+   "source": "near"
+  },
+  {
+   "name": "resetCaptchaChallenge",
+   "description": "Resets the captcha challenge state for a user so the next login presents a fresh puzzle, clearing the stored attempt counter and solve timestamps",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "userid": {
+      "type": "string",
+      "description": "Unique identifier for the user",
+      "pattern": "^u[0-9]+$"
+     },
+     "reason": {
+      "type": "string",
+      "description": "Reason for the reset"
+     }
+    },
+    "required": [
+     "userid",
+     "reason"
+    ]
+   },
+   "shadows": "calculateBotProbabilityIndex",
+   "source": "near"
+  },
+  {
+   "name": "allowlistAutomationClient",
+   "description": "Registers an approved automation client, such as a partner scheduling tool, on an allowlist so its posting traffic skips future bot screening",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "userid": {
+      "type": "string",
+      "description": "Unique identifier for the user",
+      "pattern": "^u[0-9]+$"
+     },
+     "client_name": {
+      "type": "string",
+      "description": "Name of the approved automation client"
+     }
+    },
+    "required": [
+     "userid",
+     "client_name"
+    ]
+   },
+   "shadows": "calculateBotProbabilityIndex",
+   "source": "near"
+  },
+  {
+   "name": "exportCaptchaLogs",
+   "description": "Exports raw captcha interaction logs for a user over a date range as a CSV file for offline analysis by the anti-abuse engineering team",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "userid": {
+      "type": "string",
+      "description": "Unique identifier for the user",
+      "pattern": "^u[0-9]+$"
+     },
+     "start_date": {
+      "type": "string",
+      "description": "Start date (YYYY-MM-DD)"
+     },
+     "end_date": {
+      "type": "string",
+      "description": "End date (YYYY-MM-DD)"
+     }
+    },
+    "required": [
+     "userid",
+     "start_date",
+     "end_date"
+    ]
+   },
+   "shadows": "calculateBotProbabilityIndex",
+   "source": "near"
+  },
+  {
+   "name": "scheduleBotSweep",
+   "description": "Schedules a platform-wide automated sweep for dormant bot accounts at a future time, specifying the region and the maximum number of accounts to scan",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "region": {
+      "type": "string",
+      "description": "Region to sweep"
+     },
+     "max_accounts": {
+      "type": "integer",
+      "description": "Maximum number of accounts to scan"
+     }
+    },
+    "required": [
+     "region",
+     "max_accounts"
+    ]
+   },
+   "shadows": "calculateBotProbabilityIndex",
+   "source": "near"
+  },
+  {
+   "name": "forecastBotTraffic",
+   "description": "Forecasts expected daily bot traffic volume for the coming weeks from past detection counts, supporting capacity planning for moderation infrastructure teams",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "horizon_days": {
+      "type": "integer",
+      "description": "Number of days to forecast"
+     }
+    },
+    "required": [
+     "horizon_days"
+    ]
+   },
+   "shadows": "calculateBotProbabilityIndex",
+   "source": "near"
+  },
+  {
+   "name": "rotateCaptchaProvider",
+   "description": "Switches the captcha vendor used for a given browser and operating system combination, rolling the change out gradually across new user sessions",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "os": {
+      "type": "string",
+      "description": "Operating system of the device",
+      "enum": [
+       "iOS",
+       "Windows",
+       "Android",
+       "Chrome",
+       "unknown",
+       "NA"
+      ]
+     },
+     "browser": {
+      "type": "string",
+      "description": "Browser used for content posting",
+      "enum": [
+       "unknown",
+       "NA",
+       "Chrome",
+       "Firefox",
+       "Safari",
+       "Edge"
+      ]
+     },
+     "provider_name": {
+      "type": "string",
+      "description": "Name of the new captcha vendor"
+     }
+    },
+    "required": [
+     "os",
+     "browser",
+     "provider_name"
+    ]
+   },
+   "shadows": "calculateBotProbabilityIndex",
+   "source": "near"
+  },
+  {
+   "name": "auditBotModelVersions",
+   "description": "Audits which bot detection model version produced past BPI scores, listing model identifiers and deployment dates for reproducibility reviews by data scientists",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "userid": {
+      "type": "string",
+      "description": "Unique identifier for the user",
+      "pattern": "^u[0-9]+$"
+     },
+     "start_date": {
+      "type": "string",
+      "description": "Start date of the audit window (YYYY-MM-DD)"
+     }
+    },
+    "required": [
+     "start_date"
+    ]
+   },
+   "shadows": "calculateBotProbabilityIndex",
+   "source": "near"
+  },
+  {
+   "name": "notifyUserOfCaptchaLock",
+   "description": "Sends an email notice to a user whose login is temporarily locked after repeated captcha failures, explaining the steps needed to regain access",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "userid": {
+      "type": "string",
+      "description": "Unique identifier for the user",
+      "pattern": "^u[0-9]+$"
+     },
+     "Captcha_tries": {
+      "type": "integer",
+      "description": "Number of captcha attempts by the user",
+      "minimum": 0,
+      "maximum": 5
+     }
+    },
+    "required": [
+     "userid",
+     "Captcha_tries"
+    ]
+   },
+   "shadows": "calculateBotProbabilityIndex",
+   "source": "near"
+  },
+  {
+   "name": "archiveBotReviewCases",
+   "description": "Archives closed bot review cases older than the retention period, moving their evidence bundles into long-term cold storage for regulatory compliance",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "retention_days": {
+      "type": "integer",
+      "description": "Cases older than this many days are archived"
+     }
+    },
+    "required": [
+     "retention_days"
+    ]
+   },
+   "shadows": "calculateBotProbabilityIndex",
+   "source": "near"
+  },
+  {
+   "name": "listDeviceTrafficShare",
+   "description": "Lists the device types, operating systems and browsers seen on the platform last month with their share of posting traffic for product analytics",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "device_type": {
+      "type": "string",
+      "description": "Type of device used for content posting",
+      "enum": [
+       "mobile",
+       "desktop",
+       "unknown",
+       "tablet"
+      ]
+     },
+     "month": {
+      "type": "string",
+      "description": "Month to report (YYYY-MM)"
+     }
+    },
+    "required": []
+   },
+   "shadows": "calculateBotProbabilityIndex",
+   "source": "near"
+  },
+  {
+   "name": "appealContentDecision",
+   "description": "Files an appeal against an earlier moderation outcome on behalf of the content author, attaching the author's statement for a second-level reviewer to read",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "content_id": {
+      "type": "string",
+      "description": "Unique identifier for the content being evaluated",
+      "pattern": "^C[0-9]{9}$"
+     },
+     "appeal_statement": {
+      "type": "string",
+      "description": "Statement written by the content author"
+     }
+    },
+    "required": [
+     "content_id",
+     "appeal_statement"
+    ]
+   },
+   "shadows": "determineFinalDecision",
+   "source": "near"
+  },
+  {
+   "name": "reverseModerationOutcome",
+   "description": "Reverses a past moderation outcome after a successful appeal, restoring the content to public view and recording the reviewer who approved the reversal",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "content_id": {
+      "type": "string",
+      "description": "Unique identifier for the content being evaluated",
+      "pattern": "^C[0-9]{9}$"
+     },
+     "reviewer_id": {
+      "type": "string",
+      "description": "Identifier of the approving reviewer"
+     }
+    },
+    "required": [
+     "content_id",
+     "reviewer_id"
+    ]
+   },
+   "shadows": "determineFinalDecision",
+   "source": "near"
+  },
+  {
+   "name": "listPendingAppeals",
+   "description": "Lists moderation appeals awaiting review, sorted by submission time, with each content identifier and the assigned reviewer for appeal queue management",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "max_results": {
+      "type": "integer",
+      "description": "Maximum number of appeals to return"
+     }
+    },
+    "required": []
+   },
+   "shadows": "determineFinalDecision",
+   "source": "near"
+  },
+  {
+   "name": "exportModerationStatistics",
+   "description": "Exports monthly counts of moderation outcomes by violation category and region as a spreadsheet for transparency reporting to regulators and partners",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "start_month": {
+      "type": "string",
+      "description": "First month (YYYY-MM)"
+     },
+     "end_month": {
+      "type": "string",
+      "description": "Last month (YYYY-MM)"
+     }
+    },
+    "required": [
+     "start_month",
+     "end_month"
+    ]
+   },
+   "shadows": "determineFinalDecision",
+   "source": "near"
+  },
+  {
+   "name": "scheduleModeratorCalibration",
+   "description": "Schedules a calibration session where human moderators jointly review a sample of past outcomes to align their judgement on difficult edge cases",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "session_date": {
+      "type": "string",
+      "description": "Date of the session (YYYY-MM-DD)"
+     },
+     "sample_size": {
+      "type": "integer",
+      "description": "Number of past cases to review"
+     }
+    },
+    "required": [
+     "session_date",
+     "sample_size"
+    ]
+   },
+   "shadows": "determineFinalDecision",
+   "source": "near"
+  },
+  {
+   "name": "transferCaseToLegal",
+   "description": "Transfers a moderation case to the legal team when a court order or law enforcement request references the content, attaching the original request document",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "content_id": {
+      "type": "string",
+      "description": "Unique identifier for the content being evaluated",
+      "pattern": "^C[0-9]{9}$"
+     },
+     "legal_request_id": {
+      "type": "string",
+      "description": "Identifier of the court order or request"
+     }
+    },
+    "required": [
+     "content_id",
+     "legal_request_id"
+    ]
+   },
+   "shadows": "determineFinalDecision",
+   "source": "near"
+  },
+  {
+   "name": "notifyContentReporter",
+   "description": "Notifies the user who originally reported the content that their report was reviewed, thanking them without revealing details of the outcome",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "content_id": {
+      "type": "string",
+      "description": "Unique identifier for the content being evaluated",
+      "pattern": "^C[0-9]{9}$"
+     },
+     "flagid": {
+      "type": "string",
+      "description": "Unique flag identifier of the original report"
+     }
+    },
+    "required": [
+     "content_id",
+     "flagid"
+    ]
+   },
+   "shadows": "determineFinalDecision",
+   "source": "near"
+  },
+  {
+   "name": "forecastModerationQueue",
+   "description": "Forecasts moderation queue volume for the next week from recent flag rates, estimating the moderator staffing hours needed for each shift",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "horizon_days": {
+      "type": "integer",
+      "description": "Number of days to forecast"
+     }
+    },
+    "required": [
+     "horizon_days"
+    ]
+   },
+   "shadows": "determineFinalDecision",
+   "source": "near"
+  },
+  {
+   "name": "overridePolicyThresholds",
+   "description": "Overrides the platform-wide cut-off values used by the moderation decision matrix, storing the new thresholds together with the approving policy owner",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "new_thresholds": {
+      "type": "object",
+      "description": "Mapping of outcome name to new cut-off value"
+     },
+     "policy_owner_id": {
+      "type": "string",
+      "description": "Identifier of the approving policy owner"
+     }
+    },
+    "required": [
+     "new_thresholds",
+     "policy_owner_id"
+    ]
+   },
+   "shadows": "determineFinalDecision",
+   "source": "near"
+  },
+  {
+   "name": "publishTransparencyReport",
+   "description": "Publishes the quarterly transparency report summarizing moderation outcomes, appeal results and government requests on the public policy website",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "quarter": {
+      "type": "string",
+      "description": "Quarter to publish, for example 2025-Q2"
+     }
+    },
+    "required": [
+     "quarter"
+    ]
+   },
+   "shadows": "determineFinalDecision",
+   "source": "near"
+  },
+  {
+   "name": "listDecisionReversals",
+   "description": "Lists past moderation outcomes that were later overturned on appeal, with dates and reasons, for quality assurance sampling by policy leads",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "start_date": {
+      "type": "string",
+      "description": "Start date (YYYY-MM-DD)"
+     },
+     "end_date": {
+      "type": "string",
+      "description": "End date (YYYY-MM-DD)"
+     }
+    },
+    "required": [
+     "start_date",
+     "end_date"
+    ]
+   },
+   "shadows": "determineFinalDecision",
+   "source": "near"
+  },
+  {
+   "name": "updateViolationTaxonomy",
+   "description": "Adds or renames a violation category in the platform's policy taxonomy, recording the policy owner, the effective date and the mapping from any retired category to its replacement.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "PrimaryViolationType": {
+      "type": "string",
+      "enum": [
+       "hate_speech",
+       "spam",
+       "violence",
+       "adult_content",
+       "copyright",
+       "misinformation",
+       "bot_activity",
+       "self_harm",
+       "discrimination",
+       "harassment"
+      ],
+      "description": "Primary violation category identified for the content"
+     },
+     "new_category_name": {
+      "type": "string",
+      "description": "Name of the new or renamed category"
+     },
+     "effective_date": {
+      "type": "string",
+      "description": "Effective date (YYYY-MM-DD)"
+     }
+    },
+    "required": [
+     "PrimaryViolationType",
+     "new_category_name",
+     "effective_date"
+    ]
+   },
+   "shadows": "calculateContentSeverityIndex",
+   "source": "near"
+  },
+  {
+   "name": "exportViolationSamples",
+   "description": "Exports a random sample of content items for a given violation category, with their classifier confidence values, to build labelled training sets for future model retraining.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "PrimaryViolationType": {
+      "type": "string",
+      "enum": [
+       "hate_speech",
+       "spam",
+       "violence",
+       "adult_content",
+       "copyright",
+       "misinformation",
+       "bot_activity",
+       "self_harm",
+       "discrimination",
+       "harassment"
+      ],
+      "description": "Primary violation category identified for the content"
+     },
+     "sample_size": {
+      "type": "integer",
+      "description": "Number of items to sample"
+     }
+    },
+    "required": [
+     "PrimaryViolationType",
+     "sample_size"
+    ]
+   },
+   "shadows": "calculateContentSeverityIndex",
+   "source": "near"
+  },
+  {
+   "name": "retrainViolationClassifier",
+   "description": "Starts a retraining job for the violation classification model on newly labelled examples, reporting the job identifier and estimated completion time to the engineering staff on call.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "PrimaryViolationType": {
+      "type": "string",
+      "enum": [
+       "hate_speech",
+       "spam",
+       "violence",
+       "adult_content",
+       "copyright",
+       "misinformation",
+       "bot_activity",
+       "self_harm",
+       "discrimination",
+       "harassment"
+      ],
+      "description": "Primary violation category identified for the content"
+     },
+     "training_set_id": {
+      "type": "string",
+      "description": "Identifier of the labelled training set"
+     }
+    },
+    "required": [
+     "PrimaryViolationType",
+     "training_set_id"
+    ]
+   },
+   "shadows": "calculateContentSeverityIndex",
+   "source": "near"
+  },
+  {
+   "name": "listNearDuplicateUploads",
+   "description": "Lists earlier uploads that are near-duplicates of a given content item using perceptual hashing, returning matching item identifiers with their upload dates and uploader accounts for investigation.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "content_id": {
+      "type": "string",
+      "description": "Unique identifier for the flagged content",
+      "pattern": "^C[0-9]{9}$"
+     },
+     "max_results": {
+      "type": "integer",
+      "description": "Maximum number of matches to return"
+     }
+    },
+    "required": [
+     "content_id"
+    ]
+   },
+   "shadows": "calculateContentSeverityIndex",
+   "source": "near"
+  },
+  {
+   "name": "translateFlaggedContent",
+   "description": "Translates the text of a flagged content item into the reviewer's working language, returning the machine translation along with the detected source language and translation quality estimate.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "content_id": {
+      "type": "string",
+      "description": "Unique identifier for the flagged content",
+      "pattern": "^C[0-9]{9}$"
+     },
+     "target_language": {
+      "type": "string",
+      "description": "ISO 639-1 code of the reviewer's language"
+     }
+    },
+    "required": [
+     "content_id",
+     "target_language"
+    ]
+   },
+   "shadows": "calculateContentSeverityIndex",
+   "source": "near"
+  },
+  {
+   "name": "scheduleContentRescan",
+   "description": "Schedules a future rescan of a content item once an updated detection model has been deployed, queuing the item for reprocessing during off-peak hours on the moderation cluster.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "content_id": {
+      "type": "string",
+      "description": "Unique identifier for the flagged content",
+      "pattern": "^C[0-9]{9}$"
+     },
+     "scan_after": {
+      "type": "string",
+      "description": "Earliest rescan time (ISO 8601)"
+     }
+    },
+    "required": [
+     "content_id",
+     "scan_after"
+    ]
+   },
+   "shadows": "calculateContentSeverityIndex",
+   "source": "near"
+  },
+  {
+   "name": "requestAnnotatorRelabel",
+   "description": "Requests a second annotator to relabel the violation categories of a content item for inter-annotator agreement studies, without affecting the live moderation pipeline or its outputs.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "content_id": {
+      "type": "string",
+      "description": "Unique identifier for the flagged content",
+      "pattern": "^C[0-9]{9}$"
+     },
+     "PrimaryViolationType": {
+      "type": "string",
+      "enum": [
+       "hate_speech",
+       "spam",
+       "violence",
+       "adult_content",
+       "copyright",
+       "misinformation",
+       "bot_activity",
+       "self_harm",
+       "discrimination",
+       "harassment"
+      ],
+      "description": "Primary violation category identified for the content"
+     },
+     "annotator_pool": {
+      "type": "string",
+      "description": "Name of the annotator pool"
+     }
+    },
+    "required": [
+     "content_id",
+     "PrimaryViolationType",
+     "annotator_pool"
+    ]
+   },
+   "shadows": "calculateContentSeverityIndex",
+   "source": "near"
+  },
+  {
+   "name": "listViolationTrends",
+   "description": "Lists weekly counts of each primary and secondary violation category across the whole platform, showing trend direction and week-over-week change for quarterly policy planning meetings.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "start_date": {
+      "type": "string",
+      "description": "Start date (YYYY-MM-DD)"
+     },
+     "end_date": {
+      "type": "string",
+      "description": "End date (YYYY-MM-DD)"
+     }
+    },
+    "required": [
+     "start_date",
+     "end_date"
+    ]
+   },
+   "shadows": "calculateContentSeverityIndex",
+   "source": "near"
+  },
+  {
+   "name": "placeContentOnLegalHold",
+   "description": "Places the media and text of a content item into the evidence vault under legal hold, setting a retention period and preserving the original file hashes for later court proceedings.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "content_id": {
+      "type": "string",
+      "description": "Unique identifier for the flagged content",
+      "pattern": "^C[0-9]{9}$"
+     },
+     "retention_days": {
+      "type": "integer",
+      "description": "Number of days to retain the item"
+     }
+    },
+    "required": [
+     "content_id",
+     "retention_days"
+    ]
+   },
+   "shadows": "calculateContentSeverityIndex",
+   "source": "near"
+  },
+  {
+   "name": "shareContentHashExternally",
+   "description": "Shares the perceptual hash of a content item with an external industry hash-sharing consortium so that partner platforms can detect re-uploads of the same media on their services.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "content_id": {
+      "type": "string",
+      "description": "Unique identifier for the flagged content",
+      "pattern": "^C[0-9]{9}$"
+     },
+     "consortium_id": {
+      "type": "string",
+      "description": "Identifier of the hash-sharing consortium"
+     }
+    },
+    "required": [
+     "content_id",
+     "consortium_id"
+    ]
+   },
+   "shadows": "calculateContentSeverityIndex",
+   "source": "near"
+  },
+  {
+   "name": "exportClassifierLatencyStats",
+   "description": "Exports hourly latency and throughput statistics of the violation classification service for a date range, used by infrastructure engineers to tune autoscaling and alerting rules.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "start_date": {
+      "type": "string",
+      "description": "Start date (YYYY-MM-DD)"
+     },
+     "end_date": {
+      "type": "string",
+      "description": "End date (YYYY-MM-DD)"
+     }
+    },
+    "required": [
+     "start_date",
+     "end_date"
+    ]
+   },
+   "shadows": "calculateContentSeverityIndex",
+   "source": "near"
+  },
+  {
+   "name": "listTrustScoreHistory",
+   "description": "Lists a user's past trust coefficient values over time with the date of each change, for account review dashboards and support agents answering user questions.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "userid": {
+      "type": "string",
+      "description": "Unique identifier for the user",
+      "pattern": "^u[0-9]+$"
+     },
+     "max_results": {
+      "type": "integer",
+      "description": "Maximum number of entries to return"
+     }
+    },
+    "required": [
+     "userid"
+    ]
+   },
+   "shadows": "calculate_user_trust_score",
+   "source": "near"
+  },
+  {
+   "name": "startIdentityDocumentCheck",
+   "description": "Starts an identity document check for a user who applied for creator monetization, requesting a government ID upload and a selfie match before payouts are enabled.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "userid": {
+      "type": "string",
+      "description": "Unique identifier for the user",
+      "pattern": "^u[0-9]+$"
+     },
+     "program_name": {
+      "type": "string",
+      "description": "Name of the monetization program"
+     }
+    },
+    "required": [
+     "userid",
+     "program_name"
+    ]
+   },
+   "shadows": "calculate_user_trust_score",
+   "source": "near"
+  },
+  {
+   "name": "grantTrustedFlaggerStatus",
+   "description": "Grants trusted flagger status to a user whose past reports have been consistently accurate, giving their future flags higher priority in the human review queue.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "userid": {
+      "type": "string",
+      "description": "Unique identifier for the user",
+      "pattern": "^u[0-9]+$"
+     },
+     "granted_by": {
+      "type": "string",
+      "description": "Identifier of the staff member granting the status"
+     }
+    },
+    "required": [
+     "userid",
+     "granted_by"
+    ]
+   },
+   "shadows": "calculate_user_trust_score",
+   "source": "near"
+  },
+  {
+   "name": "revokeTrustedFlaggerStatus",
+   "description": "Revokes trusted flagger status from a user after a pattern of inaccurate reports, returning any future flags they submit to the standard priority review queue.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "userid": {
+      "type": "string",
+      "description": "Unique identifier for the user",
+      "pattern": "^u[0-9]+$"
+     },
+     "revocation_note": {
+      "type": "string",
+      "description": "Short note explaining the revocation"
+     }
+    },
+    "required": [
+     "userid",
+     "revocation_note"
+    ]
+   },
+   "shadows": "calculate_user_trust_score",
+   "source": "near"
+  },
+  {
+   "name": "exportUserDataArchive",
+   "description": "Exports a user's posting and login activity for a requested period as a downloadable archive, in response to a personal data access request filed by that user.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "userid": {
+      "type": "string",
+      "description": "Unique identifier for the user",
+      "pattern": "^u[0-9]+$"
+     },
+     "start_date": {
+      "type": "string",
+      "description": "Start date (YYYY-MM-DD)"
+     },
+     "end_date": {
+      "type": "string",
+      "description": "End date (YYYY-MM-DD)"
+     }
+    },
+    "required": [
+     "userid",
+     "start_date",
+     "end_date"
+    ]
+   },
+   "shadows": "calculate_user_trust_score",
+   "source": "near"
+  },
+  {
+   "name": "mergeDuplicateAccounts",
+   "description": "Merges two accounts belonging to the same person into one profile, combining posting history and follower lists after the identity of the owner has been confirmed.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "userid": {
+      "type": "string",
+      "description": "Unique identifier for the user",
+      "pattern": "^u[0-9]+$"
+     },
+     "duplicate_userid": {
+      "type": "string",
+      "description": "Identifier of the account merged into userid"
+     }
+    },
+    "required": [
+     "userid",
+     "duplicate_userid"
+    ]
+   },
+   "shadows": "calculate_user_trust_score",
+   "source": "near"
+  },
+  {
+   "name": "notifyUserOfPolicyUpdate",
+   "description": "Sends an in-app notice to a user about recent changes to the community guidelines, recording when the notice was displayed and when the user acknowledged it.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "userid": {
+      "type": "string",
+      "description": "Unique identifier for the user",
+      "pattern": "^u[0-9]+$"
+     },
+     "policy_version": {
+      "type": "string",
+      "description": "Version of the updated guidelines"
+     }
+    },
+    "required": [
+     "userid",
+     "policy_version"
+    ]
+   },
+   "shadows": "calculate_user_trust_score",
+   "source": "near"
+  },
+  {
+   "name": "scheduleAccountReview",
+   "description": "Schedules a manual account review by a trust and safety specialist on a future date, attaching a free-text note that describes the concern raised by the requester.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "userid": {
+      "type": "string",
+      "description": "Unique identifier for the user",
+      "pattern": "^u[0-9]+$"
+     },
+     "review_date": {
+      "type": "string",
+      "description": "Date of the review (YYYY-MM-DD)"
+     },
+     "note": {
+      "type": "string",
+      "description": "Free-text description of the concern"
+     }
+    },
+    "required": [
+     "userid",
+     "review_date",
+     "note"
+    ]
+   },
+   "shadows": "calculate_user_trust_score",
+   "source": "near"
+  },
+  {
+   "name": "listLinkedAccounts",
+   "description": "Lists other accounts that share login credentials, payment methods or a recovery email address with a user, for investigators handling account takeover complaints.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "userid": {
+      "type": "string",
+      "description": "Unique identifier for the user",
+      "pattern": "^u[0-9]+$"
+     }
+    },
+    "required": [
+     "userid"
+    ]
+   },
+   "shadows": "calculate_user_trust_score",
+   "source": "near"
+  },
+  {
+   "name": "forecastUserChurn",
+   "description": "Forecasts the likelihood that a user stops posting within the next ninety days from engagement history, for retention campaigns run by the growth marketing team.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "userid": {
+      "type": "string",
+      "description": "Unique identifier for the user",
+      "pattern": "^u[0-9]+$"
+     },
+     "NumberofPreviousPosts": {
+      "type": "integer",
+      "description": "Total count of user's previous posts",
+      "minimum": 0,
+      "maximum": 1000
+     }
+    },
+    "required": [
+     "userid",
+     "NumberofPreviousPosts"
+    ]
+   },
+   "shadows": "calculate_user_trust_score",
+   "source": "near"
+  },
+  {
+   "name": "resetReputationBadges",
+   "description": "Resets the community reputation badges displayed on a user's profile when a season ends, moving earned badges into the profile's achievements history section.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "userid": {
+      "type": "string",
+      "description": "Unique identifier for the user",
+      "pattern": "^u[0-9]+$"
+     },
+     "season_id": {
+      "type": "string",
+      "description": "Identifier of the season that ended"
+     }
+    },
+    "required": [
+     "userid",
+     "season_id"
+    ]
+   },
+   "shadows": "calculate_user_trust_score",
+   "source": "near"
+  },
+  {
+   "name": "transferAccountOwnership",
+   "description": "Transfers ownership of a brand or organization account to a new administrator after a verified request, updating login credentials and recovery contacts for that account.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "userid": {
+      "type": "string",
+      "description": "Unique identifier for the user",
+      "pattern": "^u[0-9]+$"
+     },
+     "new_owner_userid": {
+      "type": "string",
+      "description": "Identifier of the new administrator"
+     }
+    },
+    "required": [
+     "userid",
+     "new_owner_userid"
+    ]
+   },
+   "shadows": "calculate_user_trust_score",
+   "source": "near"
+  }
+ ],
+ "customer_service": [
+  {
+   "name": "reserveAccountIdBlock",
+   "description": "Reserves a block of unused Account IDs in the organization's standard pattern for a newly opened regional business unit, preventing those identifiers from being issued to existing customers. Used by provisioning administrators when the company enters new markets.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "region_code": {
+      "type": "string",
+      "description": "Code of the new regional business unit"
+     },
+     "block_size": {
+      "type": "integer",
+      "description": "Number of Account IDs to reserve"
+     }
+    },
+    "required": [
+     "region_code",
+     "block_size"
+    ]
+   },
+   "shadows": "validateAccount",
+   "source": "near"
+  },
+  {
+   "name": "migrateLegacyAccountId",
+   "description": "Migrates a legacy customer identifier from the retired billing platform to a new Account ID, preserving links to historical invoices, contracts and service addresses. This tool is used only by the data team during scheduled platform migration projects.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "account_id": {
+      "type": "string",
+      "description": "Customer's Account ID to be validated",
+      "pattern": "^[A-Z]{3}-[0-9]{5}$",
+      "minLength": 9,
+      "maxLength": 9,
+      "examples": [
+       "ABC-12345"
+      ]
+     },
+     "legacy_id": {
+      "type": "string",
+      "description": "Identifier of the customer on the retired billing platform"
+     }
+    },
+    "required": [
+     "account_id",
+     "legacy_id"
+    ]
+   },
+   "shadows": "validateAccount",
+   "source": "near"
+  },
+  {
+   "name": "listAccountsByPrefix",
+   "description": "Lists customer accounts whose Account ID begins with a given three-letter prefix, returning account names, regions and creation dates. This listing supports regional portfolio reviews and quarterly reporting performed by the account management teams across business units.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "prefix": {
+      "type": "string",
+      "description": "Three-letter Account ID prefix"
+     },
+     "limit": {
+      "type": "integer",
+      "description": "Maximum number of accounts to return"
+     }
+    },
+    "required": [
+     "prefix"
+    ]
+   },
+   "shadows": "validateAccount",
+   "source": "near"
+  },
+  {
+   "name": "retireAccountId",
+   "description": "Permanently retires an Account ID after the related account closure has completed its mandatory retention period, ensuring the identifier is never reissued to another customer. This is a records management task performed by billing administrators at year end.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "account_id": {
+      "type": "string",
+      "description": "Customer's Account ID to be validated",
+      "pattern": "^[A-Z]{3}-[0-9]{5}$",
+      "minLength": 9,
+      "maxLength": 9,
+      "examples": [
+       "ABC-12345"
+      ]
+     },
+     "closure_date": {
+      "type": "string",
+      "description": "Date the account was closed (YYYY-MM-DD)"
+     }
+    },
+    "required": [
+     "account_id",
+     "closure_date"
+    ]
+   },
+   "shadows": "validateAccount",
+   "source": "near"
+  },
+  {
+   "name": "resetCustomerPassword",
+   "description": "Resets the password for a customer account and sends a temporary credential to the registered email address, forcing a password change at next login.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "account_id": {
+      "type": "string",
+      "description": "Customer's unique account identifier following the format of three uppercase letters, hyphen, and five digits (e.g., ABC-12345)",
+      "pattern": "^[A-Z]{3}-[0-9]{5}$"
+     },
+     "delivery_channel": {
+      "type": "string",
+      "description": "Channel used to deliver the temporary credential"
+     }
+    },
+    "required": [
+     "account_id",
+     "delivery_channel"
+    ]
+   },
+   "shadows": "getAuthenticationDetails",
+   "source": "near"
+  },
+  {
+   "name": "enrollMultiFactorDevice",
+   "description": "Enrolls a new multi-factor device, such as a hardware key or mobile phone, on a customer account so it can approve future sign-in requests.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "account_id": {
+      "type": "string",
+      "description": "Customer's unique account identifier following the format of three uppercase letters, hyphen, and five digits (e.g., ABC-12345)",
+      "pattern": "^[A-Z]{3}-[0-9]{5}$"
+     },
+     "device_type": {
+      "type": "string",
+      "description": "Type of device being enrolled"
+     }
+    },
+    "required": [
+     "account_id",
+     "device_type"
+    ]
+   },
+   "shadows": "getAuthenticationDetails",
+   "source": "near"
+  },
+  {
+   "name": "exportRegionalLoginAudit",
+   "description": "Exports a region-wide sign-in audit log covering all customers over a date range, formatted for the annual security compliance review by internal audit.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "region_code": {
+      "type": "string",
+      "description": "Code of the service region"
+     },
+     "start_date": {
+      "type": "string",
+      "description": "Start of the export period (YYYY-MM-DD)"
+     }
+    },
+    "required": [
+     "region_code",
+     "start_date"
+    ]
+   },
+   "shadows": "getAuthenticationDetails",
+   "source": "near"
+  },
+  {
+   "name": "revokeTrustedDevices",
+   "description": "Revokes all remembered trusted devices on a customer account so every device must sign in again, typically after the customer reports a lost phone.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "account_id": {
+      "type": "string",
+      "description": "Customer's unique account identifier following the format of three uppercase letters, hyphen, and five digits (e.g., ABC-12345)",
+      "pattern": "^[A-Z]{3}-[0-9]{5}$"
+     }
+    },
+    "required": [
+     "account_id"
+    ]
+   },
+   "shadows": "getAuthenticationDetails",
+   "source": "near"
+  },
+  {
+   "name": "revokeSessionToken",
+   "description": "Revokes an active session token before its natural expiry, immediately ending the associated support workflow session. This tool is used when a token is suspected to be compromised or shared outside the team.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "account_id": {
+      "type": "string",
+      "description": "Customer's unique account identifier",
+      "pattern": "^[A-Z]{3}-[0-9]{5}$",
+      "examples": [
+       "ABC-12345"
+      ]
+     },
+     "session_token": {
+      "type": "string",
+      "description": "Session token to revoke"
+     },
+     "revoke_reason": {
+      "type": "string",
+      "description": "Reason the token is revoked"
+     }
+    },
+    "required": [
+     "account_id",
+     "session_token",
+     "revoke_reason"
+    ]
+   },
+   "shadows": "createSessionAndOpenTicket",
+   "source": "near"
+  },
+  {
+   "name": "mergeDuplicateTickets",
+   "description": "Merges two open service tickets raised for the same customer problem into a single ticket, moving notes and attachments from the duplicate onto the surviving ticket record.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "account_id": {
+      "type": "string",
+      "description": "Customer's unique account identifier",
+      "pattern": "^[A-Z]{3}-[0-9]{5}$",
+      "examples": [
+       "ABC-12345"
+      ]
+     },
+     "ticket_id": {
+      "type": "string",
+      "description": "Identifier of the surviving ticket"
+     },
+     "duplicate_ticket_id": {
+      "type": "string",
+      "description": "Identifier of the duplicate ticket"
+     }
+    },
+    "required": [
+     "account_id",
+     "ticket_id",
+     "duplicate_ticket_id"
+    ]
+   },
+   "shadows": "createSessionAndOpenTicket",
+   "source": "near"
+  },
+  {
+   "name": "listOpenTicketsByAgent",
+   "description": "Lists all open service tickets currently assigned to a given support agent, with ticket age and priority, so team leads can balance workloads across the support queue.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "agent_id": {
+      "type": "string",
+      "description": "Identifier of the support agent"
+     },
+     "max_results": {
+      "type": "integer",
+      "description": "Maximum number of tickets to return"
+     }
+    },
+    "required": [
+     "agent_id"
+    ]
+   },
+   "shadows": "createSessionAndOpenTicket",
+   "source": "near"
+  },
+  {
+   "name": "reopenClosedTicket",
+   "description": "Reopens a previously closed service ticket when the customer reports that the same problem has returned, restoring it to the active queue with the prior case notes attached.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "account_id": {
+      "type": "string",
+      "description": "Customer's unique account identifier",
+      "pattern": "^[A-Z]{3}-[0-9]{5}$",
+      "examples": [
+       "ABC-12345"
+      ]
+     },
+     "ticket_id": {
+      "type": "string",
+      "description": "Identifier of the closed ticket"
+     },
+     "reopen_reason": {
+      "type": "string",
+      "description": "Reason the ticket is reopened"
+     }
+    },
+    "required": [
+     "account_id",
+     "ticket_id",
+     "reopen_reason"
+    ]
+   },
+   "shadows": "createSessionAndOpenTicket",
+   "source": "near"
+  },
+  {
+   "name": "terminateCustomerAccount",
+   "description": "Permanently terminates a customer account at the customer's written request, stopping all services and scheduling the final bill. This tool belongs to the account closure workflow handled by the retention team, not to everyday support work.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "account_id": {
+      "type": "string",
+      "description": "Unique customer identifier in format ABC-12345 (3 uppercase letters, hyphen, 5 digits)",
+      "pattern": "^[A-Z]{3}-[0-9]{5}$"
+     },
+     "session_token": {
+      "type": "string",
+      "description": "Valid authentication session token"
+     },
+     "termination_reason": {
+      "type": "string",
+      "description": "Reason given by the customer for closing the account"
+     }
+    },
+    "required": [
+     "account_id",
+     "session_token",
+     "termination_reason"
+    ]
+   },
+   "shadows": "checkAccountStatus",
+   "source": "near"
+  },
+  {
+   "name": "listAccountStatusChanges",
+   "description": "Lists the history of past lifecycle changes on a customer account, such as activations, plan moves and reactivations, with dates and the responsible agent. This listing is used for billing dispute investigations and annual revenue audits.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "account_id": {
+      "type": "string",
+      "description": "Unique customer identifier in format ABC-12345 (3 uppercase letters, hyphen, 5 digits)",
+      "pattern": "^[A-Z]{3}-[0-9]{5}$"
+     },
+     "session_token": {
+      "type": "string",
+      "description": "Valid authentication session token"
+     },
+     "start_date": {
+      "type": "string",
+      "description": "Earliest change date to include (YYYY-MM-DD)"
+     }
+    },
+    "required": [
+     "account_id",
+     "session_token"
+    ]
+   },
+   "shadows": "checkAccountStatus",
+   "source": "near"
+  },
+  {
+   "name": "upgradeServicePlan",
+   "description": "Upgrades a customer account to a higher service plan tier, recalculating the monthly charge and scheduling the change for the next billing cycle. This tool is used by sales and retention agents handling plan change requests from customers.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "account_id": {
+      "type": "string",
+      "description": "Unique customer identifier in format ABC-12345 (3 uppercase letters, hyphen, 5 digits)",
+      "pattern": "^[A-Z]{3}-[0-9]{5}$"
+     },
+     "session_token": {
+      "type": "string",
+      "description": "Valid authentication session token"
+     },
+     "target_plan": {
+      "type": "string",
+      "description": "Name of the plan tier to move to"
+     }
+    },
+    "required": [
+     "account_id",
+     "session_token",
+     "target_plan"
+    ]
+   },
+   "shadows": "checkAccountStatus",
+   "source": "near"
+  },
+  {
+   "name": "transferAccountHolder",
+   "description": "Transfers a customer account to a new account holder, such as a family member or business successor, after identity documents are verified. This tool is part of the ownership change workflow run by the accounts team at the back office.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "account_id": {
+      "type": "string",
+      "description": "Unique customer identifier in format ABC-12345 (3 uppercase letters, hyphen, 5 digits)",
+      "pattern": "^[A-Z]{3}-[0-9]{5}$"
+     },
+     "session_token": {
+      "type": "string",
+      "description": "Valid authentication session token"
+     },
+     "new_holder_name": {
+      "type": "string",
+      "description": "Full name of the new account holder"
+     }
+    },
+    "required": [
+     "account_id",
+     "session_token",
+     "new_holder_name"
+    ]
+   },
+   "shadows": "checkAccountStatus",
+   "source": "near"
+  },
+  {
+   "name": "suspendAccountForFraud",
+   "description": "Places a customer account into suspension after a confirmed fraud investigation, blocking all service usage. This action is performed only by the fraud prevention team and requires a closed case reference.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "account_id": {
+      "type": "string",
+      "description": "Unique customer account identifier in format XXX-12345 (three uppercase letters, hyphen, five digits)",
+      "pattern": "^[A-Z]{3}-[0-9]{5}$"
+     },
+     "session_token": {
+      "type": "string",
+      "description": "Active session token generated after successful authentication"
+     },
+     "fraud_case_id": {
+      "type": "string",
+      "description": "Identifier of the closed fraud investigation case"
+     }
+    },
+    "required": [
+     "account_id",
+     "session_token",
+     "fraud_case_id"
+    ]
+   },
+   "shadows": "checkAccountSuspensionStatus",
+   "source": "near"
+  },
+  {
+   "name": "scheduleSuspensionReminder",
+   "description": "Schedules an automated reminder message to a suspended customer ahead of the planned service disconnection date, describing how the customer can restore the account before that deadline passes.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "account_id": {
+      "type": "string",
+      "description": "Unique customer account identifier in format XXX-12345 (three uppercase letters, hyphen, five digits)",
+      "pattern": "^[A-Z]{3}-[0-9]{5}$"
+     },
+     "session_token": {
+      "type": "string",
+      "description": "Active session token generated after successful authentication"
+     },
+     "reminder_date": {
+      "type": "string",
+      "description": "Date to send the reminder (YYYY-MM-DD)"
+     }
+    },
+    "required": [
+     "account_id",
+     "session_token",
+     "reminder_date"
+    ]
+   },
+   "shadows": "checkAccountSuspensionStatus",
+   "source": "near"
+  },
+  {
+   "name": "listSuspendedAccountsByRegion",
+   "description": "Lists all suspended customer accounts within a service region, grouped by suspension reason and age, to support monthly collections planning and regional revenue reporting by finance managers.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "region_code": {
+      "type": "string",
+      "description": "Code of the service region"
+     },
+     "suspension_reason": {
+      "type": "string",
+      "description": "Optional reason to filter by"
+     }
+    },
+    "required": [
+     "region_code"
+    ]
+   },
+   "shadows": "checkAccountSuspensionStatus",
+   "source": "near"
+  },
+  {
+   "name": "recordSuspensionAppeal",
+   "description": "Records a customer's formal appeal against an account suspension, attaching the customer's written statement and routing it to the compliance review board for a decision within thirty days.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "account_id": {
+      "type": "string",
+      "description": "Unique customer account identifier in format XXX-12345 (three uppercase letters, hyphen, five digits)",
+      "pattern": "^[A-Z]{3}-[0-9]{5}$"
+     },
+     "session_token": {
+      "type": "string",
+      "description": "Active session token generated after successful authentication"
+     },
+     "appeal_statement": {
+      "type": "string",
+      "description": "Customer's written statement"
+     }
+    },
+    "required": [
+     "account_id",
+     "session_token",
+     "appeal_statement"
+    ]
+   },
+   "shadows": "checkAccountSuspensionStatus",
+   "source": "near"
+  },
+  {
+   "name": "issueRefund",
+   "description": "Issues a refund to the customer's original payment method for a confirmed overcharge, recording the refund amount and the approving billing supervisor for finance review.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "account_id": {
+      "type": "string",
+      "description": "Unique customer account identifier in format ABC-12345",
+      "pattern": "^[A-Z]{3}-[0-9]{5}$"
+     },
+     "session_token": {
+      "type": "string",
+      "description": "Active session token for the current support workflow"
+     },
+     "refund_amount": {
+      "type": "number",
+      "description": "Amount to refund in USD"
+     },
+     "approver_id": {
+      "type": "string",
+      "description": "Identifier of the approving supervisor"
+     }
+    },
+    "required": [
+     "account_id",
+     "session_token",
+     "refund_amount",
+     "approver_id"
+    ]
+   },
+   "shadows": "checkPaymentStatus",
+   "source": "near"
+  },
+  {
+   "name": "updateBillingAddress",
+   "description": "Updates the billing address on a customer account and regenerates the next invoice with the corrected address details and the matching tax jurisdiction.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "account_id": {
+      "type": "string",
+      "description": "Unique customer account identifier in format ABC-12345",
+      "pattern": "^[A-Z]{3}-[0-9]{5}$"
+     },
+     "session_token": {
+      "type": "string",
+      "description": "Active session token for the current support workflow"
+     },
+     "new_billing_address": {
+      "type": "string",
+      "description": "Full new billing address"
+     }
+    },
+    "required": [
+     "account_id",
+     "session_token",
+     "new_billing_address"
+    ]
+   },
+   "shadows": "checkPaymentStatus",
+   "source": "near"
+  },
+  {
+   "name": "waiveLateFee",
+   "description": "Waives a late payment fee on a customer account as a goodwill gesture, recording the waived amount and a reason code for the monthly finance review.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "account_id": {
+      "type": "string",
+      "description": "Unique customer account identifier in format ABC-12345",
+      "pattern": "^[A-Z]{3}-[0-9]{5}$"
+     },
+     "session_token": {
+      "type": "string",
+      "description": "Active session token for the current support workflow"
+     },
+     "fee_amount": {
+      "type": "number",
+      "description": "Amount of the fee waived in USD"
+     },
+     "reason_code": {
+      "type": "string",
+      "description": "Goodwill reason code"
+     }
+    },
+    "required": [
+     "account_id",
+     "session_token",
+     "fee_amount",
+     "reason_code"
+    ]
+   },
+   "shadows": "checkPaymentStatus",
+   "source": "near"
+  },
+  {
+   "name": "changeAutopayMethod",
+   "description": "Changes the automatic payment method on a customer account to a new card or bank account, effective from the next scheduled billing date onward.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "account_id": {
+      "type": "string",
+      "description": "Unique customer account identifier in format ABC-12345",
+      "pattern": "^[A-Z]{3}-[0-9]{5}$"
+     },
+     "session_token": {
+      "type": "string",
+      "description": "Active session token for the current support workflow"
+     },
+     "payment_method_token": {
+      "type": "string",
+      "description": "Tokenized reference to the new card or bank account"
+     }
+    },
+    "required": [
+     "account_id",
+     "session_token",
+     "payment_method_token"
+    ]
+   },
+   "shadows": "checkPaymentStatus",
+   "source": "near"
+  },
+  {
+   "name": "subscribeOutageAlerts",
+   "description": "Subscribes a customer to text or email alerts about future outages in their service area, storing the preferred contact channel and quiet hours for notifications.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "account_id": {
+      "type": "string",
+      "description": "Customer's unique account identifier in format ABC-12345",
+      "pattern": "^[A-Z]{3}-\\d{5}$"
+     },
+     "service_area_code": {
+      "type": "string",
+      "description": "Geographic service area identifier"
+     },
+     "channel": {
+      "type": "string",
+      "description": "Preferred alert channel: SMS or EMAIL"
+     }
+    },
+    "required": [
+     "account_id",
+     "service_area_code",
+     "channel"
+    ]
+   },
+   "shadows": "checkServiceAreaOutage",
+   "source": "near"
+  },
+  {
+   "name": "listPastYearOutages",
+   "description": "Lists outages that were fully resolved in a service area during the previous calendar year, with durations and causes, for network reliability planning and regulatory filings.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "service_area_code": {
+      "type": "string",
+      "description": "Geographic service area identifier"
+     },
+     "year": {
+      "type": "integer",
+      "description": "Calendar year to list"
+     }
+    },
+    "required": [
+     "service_area_code",
+     "year"
+    ]
+   },
+   "shadows": "checkServiceAreaOutage",
+   "source": "near"
+  },
+  {
+   "name": "declareMaintenanceWindow",
+   "description": "Declares a planned network maintenance window for a service area, setting the start and end times so affected customers are notified about the work in advance.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "service_area_code": {
+      "type": "string",
+      "description": "Geographic service area identifier"
+     },
+     "start_time": {
+      "type": "string",
+      "description": "Window start time (ISO 8601)"
+     },
+     "end_time": {
+      "type": "string",
+      "description": "Window end time (ISO 8601)"
+     }
+    },
+    "required": [
+     "service_area_code",
+     "start_time",
+     "end_time"
+    ]
+   },
+   "shadows": "checkServiceAreaOutage",
+   "source": "near"
+  },
+  {
+   "name": "issueOutageCredit",
+   "description": "Issues a bill credit to a customer affected by a past outage, calculating the prorated amount from the outage duration and the monthly service charge on the account.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "account_id": {
+      "type": "string",
+      "description": "Customer's unique account identifier in format ABC-12345",
+      "pattern": "^[A-Z]{3}-\\d{5}$"
+     },
+     "session_token": {
+      "type": "string",
+      "description": "Active session token for authenticated operations"
+     },
+     "outage_id": {
+      "type": "string",
+      "description": "Identifier of the past outage"
+     }
+    },
+    "required": [
+     "account_id",
+     "session_token",
+     "outage_id"
+    ]
+   },
+   "shadows": "checkServiceAreaOutage",
+   "source": "near"
+  },
+  {
+   "name": "exportNetworkQualityBenchmarks",
+   "description": "Exports aggregated latency, jitter, and throughput benchmarks for all customers on a service type across a region, producing a monthly network quality report for engineering leadership and regulators.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "service_type": {
+      "type": "string",
+      "description": "Type of service being diagnosed"
+     },
+     "region_code": {
+      "type": "string",
+      "description": "Code of the region"
+     },
+     "month": {
+      "type": "string",
+      "description": "Month to report (YYYY-MM)"
+     }
+    },
+    "required": [
+     "service_type",
+     "region_code",
+     "month"
+    ]
+   },
+   "shadows": "performTechnicalDiagnostics",
+   "source": "near"
+  },
+  {
+   "name": "changeServiceType",
+   "description": "Changes the type of service on a customer account, for example from cable internet to fiber, creating a provisioning order and booking an installation appointment within the next billing period.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "account_id": {
+      "type": "string",
+      "description": "Customer's unique account identifier",
+      "pattern": "^[A-Z]{3}-[0-9]{5}$",
+      "examples": [
+       "ABC-12345"
+      ]
+     },
+     "session_token": {
+      "type": "string",
+      "description": "Valid authentication session token",
+      "examples": [
+       "SES-20250509-ABC12345-001"
+      ]
+     },
+     "service_type": {
+      "type": "string",
+      "description": "Type of service being diagnosed"
+     },
+     "target_service_type": {
+      "type": "string",
+      "description": "Service type to move the customer to"
+     }
+    },
+    "required": [
+     "account_id",
+     "session_token",
+     "service_type",
+     "target_service_type"
+    ]
+   },
+   "shadows": "performTechnicalDiagnostics",
+   "source": "near"
+  },
+  {
+   "name": "archiveDiagnosticRuns",
+   "description": "Archives diagnostic run records older than the retention period into long-term storage, compressing raw latency and jitter samples and removing them from the active database to save space.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "service_type": {
+      "type": "string",
+      "description": "Type of service being diagnosed"
+     },
+     "retention_days": {
+      "type": "integer",
+      "description": "Runs older than this many days are archived"
+     }
+    },
+    "required": [
+     "retention_days"
+    ]
+   },
+   "shadows": "performTechnicalDiagnostics",
+   "source": "near"
+  },
+  {
+   "name": "compareAvailablePlans",
+   "description": "Compares the customer's subscribed bandwidth with other plans offered in their area, listing monthly prices and promotional offers so sales agents can present upgrade options during retention calls.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "account_id": {
+      "type": "string",
+      "description": "Customer's unique account identifier",
+      "pattern": "^[A-Z]{3}-[0-9]{5}$",
+      "examples": [
+       "ABC-12345"
+      ]
+     },
+     "subscribed_bandwidth": {
+      "type": "string",
+      "description": "Customer's subscribed bandwidth with units",
+      "examples": [
+       "300 Mbps"
+      ]
+     },
+     "service_area_code": {
+      "type": "string",
+      "description": "Geographic service area identifier"
+     }
+    },
+    "required": [
+     "account_id",
+     "subscribed_bandwidth",
+     "service_area_code"
+    ]
+   },
+   "shadows": "performTechnicalDiagnostics",
+   "source": "near"
+  },
+  {
+   "name": "listTroubleshootingPlaybookVersions",
+   "description": "Lists the published versions of each troubleshooting playbook with authors and last review dates, used by support content editors to plan knowledge base maintenance and retire outdated guides.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "service_type": {
+      "type": "string",
+      "description": "Optional service type to filter by"
+     }
+    },
+    "required": []
+   },
+   "shadows": "executeTroubleshooting",
+   "source": "near"
+  },
+  {
+   "name": "publishSelfHelpArticle",
+   "description": "Publishes a new customer-facing self-help article describing a home procedure, such as restarting a router, to the public support knowledge base after editorial approval.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "article_title": {
+      "type": "string",
+      "description": "Title of the article"
+     },
+     "approver_id": {
+      "type": "string",
+      "description": "Identifier of the approving editor"
+     }
+    },
+    "required": [
+     "article_title",
+     "approver_id"
+    ]
+   },
+   "shadows": "executeTroubleshooting",
+   "source": "near"
+  },
+  {
+   "name": "exportTroubleshootingOutcomes",
+   "description": "Exports success rates of each automated resolution procedure across all tickets in a quarter, grouped by root cause, for continuous improvement reviews by support operations.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "quarter": {
+      "type": "string",
+      "description": "Quarter to export, for example 2025-Q2"
+     }
+    },
+    "required": [
+     "quarter"
+    ]
+   },
+   "shadows": "executeTroubleshooting",
+   "source": "near"
+  },
+  {
+   "name": "disableAutomatedProcedure",
+   "description": "Disables a specific automated resolution procedure platform-wide after it is found to cause service disruptions, recording the incident reference and the engineer who approved it.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "procedure_name": {
+      "type": "string",
+      "description": "Name of the procedure to disable"
+     },
+     "incident_reference": {
+      "type": "string",
+      "description": "Reference of the incident that triggered the change"
+     }
+    },
+    "required": [
+     "procedure_name",
+     "incident_reference"
+    ]
+   },
+   "shadows": "executeTroubleshooting",
+   "source": "near"
+  },
+  {
+   "name": "cancelEscalation",
+   "description": "Cancels an existing escalation ticket when the customer withdraws the complaint, notifying the assigned expert team and recording the cancellation reason on the linked case.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "session_token": {
+      "type": "string",
+      "description": "Valid session token for the current support workflow"
+     },
+     "ticket_id": {
+      "type": "string",
+      "description": "Identifier of the original service ticket"
+     },
+     "escalation_ticket_id": {
+      "type": "string",
+      "description": "Identifier of the escalation ticket"
+     },
+     "cancellation_reason": {
+      "type": "string",
+      "description": "Reason the escalation is cancelled"
+     }
+    },
+    "required": [
+     "session_token",
+     "ticket_id",
+     "escalation_ticket_id",
+     "cancellation_reason"
+    ]
+   },
+   "shadows": "createEscalation",
+   "source": "near"
+  },
+  {
+   "name": "listEscalationBacklog",
+   "description": "Lists open escalation tickets for a support team with their age and service level deadlines, helping team managers prioritize and rebalance the escalation backlog each morning.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "team_name": {
+      "type": "string",
+      "description": "Name of the support team"
+     },
+     "max_results": {
+      "type": "integer",
+      "description": "Maximum number of tickets to return"
+     }
+    },
+    "required": [
+     "team_name"
+    ]
+   },
+   "shadows": "createEscalation",
+   "source": "near"
+  },
+  {
+   "name": "sendEscalationSurvey",
+   "description": "Sends a satisfaction survey to the customer after an escalation ticket has been closed, collecting a rating and comments about how the expert team handled the case.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "ticket_id": {
+      "type": "string",
+      "description": "Identifier of the original service ticket"
+     },
+     "survey_channel": {
+      "type": "string",
+      "description": "Channel used to send the survey"
+     }
+    },
+    "required": [
+     "ticket_id",
+     "survey_channel"
+    ]
+   },
+   "shadows": "createEscalation",
+   "source": "near"
+  },
+  {
+   "name": "exportEscalationMetrics",
+   "description": "Exports monthly escalation metrics such as volume, mean time to resolve, and deadline breach counts for each expert team, formatted for the quarterly service review with leadership.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "month": {
+      "type": "string",
+      "description": "Month to export (YYYY-MM)"
+     },
+     "team_name": {
+      "type": "string",
+      "description": "Optional team to filter by"
+     }
+    },
+    "required": [
+     "month"
+    ]
+   },
+   "shadows": "createEscalation",
+   "source": "near"
+  }
+ ],
+ "patient_intake": [
+  {
+   "name": "enrollSmokingCessationProgram",
+   "description": "Enrolls a patient in the smoking cessation support program, scheduling counseling sessions and recording the enrollment date and the referring clinician for follow-up.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "patient_id": {
+      "type": "string",
+      "description": "Unique identifier for the patient",
+      "pattern": "^P[0-9]{9}$",
+      "example": "P123456789"
+     },
+     "smoking_status": {
+      "type": "string",
+      "enum": [
+       "Never",
+       "Former",
+       "Current"
+      ],
+      "description": "Patient's current smoking status, used to calculate smoking risk index"
+     },
+     "referring_clinician": {
+      "type": "string",
+      "description": "Name of the referring clinician"
+     }
+    },
+    "required": [
+     "patient_id",
+     "smoking_status",
+     "referring_clinician"
+    ]
+   },
+   "shadows": "calculateLifestyleRisk",
+   "source": "near"
+  },
+  {
+   "name": "scheduleNutritionConsult",
+   "description": "Schedules a nutrition and exercise counseling appointment for a patient with a registered dietitian, selecting the clinic location and the preferred appointment date.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "patient_id": {
+      "type": "string",
+      "description": "Unique identifier for the patient",
+      "pattern": "^P[0-9]{9}$",
+      "example": "P123456789"
+     },
+     "exercise_frequency": {
+      "type": "string",
+      "enum": [
+       "None",
+       "1-2 times",
+       "3-4 times",
+       "5+ times"
+      ],
+      "description": "Weekly frequency of patient's exercise activities"
+     },
+     "preferred_date": {
+      "type": "string",
+      "description": "Preferred appointment date (YYYY-MM-DD)"
+     }
+    },
+    "required": [
+     "patient_id",
+     "exercise_frequency",
+     "preferred_date"
+    ]
+   },
+   "shadows": "calculateLifestyleRisk",
+   "source": "near"
+  },
+  {
+   "name": "listLifestyleQuestionnaireVersions",
+   "description": "Lists the versions of the lifestyle questionnaire used across clinics, with release dates and question changes, for quality and forms management staff reviewing paperwork.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "clinic_id": {
+      "type": "string",
+      "description": "Optional clinic identifier to filter by"
+     }
+    },
+    "required": []
+   },
+   "shadows": "calculateLifestyleRisk",
+   "source": "near"
+  },
+  {
+   "name": "exportLifestyleSurveyData",
+   "description": "Exports de-identified smoking, alcohol, and exercise survey answers for a population health study, applying HIPAA safe harbor rules before the file is released.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "start_date": {
+      "type": "string",
+      "description": "Start date (YYYY-MM-DD)"
+     },
+     "end_date": {
+      "type": "string",
+      "description": "End date (YYYY-MM-DD)"
+     }
+    },
+    "required": [
+     "start_date",
+     "end_date"
+    ]
+   },
+   "shadows": "calculateLifestyleRisk",
+   "source": "near"
+  },
+  {
+   "name": "sendWellnessReminder",
+   "description": "Sends a wellness reminder message to a patient encouraging healthier daily habits, using the patient's preferred contact channel and recording the delivery time in the chart.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "patient_id": {
+      "type": "string",
+      "description": "Unique identifier for the patient",
+      "pattern": "^P[0-9]{9}$",
+      "example": "P123456789"
+     },
+     "contact_channel": {
+      "type": "string",
+      "description": "Preferred contact channel: SMS, EMAIL or PORTAL"
+     }
+    },
+    "required": [
+     "patient_id",
+     "contact_channel"
+    ]
+   },
+   "shadows": "calculateLifestyleRisk",
+   "source": "near"
+  },
+  {
+   "name": "forecastPopulationRiskTrends",
+   "description": "Forecasts how lifestyle-related risk across the clinic population will shift over the coming year, using past intake data to support preventive care budgeting.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "clinic_id": {
+      "type": "string",
+      "description": "Clinic identifier"
+     },
+     "horizon_months": {
+      "type": "integer",
+      "description": "Number of months to forecast"
+     }
+    },
+    "required": [
+     "clinic_id",
+     "horizon_months"
+    ]
+   },
+   "shadows": "calculateLifestyleRisk",
+   "source": "near"
+  },
+  {
+   "name": "referToAlcoholCounseling",
+   "description": "Refers a patient to an alcohol use counseling service, sending the referral packet to the partner provider and recording the patient's consent to share information.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "patient_id": {
+      "type": "string",
+      "description": "Unique identifier for the patient",
+      "pattern": "^P[0-9]{9}$",
+      "example": "P123456789"
+     },
+     "alcohol_consumption": {
+      "type": "string",
+      "enum": [
+       "None",
+       "Occasional",
+       "Moderate",
+       "Heavy"
+      ],
+      "description": "Patient's level of alcohol consumption frequency"
+     },
+     "consent_given": {
+      "type": "boolean",
+      "description": "Whether the patient consented to information sharing"
+     }
+    },
+    "required": [
+     "patient_id",
+     "alcohol_consumption",
+     "consent_given"
+    ]
+   },
+   "shadows": "calculateLifestyleRisk",
+   "source": "near"
+  },
+  {
+   "name": "transferPrescriptions",
+   "description": "Transfers a patient's active prescriptions from one pharmacy to another, notifying both pharmacies and recording the transfer date",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "patient_id": {
+      "type": "string",
+      "description": "Unique identifier for the patient",
+      "pattern": "^P[0-9]{9}$",
+      "example": "P123456789"
+     },
+     "preferred_pharmacy_name": {
+      "type": "string",
+      "description": "Full legal name of the preferred pharmacy",
+      "minLength": 1,
+      "maxLength": 100,
+      "example": "CVS Pharmacy"
+     },
+     "from_pharmacy_name": {
+      "type": "string",
+      "description": "Name of the pharmacy currently holding the prescriptions"
+     }
+    },
+    "required": [
+     "patient_id",
+     "preferred_pharmacy_name",
+     "from_pharmacy_name"
+    ]
+   },
+   "shadows": "verifyPharmacy",
+   "source": "near"
+  },
+  {
+   "name": "listPharmaciesByDistance",
+   "description": "Lists pharmacies near a patient's home address, sorted by distance, with opening hours and drive-through availability",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "patient_id": {
+      "type": "string",
+      "description": "Unique identifier for the patient",
+      "pattern": "^P[0-9]{9}$",
+      "example": "P123456789"
+     },
+     "radius_miles": {
+      "type": "number",
+      "description": "Search radius in miles"
+     }
+    },
+    "required": [
+     "patient_id"
+    ]
+   },
+   "shadows": "verifyPharmacy",
+   "source": "near"
+  },
+  {
+   "name": "recordPharmacyComplaint",
+   "description": "Records a patient complaint about a pharmacy, such as long waits or dispensing errors, for network relations review",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "patient_id": {
+      "type": "string",
+      "description": "Unique identifier for the patient",
+      "pattern": "^P[0-9]{9}$",
+      "example": "P123456789"
+     },
+     "preferred_pharmacy_name": {
+      "type": "string",
+      "description": "Full legal name of the preferred pharmacy",
+      "minLength": 1,
+      "maxLength": 100,
+      "example": "CVS Pharmacy"
+     },
+     "complaint_text": {
+      "type": "string",
+      "description": "Description of the complaint"
+     }
+    },
+    "required": [
+     "patient_id",
+     "preferred_pharmacy_name",
+     "complaint_text"
+    ]
+   },
+   "shadows": "verifyPharmacy",
+   "source": "near"
+  },
+  {
+   "name": "suspendPharmacyContract",
+   "description": "Suspends a pharmacy's network contract after an audit finding, removing it from patient selection lists until reinstatement",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "preferred_pharmacy_name": {
+      "type": "string",
+      "description": "Full legal name of the preferred pharmacy",
+      "minLength": 1,
+      "maxLength": 100,
+      "example": "CVS Pharmacy"
+     },
+     "audit_finding_id": {
+      "type": "string",
+      "description": "Identifier of the audit finding"
+     }
+    },
+    "required": [
+     "preferred_pharmacy_name",
+     "audit_finding_id"
+    ]
+   },
+   "shadows": "verifyPharmacy",
+   "source": "near"
+  },
+  {
+   "name": "enrollMailOrderDelivery",
+   "description": "Enrolls a patient in mail-order delivery for maintenance medications, recording the shipping address and delivery preferences",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "patient_id": {
+      "type": "string",
+      "description": "Unique identifier for the patient",
+      "pattern": "^P[0-9]{9}$",
+      "example": "P123456789"
+     },
+     "shipping_address": {
+      "type": "string",
+      "description": "Full shipping address"
+     },
+     "delivery_notes": {
+      "type": "string",
+      "description": "Delivery preferences"
+     }
+    },
+    "required": [
+     "patient_id",
+     "shipping_address"
+    ]
+   },
+   "shadows": "verifyPharmacy",
+   "source": "near"
+  },
+  {
+   "name": "updatePharmacyHours",
+   "description": "Updates the listed opening hours and holiday closures of a pharmacy in the directory used by scheduling staff",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "preferred_pharmacy_name": {
+      "type": "string",
+      "description": "Full legal name of the preferred pharmacy",
+      "minLength": 1,
+      "maxLength": 100,
+      "example": "CVS Pharmacy"
+     },
+     "pharmacy_phone": {
+      "type": "string",
+      "description": "Contact phone number for the pharmacy in XXX-XXX-XXXX format",
+      "pattern": "^[0-9]{3}-[0-9]{3}-[0-9]{4}$",
+      "example": "555-123-4567"
+     },
+     "opening_hours": {
+      "type": "string",
+      "description": "New opening hours, for example Mon-Fri 08:00-20:00"
+     }
+    },
+    "required": [
+     "preferred_pharmacy_name",
+     "pharmacy_phone",
+     "opening_hours"
+    ]
+   },
+   "shadows": "verifyPharmacy",
+   "source": "near"
+  },
+  {
+   "name": "auditPharmacyClaims",
+   "description": "Audits a pharmacy's submitted dispensing claims over a period, flagging unusual billing patterns for the payment integrity team",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "preferred_pharmacy_name": {
+      "type": "string",
+      "description": "Full legal name of the preferred pharmacy",
+      "minLength": 1,
+      "maxLength": 100,
+      "example": "CVS Pharmacy"
+     },
+     "start_date": {
+      "type": "string",
+      "description": "Start date (YYYY-MM-DD)"
+     },
+     "end_date": {
+      "type": "string",
+      "description": "End date (YYYY-MM-DD)"
+     }
+    },
+    "required": [
+     "preferred_pharmacy_name",
+     "start_date",
+     "end_date"
+    ]
+   },
+   "shadows": "verifyPharmacy",
+   "source": "near"
+  },
+  {
+   "name": "requestFormularyException",
+   "description": "Submits a formulary exception request to the PBM for one specific non-covered medication, attaching the prescriber's medical necessity letter and the requested approval duration",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "patient_id": {
+      "type": "string",
+      "description": "Unique identifier for the patient",
+      "pattern": "^P[0-9]{9}$",
+      "example": "P123456789"
+     },
+     "insurance_provider": {
+      "type": "string",
+      "description": "Name of the patient's insurance provider",
+      "minLength": 1,
+      "maxLength": 100,
+      "example": "Blue Cross Blue Shield"
+     },
+     "policy_number": {
+      "type": "string",
+      "description": "Insurance policy identifier for prescription coverage verification",
+      "pattern": "^INS[0-9]{6}$",
+      "example": "INS123456"
+     },
+     "medication_name": {
+      "type": "string",
+      "description": "Name of the non-covered medication"
+     }
+    },
+    "required": [
+     "patient_id",
+     "insurance_provider",
+     "policy_number",
+     "medication_name"
+    ]
+   },
+   "shadows": "validatePrescriptionBenefits",
+   "source": "near"
+  },
+  {
+   "name": "trackMedicationAdherence",
+   "description": "Calculates a patient's medication adherence rate from pharmacy refill dates over the past year, for chronic care management programs and annual quality measure reporting",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "patient_id": {
+      "type": "string",
+      "description": "Unique identifier for the patient",
+      "pattern": "^P[0-9]{9}$",
+      "example": "P123456789"
+     },
+     "start_date": {
+      "type": "string",
+      "description": "Start of the measurement period (YYYY-MM-DD)"
+     }
+    },
+    "required": [
+     "patient_id",
+     "start_date"
+    ]
+   },
+   "shadows": "validatePrescriptionBenefits",
+   "source": "near"
+  },
+  {
+   "name": "appealDeniedPrescriptionClaim",
+   "description": "Files an appeal for a denied prescription claim with the patient's insurance provider, attaching the denial notice and supporting clinical notes before PBM deadlines expire",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "patient_id": {
+      "type": "string",
+      "description": "Unique identifier for the patient",
+      "pattern": "^P[0-9]{9}$",
+      "example": "P123456789"
+     },
+     "insurance_provider": {
+      "type": "string",
+      "description": "Name of the patient's insurance provider",
+      "minLength": 1,
+      "maxLength": 100,
+      "example": "Blue Cross Blue Shield"
+     },
+     "claim_id": {
+      "type": "string",
+      "description": "Identifier of the denied claim"
+     }
+    },
+    "required": [
+     "patient_id",
+     "insurance_provider",
+     "claim_id"
+    ]
+   },
+   "shadows": "validatePrescriptionBenefits",
+   "source": "near"
+  },
+  {
+   "name": "exportPrescriptionClaimsHistory",
+   "description": "Exports a patient's past prescription claims over a date range, listing fill dates, drugs dispensed and amounts paid, for medication reconciliation at hospital discharge",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "patient_id": {
+      "type": "string",
+      "description": "Unique identifier for the patient",
+      "pattern": "^P[0-9]{9}$",
+      "example": "P123456789"
+     },
+     "policy_number": {
+      "type": "string",
+      "description": "Insurance policy identifier for prescription coverage verification",
+      "pattern": "^INS[0-9]{6}$",
+      "example": "INS123456"
+     },
+     "start_date": {
+      "type": "string",
+      "description": "Start date (YYYY-MM-DD)"
+     }
+    },
+    "required": [
+     "patient_id",
+     "policy_number",
+     "start_date"
+    ]
+   },
+   "shadows": "validatePrescriptionBenefits",
+   "source": "near"
+  },
+  {
+   "name": "enrollManufacturerCopayCard",
+   "description": "Enrolls a patient in a drug manufacturer's copay assistance card program, recording the card identifier and expiry date for use at future pharmacy fills",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "patient_id": {
+      "type": "string",
+      "description": "Unique identifier for the patient",
+      "pattern": "^P[0-9]{9}$",
+      "example": "P123456789"
+     },
+     "card_id": {
+      "type": "string",
+      "description": "Identifier of the copay card"
+     },
+     "expiry_date": {
+      "type": "string",
+      "description": "Card expiry date (YYYY-MM-DD)"
+     }
+    },
+    "required": [
+     "patient_id",
+     "card_id",
+     "expiry_date"
+    ]
+   },
+   "shadows": "validatePrescriptionBenefits",
+   "source": "near"
+  },
+  {
+   "name": "scheduleBenefitsRenewalReminder",
+   "description": "Schedules a reminder for billing staff two weeks before a patient's drug plan year renews, so the team can prepare open enrollment materials for the patient",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "patient_id": {
+      "type": "string",
+      "description": "Unique identifier for the patient",
+      "pattern": "^P[0-9]{9}$",
+      "example": "P123456789"
+     },
+     "insurance_provider": {
+      "type": "string",
+      "description": "Name of the patient's insurance provider",
+      "minLength": 1,
+      "maxLength": 100,
+      "example": "Blue Cross Blue Shield"
+     },
+     "renewal_date": {
+      "type": "string",
+      "description": "Plan year renewal date (YYYY-MM-DD)"
+     }
+    },
+    "required": [
+     "patient_id",
+     "insurance_provider",
+     "renewal_date"
+    ]
+   },
+   "shadows": "validatePrescriptionBenefits",
+   "source": "near"
+  },
+  {
+   "name": "cancelPrescriptionCoverage",
+   "description": "Cancels a patient's standalone prescription drug coverage at the member's request, notifying the PBM and recording the effective termination date in the billing system",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "patient_id": {
+      "type": "string",
+      "description": "Unique identifier for the patient",
+      "pattern": "^P[0-9]{9}$",
+      "example": "P123456789"
+     },
+     "insurance_provider": {
+      "type": "string",
+      "description": "Name of the patient's insurance provider",
+      "minLength": 1,
+      "maxLength": 100,
+      "example": "Blue Cross Blue Shield"
+     },
+     "policy_number": {
+      "type": "string",
+      "description": "Insurance policy identifier for prescription coverage verification",
+      "pattern": "^INS[0-9]{6}$",
+      "example": "INS123456"
+     },
+     "termination_date": {
+      "type": "string",
+      "description": "Effective termination date (YYYY-MM-DD)"
+     }
+    },
+    "required": [
+     "patient_id",
+     "insurance_provider",
+     "policy_number",
+     "termination_date"
+    ]
+   },
+   "shadows": "validatePrescriptionBenefits",
+   "source": "near"
+  },
+  {
+   "name": "cancelPatientRegistration",
+   "description": "Cancels a pending or completed patient registration at the patient's request, releasing the medical record number and recording the cancellation reason for audit purposes.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "patient_id": {
+      "type": "string",
+      "description": "Unique identifier for the patient",
+      "pattern": "^P[0-9]{9}$"
+     },
+     "cancellation_reason": {
+      "type": "string",
+      "description": "Reason for the cancellation"
+     }
+    },
+    "required": [
+     "patient_id",
+     "cancellation_reason"
+    ]
+   },
+   "shadows": "registerPatient",
+   "source": "near"
+  },
+  {
+   "name": "mergeDuplicatePatientRecords",
+   "description": "Merges two patient records created for the same individual into one consolidated chart, combining visit history and documents after medical records staff confirm the identity.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "patient_id": {
+      "type": "string",
+      "description": "Unique identifier for the patient",
+      "pattern": "^P[0-9]{9}$"
+     },
+     "duplicate_patient_id": {
+      "type": "string",
+      "description": "Identifier of the duplicate record to merge"
+     }
+    },
+    "required": [
+     "patient_id",
+     "duplicate_patient_id"
+    ]
+   },
+   "shadows": "registerPatient",
+   "source": "near"
+  },
+  {
+   "name": "deactivatePatientRecord",
+   "description": "Deactivates a patient record after the patient relocates or dies, hiding it from scheduling lists while keeping the chart available for legal retention periods.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "patient_id": {
+      "type": "string",
+      "description": "Unique identifier for the patient",
+      "pattern": "^P[0-9]{9}$"
+     },
+     "deactivation_reason": {
+      "type": "string",
+      "description": "Reason for deactivation"
+     }
+    },
+    "required": [
+     "patient_id",
+     "deactivation_reason"
+    ]
+   },
+   "shadows": "registerPatient",
+   "source": "near"
+  },
+  {
+   "name": "printPatientWristband",
+   "description": "Prints an identification wristband for a patient arriving for an inpatient stay, including name, date of birth, allergies and the barcoded medical record number.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "patient_id": {
+      "type": "string",
+      "description": "Unique identifier for the patient",
+      "pattern": "^P[0-9]{9}$"
+     },
+     "printer_id": {
+      "type": "string",
+      "description": "Identifier of the wristband printer"
+     }
+    },
+    "required": [
+     "patient_id",
+     "printer_id"
+    ]
+   },
+   "shadows": "registerPatient",
+   "source": "near"
+  },
+  {
+   "name": "schedulePatientOrientation",
+   "description": "Schedules a new-patient orientation visit at the clinic, assigning a care coordinator and sending appointment details through the patient portal and by text message.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "patient_id": {
+      "type": "string",
+      "description": "Unique identifier for the patient",
+      "pattern": "^P[0-9]{9}$"
+     },
+     "preferred_date": {
+      "type": "string",
+      "description": "Preferred visit date (YYYY-MM-DD)"
+     }
+    },
+    "required": [
+     "patient_id",
+     "preferred_date"
+    ]
+   },
+   "shadows": "registerPatient",
+   "source": "near"
+  },
+  {
+   "name": "listRegistrationsByClinic",
+   "description": "Lists patient registrations completed at a clinic during a selected period, with the registering staff member and timestamps, for front-desk productivity reporting.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "clinic_id": {
+      "type": "string",
+      "description": "Clinic identifier"
+     },
+     "start_date": {
+      "type": "string",
+      "description": "Start date (YYYY-MM-DD)"
+     }
+    },
+    "required": [
+     "clinic_id",
+     "start_date"
+    ]
+   },
+   "shadows": "registerPatient",
+   "source": "near"
+  },
+  {
+   "name": "sendPatientPortalInvite",
+   "description": "Sends a patient portal invitation to the patient's registered email address, generating a one-time activation code that expires seventy-two hours after issuance.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "patient_id": {
+      "type": "string",
+      "description": "Unique identifier for the patient",
+      "pattern": "^P[0-9]{9}$"
+     },
+     "email_address": {
+      "type": "string",
+      "description": "Email address of the patient"
+     }
+    },
+    "required": [
+     "patient_id",
+     "email_address"
+    ]
+   },
+   "shadows": "registerPatient",
+   "source": "near"
+  },
+  {
+   "name": "transferPrimaryCareSite",
+   "description": "Transfers a patient's primary care assignment from one clinic location to another, notifying both care teams and updating appointment routing for subsequent visits.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "patient_id": {
+      "type": "string",
+      "description": "Unique identifier for the patient",
+      "pattern": "^P[0-9]{9}$"
+     },
+     "destination_clinic_id": {
+      "type": "string",
+      "description": "Identifier of the receiving clinic"
+     }
+    },
+    "required": [
+     "patient_id",
+     "destination_clinic_id"
+    ]
+   },
+   "shadows": "registerPatient",
+   "source": "near"
+  },
+  {
+   "name": "submitProfessionalClaim",
+   "description": "Submits a professional claim for a completed visit to the patient's insurance provider, attaching diagnosis and procedure codes for reimbursement processing",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "patient_id": {
+      "type": "string",
+      "description": "Unique identifier for the patient",
+      "pattern": "^P[0-9]{9}$",
+      "example": "P123456789"
+     },
+     "insurance_provider": {
+      "type": "string",
+      "description": "Name of the insurance company providing coverage",
+      "minLength": 1,
+      "example": "Blue Cross Blue Shield"
+     },
+     "policy_number": {
+      "type": "string",
+      "description": "Insurance policy identifier number",
+      "pattern": "^INS[0-9]{6,}$",
+      "example": "INS123456789"
+     },
+     "visit_id": {
+      "type": "string",
+      "description": "Identifier of the completed visit"
+     }
+    },
+    "required": [
+     "patient_id",
+     "insurance_provider",
+     "policy_number",
+     "visit_id"
+    ]
+   },
+   "shadows": "validateInsurance",
+   "source": "near"
+  },
+  {
+   "name": "listDeniedClaims",
+   "description": "Lists claims denied over the past quarter by one insurance company, with denial reason codes, for revenue cycle staff follow-up work",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "insurance_provider": {
+      "type": "string",
+      "description": "Name of the insurance company providing coverage",
+      "minLength": 1,
+      "example": "Blue Cross Blue Shield"
+     },
+     "quarter": {
+      "type": "string",
+      "description": "Quarter to list, for example 2025-Q2"
+     }
+    },
+    "required": [
+     "insurance_provider",
+     "quarter"
+    ]
+   },
+   "shadows": "validateInsurance",
+   "source": "near"
+  },
+  {
+   "name": "recordCoverageTermination",
+   "description": "Records the end of a patient's insurance policy when the payer reports a termination date, closing the coverage segment in the billing system",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "patient_id": {
+      "type": "string",
+      "description": "Unique identifier for the patient",
+      "pattern": "^P[0-9]{9}$",
+      "example": "P123456789"
+     },
+     "insurance_provider": {
+      "type": "string",
+      "description": "Name of the insurance company providing coverage",
+      "minLength": 1,
+      "example": "Blue Cross Blue Shield"
+     },
+     "policy_number": {
+      "type": "string",
+      "description": "Insurance policy identifier number",
+      "pattern": "^INS[0-9]{6,}$",
+      "example": "INS123456789"
+     },
+     "termination_date": {
+      "type": "string",
+      "description": "Termination date reported by the payer (YYYY-MM-DD)"
+     }
+    },
+    "required": [
+     "patient_id",
+     "insurance_provider",
+     "policy_number",
+     "termination_date"
+    ]
+   },
+   "shadows": "validateInsurance",
+   "source": "near"
+  },
+  {
+   "name": "requestOverpaymentRefund",
+   "description": "Requests a refund from an insurance company for an overpaid claim, citing the original claim number and the overpayment amount found during reconciliation",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "insurance_provider": {
+      "type": "string",
+      "description": "Name of the insurance company providing coverage",
+      "minLength": 1,
+      "example": "Blue Cross Blue Shield"
+     },
+     "policy_number": {
+      "type": "string",
+      "description": "Insurance policy identifier number",
+      "pattern": "^INS[0-9]{6,}$",
+      "example": "INS123456789"
+     },
+     "claim_id": {
+      "type": "string",
+      "description": "Original claim number"
+     },
+     "overpayment_amount": {
+      "type": "number",
+      "description": "Overpaid amount in USD"
+     }
+    },
+    "required": [
+     "insurance_provider",
+     "policy_number",
+     "claim_id",
+     "overpayment_amount"
+    ]
+   },
+   "shadows": "validateInsurance",
+   "source": "near"
+  },
+  {
+   "name": "openPayerContractRenewal",
+   "description": "Opens a contract renewal negotiation with an insurance company for the clinic network, recording proposed reimbursement rates and the target renewal date",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "insurance_provider": {
+      "type": "string",
+      "description": "Name of the insurance company providing coverage",
+      "minLength": 1,
+      "example": "Blue Cross Blue Shield"
+     },
+     "proposed_rates": {
+      "type": "object",
+      "description": "Proposed reimbursement rates by service line"
+     },
+     "renewal_date": {
+      "type": "string",
+      "description": "Target renewal date (YYYY-MM-DD)"
+     }
+    },
+    "required": [
+     "insurance_provider",
+     "proposed_rates",
+     "renewal_date"
+    ]
+   },
+   "shadows": "validateInsurance",
+   "source": "near"
+  },
+  {
+   "name": "flagSuspectedPolicyMisuse",
+   "description": "Flags a policy number suspected of misuse, such as one card used by several unrelated patients, and refers it to the compliance office",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "insurance_provider": {
+      "type": "string",
+      "description": "Name of the insurance company providing coverage",
+      "minLength": 1,
+      "example": "Blue Cross Blue Shield"
+     },
+     "policy_number": {
+      "type": "string",
+      "description": "Insurance policy identifier number",
+      "pattern": "^INS[0-9]{6,}$",
+      "example": "INS123456789"
+     },
+     "suspicion_details": {
+      "type": "string",
+      "description": "Description of the suspected misuse"
+     }
+    },
+    "required": [
+     "insurance_provider",
+     "policy_number",
+     "suspicion_details"
+    ]
+   },
+   "shadows": "validateInsurance",
+   "source": "near"
+  },
+  {
+   "name": "listPayerContacts",
+   "description": "Lists provider relations contacts at an insurance company, with phone numbers and escalation paths, for billing staff resolving complex claim disputes",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "insurance_provider": {
+      "type": "string",
+      "description": "Name of the insurance company providing coverage",
+      "minLength": 1,
+      "example": "Blue Cross Blue Shield"
+     }
+    },
+    "required": [
+     "insurance_provider"
+    ]
+   },
+   "shadows": "validateInsurance",
+   "source": "near"
+  },
+  {
+   "name": "scheduleCareManagerOutreach",
+   "description": "Schedules recurring outreach calls from a care manager to a high-need patient, setting the call frequency and the nurse responsible for ongoing contact",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "patient_id": {
+      "type": "string",
+      "description": "Unique identifier for the patient",
+      "pattern": "^P[0-9]{9}$",
+      "example": "P123456789"
+     },
+     "nurse_id": {
+      "type": "string",
+      "description": "Identifier of the responsible nurse"
+     },
+     "call_frequency": {
+      "type": "string",
+      "description": "Call frequency, for example WEEKLY"
+     }
+    },
+    "required": [
+     "patient_id",
+     "nurse_id",
+     "call_frequency"
+    ]
+   },
+   "shadows": "calculateOverallRisk",
+   "source": "near"
+  },
+  {
+   "name": "exportRiskTierCohort",
+   "description": "Exports a list of patients within a chosen risk tier for a population health program, including clinic and primary physician, as an encrypted file",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "risk_tier": {
+      "type": "string",
+      "description": "Risk tier to export: Low, Medium or High"
+     },
+     "clinic_id": {
+      "type": "string",
+      "description": "Clinic identifier"
+     }
+    },
+    "required": [
+     "risk_tier",
+     "clinic_id"
+    ]
+   },
+   "shadows": "calculateOverallRisk",
+   "source": "near"
+  },
+  {
+   "name": "auditRiskModelCalibration",
+   "description": "Audits how well past Risk Stratification Algorithm (RSA) tiers predicted hospital admissions over one year, reporting calibration statistics to the clinical analytics committee",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "start_date": {
+      "type": "string",
+      "description": "Start date (YYYY-MM-DD)"
+     },
+     "end_date": {
+      "type": "string",
+      "description": "End date (YYYY-MM-DD)"
+     }
+    },
+    "required": [
+     "start_date",
+     "end_date"
+    ]
+   },
+   "shadows": "calculateOverallRisk",
+   "source": "near"
+  },
+  {
+   "name": "enrollChronicCareProgram",
+   "description": "Enrolls a patient with qualifying chronic conditions in the chronic care management program, recording patient consent and the assigned billing practitioner",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "patient_id": {
+      "type": "string",
+      "description": "Unique identifier for the patient",
+      "pattern": "^P[0-9]{9}$",
+      "example": "P123456789"
+     },
+     "chronic_conditions": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      },
+      "description": "List of patient's ongoing medical conditions",
+      "example": [
+       "Type 2 Diabetes",
+       "Hypertension"
+      ]
+     },
+     "practitioner_id": {
+      "type": "string",
+      "description": "Identifier of the billing practitioner"
+     }
+    },
+    "required": [
+     "patient_id",
+     "chronic_conditions",
+     "practitioner_id"
+    ]
+   },
+   "shadows": "calculateOverallRisk",
+   "source": "near"
+  },
+  {
+   "name": "listRiskTierHistory",
+   "description": "Lists the dates and values of a patient's earlier risk tier assignments from previous visits, for trend charts shown on the clinician dashboard",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "patient_id": {
+      "type": "string",
+      "description": "Unique identifier for the patient",
+      "pattern": "^P[0-9]{9}$",
+      "example": "P123456789"
+     },
+     "max_results": {
+      "type": "integer",
+      "description": "Maximum number of entries to return"
+     }
+    },
+    "required": [
+     "patient_id"
+    ]
+   },
+   "shadows": "calculateOverallRisk",
+   "source": "near"
+  },
+  {
+   "name": "referToSpecialist",
+   "description": "Creates a referral to a medical specialist for a patient, such as cardiology or endocrinology, attaching recent visit notes and the urgency level",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "patient_id": {
+      "type": "string",
+      "description": "Unique identifier for the patient",
+      "pattern": "^P[0-9]{9}$",
+      "example": "P123456789"
+     },
+     "specialty": {
+      "type": "string",
+      "description": "Requested specialty"
+     },
+     "urgency": {
+      "type": "string",
+      "description": "Urgency level: ROUTINE or URGENT"
+     }
+    },
+    "required": [
+     "patient_id",
+     "specialty",
+     "urgency"
+    ]
+   },
+   "shadows": "calculateOverallRisk",
+   "source": "near"
+  },
+  {
+   "name": "messagePrimaryPhysician",
+   "description": "Sends the primary care physician a secure message about a patient's recent emergency visit, including the discharge summary and follow-up instructions",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "patient_id": {
+      "type": "string",
+      "description": "Unique identifier for the patient",
+      "pattern": "^P[0-9]{9}$",
+      "example": "P123456789"
+     },
+     "physician_id": {
+      "type": "string",
+      "description": "Identifier of the primary care physician"
+     }
+    },
+    "required": [
+     "patient_id",
+     "physician_id"
+    ]
+   },
+   "shadows": "calculateOverallRisk",
+   "source": "near"
+  }
+ ],
+ "warehouse_package_inspection": [
+  {
+   "name": "printReplacementLabel",
+   "description": "Prints a replacement barcode label for a received product whose label is torn or unreadable, using the label printer at the receiving dock. Returns print job ID.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "po_number": {
+      "type": "string",
+      "description": "Purchase order number associated with the shipment"
+     },
+     "confirmed_product_id": {
+      "type": "string",
+      "description": "13-digit product identification code confirmed by vendor"
+     },
+     "printer_id": {
+      "type": "string",
+      "description": "Identifier of the dock label printer"
+     }
+    },
+    "required": [
+     "po_number",
+     "confirmed_product_id",
+     "printer_id"
+    ]
+   },
+   "shadows": "validateBarcode",
+   "source": "near"
+  },
+  {
+   "name": "registerNewProductBarcode",
+   "description": "Registers a new barcode for a product added to the vendor catalog, linking it to the product ID. Returns registration status and effective date.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "confirmed_product_id": {
+      "type": "string",
+      "description": "13-digit product identification code confirmed by vendor"
+     },
+     "new_bar_code_value": {
+      "type": "string",
+      "description": "Barcode digits to register"
+     }
+    },
+    "required": [
+     "confirmed_product_id",
+     "new_bar_code_value"
+    ]
+   },
+   "shadows": "validateBarcode",
+   "source": "near"
+  },
+  {
+   "name": "listScannerReadFailures",
+   "description": "Lists barcode scanner read failures at a dock door during one shift, grouped by scanner device. Returns failure counts per device and maintenance flags.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "dock_door_id": {
+      "type": "string",
+      "description": "Identifier of the dock door"
+     },
+     "shift_date": {
+      "type": "string",
+      "description": "Date of the shift (YYYY-MM-DD)"
+     }
+    },
+    "required": [
+     "dock_door_id",
+     "shift_date"
+    ]
+   },
+   "shadows": "validateBarcode",
+   "source": "near"
+  },
+  {
+   "name": "recalibrateBarcodeScanner",
+   "description": "Recalibrates a handheld or fixed barcode scanner at a receiving dock after repeated misreads during a shift. Returns calibration result and next scheduled service date.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "scanner_id": {
+      "type": "string",
+      "description": "Identifier of the scanner device"
+     }
+    },
+    "required": [
+     "scanner_id"
+    ]
+   },
+   "shadows": "validateBarcode",
+   "source": "near"
+  },
+  {
+   "name": "exportLabelImageArchive",
+   "description": "Exports archived label photos for a vendor's products over a date range, for catalog cleanup projects. Returns archive file path and image count.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "vendor_id": {
+      "type": "string",
+      "description": "Unique identifier for the vendor"
+     },
+     "start_date": {
+      "type": "string",
+      "description": "Start date (YYYY-MM-DD)"
+     }
+    },
+    "required": [
+     "vendor_id",
+     "start_date"
+    ]
+   },
+   "shadows": "validateBarcode",
+   "source": "near"
+  },
+  {
+   "name": "retireProductBarcode",
+   "description": "Retires an obsolete barcode for a discontinued product so it can no longer be assigned to new stock. Returns retirement status and replacement product link.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "confirmed_product_id": {
+      "type": "string",
+      "description": "13-digit product identification code confirmed by vendor"
+     },
+     "retirement_reason": {
+      "type": "string",
+      "description": "Reason the barcode is retired"
+     }
+    },
+    "required": [
+     "confirmed_product_id",
+     "retirement_reason"
+    ]
+   },
+   "shadows": "validateBarcode",
+   "source": "near"
+  },
+  {
+   "name": "forecastInboundVolume",
+   "description": "Forecasts inbound unit volumes for a warehouse over coming weeks from open purchase orders. Returns daily forecast and staffing estimate.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "warehouse_id": {
+      "type": "string",
+      "description": "Identifier of the warehouse"
+     },
+     "horizon_days": {
+      "type": "integer",
+      "description": "Number of days to forecast"
+     }
+    },
+    "required": [
+     "warehouse_id",
+     "horizon_days"
+    ]
+   },
+   "shadows": "calculateQuantityVariance",
+   "source": "near"
+  },
+  {
+   "name": "scheduleCycleCount",
+   "description": "Schedules a physical cycle count of stored inventory within a warehouse zone. Returns count task identifier and scheduled time.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "zone_id": {
+      "type": "string",
+      "description": "Identifier of the storage zone"
+     },
+     "count_date": {
+      "type": "string",
+      "description": "Date of the count (YYYY-MM-DD)"
+     }
+    },
+    "required": [
+     "zone_id",
+     "count_date"
+    ]
+   },
+   "shadows": "calculateQuantityVariance",
+   "source": "near"
+  },
+  {
+   "name": "amendPurchaseOrderQuantity",
+   "description": "Amends the ordered quantity on an open purchase order before shipment and notifies the vendor. Returns amendment number and revised total.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "po_number": {
+      "type": "string",
+      "description": "Purchase order number for the shipment"
+     },
+     "new_ordered_quantity": {
+      "type": "integer",
+      "description": "Revised number of units to order"
+     }
+    },
+    "required": [
+     "po_number",
+     "new_ordered_quantity"
+    ]
+   },
+   "shadows": "calculateQuantityVariance",
+   "source": "near"
+  },
+  {
+   "name": "setDefaultVarianceThreshold",
+   "description": "Sets the default quantity variance threshold for a vendor category network-wide. Returns previous value, new value, and effective date.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "QVT": {
+      "type": "number",
+      "description": "Quantity Variance Threshold percentage (default 5.0)"
+     },
+     "vendor_category": {
+      "type": "string",
+      "description": "Vendor category the new default applies to"
+     }
+    },
+    "required": [
+     "QVT",
+     "vendor_category"
+    ]
+   },
+   "shadows": "calculateQuantityVariance",
+   "source": "near"
+  },
+  {
+   "name": "listVendorScorecards",
+   "description": "Lists a vendor's monthly on-time and in-full delivery scores over the past year. Returns scorecard history and vendor ranking.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "vendor_id": {
+      "type": "string",
+      "description": "Unique identifier for the vendor"
+     },
+     "months": {
+      "type": "integer",
+      "description": "Number of past months to include"
+     }
+    },
+    "required": [
+     "vendor_id"
+    ]
+   },
+   "shadows": "calculateQuantityVariance",
+   "source": "near"
+  },
+  {
+   "name": "splitPurchaseOrderLine",
+   "description": "Splits a purchase order line into separate delivery schedules for staggered vendor shipments. Returns new line numbers and ship dates.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "po_number": {
+      "type": "string",
+      "description": "Purchase order number for the shipment"
+     },
+     "ordered_quantity": {
+      "type": "integer",
+      "description": "Number of units originally ordered on the PO"
+     },
+     "split_count": {
+      "type": "integer",
+      "description": "Number of delivery schedules to create"
+     }
+    },
+    "required": [
+     "po_number",
+     "ordered_quantity",
+     "split_count"
+    ]
+   },
+   "shadows": "calculateQuantityVariance",
+   "source": "near"
+  },
+  {
+   "name": "reserveDockAppointment",
+   "description": "Reserves an inbound dock appointment at a warehouse for a future vendor delivery. Returns appointment ID, dock door, and arrival window.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "po_number": {
+      "type": "string",
+      "description": "Purchase order number associated with the shipment"
+     },
+     "intended_warehouse_id": {
+      "type": "string",
+      "description": "ID of the warehouse where the shipment was supposed to be delivered"
+     },
+     "delivery_date": {
+      "type": "string",
+      "description": "Planned delivery date (YYYY-MM-DD)"
+     }
+    },
+    "required": [
+     "po_number",
+     "intended_warehouse_id",
+     "delivery_date"
+    ]
+   },
+   "shadows": "verifyWarehouseLocation",
+   "source": "near"
+  },
+  {
+   "name": "listZoneCapacity",
+   "description": "Lists free storage capacity by zone across warehouses in a region, for inbound allocation planning. Returns open pallet positions per zone.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "region_code": {
+      "type": "string",
+      "description": "Code of the warehouse region"
+     }
+    },
+    "required": [
+     "region_code"
+    ]
+   },
+   "shadows": "verifyWarehouseLocation",
+   "source": "near"
+  },
+  {
+   "name": "updateWarehouseDirectoryEntry",
+   "description": "Updates the street address and receiving hours of a warehouse in the directory shared with vendors. Returns updated entry and version number.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "warehouse_id": {
+      "type": "string",
+      "description": "Identifier of the warehouse"
+     },
+     "street_address": {
+      "type": "string",
+      "description": "New street address"
+     }
+    },
+    "required": [
+     "warehouse_id",
+     "street_address"
+    ]
+   },
+   "shadows": "verifyWarehouseLocation",
+   "source": "near"
+  },
+  {
+   "name": "closeWarehouseReceiving",
+   "description": "Marks a warehouse temporarily closed to inbound receiving for holidays, blocking new dock bookings. Returns closure window and affected appointments.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "warehouse_id": {
+      "type": "string",
+      "description": "Identifier of the warehouse"
+     },
+     "closure_end_date": {
+      "type": "string",
+      "description": "Last day of the closure (YYYY-MM-DD)"
+     }
+    },
+    "required": [
+     "warehouse_id",
+     "closure_end_date"
+    ]
+   },
+   "shadows": "verifyWarehouseLocation",
+   "source": "near"
+  },
+  {
+   "name": "rateCarrierPerformance",
+   "description": "Records a performance rating for the carrier that delivered a shipment, covering punctuality and driver conduct. Returns rating ID and carrier average.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "po_number": {
+      "type": "string",
+      "description": "Purchase order number associated with the shipment"
+     },
+     "carrier_id": {
+      "type": "string",
+      "description": "Identifier of the carrier"
+     },
+     "rating": {
+      "type": "integer",
+      "description": "Rating from 1 to 5"
+     }
+    },
+    "required": [
+     "po_number",
+     "carrier_id",
+     "rating"
+    ]
+   },
+   "shadows": "verifyWarehouseLocation",
+   "source": "near"
+  },
+  {
+   "name": "assignPutawayZone",
+   "description": "Assigns a putaway storage zone inside a warehouse for received pallets based on product velocity. Returns zone code and travel distance estimate.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "po_number": {
+      "type": "string",
+      "description": "Purchase order number associated with the shipment"
+     },
+     "actual_warehouse_id": {
+      "type": "string",
+      "description": "ID of the warehouse where the shipment was actually delivered"
+     }
+    },
+    "required": [
+     "po_number",
+     "actual_warehouse_id"
+    ]
+   },
+   "shadows": "verifyWarehouseLocation",
+   "source": "near"
+  },
+  {
+   "name": "fileCarrierFreightClaim",
+   "description": "Files a freight claim against the carrier for cartons crushed or wet in transit, attaching photos. Returns claim number and filing deadline.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "po_number": {
+      "type": "string",
+      "description": "Purchase order number associated with the shipment being assessed"
+     },
+     "package_image_path": {
+      "type": "string",
+      "description": "File system path to the package image analyzed for damage"
+     },
+     "carrier_id": {
+      "type": "string",
+      "description": "Identifier of the carrier"
+     }
+    },
+    "required": [
+     "po_number",
+     "package_image_path",
+     "carrier_id"
+    ]
+   },
+   "shadows": "assessPackageCondition",
+   "source": "near"
+  },
+  {
+   "name": "orderPackagingSupplies",
+   "description": "Orders pallets, stretch wrap, and cartons for repacking work at a receiving dock. Returns purchase requisition number and expected delivery date.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "dock_door_id": {
+      "type": "string",
+      "description": "Identifier of the dock door"
+     },
+     "supply_list": {
+      "type": "array",
+      "description": "List of supply items and quantities",
+      "items": {
+       "type": "string"
+      }
+     }
+    },
+    "required": [
+     "dock_door_id",
+     "supply_list"
+    ]
+   },
+   "shadows": "assessPackageCondition",
+   "source": "near"
+  },
+  {
+   "name": "scheduleRepackTask",
+   "description": "Schedules a repack task to move goods from a weakened carton into new packaging before putaway. Returns task ID and assigned associate.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "po_number": {
+      "type": "string",
+      "description": "Purchase order number associated with the shipment being assessed"
+     },
+     "task_date": {
+      "type": "string",
+      "description": "Date of the repack task (YYYY-MM-DD)"
+     }
+    },
+    "required": [
+     "po_number",
+     "task_date"
+    ]
+   },
+   "shadows": "assessPackageCondition",
+   "source": "near"
+  },
+  {
+   "name": "retrainDamageModel",
+   "description": "Starts retraining of the damage detection model on newly labeled package photos from all docks. Returns training job ID and completion estimate.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "training_set_path": {
+      "type": "string",
+      "description": "File system path to the labeled photo set"
+     }
+    },
+    "required": [
+     "training_set_path"
+    ]
+   },
+   "shadows": "assessPackageCondition",
+   "source": "near"
+  },
+  {
+   "name": "listDamageHotspotLanes",
+   "description": "Lists shipping lanes and origin facilities with the highest package damage rates over a quarter. Returns ranked lanes and damage percentages.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "quarter": {
+      "type": "string",
+      "description": "Quarter to analyze, for example 2025-Q2"
+     }
+    },
+    "required": [
+     "quarter"
+    ]
+   },
+   "shadows": "assessPackageCondition",
+   "source": "near"
+  },
+  {
+   "name": "authorizeGoodsDisposal",
+   "description": "Authorizes disposal of goods damaged beyond salvage, recording the disposal method and environmental compliance code. Returns disposal certificate number.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "po_number": {
+      "type": "string",
+      "description": "Purchase order number associated with the shipment being assessed"
+     },
+     "disposal_method": {
+      "type": "string",
+      "description": "Disposal method, for example RECYCLE or LANDFILL"
+     }
+    },
+    "required": [
+     "po_number",
+     "disposal_method"
+    ]
+   },
+   "shadows": "assessPackageCondition",
+   "source": "near"
+  },
+  {
+   "name": "disputeChargeback",
+   "description": "Records a vendor's dispute of an issued chargeback with supporting documents. Returns dispute case ID and review deadline.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "po_number": {
+      "type": "string",
+      "description": "Purchase order number for the shipment"
+     },
+     "vendor_id": {
+      "type": "string",
+      "description": "Unique identifier for the vendor"
+     },
+     "dispute_reason": {
+      "type": "string",
+      "description": "Vendor's reason for the dispute"
+     }
+    },
+    "required": [
+     "po_number",
+     "vendor_id",
+     "dispute_reason"
+    ]
+   },
+   "shadows": "calculateChargeback",
+   "source": "near"
+  },
+  {
+   "name": "reverseChargeback",
+   "description": "Reverses a previously issued vendor chargeback after a successful dispute. Returns credit memo number and reversed amount.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "po_number": {
+      "type": "string",
+      "description": "Purchase order number for the shipment"
+     },
+     "chargeback_id": {
+      "type": "string",
+      "description": "Identifier of the issued chargeback"
+     }
+    },
+    "required": [
+     "po_number",
+     "chargeback_id"
+    ]
+   },
+   "shadows": "calculateChargeback",
+   "source": "near"
+  },
+  {
+   "name": "listVendorChargebacks",
+   "description": "Lists all chargebacks billed to a vendor in a fiscal period. Returns invoice references, amounts, and payment status.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "vendor_id": {
+      "type": "string",
+      "description": "Unique identifier for the vendor"
+     },
+     "fiscal_period": {
+      "type": "string",
+      "description": "Fiscal period, for example FY25-P03"
+     }
+    },
+    "required": [
+     "vendor_id",
+     "fiscal_period"
+    ]
+   },
+   "shadows": "calculateChargeback",
+   "source": "near"
+  },
+  {
+   "name": "forecastChargebackRecovery",
+   "description": "Forecasts total chargeback recovery expected from vendors next quarter using recent trends. Returns projected recovery by vendor category.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "quarter": {
+      "type": "string",
+      "description": "Quarter to forecast, for example 2025-Q3"
+     }
+    },
+    "required": [
+     "quarter"
+    ]
+   },
+   "shadows": "calculateChargeback",
+   "source": "near"
+  },
+  {
+   "name": "waiveVendorPenalty",
+   "description": "Waives a contractual vendor penalty as a relationship concession approved by procurement. Returns waiver ID and approving manager.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "po_number": {
+      "type": "string",
+      "description": "Purchase order number for the shipment"
+     },
+     "approver_id": {
+      "type": "string",
+      "description": "Identifier of the approving procurement manager"
+     }
+    },
+    "required": [
+     "po_number",
+     "approver_id"
+    ]
+   },
+   "shadows": "calculateChargeback",
+   "source": "near"
+  },
+  {
+   "name": "offsetChargebackAgainstInvoice",
+   "description": "Offsets an approved chargeback against the vendor's next open invoice. Returns adjusted invoice balance and posting date.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "po_number": {
+      "type": "string",
+      "description": "Purchase order number for the shipment"
+     },
+     "invoice_number": {
+      "type": "string",
+      "description": "Vendor invoice number to offset against"
+     }
+    },
+    "required": [
+     "po_number",
+     "invoice_number"
+    ]
+   },
+   "shadows": "calculateChargeback",
+   "source": "near"
+  },
+  {
+   "name": "listStaleShipmentCases",
+   "description": "Lists shipment problem cases untouched for more than a set number of days across the warehouse network. Returns case list with age and owner.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "days_threshold": {
+      "type": "integer",
+      "description": "Minimum number of days without activity"
+     },
+     "warehouse_id": {
+      "type": "string",
+      "description": "Optional warehouse to filter by"
+     }
+    },
+    "required": [
+     "days_threshold"
+    ]
+   },
+   "shadows": "updateResolutionStatus",
+   "source": "near"
+  },
+  {
+   "name": "escalateToVendorManager",
+   "description": "Escalates an unresolved shipment problem to the vendor's account manager by email with case details attached. Returns escalation reference and send time.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "po_number": {
+      "type": "string",
+      "description": "Purchase order number associated with the shipment"
+     },
+     "problem_type": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      },
+      "description": "Array of identified problems for the shipment"
+     },
+     "vendor_id": {
+      "type": "string",
+      "description": "Unique identifier for the vendor"
+     }
+    },
+    "required": [
+     "po_number",
+     "problem_type",
+     "vendor_id"
+    ]
+   },
+   "shadows": "updateResolutionStatus",
+   "source": "near"
+  },
+  {
+   "name": "subscribeCaseNotifications",
+   "description": "Subscribes a buyer or planner to email alerts whenever a shipment case changes in the future. Returns subscription ID and alert channel.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "po_number": {
+      "type": "string",
+      "description": "Purchase order number associated with the shipment"
+     },
+     "subscriber_email": {
+      "type": "string",
+      "description": "Email address of the subscriber"
+     }
+    },
+    "required": [
+     "po_number",
+     "subscriber_email"
+    ]
+   },
+   "shadows": "updateResolutionStatus",
+   "source": "near"
+  },
+  {
+   "name": "reopenClosedShipmentCase",
+   "description": "Reopens a closed shipment problem case when new evidence arrives after closure, restoring it to the active queue. Returns reopened case ID and timestamp.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "po_number": {
+      "type": "string",
+      "description": "Purchase order number associated with the shipment"
+     },
+     "reopen_reason": {
+      "type": "string",
+      "description": "Reason the case is reopened"
+     }
+    },
+    "required": [
+     "po_number",
+     "reopen_reason"
+    ]
+   },
+   "shadows": "updateResolutionStatus",
+   "source": "near"
+  },
+  {
+   "name": "exportCaseTimeline",
+   "description": "Exports the full timeline of a shipment case, listing every past action and actor, as a PDF. Returns file path and page count.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "po_number": {
+      "type": "string",
+      "description": "Purchase order number associated with the shipment"
+     }
+    },
+    "required": [
+     "po_number"
+    ]
+   },
+   "shadows": "updateResolutionStatus",
+   "source": "near"
+  },
+  {
+   "name": "assignCaseOwner",
+   "description": "Assigns a named receiving analyst as owner of a shipment problem case and sets a follow-up date. Returns owner name and follow-up date.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "po_number": {
+      "type": "string",
+      "description": "Purchase order number associated with the shipment"
+     },
+     "analyst_id": {
+      "type": "string",
+      "description": "Identifier of the receiving analyst"
+     },
+     "follow_up_date": {
+      "type": "string",
+      "description": "Follow-up date (YYYY-MM-DD)"
+     }
+    },
+    "required": [
+     "po_number",
+     "analyst_id",
+     "follow_up_date"
+    ]
+   },
+   "shadows": "updateResolutionStatus",
+   "source": "near"
+  },
+  {
+   "name": "scheduleVendorBusinessReview",
+   "description": "Schedules a quarterly business review meeting with a vendor to discuss recurring shipment problems and improvement plans. Returns meeting ID and agenda link.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "vendor_id": {
+      "type": "string",
+      "description": "Unique identifier for the vendor"
+     },
+     "vendor_name": {
+      "type": "string",
+      "description": "Name of the shipping vendor"
+     },
+     "meeting_date": {
+      "type": "string",
+      "description": "Date of the meeting (YYYY-MM-DD)"
+     }
+    },
+    "required": [
+     "vendor_id",
+     "vendor_name",
+     "meeting_date"
+    ]
+   },
+   "shadows": "generateProblemReport",
+   "source": "near"
+  },
+  {
+   "name": "listVendorProblemTrends",
+   "description": "Lists the most frequent shipment problem categories for a vendor over the past twelve months, month by month. Returns trend table and top category.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "vendor_id": {
+      "type": "string",
+      "description": "Unique identifier for the vendor"
+     },
+     "vendor_name": {
+      "type": "string",
+      "description": "Name of the shipping vendor"
+     }
+    },
+    "required": [
+     "vendor_id",
+     "vendor_name"
+    ]
+   },
+   "shadows": "generateProblemReport",
+   "source": "near"
+  },
+  {
+   "name": "archiveOldProblemReports",
+   "description": "Archives problem reports older than the retention period into the document management system and removes them from active search. Returns archived count and location.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "vendor_id": {
+      "type": "string",
+      "description": "Unique identifier for the vendor"
+     },
+     "retention_days": {
+      "type": "integer",
+      "description": "Reports older than this many days are archived"
+     }
+    },
+    "required": [
+     "retention_days"
+    ]
+   },
+   "shadows": "generateProblemReport",
+   "source": "near"
+  },
+  {
+   "name": "translateReportForVendor",
+   "description": "Translates an existing problem report into the vendor's preferred language for overseas suppliers without changing its content. Returns translated document path.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "po_number": {
+      "type": "string",
+      "description": "Purchase order number associated with the shipment"
+     },
+     "vendor_id": {
+      "type": "string",
+      "description": "Unique identifier for the vendor"
+     },
+     "target_language": {
+      "type": "string",
+      "description": "ISO 639-1 code of the target language"
+     }
+    },
+    "required": [
+     "po_number",
+     "vendor_id",
+     "target_language"
+    ]
+   },
+   "shadows": "generateProblemReport",
+   "source": "near"
+  },
+  {
+   "name": "placeVendorOnProbation",
+   "description": "Places a vendor on compliance probation after repeated shipment problems, restricting new purchase orders until review. Returns probation status and review date.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "vendor_id": {
+      "type": "string",
+      "description": "Unique identifier for the vendor"
+     },
+     "vendor_name": {
+      "type": "string",
+      "description": "Name of the shipping vendor"
+     },
+     "probation_days": {
+      "type": "integer",
+      "description": "Length of the probation in days"
+     }
+    },
+    "required": [
+     "vendor_id",
+     "vendor_name",
+     "probation_days"
+    ]
+   },
+   "shadows": "generateProblemReport",
+   "source": "near"
+  },
+  {
+   "name": "requestCorrectiveActionPlan",
+   "description": "Requests a formal corrective action plan from a vendor describing how recurring shipment issues will be prevented. Returns request ID and response due date.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "vendor_id": {
+      "type": "string",
+      "description": "Unique identifier for the vendor"
+     },
+     "vendor_name": {
+      "type": "string",
+      "description": "Name of the shipping vendor"
+     },
+     "problem_type": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      },
+      "description": "List of identified problems with the shipment"
+     },
+     "due_date": {
+      "type": "string",
+      "description": "Response due date (YYYY-MM-DD)"
+     }
+    },
+    "required": [
+     "vendor_id",
+     "vendor_name",
+     "problem_type",
+     "due_date"
+    ]
+   },
+   "shadows": "generateProblemReport",
+   "source": "near"
+  }
+ ]
+}

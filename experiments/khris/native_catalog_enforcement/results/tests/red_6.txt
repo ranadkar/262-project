@@ -1,0 +1,23 @@
+................F.................................                       [100%]
+=================================== FAILURES ===================================
+_____________________ test_logging_mask_records_overrides ______________________
+
+tok = Qwen2Tokenizer(name_or_path='Qwen/Qwen3-4B-Instruct-2507', vocab_size=151643, model_max_length=1010000, padding_side='...e),
+	151668: AddedToken("</think>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=False),
+})
+
+    def test_logging_mask_records_overrides(tok):
+        """A1 measure: the mask logs every step where it replaced the unconstrained top token."""
+        import torch
+    
+        from engine import NameConstraint
+    
+        allowed = ["transfer_title", "login_user"]
+>       con = D.LoggingNameConstraint(tok, allowed)
+              ^^^^^^^^^^^^^^^^^^^^^^^
+E       AttributeError: module 'decoding' has no attribute 'LoggingNameConstraint'
+
+tests/test_decoding.py:74: AttributeError
+=========================== short test summary info ============================
+FAILED tests/test_decoding.py::test_logging_mask_records_overrides - Attribut...
+1 failed, 49 passed in 2.31s

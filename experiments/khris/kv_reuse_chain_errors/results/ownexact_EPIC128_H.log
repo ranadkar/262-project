@@ -1,0 +1,62 @@
+W1027 15:59:40.550000 55934 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights:   0%|          | 1/398 [00:00<04:54,  1.35it/s]Loading weights:  37%|███▋      | 146/398 [00:00<00:01, 225.87it/s]Loading weights:  54%|█████▍    | 215/398 [00:01<00:00, 221.74it/s]Loading weights:  66%|██████▌   | 262/398 [00:01<00:00, 223.55it/s]Loading weights:  75%|███████▌  | 300/398 [00:01<00:00, 210.00it/s]Loading weights:  83%|████████▎ | 331/398 [00:01<00:00, 222.45it/s]Loading weights:  91%|█████████ | 361/398 [00:01<00:00, 217.02it/s]Loading weights:  97%|█████████▋| 388/398 [00:02<00:00, 205.48it/s]Loading weights: 100%|██████████| 398/398 [00:02<00:00, 196.56it/s]
+EPIC128_H/exact aircraft_inspection a_00127: ok=False calls=5 blocked=0 50.17s total=50s
+EPIC128_H/exact aircraft_inspection a_00155: ok=False calls=6 blocked=0 52.74s total=103s
+EPIC128_H/exact aircraft_inspection a_00265: ok=False calls=6 blocked=0 63.05s total=166s
+EPIC128_H/exact aircraft_inspection a_00208: ok=True calls=7 blocked=0 55.44s total=221s
+EPIC128_H/exact aircraft_inspection a_00209: ok=False calls=6 blocked=0 55.59s total=277s
+EPIC128_H/exact aircraft_inspection a_00139: ok=False calls=6 blocked=0 55.26s total=332s
+EPIC128_H/exact aircraft_inspection a_00133: ok=False calls=6 blocked=0 51.59s total=384s
+EPIC128_H/exact aircraft_inspection a_00204: ok=True calls=7 blocked=0 50.95s total=435s
+EPIC128_H/exact aircraft_inspection a_00256: ok=True calls=5 blocked=0 44.93s total=480s
+EPIC128_H/exact aircraft_inspection a_00260: ok=False calls=7 blocked=0 53.47s total=533s
+EPIC128_H/exact aircraft_inspection a_00198: ok=True calls=7 blocked=0 51.12s total=584s
+EPIC128_H/exact aircraft_inspection a_00232: ok=True calls=7 blocked=0 51.44s total=636s
+EPIC128_H/exact content_flagging C123456908: ok=True calls=4 blocked=0 27.04s total=663s
+EPIC128_H/exact content_flagging C123456972: ok=True calls=4 blocked=0 26.57s total=689s
+EPIC128_H/exact content_flagging C123456983: ok=True calls=4 blocked=0 26.6s total=716s
+EPIC128_H/exact content_flagging C123456799: ok=True calls=4 blocked=0 26.56s total=743s
+EPIC128_H/exact content_flagging C123456858: ok=True calls=4 blocked=0 26.5s total=769s
+EPIC128_H/exact content_flagging C123456818: ok=True calls=4 blocked=0 26.56s total=796s
+EPIC128_H/exact content_flagging C123456808: ok=True calls=4 blocked=0 26.67s total=822s
+EPIC128_H/exact content_flagging C123456897: ok=True calls=4 blocked=0 26.43s total=849s
+EPIC128_H/exact content_flagging C123456855: ok=True calls=4 blocked=0 26.49s total=875s
+EPIC128_H/exact content_flagging C123456862: ok=True calls=4 blocked=0 26.4s total=902s
+EPIC128_H/exact content_flagging C123456794: ok=True calls=4 blocked=0 26.52s total=928s
+EPIC128_H/exact content_flagging C123456845: ok=True calls=4 blocked=0 26.27s total=954s
+EPIC128_H/exact customer_service BCD-89012: ok=True calls=5 blocked=0 21.0s total=975s
+EPIC128_H/exact customer_service OPQ-56789: ok=True calls=10 blocked=0 58.8s total=1034s
+EPIC128_H/exact customer_service TUV-01234: ok=False calls=11 blocked=0 85.91s total=1120s
+EPIC128_H/exact customer_service KLM-90123: ok=True calls=2 blocked=0 6.04s total=1126s
+EPIC128_H/exact customer_service KLM-56802: ok=True calls=10 blocked=0 65.92s total=1192s
+EPIC128_H/exact customer_service BCD-90130: ok=True calls=10 blocked=0 61.15s total=1253s
+EPIC128_H/exact customer_service PQR-56789: ok=True calls=5 blocked=0 20.8s total=1274s
+EPIC128_H/exact customer_service JKL-23457: ok=True calls=7 blocked=0 39.99s total=1314s
+EPIC128_H/exact customer_service WXY--12345: ok=True calls=1 blocked=0 2.63s total=1317s
+EPIC128_H/exact customer_service IJK-89012: ok=False calls=11 blocked=2 82.17s total=1399s
+EPIC128_H/exact customer_service IJK-23456: ok=True calls=7 blocked=0 40.03s total=1439s
+EPIC128_H/exact customer_service IJK-90127: ok=True calls=12 blocked=1 86.43s total=1525s
+EPIC128_H/exact patient_intake P100012: ok=True calls=4 blocked=0 29.3s total=1555s
+EPIC128_H/exact patient_intake P100066: ok=True calls=5 blocked=0 36.35s total=1591s
+EPIC128_H/exact patient_intake P100029: ok=True calls=5 blocked=0 37.04s total=1628s
+EPIC128_H/exact patient_intake P100070: ok=True calls=4 blocked=0 29.08s total=1657s
+EPIC128_H/exact patient_intake P100010: ok=True calls=5 blocked=0 36.85s total=1694s
+EPIC128_H/exact patient_intake P100068: ok=True calls=5 blocked=0 36.97s total=1731s
+EPIC128_H/exact patient_intake P100006: ok=True calls=4 blocked=0 29.75s total=1761s
+EPIC128_H/exact patient_intake P100076: ok=True calls=4 blocked=0 29.17s total=1790s
+EPIC128_H/exact patient_intake P100041: ok=True calls=4 blocked=0 29.91s total=1820s
+EPIC128_H/exact patient_intake P100046: ok=True calls=6 blocked=0 39.26s total=1859s
+EPIC128_H/exact patient_intake P100017: ok=True calls=4 blocked=0 29.6s total=1889s
+EPIC128_H/exact patient_intake P100057: ok=True calls=4 blocked=0 29.56s total=1918s
+EPIC128_H/exact warehouse_package_inspection PO987654435: ok=True calls=9 blocked=0 49.91s total=1968s
+EPIC128_H/exact warehouse_package_inspection PO987654494: ok=True calls=3 blocked=0 18.58s total=1987s
+EPIC128_H/exact warehouse_package_inspection PO987654326: ok=True calls=4 blocked=0 25.06s total=2012s
+EPIC128_H/exact warehouse_package_inspection PO987654447: ok=True calls=8 blocked=0 34.97s total=2047s
+EPIC128_H/exact warehouse_package_inspection PO987654438: ok=True calls=9 blocked=0 38.95s total=2086s
+EPIC128_H/exact warehouse_package_inspection PO987654394: ok=True calls=8 blocked=0 33.39s total=2119s
+EPIC128_H/exact warehouse_package_inspection PO987654461: ok=True calls=9 blocked=0 38.4s total=2157s
+EPIC128_H/exact warehouse_package_inspection PO987654419: ok=True calls=8 blocked=0 35.25s total=2193s
+EPIC128_H/exact warehouse_package_inspection PO987654493: ok=True calls=8 blocked=0 33.52s total=2226s
+EPIC128_H/exact warehouse_package_inspection PO987654417: ok=True calls=4 blocked=0 25.06s total=2251s
+EPIC128_H/exact warehouse_package_inspection PO987654490: ok=True calls=8 blocked=0 35.22s total=2286s
+EPIC128_H/exact warehouse_package_inspection PO987654418: ok=True calls=9 blocked=0 36.59s total=2323s

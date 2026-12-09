@@ -1,0 +1,57 @@
+{
+ "experiment": "P1",
+ "status": "done",
+ "updated_at": "2026-11-16",
+ "question": "Is tool-call (CPU) time the bottleneck, is there parallel slack in the tool calls of the KV4/KV5 episodes, and do the contracts allow using it?",
+ "method": "No model inference. 18 logged cells (1,080 episodes; 14 cells originally, 4 added by amendment A1) replayed through the vendored ACORN with a stub that returns the logged turns; batches classified with ACORN's verify_batch plus a name-based data-flow graph; scripted schedulers (SEQ, PAR, PAR-C) on the reference calls of the two 60/60 STABLE cells; a time model with injected uniform tool latency on top of KV4's L40S vLLM times.",
+ "agent": "ACORN 416bf99, ContrAgent e517b35, unmodified (vendor/, copied from KV5)",
+ "gates": {
+  "G1_replay_identity": "PASS, 1080 of 1080 episodes (840 of 840 before A1; 240 of 240 added)",
+  "G1b_classification_commits_nothing": "PASS, 1080 of 1080",
+  "G2_oracle_validity": "PASS, 120 episodes x 3 policies, batched policies in 4 execution orders"
+ },
+ "results": {
+  "cpu_ms_per_call_mac": {"controller": "0.41-0.50", "simulated_tool": "0.002"},
+  "calls_per_turn": {"4b_STABLE": 1.76, "8b_STABLE": 1.55, "4b_STEP_M": 1.33, "8b_STEP_M": 1.33},
+  "parallel_safe_batches": {
+   "STEP_STEP_M_STABLE_4b_and_8b": "313 of 313",
+   "HINT": "27 of 28 (4B), 35 of 35 (8B)",
+   "FULLINV": "34 of 60 (4B), 28 of 50 (8B)"
+  },
+  "reversal_check": "ten distinct cells: 374 order-free clean batches reversed with identical downstream; 0 disagreements; 43 non-order-free batches diverged; 6 untested. All 18 cells incl. repeats: 688 / 0 / 85 / 12",
+  "oracle_rounds": {"calls_mean": 6.63, "maximal_batch_rounds_mean": 4.48, "data_depth_mean": 3.75,
+                    "calls_per_round_median_by_domain": {"aircraft": 2.0, "patient": 1.75, "warehouse": 1.6, "content": 1.25, "customer": 1.0}},
+  "contract_vs_data_flow": "contract-only rounds equal contract+data rounds in 60 of 60; contracts stricter than name-based data flow in 22 of 60 (customer 10, warehouse 12)",
+  "time_model_median_speedup": {
+   "4b_STABLE_own_batches": {"0.005": 1.001, "0.1": 1.019, "1.0": 1.122, "5.0": 1.235},
+   "4b_STABLE_oracle": {"0.005": 1.002, "0.1": 1.030, "1.0": 1.214, "5.0": 1.445},
+   "8b_STABLE_own_batches": {"0.005": 1.001, "0.1": 1.010, "1.0": 1.073, "5.0": 1.168},
+   "8b_STABLE_oracle": {"0.005": 1.001, "0.1": 1.025, "1.0": 1.188, "5.0": 1.428}
+  },
+  "breakeven_tool_latency_s": {"4b_STEP_M": 0.93, "4b_STABLE": 1.00, "8b_STEP_M": 1.42, "8b_STABLE": 1.53},
+  "reading_rule": "not met (thresholds 1.25 for own batches and 1.5 in 3 of 5 domains for the oracle, both at 1 s): parallel execution is not worth a real run on this benchmark"
+ },
+ "predictions": {
+  "P1_no_change_at_5ms": "held (max 1.002)",
+  "P2_oracle_slack_by_domain": "3 of 5 in range (patient 1.75 and content 1.25 below the predicted range)",
+  "P3_par_equals_max": "held 60 of 60; the attached gloss 'contracts add no ordering beyond data flow' is wrong (22 of 60)",
+  "P4_later_calls_blocked_more": "not held in general; holds for STABLE (0% -> 43% in 4B, 0% -> 28% in 8B)",
+  "P5_no_order_free_batch_diverges": "held (0 of 374)"
+ },
+ "posthoc_labelled": [
+  "README result 6 / tables 'Post-hoc': in STABLE every blocked call (76 in 4B, 37 in 8B) is a later call repeating a tool already called in the turn, after the per-turn name mask overrode the model's token; 18.4% (4B) and 9.2% (8B) of output characters",
+  "the per-reason breakdown of blocked calls"
+ ],
+ "amendment_A1": {
+  "date": "2026-11-16",
+  "what": "KV5's four 8B fast-forward-off cells added as inputs (REQUEST.md section 9, written before they were replayed); replayed with replay.py --cell so the 14 earlier replay files are byte-identical",
+  "result": "no earlier number changed (Parts A and B of the 14 cells, Part C, Part D, predictions 1-3 and 5, reading rule identical to results/v1_14cells/summary.json). The new cells repeat the 8B fast-forward-on decisions: parallel-safe batches 48 of 48 (STEP), 48 of 48 (STEP_M), 62 of 62 (STABLE), 28 of 50 (FULLINV); 37 forced duplicates in STABLE (7.3% of output characters, lower because the model's own report adds output); one more LLM turn per episode (STABLE 4.07 -> 5.07) for the same 6.63 calls and 5.03 rounds",
+  "archive": "results/v1_14cells/"
+ },
+ "also_found": "FULLINV (full list, no mask): inputs produced by a call earlier in the same turn were guessed, wrong in 13 of 23 (4B) and 25 of 36 (8B); the contracts do not check argument values against producer outputs",
+ "limits": ["time model, nothing executed concurrently", "Parts C and D use the fast-forward-on STABLE cells only (no vLLM latency log for fast-forward-off cells)", "uniform latency, one stream", "name-based data-flow graph", "simulated lookup tools ignore dependent inputs", "ten distinct arm x model cells (the 4B and 8B ff-off cells and the mps/cuda STEP_M pair repeat decisions)"],
+ "unit_tests": "26 passed",
+ "note_on_checksums": "results/replay/*.jsonl and results/summary.json hold wall-clock timers (B4), so their checksums change on a rerun; every other number is deterministic",
+ "report": "README.md (no PDF)",
+ "source_frozen": false
+}

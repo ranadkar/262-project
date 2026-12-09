@@ -1,0 +1,4 @@
+{"ts": "2026-12-08T21:59:39.005009+00:00", "event": "adopt", "id": "<instance-id>", "type": "g6e.xlarge", "spot": false}
+{"ts": "2026-12-08T21:59:44.664027+00:00", "event": "adopt", "id": "<instance-id>", "type": "t3.large", "spot": false}
+{"ts": "2026-12-08T21:59:45+00:00", "event": "start", "id": "<instance-id>", "type": "g6e.xlarge", "spot": false}
+{"ts": "2026-12-09T00:30:22.936803+00:00", "event": "stop", "id": "<instance-id>", "type": "g6e.xlarge", "spot": false}

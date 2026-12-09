@@ -1,0 +1,12 @@
+G2 PASS: 970 runs (97 episodes x 5 arms x 2 catalogs), 0 failures, 157 s
+   NONE   native S=True  97  S=False   0
+   NONE   pooled S=True  97  S=False   0
+   BLOCK  native S=True  97  S=False   0
+   BLOCK  pooled S=True  97  S=False   0
+   STEP   native S=True  97  S=False   0
+   STEP   pooled S=True  97  S=False   0
+   STABLE native S=True  97  S=False   0
+   STABLE pooled S=True  97  S=False   0
+   APPEND native S=True  97  S=False   0
+   APPEND pooled S=True  97  S=False   0
+G5 PASS: 0 violations; STEP opening steps tested: {'NONE/native': 0, 'BLOCK/native': 0, 'STEP/native': 74, 'STABLE/native': 0, 'APPEND_messages/native': 74, 'APPEND/native': 0, 'NONE/pooled': 0, 'BLOCK/pooled': 0, 'STEP/pooled': 74, 'STABLE/pooled': 0, 'APPEND_messages/pooled': 74, 'APPEND/pooled': 0}

@@ -1,0 +1,26 @@
+{
+ "experiment": "RV2",
+ "status": "done",
+ "updated_at": "2026-12-07",
+ "question": "Three cost figures for the class project from existing logs: where the time goes (A), cost of refused calls (B), output tokens fixable by a grammar (C).",
+ "method": "No inference. Raw logs of KV4 (26 cells), KV6 (15), KV7 (8), KV8 (12) read only; ratio-of-sums shares with episode bootstrap (B=5000, seed 20261207); Figure C re-tokenizes KV4 turns.",
+ "amendments": ["A1 (2026-12-07): G1 references for KV7/KV8 from summary.json, KV6 range 4B only, KV4 82-86 over far+near; 8B Figure C rows with the 4B tokenizer"],
+ "gates": {"original": "G1 280/284 FAIL, G2 126/126, G3 pass (results/gates.*)",
+           "A1": "G1 284/284, G2 126/126, G3 pass, 140 files (results/gates_A1.*)",
+           "G4": "pass, max 9.4% of decisions (4b STABLE native), at most 0.22% of tokens",
+           "tok8b_roundtrip": "498/498 prompts identical, 1,290,567 tokens"},
+ "results": {
+  "A_four_native_kv4_cells": {"decode_pct": "90.5-95.6", "prefill_pct": "4.3-9.4", "residual_pct": "0.11-0.13", "residual_ms_per_exec_call": "4.8-6.0"},
+  "B_refused_share_of_generation_time_pct": {"KV7": {"P_BARE": 19.0, "P_GUIDE": 14.0, "P_HIDE": 11.6, "P_MASK": 0.8, "P_APPEND": 2.3, "BASE": 5.7, "HINT": 3.3},
+     "KV8_unhinted": {"P_BARE": 15.2, "P_GUIDE": 10.5, "P_HIDE": 8.2, "P_MASK": 0.4, "P_APPEND": 1.6, "BASE": 4.7},
+     "KV8_hinted": {"HINT": 2.4, "H_BARE": 5.1, "H_GUIDE": 4.0, "H_HIDE": 2.1, "H_MASK": 2.2, "H_APPEND": 4.7},
+     "KV6_4b_native": {"BLOCK": 4.8, "STEP": 5.4, "STABLE": 3.5, "APPEND": 2.9},
+     "KV6_8b_native": {"BLOCK": 13.3, "STEP": 16.3, "STABLE": 8.8, "APPEND": 9.5},
+     "KV6_4b_pooled": {"BLOCK": 5.9, "STEP": 8.4, "STABLE": 3.2, "APPEND": 3.9}},
+  "C_four_native_kv4_cells_pct": {"S1_wrapper_keys": "40.1-52.7", "S2_wrapper_names_keys": "43.9-57.7"}
+ },
+ "quoted_numbers": {"A_shares": "reproduced", "A_under_5ms_per_call": "changed: 1 of 4 cells under 5 ms (4.8, 5.3, 5.4, 6.0)",
+   "B_read_only_check": "13 of 17 reproduced at 0.1 pp; KV8 P_HIDE 8.4 -> 8.15 (earlier value = secondary definition 8.42); 3 others within 0.06 pp",
+   "C_40_58": "not reproduced: S2 43.9-57.7, S1 40.1-52.7"},
+ "source_readme_discrepancies": ["KV7 NONE computed 5,606 vs 5,605.45", "KV8 H_GUIDE computed 5,853 vs 5,852.46", "KV6 5.5k-5.6k holds for 4B only", "KV4 82-86 includes near cells"]
+}

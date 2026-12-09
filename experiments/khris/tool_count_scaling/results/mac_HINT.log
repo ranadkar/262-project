@@ -1,0 +1,62 @@
+W1102 00:35:36.495000 93808 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights:   0%|          | 1/398 [00:00<04:56,  1.34it/s]Loading weights:  37%|███▋      | 146/398 [00:00<00:01, 219.23it/s]Loading weights:  52%|█████▏    | 207/398 [00:01<00:00, 222.37it/s]Loading weights:  63%|██████▎   | 251/398 [00:01<00:00, 220.20it/s]Loading weights:  72%|███████▏  | 286/398 [00:01<00:00, 221.43it/s]Loading weights:  80%|███████▉  | 317/398 [00:01<00:00, 214.67it/s]Loading weights:  86%|████████▋ | 344/398 [00:01<00:00, 201.51it/s]Loading weights:  92%|█████████▏| 368/398 [00:01<00:00, 205.86it/s]Loading weights:  98%|█████████▊| 391/398 [00:02<00:00, 209.19it/s]Loading weights: 100%|██████████| 398/398 [00:02<00:00, 194.05it/s]
+4b_HINT_native_na_mps aircraft_inspection a_00127: ok=True calls=6 unknown=0 61.86s total=62s
+4b_HINT_native_na_mps aircraft_inspection a_00155: ok=True calls=6 unknown=0 58.03s total=120s
+4b_HINT_native_na_mps aircraft_inspection a_00265: ok=True calls=6 unknown=0 58.17s total=178s
+4b_HINT_native_na_mps aircraft_inspection a_00208: ok=True calls=5 unknown=0 50.85s total=229s
+4b_HINT_native_na_mps aircraft_inspection a_00209: ok=True calls=6 unknown=0 58.07s total=287s
+4b_HINT_native_na_mps aircraft_inspection a_00139: ok=False calls=5 unknown=0 66.34s total=353s
+4b_HINT_native_na_mps aircraft_inspection a_00133: ok=True calls=6 unknown=0 59.57s total=413s
+4b_HINT_native_na_mps aircraft_inspection a_00204: ok=True calls=5 unknown=0 50.77s total=464s
+4b_HINT_native_na_mps aircraft_inspection a_00256: ok=True calls=5 unknown=0 51.24s total=515s
+4b_HINT_native_na_mps aircraft_inspection a_00260: ok=True calls=5 unknown=0 51.32s total=566s
+4b_HINT_native_na_mps aircraft_inspection a_00198: ok=True calls=5 unknown=0 50.98s total=617s
+4b_HINT_native_na_mps aircraft_inspection a_00232: ok=True calls=3 unknown=0 44.55s total=662s
+4b_HINT_native_na_mps content_flagging C123456908: ok=True calls=4 unknown=0 27.21s total=689s
+4b_HINT_native_na_mps content_flagging C123456972: ok=True calls=4 unknown=0 26.54s total=716s
+4b_HINT_native_na_mps content_flagging C123456983: ok=True calls=4 unknown=0 26.3s total=742s
+4b_HINT_native_na_mps content_flagging C123456799: ok=True calls=4 unknown=0 26.38s total=768s
+4b_HINT_native_na_mps content_flagging C123456858: ok=True calls=4 unknown=0 26.11s total=794s
+4b_HINT_native_na_mps content_flagging C123456818: ok=True calls=4 unknown=0 26.16s total=821s
+4b_HINT_native_na_mps content_flagging C123456808: ok=True calls=4 unknown=0 26.37s total=847s
+4b_HINT_native_na_mps content_flagging C123456897: ok=True calls=4 unknown=0 26.15s total=873s
+4b_HINT_native_na_mps content_flagging C123456855: ok=True calls=4 unknown=0 26.0s total=899s
+4b_HINT_native_na_mps content_flagging C123456862: ok=True calls=4 unknown=0 26.15s total=925s
+4b_HINT_native_na_mps content_flagging C123456794: ok=True calls=4 unknown=0 26.2s total=951s
+4b_HINT_native_na_mps content_flagging C123456845: ok=True calls=4 unknown=0 25.9s total=977s
+4b_HINT_native_na_mps customer_service BCD-89012: ok=True calls=5 unknown=0 22.37s total=1000s
+4b_HINT_native_na_mps customer_service OPQ-56789: ok=True calls=5 unknown=0 20.77s total=1020s
+4b_HINT_native_na_mps customer_service TUV-01234: ok=False calls=10 unknown=0 92.08s total=1113s
+4b_HINT_native_na_mps customer_service KLM-90123: ok=True calls=2 unknown=0 6.54s total=1119s
+4b_HINT_native_na_mps customer_service KLM-56802: ok=True calls=5 unknown=0 20.44s total=1139s
+4b_HINT_native_na_mps customer_service BCD-90130: ok=False calls=10 unknown=0 91.89s total=1231s
+4b_HINT_native_na_mps customer_service PQR-56789: ok=True calls=5 unknown=0 21.65s total=1253s
+4b_HINT_native_na_mps customer_service JKL-23457: ok=True calls=5 unknown=0 21.71s total=1275s
+4b_HINT_native_na_mps customer_service WXY--12345: ok=True calls=1 unknown=0 3.04s total=1278s
+4b_HINT_native_na_mps customer_service IJK-89012: ok=True calls=5 unknown=0 20.47s total=1298s
+4b_HINT_native_na_mps customer_service IJK-23456: ok=True calls=5 unknown=0 21.73s total=1320s
+4b_HINT_native_na_mps customer_service IJK-90127: ok=False calls=10 unknown=0 91.37s total=1411s
+4b_HINT_native_na_mps patient_intake P100012: ok=True calls=6 unknown=0 38.84s total=1450s
+4b_HINT_native_na_mps patient_intake P100066: ok=True calls=6 unknown=0 38.64s total=1489s
+4b_HINT_native_na_mps patient_intake P100029: ok=True calls=6 unknown=0 39.26s total=1528s
+4b_HINT_native_na_mps patient_intake P100070: ok=True calls=4 unknown=0 35.34s total=1563s
+4b_HINT_native_na_mps patient_intake P100010: ok=True calls=6 unknown=0 38.8s total=1602s
+4b_HINT_native_na_mps patient_intake P100068: ok=True calls=6 unknown=0 39.25s total=1642s
+4b_HINT_native_na_mps patient_intake P100006: ok=True calls=4 unknown=0 36.14s total=1678s
+4b_HINT_native_na_mps patient_intake P100076: ok=True calls=6 unknown=0 38.29s total=1716s
+4b_HINT_native_na_mps patient_intake P100041: ok=True calls=6 unknown=0 39.27s total=1755s
+4b_HINT_native_na_mps patient_intake P100046: ok=True calls=6 unknown=0 38.06s total=1793s
+4b_HINT_native_na_mps patient_intake P100017: ok=True calls=6 unknown=0 39.07s total=1832s
+4b_HINT_native_na_mps patient_intake P100057: ok=True calls=4 unknown=0 35.8s total=1868s
+4b_HINT_native_na_mps warehouse_package_inspection PO987654435: ok=True calls=7 unknown=0 37.76s total=1906s
+4b_HINT_native_na_mps warehouse_package_inspection PO987654494: ok=True calls=6 unknown=0 43.35s total=1949s
+4b_HINT_native_na_mps warehouse_package_inspection PO987654326: ok=True calls=6 unknown=0 41.88s total=1991s
+4b_HINT_native_na_mps warehouse_package_inspection PO987654447: ok=True calls=7 unknown=0 37.89s total=2029s
+4b_HINT_native_na_mps warehouse_package_inspection PO987654438: ok=True calls=7 unknown=0 37.3s total=2066s
+4b_HINT_native_na_mps warehouse_package_inspection PO987654394: ok=True calls=7 unknown=0 36.59s total=2103s
+4b_HINT_native_na_mps warehouse_package_inspection PO987654461: ok=True calls=7 unknown=0 37.31s total=2140s
+4b_HINT_native_na_mps warehouse_package_inspection PO987654419: ok=True calls=7 unknown=0 38.2s total=2178s
+4b_HINT_native_na_mps warehouse_package_inspection PO987654493: ok=True calls=7 unknown=0 36.59s total=2215s
+4b_HINT_native_na_mps warehouse_package_inspection PO987654417: ok=True calls=6 unknown=0 48.79s total=2264s
+4b_HINT_native_na_mps warehouse_package_inspection PO987654490: ok=True calls=7 unknown=0 39.25s total=2303s
+4b_HINT_native_na_mps warehouse_package_inspection PO987654418: ok=True calls=7 unknown=0 37.23s total=2340s

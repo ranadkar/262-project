@@ -1,0 +1,33 @@
+quote,source,quoted,mine,reproduced
+decode share %,"AGENTS.md (2026-11-15), four native KV4 CUDA cells",90–96,90.49–95.58,True
+prefill share %,"AGENTS.md (2026-11-15), four native KV4 CUDA cells",4–9,4.29–9.40,True
+residual share % (tools + controller + Python),AGENTS.md,0.1,0.113–0.133,True
+residual per executed call < 5 ms,AGENTS.md,under 5 ms per call,"5.28, 5.42, 4.79, 6.00",False
+decode share %,read-only check (week of 2026-11-30),90.5–95.6,90.486–95.579,True
+prefill share %,read-only check (week of 2026-11-30),4.3–9.4,4.294–9.402,True
+residual share %,read-only check (week of 2026-11-30),0.11–0.13,0.113–0.133,True
+residual ms per executed call,read-only check (week of 2026-11-30),4.5–5.5,4.790–6.003,False
+"refused share of generation time, KV7 4b native P_BARE",read-only check (definition unknown),19.0,19.00 (secondary 19.00),True
+"refused share of generation time, KV7 4b native P_GUIDE",read-only check (definition unknown),14.0,14.00 (secondary 14.00),True
+"refused share of generation time, KV7 4b native P_HIDE",read-only check (definition unknown),11.5,11.55 (secondary 11.55),False
+"refused share of generation time, KV7 4b native P_MASK",read-only check (definition unknown),0.8,0.79 (secondary 0.79),True
+"refused share of generation time, KV7 4b native BASE",read-only check (definition unknown),5.7,5.73 (secondary 5.73),True
+"refused share of generation time, KV8 4b native P_BARE",read-only check (definition unknown),15.2,15.18 (secondary 15.18),True
+"refused share of generation time, KV8 4b native P_GUIDE",read-only check (definition unknown),10.5,10.52 (secondary 10.52),True
+"refused share of generation time, KV8 4b native P_HIDE",read-only check (definition unknown),8.4,8.15 (secondary 8.42),False
+"refused share of generation time, KV8 4b native P_MASK",read-only check (definition unknown),0.4,0.41 (secondary 0.41),True
+"refused share of generation time, KV6 4b native BLOCK",read-only check (definition unknown),4.8,4.79 (secondary 4.79),True
+"refused share of generation time, KV6 4b native STEP",read-only check (definition unknown),5.4,5.39 (secondary 5.39),True
+"refused share of generation time, KV6 4b native STABLE",read-only check (definition unknown),3.5,3.53 (secondary 3.53),True
+"refused share of generation time, KV6 4b native APPEND",read-only check (definition unknown),2.9,2.92 (secondary 2.92),True
+"refused share of generation time, KV6 8b native BLOCK",read-only check (definition unknown),13.2,13.25 (secondary 13.25),False
+"refused share of generation time, KV6 8b native STEP",read-only check (definition unknown),16.2,16.26 (secondary 16.26),False
+"refused share of generation time, KV6 8b native STABLE",read-only check (definition unknown),8.8,8.78 (secondary 8.78),True
+"refused share of generation time, KV6 8b native APPEND",read-only check (definition unknown),9.5,9.51 (secondary 9.51),True
+"refused share of generation time, KV8 hinted arms (range)",read-only check,2.1–5.1,2.12–5.05,True
+S1_wrapper_keys % of output tokens over 4 of the 4 native cells,AGENTS.md (2026-11-15),40–58,40.1–52.7,False
+S1_wrapper_keys_majority % of output tokens over 4 of the 4 native cells,AGENTS.md (2026-11-15),40–58,40.6–53.4,False
+S1_wrapper_keys_no_eot % of output tokens over 4 of the 4 native cells,AGENTS.md (2026-11-15),40–58,40.5–53.2,False
+S2_wrapper_names_keys % of output tokens over 4 of the 4 native cells,AGENTS.md (2026-11-15),40–58,43.9–57.7,False
+S2_wrapper_names_keys_majority % of output tokens over 4 of the 4 native cells,AGENTS.md (2026-11-15),40–58,44.5–58.4,False
+S2_wrapper_names_keys_no_eot % of output tokens over 4 of the 4 native cells,AGENTS.md (2026-11-15),40–58,44.4–58.3,False

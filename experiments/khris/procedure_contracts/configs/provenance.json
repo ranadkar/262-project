@@ -1,0 +1,86 @@
+{
+ "written": "2026-11-24",
+ "note": "Copied from KV6 unmodified; KV6 is read-only for KV7.",
+ "scripts": {
+  "scripts/arms.py": {
+   "source": "<capstone>/Experiments/KV6_native_catalog/scripts/arms.py",
+   "sha256": "25f673c672e9c7f22a6152bd40695e6bdf727989013a233e6a72b7f92dea403c",
+   "copy_sha256": "25f673c672e9c7f22a6152bd40695e6bdf727989013a233e6a72b7f92dea403c",
+   "identical": true
+  },
+  "scripts/catalog.py": {
+   "source": "<capstone>/Experiments/KV6_native_catalog/scripts/catalog.py",
+   "sha256": "8063e221141d23d448ec8a910271344b123b86e7f94768b8b2457359a9926779",
+   "copy_sha256": "8063e221141d23d448ec8a910271344b123b86e7f94768b8b2457359a9926779",
+   "identical": true
+  },
+  "scripts/common.py": {
+   "source": "<capstone>/Experiments/KV6_native_catalog/scripts/common.py",
+   "sha256": "5a7971cfeedcc9558042bfbcee2f653aa80f81c07b234fcbfd61c1625e9111fb",
+   "copy_sha256": "5a7971cfeedcc9558042bfbcee2f653aa80f81c07b234fcbfd61c1625e9111fb",
+   "identical": true
+  },
+  "scripts/decoding.py": {
+   "source": "<capstone>/Experiments/KV6_native_catalog/scripts/decoding.py",
+   "sha256": "ba10873eb9cf3cb282563d9457cf8b409e3309c71bfb5360335849fa8e5f50da",
+   "copy_sha256": "ba10873eb9cf3cb282563d9457cf8b409e3309c71bfb5360335849fa8e5f50da",
+   "identical": true
+  },
+  "scripts/engine.py": {
+   "source": "<capstone>/Experiments/KV6_native_catalog/scripts/engine.py",
+   "sha256": "ecb6689563bf70459c844729ba9bdc9545024407d269ada9b79a73fe6cce35ae",
+   "copy_sha256": "ecb6689563bf70459c844729ba9bdc9545024407d269ada9b79a73fe6cce35ae",
+   "identical": true
+  },
+  "scripts/gate.py": {
+   "source": "<capstone>/Experiments/KV6_native_catalog/scripts/gate.py",
+   "sha256": "37fe9dc7b627b9ab4391c0f7becaa66d49abccc98536df3a8efa5fba5b69e149",
+   "copy_sha256": "37fe9dc7b627b9ab4391c0f7becaa66d49abccc98536df3a8efa5fba5b69e149",
+   "identical": true
+  },
+  "scripts/kv6paths.py": {
+   "source": "<capstone>/Experiments/KV6_native_catalog/scripts/kv6paths.py",
+   "sha256": "dba62aabb92646bc4124727219bf77eb5ee2a02d8499d58789efb3fb4ccfd6a3",
+   "copy_sha256": "dba62aabb92646bc4124727219bf77eb5ee2a02d8499d58789efb3fb4ccfd6a3",
+   "identical": true
+  },
+  "scripts/loop.py": {
+   "source": "<capstone>/Experiments/KV6_native_catalog/scripts/loop.py",
+   "sha256": "58380d1a7b2a8d73c1978fd9ae88cf6c2cafb58a82469bca33e5d6959da14817",
+   "copy_sha256": "58380d1a7b2a8d73c1978fd9ae88cf6c2cafb58a82469bca33e5d6959da14817",
+   "identical": true
+  },
+  "scripts/sopenv.py": {
+   "source": "<capstone>/Experiments/KV6_native_catalog/scripts/sopenv.py",
+   "sha256": "616157c6c65c12530f13ffcb737fc1de8f4271b1466689c6bc91c16756a8a9e6",
+   "copy_sha256": "616157c6c65c12530f13ffcb737fc1de8f4271b1466689c6bc91c16756a8a9e6",
+   "identical": true
+  }
+ },
+ "configs_read": {
+  "configs/episodes.json": {
+   "source": "<capstone>/Experiments/KV6_native_catalog/configs/episodes.json",
+   "sha256": "7cd697177d13c5f6d8155df1550c640ab36237e7f43d3ca4eba0139554740a27"
+  },
+  "configs/excluded.json": {
+   "source": "<capstone>/Experiments/KV6_native_catalog/configs/excluded.json",
+   "sha256": "050f72190886f6e23bed5fe3fb0e23e171f14c48467c3e9d7ceddb4e4927628a"
+  }
+ },
+ "vendor": {
+  "ContrAgent": {
+   "source": "<capstone>/Experiments/KV6_native_catalog/vendor/ContrAgent",
+   "n_files": 171,
+   "n_files_copy": 171,
+   "mismatches": [],
+   "tree_sha256": "9c115164cbf7bd49fbcc2d23075f7b4da0b63ddb720458654dcb627cb64b5e2f"
+  },
+  "ACORN": {
+   "source": "<capstone>/Experiments/KV6_native_catalog/vendor/ACORN",
+   "n_files": 101,
+   "n_files_copy": 101,
+   "mismatches": [],
+   "tree_sha256": "b5c43b6f8efe0a25b3b81e4e666f37223ad9d13b60e588ed66da584d2d0138b7"
+  }
+ }
+}

@@ -1,0 +1,32 @@
+{
+  "text": "<tool_call>\n{\"name\": \"Music_3_LookupMusic\", \"arguments\": {\"genre\": \"Country\"}}\n</tool_call><|im_end|>",
+  "token_ids": [
+    151657,
+    198,
+    4913,
+    606,
+    788,
+    330,
+    24128,
+    62,
+    18,
+    2351,
+    1941,
+    454,
+    24128,
+    497,
+    330,
+    16370,
+    788,
+    5212,
+    33613,
+    788,
+    330,
+    16408,
+    95642,
+    151658,
+    151645
+  ],
+  "first_logits_file": "results/gates/float32/I2/01_live_multiple_634-161-2_random_routine_first_logits.pt",
+  "over_length": false
+}

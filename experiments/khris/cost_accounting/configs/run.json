@@ -1,0 +1,3 @@
+{"bootstrap_B": 5000, "seed": 20261207, "protocol": "A1", "tok8b": "4b",
+ "figure_a_cells": "all KV4 *_cuda and *_mps cells except g2_*, all KV6/KV7/KV8 test cells",
+ "figure_c_primary_cells": ["4b_STEP_M_native_na_cuda", "4b_STABLE_native_far_cuda", "8b_STEP_M_native_na_cuda", "8b_STABLE_native_far_cuda"]}

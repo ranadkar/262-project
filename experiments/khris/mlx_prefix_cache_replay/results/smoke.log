@@ -1,0 +1,8 @@
+Loading native MLX Qwen3-4B checkpoint
+8t_2k dynamic primed 2318 tokens in 0.455s
+8t_2k stable_mask primed 2538 tokens in 0.430s
+8t_2k cold 000 dynamic: cached 0/2423; prefill 0.418s; e2e 0.637s
+8t_2k cold 000 stable_mask: cached 0/2588; prefill 0.470s; e2e 0.687s
+8t_2k warm 000 dynamic: cached 93/2423; prefill 0.575s; e2e 0.794s
+8t_2k warm 000 stable_mask: cached 2538/2588; prefill 0.043s; e2e 0.262s
+Finished <capstone>/Experiments/E5_2026-10-05/results/smoke.jsonl

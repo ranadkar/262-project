@@ -1,0 +1,1471 @@
+{
+  "tf": {
+    "PC_H": {
+      "TF-EXACT": {
+        "all": {
+          "n": 269,
+          "match": 216,
+          "rate": 0.803,
+          "wilson": [
+            0.7513,
+            0.8461
+          ],
+          "cluster_boot": [
+            0.7683,
+            0.8353
+          ],
+          "degenerate": 26,
+          "degenerate_share": 0.0967,
+          "mismatch": 53,
+          "degenerate_of_mismatch": 0.4906,
+          "categories": {
+            "match": 216,
+            "diff_admissible_name": 27,
+            "inadmissible_name": 13,
+            "no_call": 13
+          }
+        },
+        "clean": {
+          "n": 186,
+          "match": 158,
+          "rate": 0.8495,
+          "wilson": [
+            0.791,
+            0.8937
+          ],
+          "cluster_boot": [
+            0.8137,
+            0.8844
+          ],
+          "degenerate": 26,
+          "degenerate_share": 0.1398,
+          "mismatch": 28,
+          "degenerate_of_mismatch": 0.9286,
+          "categories": {
+            "match": 158,
+            "diff_admissible_name": 2,
+            "inadmissible_name": 13,
+            "no_call": 13
+          }
+        }
+      },
+      "TF-CHAIN": {
+        "all": {
+          "n": 269,
+          "match": 210,
+          "rate": 0.7807,
+          "wilson": [
+            0.7275,
+            0.826
+          ],
+          "cluster_boot": [
+            0.741,
+            0.8185
+          ],
+          "degenerate": 34,
+          "degenerate_share": 0.1264,
+          "mismatch": 59,
+          "degenerate_of_mismatch": 0.5763,
+          "categories": {
+            "match": 210,
+            "diff_admissible_name": 25,
+            "no_call": 16,
+            "inadmissible_name": 18
+          }
+        },
+        "clean": {
+          "n": 186,
+          "match": 153,
+          "rate": 0.8226,
+          "wilson": [
+            0.7613,
+            0.8708
+          ],
+          "cluster_boot": [
+            0.7755,
+            0.866
+          ],
+          "degenerate": 31,
+          "degenerate_share": 0.1667,
+          "mismatch": 33,
+          "degenerate_of_mismatch": 0.9394,
+          "categories": {
+            "match": 153,
+            "diff_admissible_name": 2,
+            "no_call": 16,
+            "inadmissible_name": 15
+          }
+        }
+      },
+      "TF-CHAIN_complete": true,
+      "TF-CHAIN_fallbacks": 0,
+      "TF-CHAIN_cost_per_decision": 454.4,
+      "TF-EXACT_cost_per_decision": 454.4,
+      "TF-CHAIN_by_depth": {
+        "0": {
+          "n": 0,
+          "match": 0,
+          "rate": null,
+          "wilson": null,
+          "cluster_boot": null
+        },
+        "1": {
+          "n": 59,
+          "match": 54,
+          "rate": 0.9153,
+          "wilson": [
+            0.8165,
+            0.9633
+          ],
+          "cluster_boot": [
+            0.8305,
+            0.9831
+          ]
+        },
+        "2": {
+          "n": 46,
+          "match": 35,
+          "rate": 0.7609,
+          "wilson": [
+            0.6206,
+            0.8609
+          ],
+          "cluster_boot": [
+            0.6304,
+            0.8696
+          ]
+        },
+        "3": {
+          "n": 32,
+          "match": 26,
+          "rate": 0.8125,
+          "wilson": [
+            0.6469,
+            0.9111
+          ],
+          "cluster_boot": [
+            0.6562,
+            0.9375
+          ]
+        },
+        ">=4": {
+          "n": 49,
+          "match": 38,
+          "rate": 0.7755,
+          "wilson": [
+            0.6412,
+            0.8698
+          ],
+          "cluster_boot": [
+            0.6809,
+            0.8636
+          ]
+        }
+      },
+      "TF-EXACT_by_depth": {
+        "0": {
+          "n": 36,
+          "match": 36,
+          "rate": 1.0,
+          "wilson": [
+            0.9036,
+            1.0
+          ],
+          "cluster_boot": [
+            1.0,
+            1.0
+          ]
+        },
+        "1": {
+          "n": 150,
+          "match": 122,
+          "rate": 0.8133,
+          "wilson": [
+            0.7434,
+            0.8676
+          ],
+          "cluster_boot": [
+            0.7727,
+            0.8526
+          ]
+        },
+        "2": {
+          "n": 0,
+          "match": 0,
+          "rate": null,
+          "wilson": null,
+          "cluster_boot": null
+        },
+        "3": {
+          "n": 0,
+          "match": 0,
+          "rate": null,
+          "wilson": null,
+          "cluster_boot": null
+        },
+        ">=4": {
+          "n": 0,
+          "match": 0,
+          "rate": null,
+          "wilson": null,
+          "cluster_boot": null
+        }
+      },
+      "TF-CHAIN_by_step": {
+        "1": {
+          "n": 42,
+          "match": 37,
+          "rate": 0.881,
+          "wilson": [
+            0.75,
+            0.9481
+          ],
+          "cluster_boot": [
+            0.7857,
+            0.9762
+          ]
+        },
+        "2": {
+          "n": 43,
+          "match": 32,
+          "rate": 0.7442,
+          "wilson": [
+            0.5976,
+            0.8507
+          ],
+          "cluster_boot": [
+            0.6047,
+            0.8605
+          ]
+        },
+        "3": {
+          "n": 45,
+          "match": 39,
+          "rate": 0.8667,
+          "wilson": [
+            0.7382,
+            0.9374
+          ],
+          "cluster_boot": [
+            0.7556,
+            0.9556
+          ]
+        },
+        "4": {
+          "n": 20,
+          "match": 15,
+          "rate": 0.75,
+          "wilson": [
+            0.5313,
+            0.8881
+          ],
+          "cluster_boot": [
+            0.55,
+            0.9
+          ]
+        },
+        ">=5": {
+          "n": 36,
+          "match": 30,
+          "rate": 0.8333,
+          "wilson": [
+            0.6811,
+            0.9213
+          ],
+          "cluster_boot": [
+            0.7222,
+            0.9394
+          ]
+        }
+      },
+      "TF-EXACT_by_step": {
+        "1": {
+          "n": 42,
+          "match": 37,
+          "rate": 0.881,
+          "wilson": [
+            0.75,
+            0.9481
+          ],
+          "cluster_boot": [
+            0.7857,
+            0.9762
+          ]
+        },
+        "2": {
+          "n": 43,
+          "match": 32,
+          "rate": 0.7442,
+          "wilson": [
+            0.5976,
+            0.8507
+          ],
+          "cluster_boot": [
+            0.6047,
+            0.8605
+          ]
+        },
+        "3": {
+          "n": 45,
+          "match": 42,
+          "rate": 0.9333,
+          "wilson": [
+            0.8214,
+            0.9771
+          ],
+          "cluster_boot": [
+            0.8444,
+            1.0
+          ]
+        },
+        "4": {
+          "n": 20,
+          "match": 17,
+          "rate": 0.85,
+          "wilson": [
+            0.6396,
+            0.9476
+          ],
+          "cluster_boot": [
+            0.7,
+            1.0
+          ]
+        },
+        ">=5": {
+          "n": 36,
+          "match": 30,
+          "rate": 0.8333,
+          "wilson": [
+            0.6811,
+            0.9213
+          ],
+          "cluster_boot": [
+            0.7368,
+            0.9355
+          ]
+        }
+      },
+      "TF-CHAIN_depth_contrast": {
+        "n_le1": 59,
+        "n_ge2": 127,
+        "diff": -0.1357,
+        "ci": [
+          -0.2205,
+          -0.041
+        ]
+      }
+    },
+    "CB15_H": {
+      "TF-EXACT": {
+        "all": {
+          "n": 269,
+          "match": 224,
+          "rate": 0.8327,
+          "wilson": [
+            0.7835,
+            0.8726
+          ],
+          "cluster_boot": [
+            0.7984,
+            0.8644
+          ],
+          "degenerate": 27,
+          "degenerate_share": 0.1004,
+          "mismatch": 45,
+          "degenerate_of_mismatch": 0.6,
+          "categories": {
+            "match": 224,
+            "diff_admissible_name": 18,
+            "inadmissible_name": 13,
+            "no_call": 14
+          }
+        },
+        "clean": {
+          "n": 186,
+          "match": 158,
+          "rate": 0.8495,
+          "wilson": [
+            0.791,
+            0.8937
+          ],
+          "cluster_boot": [
+            0.8155,
+            0.8837
+          ],
+          "degenerate": 27,
+          "degenerate_share": 0.1452,
+          "mismatch": 28,
+          "degenerate_of_mismatch": 0.9643,
+          "categories": {
+            "match": 158,
+            "diff_admissible_name": 1,
+            "inadmissible_name": 13,
+            "no_call": 14
+          }
+        }
+      },
+      "TF-CHAIN": {
+        "all": {
+          "n": 269,
+          "match": 217,
+          "rate": 0.8067,
+          "wilson": [
+            0.7553,
+            0.8494
+          ],
+          "cluster_boot": [
+            0.758,
+            0.8516
+          ],
+          "degenerate": 32,
+          "degenerate_share": 0.119,
+          "mismatch": 52,
+          "degenerate_of_mismatch": 0.6154,
+          "categories": {
+            "match": 217,
+            "diff_admissible_name": 20,
+            "no_call": 13,
+            "inadmissible_name": 19
+          }
+        },
+        "clean": {
+          "n": 186,
+          "match": 157,
+          "rate": 0.8441,
+          "wilson": [
+            0.7851,
+            0.8892
+          ],
+          "cluster_boot": [
+            0.7935,
+            0.8933
+          ],
+          "degenerate": 28,
+          "degenerate_share": 0.1505,
+          "mismatch": 29,
+          "degenerate_of_mismatch": 0.9655,
+          "categories": {
+            "match": 157,
+            "diff_admissible_name": 1,
+            "no_call": 13,
+            "inadmissible_name": 15
+          }
+        }
+      },
+      "TF-CHAIN_complete": true,
+      "TF-CHAIN_fallbacks": 0,
+      "TF-CHAIN_cost_per_decision": 553.1,
+      "TF-EXACT_cost_per_decision": 553.1,
+      "TF-CHAIN_by_depth": {
+        "0": {
+          "n": 0,
+          "match": 0,
+          "rate": null,
+          "wilson": null,
+          "cluster_boot": null
+        },
+        "1": {
+          "n": 59,
+          "match": 54,
+          "rate": 0.9153,
+          "wilson": [
+            0.8165,
+            0.9633
+          ],
+          "cluster_boot": [
+            0.8305,
+            0.9831
+          ]
+        },
+        "2": {
+          "n": 46,
+          "match": 35,
+          "rate": 0.7609,
+          "wilson": [
+            0.6206,
+            0.8609
+          ],
+          "cluster_boot": [
+            0.6304,
+            0.8696
+          ]
+        },
+        "3": {
+          "n": 32,
+          "match": 26,
+          "rate": 0.8125,
+          "wilson": [
+            0.6469,
+            0.9111
+          ],
+          "cluster_boot": [
+            0.6562,
+            0.9375
+          ]
+        },
+        ">=4": {
+          "n": 49,
+          "match": 42,
+          "rate": 0.8571,
+          "wilson": [
+            0.7333,
+            0.929
+          ],
+          "cluster_boot": [
+            0.766,
+            0.9388
+          ]
+        }
+      },
+      "TF-EXACT_by_depth": {
+        "0": {
+          "n": 36,
+          "match": 36,
+          "rate": 1.0,
+          "wilson": [
+            0.9036,
+            1.0
+          ],
+          "cluster_boot": [
+            1.0,
+            1.0
+          ]
+        },
+        "1": {
+          "n": 150,
+          "match": 122,
+          "rate": 0.8133,
+          "wilson": [
+            0.7434,
+            0.8676
+          ],
+          "cluster_boot": [
+            0.7754,
+            0.8519
+          ]
+        },
+        "2": {
+          "n": 0,
+          "match": 0,
+          "rate": null,
+          "wilson": null,
+          "cluster_boot": null
+        },
+        "3": {
+          "n": 0,
+          "match": 0,
+          "rate": null,
+          "wilson": null,
+          "cluster_boot": null
+        },
+        ">=4": {
+          "n": 0,
+          "match": 0,
+          "rate": null,
+          "wilson": null,
+          "cluster_boot": null
+        }
+      },
+      "TF-CHAIN_by_step": {
+        "1": {
+          "n": 42,
+          "match": 37,
+          "rate": 0.881,
+          "wilson": [
+            0.75,
+            0.9481
+          ],
+          "cluster_boot": [
+            0.7857,
+            0.9762
+          ]
+        },
+        "2": {
+          "n": 43,
+          "match": 32,
+          "rate": 0.7442,
+          "wilson": [
+            0.5976,
+            0.8507
+          ],
+          "cluster_boot": [
+            0.6047,
+            0.8605
+          ]
+        },
+        "3": {
+          "n": 45,
+          "match": 39,
+          "rate": 0.8667,
+          "wilson": [
+            0.7382,
+            0.9374
+          ],
+          "cluster_boot": [
+            0.7556,
+            0.9556
+          ]
+        },
+        "4": {
+          "n": 20,
+          "match": 18,
+          "rate": 0.9,
+          "wilson": [
+            0.699,
+            0.9721
+          ],
+          "cluster_boot": [
+            0.75,
+            1.0
+          ]
+        },
+        ">=5": {
+          "n": 36,
+          "match": 31,
+          "rate": 0.8611,
+          "wilson": [
+            0.7134,
+            0.9392
+          ],
+          "cluster_boot": [
+            0.7674,
+            0.95
+          ]
+        }
+      },
+      "TF-EXACT_by_step": {
+        "1": {
+          "n": 42,
+          "match": 37,
+          "rate": 0.881,
+          "wilson": [
+            0.75,
+            0.9481
+          ],
+          "cluster_boot": [
+            0.7857,
+            0.9762
+          ]
+        },
+        "2": {
+          "n": 43,
+          "match": 32,
+          "rate": 0.7442,
+          "wilson": [
+            0.5976,
+            0.8507
+          ],
+          "cluster_boot": [
+            0.6047,
+            0.8605
+          ]
+        },
+        "3": {
+          "n": 45,
+          "match": 42,
+          "rate": 0.9333,
+          "wilson": [
+            0.8214,
+            0.9771
+          ],
+          "cluster_boot": [
+            0.8444,
+            1.0
+          ]
+        },
+        "4": {
+          "n": 20,
+          "match": 17,
+          "rate": 0.85,
+          "wilson": [
+            0.6396,
+            0.9476
+          ],
+          "cluster_boot": [
+            0.7,
+            1.0
+          ]
+        },
+        ">=5": {
+          "n": 36,
+          "match": 30,
+          "rate": 0.8333,
+          "wilson": [
+            0.6811,
+            0.9213
+          ],
+          "cluster_boot": [
+            0.7368,
+            0.9355
+          ]
+        }
+      },
+      "TF-CHAIN_depth_contrast": {
+        "n_le1": 59,
+        "n_ge2": 127,
+        "diff": -0.1042,
+        "ci": [
+          -0.1901,
+          -0.0115
+        ]
+      }
+    },
+    "EPIC128_H": {
+      "TF-EXACT": {
+        "all": {
+          "n": 269,
+          "match": 235,
+          "rate": 0.8736,
+          "wilson": [
+            0.8286,
+            0.9081
+          ],
+          "cluster_boot": [
+            0.8403,
+            0.904
+          ],
+          "degenerate": 15,
+          "degenerate_share": 0.0558,
+          "mismatch": 34,
+          "degenerate_of_mismatch": 0.4412,
+          "categories": {
+            "match": 235,
+            "diff_admissible_name": 19,
+            "inadmissible_name": 10,
+            "no_call": 5
+          }
+        },
+        "clean": {
+          "n": 186,
+          "match": 168,
+          "rate": 0.9032,
+          "wilson": [
+            0.8522,
+            0.9379
+          ],
+          "cluster_boot": [
+            0.866,
+            0.9372
+          ],
+          "degenerate": 15,
+          "degenerate_share": 0.0806,
+          "mismatch": 18,
+          "degenerate_of_mismatch": 0.8333,
+          "categories": {
+            "match": 168,
+            "diff_admissible_name": 3,
+            "inadmissible_name": 10,
+            "no_call": 5
+          }
+        }
+      },
+      "TF-CHAIN": {
+        "all": {
+          "n": 269,
+          "match": 224,
+          "rate": 0.8327,
+          "wilson": [
+            0.7835,
+            0.8726
+          ],
+          "cluster_boot": [
+            0.7918,
+            0.8704
+          ],
+          "degenerate": 20,
+          "degenerate_share": 0.0743,
+          "mismatch": 45,
+          "degenerate_of_mismatch": 0.4444,
+          "categories": {
+            "match": 224,
+            "diff_admissible_name": 25,
+            "inadmissible_name": 13,
+            "no_call": 6,
+            "parse_error": 1
+          }
+        },
+        "clean": {
+          "n": 186,
+          "match": 165,
+          "rate": 0.8871,
+          "wilson": [
+            0.8336,
+            0.925
+          ],
+          "cluster_boot": [
+            0.8438,
+            0.9267
+          ],
+          "degenerate": 18,
+          "degenerate_share": 0.0968,
+          "mismatch": 21,
+          "degenerate_of_mismatch": 0.8571,
+          "categories": {
+            "match": 165,
+            "diff_admissible_name": 3,
+            "inadmissible_name": 11,
+            "no_call": 6,
+            "parse_error": 1
+          }
+        }
+      },
+      "TF-CHAIN_complete": true,
+      "TF-CHAIN_fallbacks": 0,
+      "TF-CHAIN_cost_per_decision": 582.4,
+      "TF-EXACT_cost_per_decision": 582.4,
+      "TF-CHAIN_by_depth": {
+        "0": {
+          "n": 0,
+          "match": 0,
+          "rate": null,
+          "wilson": null,
+          "cluster_boot": null
+        },
+        "1": {
+          "n": 59,
+          "match": 54,
+          "rate": 0.9153,
+          "wilson": [
+            0.8165,
+            0.9633
+          ],
+          "cluster_boot": [
+            0.8305,
+            0.9831
+          ]
+        },
+        "2": {
+          "n": 46,
+          "match": 37,
+          "rate": 0.8043,
+          "wilson": [
+            0.6683,
+            0.8935
+          ],
+          "cluster_boot": [
+            0.6957,
+            0.913
+          ]
+        },
+        "3": {
+          "n": 32,
+          "match": 29,
+          "rate": 0.9062,
+          "wilson": [
+            0.7578,
+            0.9676
+          ],
+          "cluster_boot": [
+            0.7812,
+            1.0
+          ]
+        },
+        ">=4": {
+          "n": 49,
+          "match": 45,
+          "rate": 0.9184,
+          "wilson": [
+            0.8081,
+            0.9678
+          ],
+          "cluster_boot": [
+            0.8444,
+            0.9804
+          ]
+        }
+      },
+      "TF-EXACT_by_depth": {
+        "0": {
+          "n": 36,
+          "match": 36,
+          "rate": 1.0,
+          "wilson": [
+            0.9036,
+            1.0
+          ],
+          "cluster_boot": [
+            1.0,
+            1.0
+          ]
+        },
+        "1": {
+          "n": 150,
+          "match": 132,
+          "rate": 0.88,
+          "wilson": [
+            0.8183,
+            0.9227
+          ],
+          "cluster_boot": [
+            0.8344,
+            0.9225
+          ]
+        },
+        "2": {
+          "n": 0,
+          "match": 0,
+          "rate": null,
+          "wilson": null,
+          "cluster_boot": null
+        },
+        "3": {
+          "n": 0,
+          "match": 0,
+          "rate": null,
+          "wilson": null,
+          "cluster_boot": null
+        },
+        ">=4": {
+          "n": 0,
+          "match": 0,
+          "rate": null,
+          "wilson": null,
+          "cluster_boot": null
+        }
+      },
+      "TF-CHAIN_by_step": {
+        "1": {
+          "n": 42,
+          "match": 37,
+          "rate": 0.881,
+          "wilson": [
+            0.75,
+            0.9481
+          ],
+          "cluster_boot": [
+            0.7857,
+            0.9762
+          ]
+        },
+        "2": {
+          "n": 43,
+          "match": 34,
+          "rate": 0.7907,
+          "wilson": [
+            0.6479,
+            0.8858
+          ],
+          "cluster_boot": [
+            0.6744,
+            0.907
+          ]
+        },
+        "3": {
+          "n": 45,
+          "match": 42,
+          "rate": 0.9333,
+          "wilson": [
+            0.8214,
+            0.9771
+          ],
+          "cluster_boot": [
+            0.8444,
+            1.0
+          ]
+        },
+        "4": {
+          "n": 20,
+          "match": 20,
+          "rate": 1.0,
+          "wilson": [
+            0.8389,
+            1.0
+          ],
+          "cluster_boot": [
+            1.0,
+            1.0
+          ]
+        },
+        ">=5": {
+          "n": 36,
+          "match": 32,
+          "rate": 0.8889,
+          "wilson": [
+            0.7468,
+            0.9559
+          ],
+          "cluster_boot": [
+            0.7838,
+            0.9737
+          ]
+        }
+      },
+      "TF-EXACT_by_step": {
+        "1": {
+          "n": 42,
+          "match": 37,
+          "rate": 0.881,
+          "wilson": [
+            0.75,
+            0.9481
+          ],
+          "cluster_boot": [
+            0.7857,
+            0.9762
+          ]
+        },
+        "2": {
+          "n": 43,
+          "match": 35,
+          "rate": 0.814,
+          "wilson": [
+            0.6738,
+            0.9026
+          ],
+          "cluster_boot": [
+            0.6977,
+            0.9302
+          ]
+        },
+        "3": {
+          "n": 45,
+          "match": 42,
+          "rate": 0.9333,
+          "wilson": [
+            0.8214,
+            0.9771
+          ],
+          "cluster_boot": [
+            0.8444,
+            1.0
+          ]
+        },
+        "4": {
+          "n": 20,
+          "match": 20,
+          "rate": 1.0,
+          "wilson": [
+            0.8389,
+            1.0
+          ],
+          "cluster_boot": [
+            1.0,
+            1.0
+          ]
+        },
+        ">=5": {
+          "n": 36,
+          "match": 34,
+          "rate": 0.9444,
+          "wilson": [
+            0.8186,
+            0.9846
+          ],
+          "cluster_boot": [
+            0.8718,
+            1.0
+          ]
+        }
+      },
+      "TF-CHAIN_depth_contrast": {
+        "n_le1": 59,
+        "n_ge2": 127,
+        "diff": -0.0412,
+        "ci": [
+          -0.1296,
+          0.0581
+        ]
+      }
+    }
+  },
+  "own": {
+    "reference": {
+      "episodes": 60,
+      "errors": 0,
+      "success": 47,
+      "success_display": "47/60 = 0.783",
+      "wilson": [
+        0.6638,
+        0.8688
+      ],
+      "transitions_vs_ref": {
+        "F->F": 13,
+        "T->T": 47
+      },
+      "mcnemar_p_vs_ref": 1.0,
+      "valid_after_first": 186,
+      "later_calls": 269,
+      "valid_rate": 0.6914,
+      "own_degenerate_rate": 0.3086,
+      "blocked": 1,
+      "model_calls": 329,
+      "calls_per_episode": 5.48,
+      "never_submit": 9,
+      "submit_wrong": 4,
+      "proc_clean": 60,
+      "cost_per_episode": 10828.8,
+      "harness_cost_per_episode": 0.0,
+      "reuse_calls": 0,
+      "fallback_full_calls": 0,
+      "by_domain": {
+        "aircraft_inspection": "1/12 = 0.083",
+        "content_flagging": "12/12 = 1.000",
+        "customer_service": "10/12 = 0.833",
+        "patient_intake": "12/12 = 1.000",
+        "warehouse_package_inspection": "12/12 = 1.000"
+      }
+    },
+    "PC_H": {
+      "OWN-EXACT": {
+        "episodes": 60,
+        "errors": 0,
+        "success": 47,
+        "success_display": "47/60 = 0.783",
+        "wilson": [
+          0.6638,
+          0.8688
+        ],
+        "transitions_vs_ref": {
+          "F->F": 8,
+          "F->T": 5,
+          "T->T": 42,
+          "T->F": 5
+        },
+        "mcnemar_p_vs_ref": 1.0,
+        "valid_after_first": 185,
+        "later_calls": 340,
+        "valid_rate": 0.5441,
+        "own_degenerate_rate": 0.4559,
+        "blocked": 19,
+        "model_calls": 400,
+        "calls_per_episode": 6.67,
+        "never_submit": 9,
+        "submit_wrong": 4,
+        "proc_clean": 60,
+        "cost_per_episode": 4476.9,
+        "harness_cost_per_episode": 11346.8,
+        "reuse_calls": 340,
+        "fallback_full_calls": 0,
+        "by_domain": {
+          "aircraft_inspection": "5/12 = 0.417",
+          "content_flagging": "9/12 = 0.750",
+          "customer_service": "10/12 = 0.833",
+          "patient_intake": "11/12 = 0.917",
+          "warehouse_package_inspection": "12/12 = 1.000"
+        }
+      },
+      "OWN-CHAIN": {
+        "episodes": 60,
+        "errors": 0,
+        "success": 33,
+        "success_display": "33/60 = 0.550",
+        "wilson": [
+          0.4249,
+          0.6691
+        ],
+        "transitions_vs_ref": {
+          "F->F": 13,
+          "T->F": 14,
+          "T->T": 33
+        },
+        "mcnemar_p_vs_ref": 0.0001,
+        "valid_after_first": 159,
+        "later_calls": 321,
+        "valid_rate": 0.4953,
+        "own_degenerate_rate": 0.5047,
+        "blocked": 19,
+        "model_calls": 381,
+        "calls_per_episode": 6.35,
+        "never_submit": 15,
+        "submit_wrong": 12,
+        "proc_clean": 60,
+        "cost_per_episode": 4338.0,
+        "harness_cost_per_episode": 0.0,
+        "reuse_calls": 321,
+        "fallback_full_calls": 0,
+        "by_domain": {
+          "aircraft_inspection": "0/12 = 0.000",
+          "content_flagging": "6/12 = 0.500",
+          "customer_service": "4/12 = 0.333",
+          "patient_intake": "11/12 = 0.917",
+          "warehouse_package_inspection": "12/12 = 1.000"
+        }
+      }
+    },
+    "CB15_H": {
+      "OWN-EXACT": {
+        "episodes": 60,
+        "errors": 0,
+        "success": 47,
+        "success_display": "47/60 = 0.783",
+        "wilson": [
+          0.6638,
+          0.8688
+        ],
+        "transitions_vs_ref": {
+          "F->F": 8,
+          "F->T": 5,
+          "T->T": 42,
+          "T->F": 5
+        },
+        "mcnemar_p_vs_ref": 1.0,
+        "valid_after_first": 187,
+        "later_calls": 320,
+        "valid_rate": 0.5844,
+        "own_degenerate_rate": 0.4156,
+        "blocked": 10,
+        "model_calls": 380,
+        "calls_per_episode": 6.33,
+        "never_submit": 9,
+        "submit_wrong": 4,
+        "proc_clean": 60,
+        "cost_per_episode": 4878.9,
+        "harness_cost_per_episode": 10649.7,
+        "reuse_calls": 320,
+        "fallback_full_calls": 0,
+        "by_domain": {
+          "aircraft_inspection": "5/12 = 0.417",
+          "content_flagging": "11/12 = 0.917",
+          "customer_service": "8/12 = 0.667",
+          "patient_intake": "11/12 = 0.917",
+          "warehouse_package_inspection": "12/12 = 1.000"
+        }
+      },
+      "OWN-CHAIN": {
+        "episodes": 60,
+        "errors": 0,
+        "success": 39,
+        "success_display": "39/60 = 0.650",
+        "wilson": [
+          0.5236,
+          0.7583
+        ],
+        "transitions_vs_ref": {
+          "F->F": 12,
+          "F->T": 1,
+          "T->F": 9,
+          "T->T": 38
+        },
+        "mcnemar_p_vs_ref": 0.0215,
+        "valid_after_first": 179,
+        "later_calls": 316,
+        "valid_rate": 0.5665,
+        "own_degenerate_rate": 0.4335,
+        "blocked": 9,
+        "model_calls": 376,
+        "calls_per_episode": 6.27,
+        "never_submit": 11,
+        "submit_wrong": 10,
+        "proc_clean": 60,
+        "cost_per_episode": 4806.6,
+        "harness_cost_per_episode": 0.0,
+        "reuse_calls": 316,
+        "fallback_full_calls": 0,
+        "by_domain": {
+          "aircraft_inspection": "1/12 = 0.083",
+          "content_flagging": "10/12 = 0.833",
+          "customer_service": "6/12 = 0.500",
+          "patient_intake": "10/12 = 0.833",
+          "warehouse_package_inspection": "12/12 = 1.000"
+        }
+      }
+    },
+    "EPIC128_H": {
+      "OWN-EXACT": {
+        "episodes": 60,
+        "errors": 0,
+        "success": 51,
+        "success_display": "51/60 = 0.850",
+        "wilson": [
+          0.7389,
+          0.919
+        ],
+        "transitions_vs_ref": {
+          "F->F": 8,
+          "F->T": 5,
+          "T->T": 46,
+          "T->F": 1
+        },
+        "mcnemar_p_vs_ref": 0.2188,
+        "valid_after_first": 197,
+        "later_calls": 295,
+        "valid_rate": 0.6678,
+        "own_degenerate_rate": 0.3322,
+        "blocked": 3,
+        "model_calls": 355,
+        "calls_per_episode": 5.92,
+        "never_submit": 7,
+        "submit_wrong": 2,
+        "proc_clean": 60,
+        "cost_per_episode": 4706.9,
+        "harness_cost_per_episode": 9758.8,
+        "reuse_calls": 295,
+        "fallback_full_calls": 0,
+        "by_domain": {
+          "aircraft_inspection": "5/12 = 0.417",
+          "content_flagging": "12/12 = 1.000",
+          "customer_service": "10/12 = 0.833",
+          "patient_intake": "12/12 = 1.000",
+          "warehouse_package_inspection": "12/12 = 1.000"
+        }
+      },
+      "OWN-CHAIN": {
+        "episodes": 60,
+        "errors": 0,
+        "success": 44,
+        "success_display": "44/60 = 0.733",
+        "wilson": [
+          0.6099,
+          0.8287
+        ],
+        "transitions_vs_ref": {
+          "F->F": 11,
+          "F->T": 2,
+          "T->F": 5,
+          "T->T": 42
+        },
+        "mcnemar_p_vs_ref": 0.4531,
+        "valid_after_first": 183,
+        "later_calls": 282,
+        "valid_rate": 0.6489,
+        "own_degenerate_rate": 0.3511,
+        "blocked": 5,
+        "model_calls": 342,
+        "calls_per_episode": 5.7,
+        "never_submit": 9,
+        "submit_wrong": 7,
+        "proc_clean": 60,
+        "cost_per_episode": 4572.2,
+        "harness_cost_per_episode": 0.0,
+        "reuse_calls": 282,
+        "fallback_full_calls": 0,
+        "by_domain": {
+          "aircraft_inspection": "2/12 = 0.167",
+          "content_flagging": "12/12 = 1.000",
+          "customer_service": "7/12 = 0.583",
+          "patient_intake": "12/12 = 1.000",
+          "warehouse_package_inspection": "11/12 = 0.917"
+        }
+      }
+    }
+  },
+  "attribution": {
+    "PC_H": {
+      "delta_prop": {
+        "point": 0.0,
+        "ci": [
+          -0.1,
+          0.1
+        ]
+      },
+      "delta_comp": {
+        "point": 0.2333,
+        "ci": [
+          0.1167,
+          0.35
+        ]
+      },
+      "tf_chain_minus_exact_clean": {
+        "point": -0.0269,
+        "ci": [
+          -0.0584,
+          0.005
+        ]
+      },
+      "decision": "other: report as observed, claim neither"
+    },
+    "CB15_H": {
+      "delta_prop": {
+        "point": 0.0,
+        "ci": [
+          -0.1,
+          0.1
+        ]
+      },
+      "delta_comp": {
+        "point": 0.1333,
+        "ci": [
+          0.0333,
+          0.2333
+        ]
+      },
+      "tf_chain_minus_exact_clean": {
+        "point": -0.0054,
+        "ci": [
+          -0.0405,
+          0.0291
+        ]
+      },
+      "decision": "other: report as observed, claim neither"
+    },
+    "EPIC128_H": {
+      "delta_prop": {
+        "point": -0.0667,
+        "ci": [
+          -0.15,
+          0.0
+        ]
+      },
+      "delta_comp": {
+        "point": 0.1167,
+        "ci": [
+          0.0167,
+          0.2167
+        ]
+      },
+      "tf_chain_minus_exact_clean": {
+        "point": -0.0161,
+        "ci": [
+          -0.0398,
+          0.0055
+        ]
+      },
+      "decision": "other: report as observed, claim neither"
+    },
+    "pooled": {
+      "delta_prop": {
+        "point": -0.0222,
+        "ci": [
+          -0.1111,
+          0.0556
+        ]
+      },
+      "delta_comp": {
+        "point": 0.1611,
+        "ci": [
+          0.0778,
+          0.25
+        ]
+      },
+      "tf_chain_minus_exact_clean": {
+        "point": -0.0161,
+        "ci": [
+          -0.0398,
+          0.0067
+        ]
+      },
+      "decision": "other: report as observed, claim neither"
+    }
+  },
+  "notes": [],
+  "tf_chain_minus_exact_clean": {
+    "PC_H": {
+      "point": -0.0269,
+      "ci": [
+        -0.0584,
+        0.005
+      ]
+    },
+    "CB15_H": {
+      "point": -0.0054,
+      "ci": [
+        -0.0405,
+        0.0291
+      ]
+    },
+    "EPIC128_H": {
+      "point": -0.0161,
+      "ci": [
+        -0.0398,
+        0.0055
+      ]
+    },
+    "pooled": {
+      "point": -0.0161,
+      "ci": [
+        -0.0398,
+        0.0067
+      ]
+    }
+  }
+}

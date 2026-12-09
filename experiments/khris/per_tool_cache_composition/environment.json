@@ -1,0 +1,32 @@
+{
+  "seed": 20261019,
+  "models": {
+    "Qwen/Qwen3-4B-Instruct-2507": "cdbee75f17c01a7cc42f958dc650907174af0554",
+    "BAAI/bge-small-en-v1.5": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a"
+  },
+  "python": "3.12.10",
+  "platform": "macOS-27.0.1-arm64-arm-64bit",
+  "machine": "Apple M5 Max, 48 GB",
+  "device": "mps",
+  "dtype": "float32",
+  "attention": "eager",
+  "packages": {
+    "torch": "2.14.1",
+    "transformers": "5.20.2",
+    "bfcl-eval": "2026.3.23",
+    "sentence-transformers": "6.1.0"
+  },
+  "executable": ".runtime/venv/bin/python",
+  "mps_available": true,
+  "macos": "27.0.1",
+  "scorer": {
+    "implementation": "installed official BFCL AST checker",
+    "source": ".runtime/venv/lib/python3.12/site-packages/bfcl_eval/eval_checker/ast_eval/ast_checker.py",
+    "sha256": "2aae7a68461a8f76c0be3894c8901b66b56967a1989d3ab066051e3fb97f1538",
+    "adaptation": "Replace only model_config registry import with Qwen underscore_to_dot=False; checker function bodies unchanged."
+  },
+  "converter": "recursive BFCL type map preserving dotted names; see scripts/data.py",
+  "generation_timeout_seconds": 90,
+  "gate_logit_kv_tolerance": 0.01,
+  "gate_near_tie_rule": "reference top1-top2 gap < 10 * pair first-step max abs logit difference; at most 1 near-tie per 10 comparisons"
+}

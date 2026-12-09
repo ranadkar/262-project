@@ -1,0 +1,38 @@
+sssssssssss..........F.......................................            [100%]
+=================================== FAILURES ===================================
+______________________ test_copied_functions_are_verbatim ______________________
+
+    def test_copied_functions_are_verbatim():
+        import ast
+    
+        prov = json.loads((KV6 / "configs" / "provenance.json").read_text())
+        for f in ("scripts/common.py", "scripts/stats.py"):
+>           src = Path(prov[f]["source_path"]).read_text()
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_copies.py:28: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/usr/lib/python3.12/pathlib.py:1029: in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = PosixPath('<capstone>/Experiments/KV5_fastforward_ablation/scripts/common.py')
+mode = 'r', buffering = -1, encoding = 'locale', errors = None, newline = None
+
+    def open(self, mode='r', buffering=-1, encoding=None,
+             errors=None, newline=None):
+        """
+        Open the file pointed by this path and return a file object, as
+        the built-in open() function does.
+        """
+        if "b" not in mode:
+            encoding = io.text_encoding(encoding)
+>       return io.open(self, mode, buffering, encoding, errors, newline)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       FileNotFoundError: [Errno 2] No such file or directory: '<capstone>/Experiments/KV5_fastforward_ablation/scripts/common.py'
+
+/usr/lib/python3.12/pathlib.py:1015: FileNotFoundError
+=========================== short test summary info ============================
+FAILED tests/test_copies.py::test_copied_functions_are_verbatim - FileNotFoun...
+1 failed, 49 passed, 11 skipped in 8.56s

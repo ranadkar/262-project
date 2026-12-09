@@ -1,0 +1,26 @@
+{
+  "experiment": "RV3_live_vllm_tool_lists",
+  "date": "2026-12-08",
+  "box": {
+    "instance_id": "<instance-id>",
+    "instance_type": "g6e.xlarge",
+    "lifecycle": "on-demand",
+    "region": "us-west-2",
+    "gpu": "1x NVIDIA L40S, 46068 MiB",
+    "driver": "595.112.07",
+    "os": "Linux-7.0.0-1014-aws-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "vllm": "0.31.0",
+    "torch": "2.13.0+cu130",
+    "cuda": "13.0",
+    "venv": "~/kvllm (KV4's, uv --exclude-newer 2026-10-15)",
+    "attention_backend": "FLASH_ATTN (FlashAttention 2), chosen by vLLM",
+    "source": "results/box_env.json, results/raw/*.server.log"
+  },
+  "model": {"id": "Qwen/Qwen3-4B-Instruct-2507", "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+            "dtype": "bfloat16", "path": "~/kv4/.runtime/hf/models--Qwen--Qwen3-4B-Instruct-2507/snapshots/cdbee75f17c01a7cc42f958dc650907174af0554"},
+  "server": "configs/server.json (vllm serve, --max-model-len 40960, --gpu-memory-utilization 0.9, --seed 20261208, --enable-prompt-tokens-details, --[no-]enable-prefix-caching)",
+  "client": "scripts/client.py, stdlib Python 3.12.3 in ~/kvllm, localhost",
+  "mac": {"machine": "Apple M5 Max, 48 GB", "python": "3.11.8", "pytest": "8.3.5", "use": "tests, analysis"},
+  "data": "data/: KV4 results/cells/{4b_STEP_M_native_na_cuda,4b_STABLE_native_far_cuda,4b_STABLE_200_far_cuda}.{jsonl,prompts.jsonl.gz}, sha256 identical to KV4"
+}

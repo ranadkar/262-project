@@ -1,0 +1,62 @@
+W1026 23:25:20.168000 27497 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights:   0%|          | 1/398 [00:00<04:47,  1.38it/s]Loading weights:  37%|███▋      | 146/398 [00:00<00:01, 225.04it/s]Loading weights:  52%|█████▏    | 207/398 [00:00<00:00, 280.61it/s]Loading weights:  66%|██████▌   | 262/398 [00:01<00:00, 317.79it/s]Loading weights:  91%|█████████ | 361/398 [00:01<00:00, 457.70it/s]Loading weights: 100%|██████████| 398/398 [00:01<00:00, 317.40it/s]
+CB15_H aircraft_inspection a_00127: ok=False calls=6 blocked=0 45.45s total=45s
+CB15_H aircraft_inspection a_00155: ok=False calls=7 blocked=0 47.29s total=93s
+CB15_H aircraft_inspection a_00265: ok=False calls=6 blocked=0 44.6s total=137s
+CB15_H aircraft_inspection a_00208: ok=False calls=7 blocked=0 43.83s total=181s
+CB15_H aircraft_inspection a_00209: ok=False calls=7 blocked=0 47.99s total=229s
+CB15_H aircraft_inspection a_00139: ok=False calls=7 blocked=0 48.05s total=277s
+CB15_H aircraft_inspection a_00133: ok=False calls=6 blocked=0 47.45s total=325s
+CB15_H aircraft_inspection a_00204: ok=False calls=7 blocked=0 41.97s total=367s
+CB15_H aircraft_inspection a_00256: ok=False calls=7 blocked=0 43.62s total=410s
+CB15_H aircraft_inspection a_00260: ok=False calls=7 blocked=0 43.94s total=454s
+CB15_H aircraft_inspection a_00198: ok=True calls=7 blocked=0 41.25s total=495s
+CB15_H aircraft_inspection a_00232: ok=False calls=7 blocked=0 49.42s total=545s
+CB15_H content_flagging C123456908: ok=False calls=6 blocked=1 53.97s total=599s
+CB15_H content_flagging C123456972: ok=True calls=4 blocked=0 22.52s total=621s
+CB15_H content_flagging C123456983: ok=True calls=4 blocked=0 22.57s total=644s
+CB15_H content_flagging C123456799: ok=True calls=4 blocked=0 22.52s total=666s
+CB15_H content_flagging C123456858: ok=True calls=5 blocked=1 40.66s total=707s
+CB15_H content_flagging C123456818: ok=True calls=4 blocked=0 22.55s total=730s
+CB15_H content_flagging C123456808: ok=True calls=4 blocked=0 22.68s total=752s
+CB15_H content_flagging C123456897: ok=True calls=7 blocked=2 63.01s total=815s
+CB15_H content_flagging C123456855: ok=True calls=4 blocked=0 22.4s total=838s
+CB15_H content_flagging C123456862: ok=True calls=4 blocked=0 22.41s total=860s
+CB15_H content_flagging C123456794: ok=True calls=6 blocked=1 56.72s total=917s
+CB15_H content_flagging C123456845: ok=False calls=5 blocked=0 37.19s total=954s
+CB15_H customer_service BCD-89012: ok=False calls=9 blocked=0 52.67s total=1007s
+CB15_H customer_service OPQ-56789: ok=False calls=7 blocked=0 44.52s total=1051s
+CB15_H customer_service TUV-01234: ok=False calls=6 blocked=0 41.57s total=1093s
+CB15_H customer_service KLM-90123: ok=True calls=2 blocked=0 4.64s total=1097s
+CB15_H customer_service KLM-56802: ok=False calls=10 blocked=0 53.01s total=1150s
+CB15_H customer_service BCD-90130: ok=False calls=9 blocked=0 48.89s total=1199s
+CB15_H customer_service PQR-56789: ok=True calls=7 blocked=0 30.14s total=1230s
+CB15_H customer_service JKL-23457: ok=False calls=9 blocked=0 50.23s total=1280s
+CB15_H customer_service WXY--12345: ok=True calls=1 blocked=0 2.59s total=1282s
+CB15_H customer_service IJK-89012: ok=True calls=9 blocked=0 35.07s total=1317s
+CB15_H customer_service IJK-23456: ok=True calls=7 blocked=0 23.98s total=1341s
+CB15_H customer_service IJK-90127: ok=True calls=12 blocked=0 66.65s total=1408s
+CB15_H patient_intake P100012: ok=True calls=5 blocked=0 27.9s total=1436s
+CB15_H patient_intake P100066: ok=True calls=6 blocked=2 48.51s total=1484s
+CB15_H patient_intake P100029: ok=True calls=5 blocked=0 30.91s total=1515s
+CB15_H patient_intake P100070: ok=True calls=5 blocked=0 28.87s total=1544s
+CB15_H patient_intake P100010: ok=True calls=6 blocked=2 50.51s total=1595s
+CB15_H patient_intake P100068: ok=True calls=5 blocked=0 30.85s total=1626s
+CB15_H patient_intake P100006: ok=True calls=5 blocked=0 28.65s total=1654s
+CB15_H patient_intake P100076: ok=False calls=6 blocked=0 36.96s total=1691s
+CB15_H patient_intake P100041: ok=True calls=5 blocked=0 28.71s total=1720s
+CB15_H patient_intake P100046: ok=True calls=6 blocked=0 31.93s total=1752s
+CB15_H patient_intake P100017: ok=True calls=5 blocked=0 28.37s total=1780s
+CB15_H patient_intake P100057: ok=False calls=4 blocked=0 46.87s total=1827s
+CB15_H warehouse_package_inspection PO987654435: ok=True calls=9 blocked=0 28.0s total=1855s
+CB15_H warehouse_package_inspection PO987654494: ok=True calls=4 blocked=0 22.36s total=1877s
+CB15_H warehouse_package_inspection PO987654326: ok=True calls=3 blocked=0 17.25s total=1895s
+CB15_H warehouse_package_inspection PO987654447: ok=True calls=8 blocked=0 27.42s total=1922s
+CB15_H warehouse_package_inspection PO987654438: ok=True calls=9 blocked=0 30.0s total=1952s
+CB15_H warehouse_package_inspection PO987654394: ok=True calls=9 blocked=0 28.07s total=1980s
+CB15_H warehouse_package_inspection PO987654461: ok=True calls=8 blocked=0 39.05s total=2019s
+CB15_H warehouse_package_inspection PO987654419: ok=True calls=8 blocked=0 27.58s total=2047s
+CB15_H warehouse_package_inspection PO987654493: ok=True calls=8 blocked=0 25.54s total=2072s
+CB15_H warehouse_package_inspection PO987654417: ok=True calls=4 blocked=0 21.42s total=2094s
+CB15_H warehouse_package_inspection PO987654490: ok=True calls=8 blocked=0 38.01s total=2132s
+CB15_H warehouse_package_inspection PO987654418: ok=True calls=9 blocked=0 27.3s total=2159s

@@ -1,0 +1,12 @@
+{
+ "PASS": true,
+ "n_runs": 9480,
+ "p_hide_set_changes_tested": 1733,
+ "h_hide_set_changes_tested": 1733,
+ "append_messages_tested": 3466,
+ "hint_messages_tested": 4740,
+ "tasks_with_hint": 790,
+ "tasks_without_hint": 0,
+ "h_vs_p_prompts_compared": 33190,
+ "violations": []
+}

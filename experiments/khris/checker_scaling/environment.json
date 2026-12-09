@@ -1,0 +1,19 @@
+{
+ "experiment": "RV1",
+ "date": "2026-12-07",
+ "machine": "Apple M5 Max, 18 cores, 48 GB",
+ "macos": "27.0.1",
+ "python": "3.12.10 (KV2 venv via .runtime/venv, editable installs of KV2's vendor shadowed by RV1/vendor; check_vendor() guards it)",
+ "model_inference": "none",
+ "gpu": "none",
+ "acorn_commit": "416bf9918025e98470d99da3180fe91b3cd37ee3",
+ "contragent_commit": "e517b35963bb405923fc627a8c3e49a8084011af",
+ "vendor_check": "results/gates/vendor.json (RV1, KV6 and P1 copies of acorn/ and contragent/ byte-identical to the pinned commits)",
+ "packages": "requirements.lock (pip freeze of the venv; numpy 2.5.4, PyYAML 6.0.3, pytest 9.1.1)",
+ "timer": "time.perf_counter_ns (mach_absolute_time), single thread, gc disabled during each timed call",
+ "part_a_inputs": {
+  "ContrAgent": "../KV6_native_catalog (scripts, vendor, configs/episodes.json, results/gates/g2.json; SOPBench release via its .runtime)",
+  "ACORN": "../P1_parallel_tool_calls (scripts, vendor, results/replay/8b_STABLE_native_far_cuda.jsonl, results/oracle.jsonl; SOP-Bench packs via its .runtime)"
+ },
+ "seed": 1
+}

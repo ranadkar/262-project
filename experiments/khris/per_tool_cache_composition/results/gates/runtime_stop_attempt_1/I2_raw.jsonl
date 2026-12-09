@@ -1,0 +1,5 @@
+{"dtype": "bfloat16", "id": "multiple_140", "regime": "random", "text_equal": true, "token_ids_equal": true, "first_logits_max_abs_diff": 0.53125}
+{"dtype": "bfloat16", "id": "live_multiple_634-161-2", "regime": "random", "text_equal": true, "token_ids_equal": true, "first_logits_max_abs_diff": 0.5625}
+{"dtype": "bfloat16", "id": "live_multiple_474-145-25", "regime": "random", "text_equal": true, "token_ids_equal": true, "first_logits_max_abs_diff": 0.625}
+{"dtype": "bfloat16", "id": "multiple_153", "regime": "random", "text_equal": true, "token_ids_equal": true, "first_logits_max_abs_diff": 0.8125}
+{"dtype": "bfloat16", "id": "live_multiple_380-136-1", "regime": "random", "text_equal": true, "token_ids_equal": true, "first_logits_max_abs_diff": 0.703125}

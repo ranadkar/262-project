@@ -1,0 +1,54 @@
+{
+ "PASS": true,
+ "processes": [
+  {
+   "file": "results/gates/g3_start_run1/AC.jsonl",
+   "start_ns": 83.0,
+   "end_ns": 42.0,
+   "ok": true
+  },
+  {
+   "file": "results/gates/g3_start_run1/AC_LTL.jsonl",
+   "start_ns": 83.0,
+   "end_ns": 42.0,
+   "ok": true
+  },
+  {
+   "file": "results/gates/g3_start_run1/CA_G.jsonl",
+   "start_ns": 42.0,
+   "end_ns": 42.0,
+   "ok": true
+  },
+  {
+   "file": "results/gates/g3_start_run1/CA_L.jsonl",
+   "start_ns": 42.0,
+   "end_ns": 42.0,
+   "ok": true
+  },
+  {
+   "file": "results/gates/g3_start_run2/AC.jsonl",
+   "start_ns": 42.0,
+   "end_ns": 42.0,
+   "ok": true
+  },
+  {
+   "file": "results/gates/g3_start_run2/AC_LTL.jsonl",
+   "start_ns": 42.0,
+   "end_ns": 42.0,
+   "ok": true
+  },
+  {
+   "file": "results/gates/g3_start_run2/CA_G.jsonl",
+   "start_ns": 42.0,
+   "end_ns": 42.0,
+   "ok": true
+  },
+  {
+   "file": "results/gates/g3_start_run2/CA_L.jsonl",
+   "start_ns": 42.0,
+   "end_ns": 42.0,
+   "ok": true
+  }
+ ],
+ "flagged": []
+}

@@ -1,0 +1,93 @@
+{
+ "G2_acorn_PASS": true,
+ "episodes": 10,
+ "positions": 64,
+ "identity_fail": 0,
+ "verify_not_allow": 0,
+ "admissible_missing_tool": 0,
+ "reps": 10,
+ "warmup": 2,
+ "seconds": 2.5151429176330566,
+ "episodes_detail": [
+  {
+   "domain": "aircraft_inspection",
+   "key": "a_00127",
+   "identity_diffs": [],
+   "verify_not_allow_at": [],
+   "positions": 8,
+   "admissible_missing_tool_at": []
+  },
+  {
+   "domain": "aircraft_inspection",
+   "key": "a_00155",
+   "identity_diffs": [],
+   "verify_not_allow_at": [],
+   "positions": 8,
+   "admissible_missing_tool_at": []
+  },
+  {
+   "domain": "content_flagging",
+   "key": "C123456908",
+   "identity_diffs": [],
+   "verify_not_allow_at": [],
+   "positions": 5,
+   "admissible_missing_tool_at": []
+  },
+  {
+   "domain": "content_flagging",
+   "key": "C123456972",
+   "identity_diffs": [],
+   "verify_not_allow_at": [],
+   "positions": 5,
+   "admissible_missing_tool_at": []
+  },
+  {
+   "domain": "customer_service",
+   "key": "BCD-89012",
+   "identity_diffs": [],
+   "verify_not_allow_at": [],
+   "positions": 6,
+   "admissible_missing_tool_at": []
+  },
+  {
+   "domain": "customer_service",
+   "key": "OPQ-56789",
+   "identity_diffs": [],
+   "verify_not_allow_at": [],
+   "positions": 7,
+   "admissible_missing_tool_at": []
+  },
+  {
+   "domain": "patient_intake",
+   "key": "P100012",
+   "identity_diffs": [],
+   "verify_not_allow_at": [],
+   "positions": 7,
+   "admissible_missing_tool_at": []
+  },
+  {
+   "domain": "patient_intake",
+   "key": "P100066",
+   "identity_diffs": [],
+   "verify_not_allow_at": [],
+   "positions": 7,
+   "admissible_missing_tool_at": []
+  },
+  {
+   "domain": "warehouse_package_inspection",
+   "key": "PO987654435",
+   "identity_diffs": [],
+   "verify_not_allow_at": [],
+   "positions": 8,
+   "admissible_missing_tool_at": []
+  },
+  {
+   "domain": "warehouse_package_inspection",
+   "key": "PO987654494",
+   "identity_diffs": [],
+   "verify_not_allow_at": [],
+   "positions": 3,
+   "admissible_missing_tool_at": []
+  }
+ ]
+}

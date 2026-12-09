@@ -1,0 +1,22 @@
+{
+  "experiment": "KV3",
+  "status": "complete",
+  "completed_at": "2026-10-27",
+  "question": "Why does history-KV reuse collapse in the closed loop? Error propagation vs cache compounding (2x2: history source x stale-cache source)",
+  "model": "Qwen3-4B-Instruct-2507 @ cdbee75f17c01a7cc42f958dc650907174af0554, fp32, MPS",
+  "agent": "ACORN 416bf99 (step masking), ContrAgent e517b35, unmodified (own vendor clones)",
+  "methods": ["PC_H", "CB15_H", "EPIC128_H"],
+  "cells": {
+    "TF-EXACT": "KV2 phaseB (read-only)",
+    "TF-CHAIN": "results/tfchain.jsonl, 807 rows (269 x 3), 0 fallbacks",
+    "OWN-EXACT": "results/ownexact_<m>.jsonl, 60 episodes each",
+    "OWN-CHAIN": "KV2 phaseC_PC_H / phaseC_CB15_H (read-only) + results/ownchain_EPIC128_H.jsonl (60)"
+  },
+  "gates": {"G1": true, "G2": true, "G3": true, "G4": true},
+  "unit_tests": "18 passed",
+  "preregistered_decision": {"PC_H": "other", "CB15_H": "other", "EPIC128_H": "other", "pooled": "other"},
+  "report": "README.md (results first); no PDF",
+  "posthoc_labelled": "scripts/posthoc.py -> results/posthoc.{json,md}",
+  "not_run": ["periodic refresh", "STABLE info-vs-cache", "ACORN phase/hint", "other models"],
+  "source_frozen": true
+}

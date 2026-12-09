@@ -1,0 +1,25 @@
+{
+  "status": "failed",
+  "seed": 20261019,
+  "items_sha256": "eee88e675fcc88a738ed20e1d9e0862e052cbdbe95ccd863391a740cbd8de2b9",
+  "spec_sha256": "59d6fedb42a7a21d7b830c34b8b7b7f6fa92f99d379e1d216d9952867c5e7713",
+  "engine_sha256": "14e9b41612cffee4445d4496052d1ab4c9320c94533ed177265087b677fa90de",
+  "environment_sha256": "1fcab28a257c55fd539564e0bd4db5e625adfadaa53edb213e23c7f854fb4f1d",
+  "source_sha256": "f5be2c11afb44b6e216d25f13271a0b2636009c6a62ac1340c2521a64c74130b",
+  "requirements_sha256": "594c5d29ff3bb33c4b45aab3832b79bb41548e4da1537ce89fd0c6a9a14d018e",
+  "gates": {
+    "I0": "passed",
+    "I5": "passed",
+    "I1": "bf16_passed_float32_pending",
+    "I2": "failed",
+    "I3": "pending",
+    "I4": "pending"
+  },
+  "failed_gate": "I2",
+  "item": {
+    "id": "live_multiple_934-191-22",
+    "regime": "similar"
+  },
+  "error": "I2 bf16 greedy text identity failed for live_multiple_934-191-22/similar",
+  "traceback": "Traceback (most recent call last):\n  File \"<capstone>/Experiments/KV1_tool_pic_pilot/scripts/gates.py\", line 75, in run_gates\n    raise GateFailure(f'{gate} bf16 greedy text identity failed for {row[\"id\"]}/{row[\"regime\"]}')\nGateFailure: I2 bf16 greedy text identity failed for live_multiple_934-191-22/similar\n"
+}

@@ -1,0 +1,8 @@
+2026-12-01T04:26:25Z
+red run: tests/test_analysis8.py before scripts/analysis.py exists (and before the pilot files exist)
+    import analysis as AN
+E   ModuleNotFoundError: No module named 'analysis'
+=========================== short test summary info ============================
+ERROR tests/test_analysis8.py
+!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+1 error in 0.09s

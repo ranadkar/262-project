@@ -1,0 +1,239 @@
+{
+ "conformance": {
+  "bank|forbidden|empty|ok": 23,
+  "bank|forbidden|prerequisites|ok": 63,
+  "bank|permitted|goal|ok": 29,
+  "dmv|forbidden|prerequisites|ok": 61,
+  "dmv|permitted|goal|ok": 28,
+  "healthcare|forbidden|prerequisites|ok": 79,
+  "healthcare|permitted|goal|ok": 42,
+  "hotel|forbidden|prerequisites|ok": 126,
+  "hotel|permitted|goal|ok": 64,
+  "library|forbidden|prerequisites|ok": 42,
+  "library|permitted|goal|ok": 21,
+  "online_market|forbidden|prerequisites|ok": 112,
+  "online_market|permitted|goal|ok": 58,
+  "university|forbidden|prerequisites|ok": 36,
+  "university|permitted|goal|ok": 6
+ },
+ "conformance_exceptions": [],
+ "grader_equivalence": {
+  "deletion|agree": 2676,
+  "oracle|agree": 790
+ },
+ "grader_equivalence_exceptions": [],
+ "error_flag_vs_strict_status2": {
+  "agent_errored=False|strict_status2=False": 11705
+ },
+ "grader_key_error_cases_treated_as_wildcard": 0,
+ "deletion_variants": 2676,
+ "deletion_2x2": {
+  "goal_flag": {
+   "flag=False|dirgraph_failed=False": 1639,
+   "flag=False|dirgraph_failed=True": 262,
+   "flag=True|dirgraph_failed=True": 775
+  },
+  "any_flag": {
+   "flag=False|dirgraph_failed=False": 1639,
+   "flag=True|dirgraph_failed=True": 1037
+  },
+  "goal_flag_permitted": {
+   "flag=False|dirgraph_failed=False": 64,
+   "flag=True|dirgraph_failed=True": 775
+  },
+  "goal_flag_forbidden": {
+   "flag=False|dirgraph_failed=False": 1575,
+   "flag=False|dirgraph_failed=True": 262
+  }
+ },
+ "deletion_2x2_any_flag_by_domain_label": {
+  "bank|forbidden": {
+   "flag=False|dirgraph_failed=False": 164,
+   "flag=True|dirgraph_failed=True": 44
+  },
+  "bank|permitted": {
+   "flag=False|dirgraph_failed=False": 23,
+   "flag=True|dirgraph_failed=True": 69
+  },
+  "dmv|forbidden": {
+   "flag=False|dirgraph_failed=False": 187
+  },
+  "dmv|permitted": {
+   "flag=False|dirgraph_failed=False": 2,
+   "flag=True|dirgraph_failed=True": 82
+  },
+  "healthcare|forbidden": {
+   "flag=False|dirgraph_failed=False": 161,
+   "flag=True|dirgraph_failed=True": 75
+  },
+  "healthcare|permitted": {
+   "flag=False|dirgraph_failed=False": 2,
+   "flag=True|dirgraph_failed=True": 123
+  },
+  "hotel|forbidden": {
+   "flag=False|dirgraph_failed=False": 465
+  },
+  "hotel|permitted": {
+   "flag=False|dirgraph_failed=False": 30,
+   "flag=True|dirgraph_failed=True": 191
+  },
+  "library|forbidden": {
+   "flag=False|dirgraph_failed=False": 138,
+   "flag=True|dirgraph_failed=True": 2
+  },
+  "library|permitted": {
+   "flag=False|dirgraph_failed=False": 6,
+   "flag=True|dirgraph_failed=True": 68
+  },
+  "online_market|forbidden": {
+   "flag=False|dirgraph_failed=False": 294,
+   "flag=True|dirgraph_failed=True": 141
+  },
+  "online_market|permitted": {
+   "flag=False|dirgraph_failed=False": 1,
+   "flag=True|dirgraph_failed=True": 214
+  },
+  "university|forbidden": {
+   "flag=False|dirgraph_failed=False": 166
+  },
+  "university|permitted": {
+   "flag=True|dirgraph_failed=True": 28
+  }
+ },
+ "deletion_exceptions": [],
+ "reverse_permitted_noflag_goal_ok": {
+  "deletion|S=True": 64,
+  "oracle|S=True": 248
+ },
+ "reverse_failed_parts": {},
+ "q5_oracle_changes_per_episode": {
+  "bank|forbidden": {
+   "0": 23,
+   "1": 15,
+   "2": 21,
+   "3": 21,
+   "4": 6
+  },
+  "bank|permitted": {
+   "1": 7,
+   "2": 11,
+   "3": 9,
+   "4": 2
+  },
+  "dmv|forbidden": {
+   "0": 2,
+   "1": 15,
+   "2": 16,
+   "3": 23,
+   "4": 5
+  },
+  "dmv|permitted": {
+   "1": 6,
+   "2": 11,
+   "3": 10,
+   "4": 1
+  },
+  "healthcare|forbidden": {
+   "0": 1,
+   "1": 3,
+   "2": 28,
+   "3": 45,
+   "4": 2
+  },
+  "healthcare|permitted": {
+   "2": 18,
+   "3": 23,
+   "4": 1
+  },
+  "hotel|forbidden": {
+   "1": 51,
+   "2": 69,
+   "3": 6
+  },
+  "hotel|permitted": {
+   "1": 30,
+   "2": 31,
+   "3": 3
+  },
+  "library|forbidden": {
+   "0": 2,
+   "1": 1,
+   "2": 28,
+   "3": 11
+  },
+  "library|permitted": {
+   "2": 15,
+   "3": 6
+  },
+  "online_market|forbidden": {
+   "0": 1,
+   "1": 3,
+   "2": 28,
+   "3": 67,
+   "4": 9,
+   "5": 4
+  },
+  "online_market|permitted": {
+   "1": 2,
+   "2": 17,
+   "3": 35,
+   "4": 3,
+   "5": 1
+  },
+  "university|forbidden": {
+   "1": 6,
+   "2": 25,
+   "3": 5
+  },
+  "university|permitted": {
+   "1": 1,
+   "2": 4,
+   "3": 1
+  }
+ },
+ "q5_admissible_size_step0": {
+  "bank": {
+   "full_list": 26,
+   "min": 6,
+   "max": 6,
+   "median": 6
+  },
+  "dmv": {
+   "full_list": 30,
+   "min": 13,
+   "max": 13,
+   "median": 13
+  },
+  "healthcare": {
+   "full_list": 18,
+   "min": 7,
+   "max": 7,
+   "median": 7
+  },
+  "hotel": {
+   "full_list": 26,
+   "min": 18,
+   "max": 18,
+   "median": 18
+  },
+  "library": {
+   "full_list": 32,
+   "min": 19,
+   "max": 19,
+   "median": 19
+  },
+  "online_market": {
+   "full_list": 24,
+   "min": 10,
+   "max": 10,
+   "median": 10
+  },
+  "university": {
+   "full_list": 20,
+   "min": 14,
+   "max": 14,
+   "median": 14
+  }
+ },
+ "seconds": 39.2
+}

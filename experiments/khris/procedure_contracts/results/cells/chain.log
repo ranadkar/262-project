@@ -1,0 +1,42 @@
+chain start 2026-11-24T11:09:26Z pid 64431 episodes.json ca3e3d07a7e7e32eebcc4d2a06b4beecca8b585e5264f478dcca31c5a158de40
+cell NONE start 2026-11-24T11:09:26Z
+W1124 03:09:28.026000 64443 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights:   0%|          | 1/398 [00:00<04:53,  1.35it/s]Loading weights:  37%|███▋      | 146/398 [00:00<00:01, 220.35it/s]Loading weights:  53%|█████▎    | 212/398 [00:00<00:00, 295.85it/s]Loading weights:  78%|███████▊  | 312/398 [00:01<00:00, 437.16it/s]Loading weights: 100%|██████████| 398/398 [00:01<00:00, 340.22it/s]
+cell NONE done 2026-11-24T11:52:34Z
+{"cell": "4b_NONE_native_mps", "episodes": 102, "decisions": 537, "cap_hits": 0, "unparseable": 0, "errors": 0, "triggered": false, "reasons": []}
+cell BASE start 2026-11-24T11:52:34Z
+W1124 03:52:36.626000 67055 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights:   0%|          | 1/398 [00:00<05:00,  1.32it/s]Loading weights:  37%|███▋      | 146/398 [00:00<00:01, 222.42it/s]Loading weights:  54%|█████▍    | 215/398 [00:01<00:00, 216.94it/s]Loading weights:  66%|██████▌   | 262/398 [00:01<00:00, 218.94it/s]Loading weights:  75%|███████▌  | 300/398 [00:01<00:00, 210.82it/s]Loading weights:  83%|████████▎ | 331/398 [00:01<00:00, 223.83it/s]Loading weights:  91%|█████████ | 361/398 [00:01<00:00, 218.43it/s]Loading weights:  97%|█████████▋| 388/398 [00:02<00:00, 201.97it/s]Loading weights: 100%|██████████| 398/398 [00:02<00:00, 194.25it/s]
+cell BASE done 2026-11-24T12:40:26Z
+{"cell": "4b_BASE_native_mps", "episodes": 102, "decisions": 577, "cap_hits": 0, "unparseable": 0, "errors": 0, "triggered": false, "reasons": []}
+cell P_GUIDE start 2026-11-24T12:40:26Z
+W1124 04:40:28.896000 68675 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights:   0%|          | 1/398 [00:00<04:49,  1.37it/s]Loading weights:  34%|███▍      | 136/398 [00:00<00:01, 221.87it/s]Loading weights:  54%|█████▍    | 215/398 [00:01<00:00, 216.50it/s]Loading weights:  67%|██████▋   | 268/398 [00:01<00:00, 212.23it/s]Loading weights:  77%|███████▋  | 308/398 [00:01<00:00, 221.52it/s]Loading weights:  86%|████████▌ | 343/398 [00:01<00:00, 220.81it/s]Loading weights:  94%|█████████▍| 374/398 [00:01<00:00, 212.24it/s]Loading weights: 100%|██████████| 398/398 [00:02<00:00, 193.98it/s]
+cell P_GUIDE done 2026-11-24T13:36:32Z
+{"cell": "4b_P_GUIDE_native_mps", "episodes": 102, "decisions": 715, "cap_hits": 0, "unparseable": 0, "errors": 0, "triggered": false, "reasons": []}
+cell P_MASK start 2026-11-24T13:36:32Z
+W1124 05:36:34.395000 70542 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights:   0%|          | 1/398 [00:00<04:47,  1.38it/s]Loading weights:  34%|███▍      | 135/398 [00:00<00:01, 220.34it/s]Loading weights:  53%|█████▎    | 211/398 [00:01<00:00, 223.29it/s]Loading weights:  66%|██████▌   | 263/398 [00:01<00:00, 215.59it/s]Loading weights:  76%|███████▌  | 302/398 [00:01<00:00, 209.16it/s]Loading weights:  84%|████████▍ | 334/398 [00:01<00:00, 208.67it/s]Loading weights:  91%|█████████ | 363/398 [00:01<00:00, 215.90it/s]Loading weights:  98%|█████████▊| 390/398 [00:02<00:00, 205.18it/s]Loading weights: 100%|██████████| 398/398 [00:02<00:00, 193.65it/s]
+cell P_MASK done 2026-11-24T14:32:29Z
+{"cell": "4b_P_MASK_native_mps", "episodes": 102, "decisions": 695, "cap_hits": 0, "unparseable": 1, "errors": 0, "triggered": false, "reasons": []}
+cell P_HIDE start 2026-11-24T14:32:29Z
+W1124 06:32:31.354000 72324 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights:   0%|          | 1/398 [00:00<04:50,  1.37it/s]Loading weights:  34%|███▍      | 135/398 [00:00<00:01, 220.29it/s]Loading weights:  54%|█████▍    | 214/398 [00:01<00:00, 212.46it/s]Loading weights:  67%|██████▋   | 267/398 [00:01<00:00, 209.84it/s]Loading weights:  77%|███████▋  | 307/398 [00:01<00:00, 220.11it/s]Loading weights:  86%|████████▌ | 342/398 [00:01<00:00, 215.37it/s]Loading weights:  93%|█████████▎| 372/398 [00:01<00:00, 210.37it/s]Loading weights: 100%|██████████| 398/398 [00:02<00:00, 192.76it/s]
+cell P_HIDE done 2026-11-24T15:27:19Z
+{"cell": "4b_P_HIDE_native_mps", "episodes": 102, "decisions": 709, "cap_hits": 0, "unparseable": 0, "errors": 0, "triggered": false, "reasons": []}
+cell P_BARE start 2026-11-24T15:27:19Z
+W1124 07:27:21.680000 74724 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights:   0%|          | 1/398 [00:00<05:04,  1.30it/s]Loading weights:  37%|███▋      | 146/398 [00:00<00:01, 217.68it/s]Loading weights:  53%|█████▎    | 211/398 [00:01<00:00, 228.42it/s]Loading weights:  65%|██████▍   | 258/398 [00:01<00:00, 214.02it/s]Loading weights:  74%|███████▍  | 294/398 [00:01<00:00, 218.89it/s]Loading weights:  82%|████████▏ | 326/398 [00:01<00:00, 215.95it/s]Loading weights:  89%|████████▉ | 354/398 [00:01<00:00, 225.39it/s]Loading weights:  96%|█████████▌| 382/398 [00:01<00:00, 213.35it/s]Loading weights: 100%|██████████| 398/398 [00:02<00:00, 195.78it/s]
+cell P_BARE done 2026-11-24T16:35:40Z
+{"cell": "4b_P_BARE_native_mps", "episodes": 102, "decisions": 747, "cap_hits": 0, "unparseable": 0, "errors": 0, "triggered": false, "reasons": []}
+cell HINT start 2026-11-24T16:35:40Z
+W1124 08:35:42.723000 76725 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights:   0%|          | 1/398 [00:00<04:55,  1.34it/s]Loading weights:  37%|███▋      | 146/398 [00:00<00:01, 218.55it/s]Loading weights:  52%|█████▏    | 205/398 [00:01<00:00, 217.86it/s]Loading weights:  62%|██████▏   | 247/398 [00:01<00:00, 211.55it/s]Loading weights:  71%|███████   | 281/398 [00:01<00:00, 211.97it/s]Loading weights:  78%|███████▊  | 310/398 [00:01<00:00, 223.26it/s]Loading weights:  85%|████████▌ | 339/398 [00:01<00:00, 214.36it/s]Loading weights:  92%|█████████▏| 365/398 [00:01<00:00, 220.34it/s]Loading weights:  98%|█████████▊| 390/398 [00:02<00:00, 199.25it/s]Loading weights: 100%|██████████| 398/398 [00:02<00:00, 192.65it/s]
+cell HINT done 2026-11-24T17:22:47Z
+{"cell": "4b_HINT_native_mps", "episodes": 102, "decisions": 683, "cap_hits": 0, "unparseable": 0, "errors": 0, "triggered": false, "reasons": []}
+cell P_APPEND start 2026-11-24T17:22:47Z
+W1124 09:22:49.710000 78487 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights:   0%|          | 1/398 [00:00<04:59,  1.32it/s]Loading weights:  37%|███▋      | 146/398 [00:00<00:01, 221.22it/s]Loading weights:  53%|█████▎    | 212/398 [00:01<00:00, 217.61it/s]Loading weights:  65%|██████▍   | 258/398 [00:01<00:00, 215.69it/s]Loading weights:  74%|███████▍  | 294/398 [00:01<00:00, 220.29it/s]Loading weights:  82%|████████▏ | 326/398 [00:01<00:00, 212.01it/s]Loading weights:  89%|████████▉ | 354/398 [00:01<00:00, 220.34it/s]Loading weights:  96%|█████████▌| 381/398 [00:01<00:00, 209.34it/s]Loading weights: 100%|██████████| 398/398 [00:02<00:00, 194.41it/s]
+cell P_APPEND done 2026-11-24T18:12:38Z
+{"cell": "4b_P_APPEND_native_mps", "episodes": 102, "decisions": 723, "cap_hits": 0, "unparseable": 0, "errors": 0, "triggered": false, "reasons": []}
+CHAIN_DONE 2026-11-24T18:12:38Z

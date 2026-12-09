@@ -1,0 +1,10 @@
+{
+ "cell": "4b_P_MASK_native_mps",
+ "episodes": 96,
+ "decisions": 644,
+ "cap_hits": 0,
+ "unparseable": 0,
+ "errors": 0,
+ "triggered": false,
+ "reasons": []
+}

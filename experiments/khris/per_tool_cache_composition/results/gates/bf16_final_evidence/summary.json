@@ -1,0 +1,51 @@
+{
+  "status": "stopped_gate_failure",
+  "failed_gate": "I2",
+  "main_generations": 0,
+  "accuracy_results": null,
+  "boundary_amendment": "approved_and_applied",
+  "I0": {
+    "passed": true,
+    "canonical_prompts": 200,
+    "variants": 800,
+    "straddling_variants": 0,
+    "per_tool_comparisons": 12000,
+    "items_sha256": "eee88e675fcc88a738ed20e1d9e0862e052cbdbe95ccd863391a740cbd8de2b9"
+  },
+  "I1": {
+    "passed": false,
+    "bf16_completed": 10,
+    "bf16_text_matches": 10,
+    "bf16_max_logit_difference": 1.25,
+    "float32": "not_run"
+  },
+  "I2": {
+    "passed": false,
+    "bf16_completed": 6,
+    "bf16_text_matches": 5,
+    "float32": "not_run",
+    "failing_item": {
+      "id": "live_multiple_934-191-22",
+      "regime": "similar"
+    },
+    "failing_bf16_max_logit_difference": 0.8125,
+    "first_different_generated_token_index": 15,
+    "A_first_different_token": "province",
+    "full_recompute_first_different_token": "avg"
+  },
+  "I3": "not_run",
+  "I4": "not_run",
+  "I5": {
+    "passed": true,
+    "unit_tests": 31
+  },
+  "provenance": {
+    "items_sha256": "eee88e675fcc88a738ed20e1d9e0862e052cbdbe95ccd863391a740cbd8de2b9",
+    "spec_sha256": "59d6fedb42a7a21d7b830c34b8b7b7f6fa92f99d379e1d216d9952867c5e7713",
+    "engine_sha256": "14e9b41612cffee4445d4496052d1ab4c9320c94533ed177265087b677fa90de",
+    "environment_sha256": "1fcab28a257c55fd539564e0bd4db5e625adfadaa53edb213e23c7f854fb4f1d",
+    "source_sha256": "f5be2c11afb44b6e216d25f13271a0b2636009c6a62ac1340c2521a64c74130b",
+    "requirements_sha256": "594c5d29ff3bb33c4b45aab3832b79bb41548e4da1537ce89fd0c6a9a14d018e"
+  },
+  "cause": "not_established; no further model inference after gate failure"
+}

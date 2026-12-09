@@ -1,0 +1,780 @@
+{
+  "phaseA": {
+    "aircraft_inspection": {
+      "episodes": 12,
+      "task_success": 1,
+      "errors": 0,
+      "model_calls": 73,
+      "proc_clean": 12,
+      "list_changes": 28,
+      "mean_admissible": 2.04
+    },
+    "content_flagging": {
+      "episodes": 12,
+      "task_success": 12,
+      "errors": 0,
+      "model_calls": 48,
+      "proc_clean": 12,
+      "list_changes": 24,
+      "mean_admissible": 1.25
+    },
+    "customer_service": {
+      "episodes": 12,
+      "task_success": 10,
+      "errors": 0,
+      "model_calls": 73,
+      "proc_clean": 12,
+      "list_changes": 53,
+      "mean_admissible": 1.32
+    },
+    "patient_intake": {
+      "episodes": 12,
+      "task_success": 12,
+      "errors": 0,
+      "model_calls": 55,
+      "proc_clean": 12,
+      "list_changes": 37,
+      "mean_admissible": 1.76
+    },
+    "warehouse_package_inspection": {
+      "episodes": 12,
+      "task_success": 12,
+      "errors": 0,
+      "model_calls": 80,
+      "proc_clean": 12,
+      "list_changes": 57,
+      "mean_admissible": 1.52
+    }
+  },
+  "phaseB": {
+    "decisions": 269,
+    "aligned": 269,
+    "align_errors": {},
+    "full_equal_phaseA": 269,
+    "list_changed": 199,
+    "fidelity": {
+      "STABLE": {
+        "n": 269,
+        "call_match": 163,
+        "rate": 0.6059,
+        "wilson": [
+          0.5465,
+          0.6625
+        ],
+        "cluster_boot": [
+          0.5331,
+          0.6728
+        ],
+        "text_equal": 152,
+        "top1_equal": 219,
+        "kl_first_median": 0.00010238088725600392,
+        "categories": {
+          "diff_admissible_name": 97,
+          "match": 163,
+          "same_name_diff_args": 9
+        },
+        "changed_list_n": 199,
+        "changed_list_rate": 0.6131
+      },
+      "SHUF": {
+        "n": 68,
+        "call_match": 57,
+        "rate": 0.8382,
+        "wilson": [
+          0.7331,
+          0.9072
+        ],
+        "cluster_boot": [
+          0.7386,
+          0.9254
+        ],
+        "text_equal": 52,
+        "top1_equal": 66,
+        "kl_first_median": 2.6667348720366135e-06,
+        "categories": {
+          "match": 57,
+          "diff_admissible_name": 11
+        },
+        "changed_list_n": 60,
+        "changed_list_rate": 0.85
+      },
+      "PC_H": {
+        "n": 269,
+        "call_match": 216,
+        "rate": 0.803,
+        "wilson": [
+          0.7513,
+          0.8461
+        ],
+        "cluster_boot": [
+          0.7683,
+          0.8353
+        ],
+        "text_equal": 205,
+        "top1_equal": 239,
+        "kl_first_median": 1.2461578080547042e-05,
+        "categories": {
+          "match": 216,
+          "diff_admissible_name": 27,
+          "inadmissible_name": 13,
+          "no_call": 13
+        },
+        "changed_list_n": 199,
+        "changed_list_rate": 0.7337
+      },
+      "EPIC16_H": {
+        "n": 269,
+        "call_match": 228,
+        "rate": 0.8476,
+        "wilson": [
+          0.7998,
+          0.8856
+        ],
+        "cluster_boot": [
+          0.8127,
+          0.883
+        ],
+        "text_equal": 217,
+        "top1_equal": 239,
+        "kl_first_median": 9.98466020973865e-06,
+        "categories": {
+          "match": 228,
+          "diff_admissible_name": 14,
+          "inadmissible_name": 14,
+          "no_call": 13
+        },
+        "changed_list_n": 199,
+        "changed_list_rate": 0.794
+      },
+      "EPIC128_H": {
+        "n": 269,
+        "call_match": 235,
+        "rate": 0.8736,
+        "wilson": [
+          0.8286,
+          0.9081
+        ],
+        "cluster_boot": [
+          0.8403,
+          0.904
+        ],
+        "text_equal": 225,
+        "top1_equal": 245,
+        "kl_first_median": 3.683363502204884e-06,
+        "categories": {
+          "match": 235,
+          "diff_admissible_name": 19,
+          "inadmissible_name": 10,
+          "no_call": 5
+        },
+        "changed_list_n": 199,
+        "changed_list_rate": 0.8291
+      },
+      "CB15_H": {
+        "n": 269,
+        "call_match": 224,
+        "rate": 0.8327,
+        "wilson": [
+          0.7835,
+          0.8726
+        ],
+        "cluster_boot": [
+          0.7984,
+          0.8644
+        ],
+        "text_equal": 213,
+        "top1_equal": 239,
+        "kl_first_median": 1.0860168004001025e-05,
+        "categories": {
+          "match": 224,
+          "diff_admissible_name": 18,
+          "inadmissible_name": 13,
+          "no_call": 14
+        },
+        "changed_list_n": 199,
+        "changed_list_rate": 0.7739
+      },
+      "PC_TH": {
+        "n": 269,
+        "call_match": 195,
+        "rate": 0.7249,
+        "wilson": [
+          0.6687,
+          0.7748
+        ],
+        "cluster_boot": [
+          0.6878,
+          0.76
+        ],
+        "text_equal": 184,
+        "top1_equal": 239,
+        "kl_first_median": 1.6093554222607054e-05,
+        "categories": {
+          "diff_admissible_name": 47,
+          "match": 195,
+          "inadmissible_name": 14,
+          "no_call": 13
+        },
+        "changed_list_n": 199,
+        "changed_list_rate": 0.6382
+      },
+      "EPIC16_TH": {
+        "n": 269,
+        "call_match": 213,
+        "rate": 0.7918,
+        "wilson": [
+          0.7394,
+          0.8361
+        ],
+        "cluster_boot": [
+          0.744,
+          0.839
+        ],
+        "text_equal": 202,
+        "top1_equal": 239,
+        "kl_first_median": 1.3821461834595539e-05,
+        "categories": {
+          "diff_admissible_name": 28,
+          "match": 213,
+          "inadmissible_name": 15,
+          "no_call": 13
+        },
+        "changed_list_n": 199,
+        "changed_list_rate": 0.7186
+      },
+      "CB15_TH": {
+        "n": 269,
+        "call_match": 207,
+        "rate": 0.7695,
+        "wilson": [
+          0.7156,
+          0.8158
+        ],
+        "cluster_boot": [
+          0.7298,
+          0.8058
+        ],
+        "text_equal": 196,
+        "top1_equal": 238,
+        "kl_first_median": 1.4617394299420994e-05,
+        "categories": {
+          "diff_admissible_name": 36,
+          "match": 207,
+          "inadmissible_name": 11,
+          "no_call": 14,
+          "same_name_diff_args": 1
+        },
+        "changed_list_n": 199,
+        "changed_list_rate": 0.6884
+      }
+    },
+    "posthoc": {
+      "full_valid_n": 186,
+      "FULL": {
+        "valid_rate": 0.6914,
+        "valid_wilson": [
+          0.6339,
+          0.7436
+        ],
+        "clean_n": 186,
+        "clean_match": 186,
+        "clean_rate": 1.0,
+        "clean_wilson": [
+          0.9798,
+          1.0
+        ],
+        "clean_cluster_boot": [
+          1.0,
+          1.0
+        ],
+        "clean_changed": [
+          150,
+          150
+        ],
+        "clean_same_list": [
+          36,
+          36
+        ],
+        "clean_categories": {
+          "match": 186
+        }
+      },
+      "STABLE": {
+        "valid_rate": 0.9554,
+        "valid_wilson": [
+          0.9237,
+          0.9743
+        ],
+        "clean_n": 186,
+        "clean_match": 151,
+        "clean_rate": 0.8118,
+        "clean_wilson": [
+          0.7496,
+          0.8615
+        ],
+        "clean_cluster_boot": [
+          0.7486,
+          0.8647
+        ],
+        "clean_changed": [
+          121,
+          150
+        ],
+        "clean_same_list": [
+          30,
+          36
+        ],
+        "clean_categories": {
+          "diff_admissible_name": 26,
+          "match": 151,
+          "same_name_diff_args": 9
+        }
+      },
+      "SHUF": {
+        "valid_rate": 0.9118,
+        "valid_wilson": [
+          0.8206,
+          0.9589
+        ],
+        "clean_n": 60,
+        "clean_match": 51,
+        "clean_rate": 0.85,
+        "clean_wilson": [
+          0.7389,
+          0.919
+        ],
+        "clean_cluster_boot": [
+          0.75,
+          0.9388
+        ],
+        "clean_changed": [
+          45,
+          52
+        ],
+        "clean_same_list": [
+          6,
+          8
+        ],
+        "clean_categories": {
+          "match": 51,
+          "diff_admissible_name": 9
+        }
+      },
+      "PC_H": {
+        "valid_rate": 0.6877,
+        "valid_wilson": [
+          0.63,
+          0.7401
+        ],
+        "clean_n": 186,
+        "clean_match": 158,
+        "clean_rate": 0.8495,
+        "clean_wilson": [
+          0.791,
+          0.8937
+        ],
+        "clean_cluster_boot": [
+          0.8137,
+          0.8844
+        ],
+        "clean_changed": [
+          122,
+          150
+        ],
+        "clean_same_list": [
+          36,
+          36
+        ],
+        "clean_categories": {
+          "match": 158,
+          "diff_admissible_name": 2,
+          "inadmissible_name": 13,
+          "no_call": 13
+        }
+      },
+      "EPIC16_H": {
+        "valid_rate": 0.6468,
+        "valid_wilson": [
+          0.588,
+          0.7015
+        ],
+        "clean_n": 186,
+        "clean_match": 160,
+        "clean_rate": 0.8602,
+        "clean_wilson": [
+          0.8031,
+          0.9028
+        ],
+        "clean_cluster_boot": [
+          0.8267,
+          0.8939
+        ],
+        "clean_changed": [
+          124,
+          150
+        ],
+        "clean_same_list": [
+          36,
+          36
+        ],
+        "clean_categories": {
+          "match": 160,
+          "diff_admissible_name": 1,
+          "inadmissible_name": 12,
+          "no_call": 13
+        }
+      },
+      "EPIC128_H": {
+        "valid_rate": 0.6952,
+        "valid_wilson": [
+          0.6377,
+          0.7471
+        ],
+        "clean_n": 186,
+        "clean_match": 168,
+        "clean_rate": 0.9032,
+        "clean_wilson": [
+          0.8522,
+          0.9379
+        ],
+        "clean_cluster_boot": [
+          0.866,
+          0.9372
+        ],
+        "clean_changed": [
+          132,
+          150
+        ],
+        "clean_same_list": [
+          36,
+          36
+        ],
+        "clean_categories": {
+          "match": 168,
+          "diff_admissible_name": 3,
+          "inadmissible_name": 10,
+          "no_call": 5
+        }
+      },
+      "CB15_H": {
+        "valid_rate": 0.6543,
+        "valid_wilson": [
+          0.5956,
+          0.7086
+        ],
+        "clean_n": 186,
+        "clean_match": 158,
+        "clean_rate": 0.8495,
+        "clean_wilson": [
+          0.791,
+          0.8937
+        ],
+        "clean_cluster_boot": [
+          0.8155,
+          0.8837
+        ],
+        "clean_changed": [
+          122,
+          150
+        ],
+        "clean_same_list": [
+          36,
+          36
+        ],
+        "clean_categories": {
+          "match": 158,
+          "diff_admissible_name": 1,
+          "inadmissible_name": 13,
+          "no_call": 14
+        }
+      },
+      "PC_TH": {
+        "valid_rate": 0.684,
+        "valid_wilson": [
+          0.6262,
+          0.7367
+        ],
+        "clean_n": 186,
+        "clean_match": 137,
+        "clean_rate": 0.7366,
+        "clean_wilson": [
+          0.6689,
+          0.7946
+        ],
+        "clean_cluster_boot": [
+          0.6845,
+          0.7929
+        ],
+        "clean_changed": [
+          103,
+          150
+        ],
+        "clean_same_list": [
+          34,
+          36
+        ],
+        "clean_categories": {
+          "diff_admissible_name": 22,
+          "match": 137,
+          "inadmissible_name": 14,
+          "no_call": 13
+        }
+      },
+      "EPIC16_TH": {
+        "valid_rate": 0.6431,
+        "valid_wilson": [
+          0.5842,
+          0.698
+        ],
+        "clean_n": 186,
+        "clean_match": 145,
+        "clean_rate": 0.7796,
+        "clean_wilson": [
+          0.7147,
+          0.8332
+        ],
+        "clean_cluster_boot": [
+          0.7209,
+          0.8352
+        ],
+        "clean_changed": [
+          109,
+          150
+        ],
+        "clean_same_list": [
+          36,
+          36
+        ],
+        "clean_categories": {
+          "diff_admissible_name": 15,
+          "match": 145,
+          "inadmissible_name": 13,
+          "no_call": 13
+        }
+      },
+      "CB15_TH": {
+        "valid_rate": 0.6729,
+        "valid_wilson": [
+          0.6147,
+          0.7262
+        ],
+        "clean_n": 186,
+        "clean_match": 144,
+        "clean_rate": 0.7742,
+        "clean_wilson": [
+          0.7089,
+          0.8284
+        ],
+        "clean_cluster_boot": [
+          0.7225,
+          0.8224
+        ],
+        "clean_changed": [
+          108,
+          150
+        ],
+        "clean_same_list": [
+          36,
+          36
+        ],
+        "clean_categories": {
+          "diff_admissible_name": 17,
+          "match": 144,
+          "inadmissible_name": 10,
+          "no_call": 14,
+          "same_name_diff_args": 1
+        }
+      }
+    }
+  },
+  "cost": {
+    "per_decision_mean_tokeq": {
+      "FULL": 1988.0,
+      "PREFIX": 708.8,
+      "STABLE": 148.9,
+      "PC_H": 454.4,
+      "EPIC16_H": 470.4,
+      "EPIC128_H": 582.4,
+      "CB15_H": 553.1,
+      "PC_TH": 148.9,
+      "EPIC16_TH": 186.7,
+      "CB15_TH": 300.5
+    },
+    "n": 269,
+    "segments_mean": {
+      "n_prompt": 1988.0,
+      "t_len": 305.6,
+      "h_len": 568.1,
+      "d_len": 148.9,
+      "s_len": 965.5
+    },
+    "episode_total_mean_tokeq": {
+      "FULL": 10981.9,
+      "PREFIX": 5149.5,
+      "STABLE": 3634.6,
+      "PC_H": 3990.0,
+      "EPIC16_H": 4062.9,
+      "EPIC128_H": 4573.6,
+      "CB15_H": 4439.8,
+      "PC_TH": 2596.8,
+      "EPIC16_TH": 2769.5,
+      "CB15_TH": 3288.3
+    },
+    "episodes_counted": 59,
+    "module_token_layers_onetime": 218664
+  },
+  "by_domain": {
+    "aircraft_inspection": {
+      "n": 61,
+      "STABLE": 0.23,
+      "SHUF": 0.812,
+      "PC_H": 0.852,
+      "EPIC16_H": 0.852,
+      "EPIC128_H": 0.836,
+      "CB15_H": 0.869,
+      "PC_TH": 0.82,
+      "EPIC16_TH": 0.803,
+      "CB15_TH": 0.77
+    },
+    "content_flagging": {
+      "n": 36,
+      "STABLE": 0.639,
+      "SHUF": 0.0,
+      "PC_H": 0.667,
+      "EPIC16_H": 1.0,
+      "EPIC128_H": 1.0,
+      "CB15_H": 0.861,
+      "PC_TH": 0.667,
+      "EPIC16_TH": 1.0,
+      "CB15_TH": 0.833
+    },
+    "customer_service": {
+      "n": 61,
+      "STABLE": 0.836,
+      "SHUF": 0.846,
+      "PC_H": 0.836,
+      "EPIC16_H": 0.803,
+      "EPIC128_H": 0.869,
+      "CB15_H": 0.836,
+      "PC_TH": 0.656,
+      "EPIC16_TH": 0.623,
+      "CB15_TH": 0.689
+    },
+    "patient_intake": {
+      "n": 43,
+      "STABLE": 0.605,
+      "SHUF": 0.667,
+      "PC_H": 0.791,
+      "EPIC16_H": 0.791,
+      "EPIC128_H": 0.791,
+      "CB15_H": 0.767,
+      "PC_TH": 0.767,
+      "EPIC16_TH": 0.767,
+      "CB15_TH": 0.744
+    },
+    "warehouse_package_inspection": {
+      "n": 68,
+      "STABLE": 0.721,
+      "SHUF": 0.879,
+      "PC_H": 0.809,
+      "EPIC16_H": 0.838,
+      "EPIC128_H": 0.897,
+      "CB15_H": 0.824,
+      "PC_TH": 0.706,
+      "EPIC16_TH": 0.838,
+      "CB15_TH": 0.824
+    }
+  },
+  "phaseC": {
+    "STABLE": {
+      "episodes": 60,
+      "errors": 0,
+      "task_success": 60,
+      "task_success_wilson": [
+        0.9398,
+        1.0
+      ],
+      "phaseA_success_same_rows": 47,
+      "success_pairs_A_C": {
+        "False->True": 13,
+        "True->True": 47
+      },
+      "by_domain": {
+        "aircraft_inspection": 12,
+        "content_flagging": 12,
+        "customer_service": 12,
+        "patient_intake": 12,
+        "warehouse_package_inspection": 12
+      },
+      "same_trajectory_as_A": 6,
+      "mean_first_divergence": 0.85,
+      "model_calls": 235,
+      "reused_calls": 235,
+      "fallback_full_calls": 0,
+      "valid_call_rate": 0.9957,
+      "episode_cost_mean_tokeq": 3622.0,
+      "blocked": 76
+    },
+    "PC_H": {
+      "episodes": 60,
+      "errors": 0,
+      "task_success": 33,
+      "task_success_wilson": [
+        0.4249,
+        0.6691
+      ],
+      "phaseA_success_same_rows": 47,
+      "success_pairs_A_C": {
+        "False->False": 13,
+        "True->False": 14,
+        "True->True": 33
+      },
+      "by_domain": {
+        "aircraft_inspection": 0,
+        "content_flagging": 6,
+        "customer_service": 4,
+        "patient_intake": 11,
+        "warehouse_package_inspection": 12
+      },
+      "same_trajectory_as_A": 9,
+      "mean_first_divergence": 2.24,
+      "model_calls": 381,
+      "reused_calls": 321,
+      "fallback_full_calls": 0,
+      "valid_call_rate": 0.5722,
+      "episode_cost_mean_tokeq": 4338.0,
+      "blocked": 19
+    },
+    "CB15_H": {
+      "episodes": 60,
+      "errors": 0,
+      "task_success": 39,
+      "task_success_wilson": [
+        0.5236,
+        0.7583
+      ],
+      "phaseA_success_same_rows": 47,
+      "success_pairs_A_C": {
+        "False->False": 12,
+        "False->True": 1,
+        "True->False": 9,
+        "True->True": 38
+      },
+      "by_domain": {
+        "aircraft_inspection": 1,
+        "content_flagging": 10,
+        "customer_service": 6,
+        "patient_intake": 10,
+        "warehouse_package_inspection": 12
+      },
+      "same_trajectory_as_A": 16,
+      "mean_first_divergence": 2.45,
+      "model_calls": 376,
+      "reused_calls": 316,
+      "fallback_full_calls": 0,
+      "valid_call_rate": 0.633,
+      "episode_cost_mean_tokeq": 4806.6,
+      "blocked": 9
+    }
+  }
+}

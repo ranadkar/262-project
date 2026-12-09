@@ -1,0 +1,22 @@
+{
+  "status": "runtime_stop",
+  "seed": 20261019,
+  "items_sha256": "eee88e675fcc88a738ed20e1d9e0862e052cbdbe95ccd863391a740cbd8de2b9",
+  "spec_sha256": "59d6fedb42a7a21d7b830c34b8b7b7f6fa92f99d379e1d216d9952867c5e7713",
+  "engine_sha256": "8391c750d9de2e9ee3aa999ea74fd9c94a145aee4360650cfbaea44357797693",
+  "environment_sha256": "1fcab28a257c55fd539564e0bd4db5e625adfadaa53edb213e23c7f854fb4f1d",
+  "gates": {
+    "I0": "passed",
+    "I5": "passed",
+    "I1": "bf16_passed_float32_pending",
+    "I2": "pending",
+    "I3": "pending",
+    "I4": "pending"
+  },
+  "failed_gate": "I2",
+  "item": {
+    "id": "live_multiple_934-191-22",
+    "regime": "similar"
+  },
+  "error": "External watchdog stopped full-recompute generation after >30 seconds. Stage-2 eager scores: 1x32x4178x8297; bf16 scores 2.07 GiB, fp32 softmax 4.13 GiB. Process terminated with exit 143; no main generations."
+}

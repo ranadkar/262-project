@@ -1,0 +1,92 @@
+{
+ "scripts/engine.py": {
+  "source_path": "<capstone>/Experiments/KV5_fastforward_ablation/scripts/engine.py",
+  "source_sha256": "ecb6689563bf70459c844729ba9bdc9545024407d269ada9b79a73fe6cce35ae",
+  "kv6_sha256": "ecb6689563bf70459c844729ba9bdc9545024407d269ada9b79a73fe6cce35ae",
+  "copy": "verbatim",
+  "functions": [
+   "whole file"
+  ]
+ },
+ "scripts/common.py": {
+  "source_path": "<capstone>/Experiments/KV5_fastforward_ablation/scripts/common.py",
+  "source_sha256": "27646fb738673d10e8c9ad45f33b0baff07d1d97d2708adee0e752a5e66e6e10",
+  "kv6_sha256": "5a7971cfeedcc9558042bfbcee2f653aa80f81c07b234fcbfd61c1625e9111fb",
+  "copy": "selected functions verbatim; header and paths are KV6's",
+  "functions": [
+   "load_tokenizer",
+   "setup_device",
+   "load_model",
+   "to_hf_tools",
+   "to_hf_messages",
+   "render",
+   "tool_line",
+   "parse_calls",
+   "canon",
+   "sha"
+  ],
+  "also_verbatim": [
+   "MODELS",
+   "_CALL"
+  ]
+ },
+ "scripts/stats.py": {
+  "source_path": "<capstone>/Experiments/KV5_fastforward_ablation/scripts/analysis.py",
+  "source_sha256": "9dbb7b6d135bdbc861738d311edb17647236fe7dc17c1f78555bb9d96dc9867e",
+  "kv6_sha256": "855c517ffdb7432b105b61088b232f90bc00bc4ae70a455c869e2e209f1cdcf8",
+  "copy": "selected functions verbatim; default seed is KV6's",
+  "functions": [
+   "wilson",
+   "paired_boot",
+   "_claim"
+  ]
+ },
+ "scripts/watchdog.py": {
+  "source_path": "<capstone>/Experiments/KV5_fastforward_ablation/scripts/watchdog.py",
+  "source_sha256": "058c679c6d2117e95b061e367fa9859f033bdf3ca597dc36bbe4ae1cb05912cc",
+  "kv6_sha256": "eea7b02a3a4a3861ca0fb82acd88ca2192d8a2e892f1c3f37a63bb0bde811bea",
+  "copy": "code verbatim; docstring line changed"
+ },
+ "scripts/boxrun.sh": {
+  "source_path": "<capstone>/Experiments/KV5_fastforward_ablation/scripts/boxrun.sh",
+  "source_sha256": "4155352412a2b6e563abc849fa20300ba252dd471167c0a4bbdb4f2157b2dd0e",
+  "kv6_sha256": "2eb508406b8cc95b904cf868ab3e1b667a05970df19df7d401ccbdcf38ee9937",
+  "copy": "code verbatim; first comment line changed"
+ },
+ "scripts/aws_cost.py": {
+  "source_path": "<capstone>/Experiments/KV5_fastforward_ablation/scripts/aws_cost.py",
+  "source_sha256": "122f1ed38a83b1c9a5eec68e26bdc24c844018dec68ee693e85acc7c3f2d2bdb",
+  "kv6_sha256": "551d60de87febc19e6558fc369b9275e62e3c8a32b859a1277fcb386a3c5264c",
+  "copy": "code verbatim (ledger path is relative to the KV6 folder); docstring and the status label changed"
+ },
+ "scripts/gpuw": {
+  "source_path": "<capstone>/Experiments/KV5_fastforward_ablation/scripts/gpuw",
+  "source_sha256": "2bbe18ba5a3191000b838fc0c0167ccd078aead8acf3580e4b9b399985e0e13a",
+  "kv6_sha256": "2fd4b107e390cb5be4a70fe544e40ec55c7dda996e188abc3838ffa0505676eb",
+  "copy": "code verbatim; comments changed"
+ },
+ "scripts/sync_code.sh": {
+  "source_path": "<capstone>/Experiments/KV5_fastforward_ablation/scripts/sync_code.sh",
+  "source_sha256": "bf70d715adcda149fb1b059dfef03d8c42a1eca08fd1a3c1d9edc26939cdc239",
+  "kv6_sha256": "4aee60a1be85d6d4de97d3da2246d0e4ec8d01431d00683ba265c8b95070ffa5",
+  "copy": "adapted: KV6 S3 prefix, writes configs/code_manifest.json first"
+ },
+ "scripts/aws_bootstrap.sh": {
+  "source_path": "<capstone>/Experiments/KV5_fastforward_ablation/scripts/aws_bootstrap.sh",
+  "source_sha256": "c0e383a9340029b7bcdb443cd102d3d3043fa1cb60090c29e171be434e7b7a25",
+  "kv6_sha256": "0042a9a3e65868563906d975d31cb928c56763ce469513942078a3e1a8151cbc",
+  "copy": "adapted: KV6 code, KV4 venv/HF cache by symlink, fresh SOPBench clone at 8790ed74, manifest check; sync uses --exact-timestamps (2026-11-24)"
+ },
+ "scripts/chain_stage1.sh": {
+  "source_path": "<capstone>/Experiments/KV5_fastforward_ablation/scripts/chain_8b.sh",
+  "source_sha256": "490588676f4dd39c0350edd4b3ba84086819748e48caf25551d8d3e31ec42a31",
+  "kv6_sha256": "3f8be0cb440709e87dcd64f700b1a7c08197a1c627a097ede7e4ccf1bc1ab070",
+  "copy": "adapted: checks + dev runs + the 10 Stage 1 cells with the stop rule; S3 sync every 5 min"
+ },
+ "scripts/chain_stage2.sh": {
+  "source_path": "<capstone>/Experiments/KV5_fastforward_ablation/scripts/chain_8b.sh",
+  "source_sha256": "490588676f4dd39c0350edd4b3ba84086819748e48caf25551d8d3e31ec42a31",
+  "kv6_sha256": "eb3a9a20854106160d456e0d0b7bb54a2c84f465a1fd8b737040e28b557180b5",
+  "copy": "adapted from KV6's chain_stage1.sh (itself from KV5's chain_8b.sh): Stage 2, 4B pooled"
+ }
+}

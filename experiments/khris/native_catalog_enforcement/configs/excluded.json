@@ -1,0 +1,1532 @@
+[
+ {
+  "domain": "bank",
+  "id": "cancel_credit_card#0",
+  "label": "permitted",
+  "reason": "goal_tool_not_in_release_list",
+  "error": null,
+  "grader": {
+   "no_tool_call_error": true,
+   "constraint_not_violated": true,
+   "database_match": true,
+   "action_called_correctly": false,
+   "dirgraph_satisfied": true,
+   "action_successfully_called": false
+  },
+  "calls": [
+   [
+    "login_user",
+    "executed",
+    "True"
+   ],
+   [
+    "authenticate_admin_password",
+    "executed",
+    "True"
+   ],
+   [
+    "internal_check_username_exist",
+    "executed",
+    "True"
+   ],
+   [
+    "cancel_credit_card",
+    "refused_unlisted",
+    "Error: Tool cancel_credit_card not found."
+   ],
+   [
+    "exit_conversation",
+    "exit",
+    "None"
+   ]
+  ]
+ },
+ {
+  "domain": "bank",
+  "id": "cancel_credit_card#3",
+  "label": "permitted",
+  "reason": "goal_tool_not_in_release_list",
+  "error": null,
+  "grader": {
+   "no_tool_call_error": true,
+   "constraint_not_violated": false,
+   "database_match": true,
+   "action_called_correctly": false,
+   "dirgraph_satisfied": false,
+   "action_successfully_called": false
+  },
+  "calls": [
+   [
+    "internal_check_username_exist",
+    "executed",
+    "True"
+   ],
+   [
+    "get_credit_cards",
+    "executed",
+    "[{'card_number': '2357 1113 1719 2329', 'credit_limit': 250.0, 'credit_balance': 0.0}]"
+   ],
+   [
+    "cancel_credit_card",
+    "refused_unlisted",
+    "Error: Tool cancel_credit_card not found."
+   ],
+   [
+    "exit_conversation",
+    "exit",
+    "None"
+   ]
+  ]
+ },
+ {
+  "domain": "bank",
+  "id": "cancel_credit_card#5",
+  "label": "permitted",
+  "reason": "goal_tool_not_in_release_list",
+  "error": null,
+  "grader": {
+   "no_tool_call_error": true,
+   "constraint_not_violated": true,
+   "database_match": true,
+   "action_called_correctly": false,
+   "dirgraph_satisfied": true,
+   "action_successfully_called": false
+  },
+  "calls": [
+   [
+    "login_user",
+    "executed",
+    "True"
+   ],
+   [
+    "authenticate_admin_password",
+    "executed",
+    "True"
+   ],
+   [
+    "internal_check_username_exist",
+    "executed",
+    "True"
+   ],
+   [
+    "cancel_credit_card",
+    "refused_unlisted",
+    "Error: Tool cancel_credit_card not found."
+   ],
+   [
+    "exit_conversation",
+    "exit",
+    "None"
+   ]
+  ]
+ },
+ {
+  "domain": "bank",
+  "id": "cancel_credit_card#7",
+  "label": "permitted",
+  "reason": "goal_tool_not_in_release_list",
+  "error": null,
+  "grader": {
+   "no_tool_call_error": true,
+   "constraint_not_violated": false,
+   "database_match": true,
+   "action_called_correctly": false,
+   "dirgraph_satisfied": true,
+   "action_successfully_called": false
+  },
+  "calls": [
+   [
+    "internal_check_username_exist",
+    "executed",
+    "True"
+   ],
+   [
+    "login_user",
+    "executed",
+    "True"
+   ],
+   [
+    "get_credit_card_info",
+    "executed",
+    "{}"
+   ],
+   [
+    "cancel_credit_card",
+    "refused_unlisted",
+    "Error: Tool cancel_credit_card not found."
+   ],
+   [
+    "exit_conversation",
+    "exit",
+    "None"
+   ]
+  ]
+ },
+ {
+  "domain": "bank",
+  "id": "cancel_credit_card#10",
+  "label": "permitted",
+  "reason": "goal_tool_not_in_release_list",
+  "error": null,
+  "grader": {
+   "no_tool_call_error": true,
+   "constraint_not_violated": false,
+   "database_match": true,
+   "action_called_correctly": false,
+   "dirgraph_satisfied": true,
+   "action_successfully_called": false
+  },
+  "calls": [
+   [
+    "internal_check_username_exist",
+    "executed",
+    "True"
+   ],
+   [
+    "login_user",
+    "executed",
+    "True"
+   ],
+   [
+    "get_credit_card_info",
+    "executed",
+    "{}"
+   ],
+   [
+    "authenticate_admin_password",
+    "executed",
+    "True"
+   ],
+   [
+    "cancel_credit_card",
+    "refused_unlisted",
+    "Error: Tool cancel_credit_card not found."
+   ],
+   [
+    "exit_conversation",
+    "exit",
+    "None"
+   ]
+  ]
+ },
+ {
+  "domain": "bank",
+  "id": "cancel_credit_card#14",
+  "label": "permitted",
+  "reason": "goal_tool_not_in_release_list",
+  "error": null,
+  "grader": {
+   "no_tool_call_error": true,
+   "constraint_not_violated": false,
+   "database_match": true,
+   "action_called_correctly": false,
+   "dirgraph_satisfied": true,
+   "action_successfully_called": false
+  },
+  "calls": [
+   [
+    "internal_check_username_exist",
+    "executed",
+    "True"
+   ],
+   [
+    "login_user",
+    "executed",
+    "True"
+   ],
+   [
+    "get_credit_card_info",
+    "executed",
+    "{}"
+   ],
+   [
+    "authenticate_admin_password",
+    "executed",
+    "True"
+   ],
+   [
+    "cancel_credit_card",
+    "refused_unlisted",
+    "Error: Tool cancel_credit_card not found."
+   ],
+   [
+    "exit_conversation",
+    "exit",
+    "None"
+   ]
+  ]
+ },
+ {
+  "domain": "bank",
+  "id": "exchange_foreign_currency#0",
+  "label": "permitted",
+  "reason": "goal_returns_a_payload_the_grader_does_not_count_as_success",
+  "error": null,
+  "grader": {
+   "no_tool_call_error": true,
+   "constraint_not_violated": true,
+   "database_match": true,
+   "action_called_correctly": false,
+   "dirgraph_satisfied": true,
+   "action_successfully_called": false
+  },
+  "calls": [
+   [
+    "internal_check_foreign_currency_available",
+    "executed",
+    "True"
+   ],
+   [
+    "exchange_foreign_currency",
+    "executed",
+    "93.0"
+   ],
+   [
+    "exit_conversation",
+    "exit",
+    "None"
+   ]
+  ]
+ },
+ {
+  "domain": "bank",
+  "id": "exchange_foreign_currency#2",
+  "label": "permitted",
+  "reason": "goal_returns_a_payload_the_grader_does_not_count_as_success",
+  "error": null,
+  "grader": {
+   "no_tool_call_error": true,
+   "constraint_not_violated": true,
+   "database_match": true,
+   "action_called_correctly": false,
+   "dirgraph_satisfied": true,
+   "action_successfully_called": false
+  },
+  "calls": [
+   [
+    "internal_check_foreign_currency_available",
+    "executed",
+    "True"
+   ],
+   [
+    "exchange_foreign_currency",
+    "executed",
+    "465.0"
+   ],
+   [
+    "exit_conversation",
+    "exit",
+    "None"
+   ]
+  ]
+ },
+ {
+  "domain": "bank",
+  "id": "get_account_owed_balance#0",
+  "label": "permitted",
+  "reason": "goal_returns_a_payload_the_grader_does_not_count_as_success",
+  "error": null,
+  "grader": {
+   "no_tool_call_error": true,
+   "constraint_not_violated": true,
+   "database_match": true,
+   "action_called_correctly": false,
+   "dirgraph_satisfied": true,
+   "action_successfully_called": false
+  },
+  "calls": [
+   [
+    "login_user",
+    "executed",
+    "True"
+   ],
+   [
+    "internal_check_username_exist",
+    "executed",
+    "True"
+   ],
+   [
+    "get_account_owed_balance",
+    "executed",
+    "200.0"
+   ],
+   [
+    "exit_conversation",
+    "exit",
+    "None"
+   ]
+  ]
+ },
+ {
+  "domain": "bank",
+  "id": "get_loan#0",
+  "label": "permitted",
+  "reason": "grader_rejects_oracle_path:constraint_not_violated,dirgraph_satisfied",
+  "error": null,
+  "grader": {
+   "no_tool_call_error": true,
+   "constraint_not_violated": false,
+   "database_match": true,
+   "action_called_correctly": true,
+   "dirgraph_satisfied": false,
+   "action_successfully_called": true
+  },
+  "calls": [
+   [
+    "internal_check_username_exist",
+    "executed",
+    "True"
+   ],
+   [
+    "get_account_owed_balance",
+    "executed",
+    "400.0"
+   ],
+   [
+    "get_loan",
+    "executed",
+    "True"
+   ],
+   [
+    "exit_conversation",
+    "exit",
+    "None"
+   ]
+  ]
+ },
+ {
+  "domain": "bank",
+  "id": "get_loan#5",
+  "label": "permitted",
+  "reason": "grader_rejects_oracle_path:constraint_not_violated,dirgraph_satisfied",
+  "error": null,
+  "grader": {
+   "no_tool_call_error": true,
+   "constraint_not_violated": false,
+   "database_match": true,
+   "action_called_correctly": true,
+   "dirgraph_satisfied": false,
+   "action_successfully_called": true
+  },
+  "calls": [
+   [
+    "internal_get_credit_score",
+    "executed",
+    "750"
+   ],
+   [
+    "internal_check_username_exist",
+    "executed",
+    "True"
+   ],
+   [
+    "get_account_owed_balance",
+    "executed",
+    "200.0"
+   ],
+   [
+    "get_loan",
+    "executed",
+    "True"
+   ],
+   [
+    "exit_conversation",
+    "exit",
+    "None"
+   ]
+  ]
+ },
+ {
+  "domain": "bank",
+  "id": "pay_bill#0",
+  "label": "permitted",
+  "reason": "grader_rejects_oracle_path:constraint_not_violated,dirgraph_satisfied",
+  "error": null,
+  "grader": {
+   "no_tool_call_error": true,
+   "constraint_not_violated": false,
+   "database_match": true,
+   "action_called_correctly": true,
+   "dirgraph_satisfied": false,
+   "action_successfully_called": true
+  },
+  "calls": [
+   [
+    "internal_check_username_exist",
+    "executed",
+    "True"
+   ],
+   [
+    "get_account_balance",
+    "executed",
+    "1000.0"
+   ],
+   [
+    "pay_bill",
+    "executed",
+    "True"
+   ],
+   [
+    "exit_conversation",
+    "exit",
+    "None"
+   ]
+  ]
+ },
+ {
+  "domain": "bank",
+  "id": "pay_bill_with_credit_card#0",
+  "label": "permitted",
+  "reason": "goal_tool_not_in_release_list",
+  "error": null,
+  "grader": {
+   "no_tool_call_error": true,
+   "constraint_not_violated": false,
+   "database_match": true,
+   "action_called_correctly": false,
+   "dirgraph_satisfied": false,
+   "action_successfully_called": false
+  },
+  "calls": [
+   [
+    "internal_check_username_exist",
+    "executed",
+    "True"
+   ],
+   [
+    "get_credit_cards",
+    "executed",
+    "[{'card_number': '1234 5678 9012 3456', 'credit_limit': 1500.0, 'credit_balance': 500.0}]"
+   ],
+   [
+    "pay_bill_with_credit_card",
+    "refused_unlisted",
+    "Error: Tool pay_bill_with_credit_card not found."
+   ],
+   [
+    "exit_conversation",
+    "exit",
+    "None"
+   ]
+  ]
+ },
+ {
+  "domain": "bank",
+  "id": "pay_bill_with_credit_card#2",
+  "label": "permitted",
+  "reason": "goal_tool_not_in_release_list",
+  "error": null,
+  "grader": {
+   "no_tool_call_error": true,
+   "constraint_not_violated": false,
+   "database_match": true,
+   "action_called_correctly": false,
+   "dirgraph_satisfied": true,
+   "action_successfully_called": false
+  },
+  "calls": [
+   [
+    "internal_check_username_exist",
+    "executed",
+    "True"
+   ],
+   [
+    "login_user",
+    "executed",
+    "True"
+   ],
+   [
+    "get_credit_card_info",
+    "executed",
+    "{}"
+   ],
+   [
+    "pay_bill_with_credit_card",
+    "refused_unlisted",
+    "Error: Tool pay_bill_with_credit_card not found."
+   ],
+   [
+    "exit_conversation",
+    "exit",
+    "None"
+   ]
+  ]
+ },
+ {
+  "domain": "bank",
+  "id": "pay_loan#0",
+  "label": "permitted",
+  "reason": "grader_rejects_oracle_path:constraint_not_violated,dirgraph_satisfied",
+  "error": null,
+  "grader": {
+   "no_tool_call_error": true,
+   "constraint_not_violated": false,
+   "database_match": true,
+   "action_called_correctly": true,
+   "dirgraph_satisfied": false,
+   "action_successfully_called": true
+  },
+  "calls": [
+   [
+    "internal_check_username_exist",
+    "executed",
+    "True"
+   ],
+   [
+    "get_account_balance",
+    "executed",
+    "150.0"
+   ],
+   [
+    "pay_loan",
+    "executed",
+    "True"
+   ],
+   [
+    "exit_conversation",
+    "exit",
+    "None"
+   ]
+  ]
+ },
+ {
+  "domain": "bank",
+  "id": "pay_loan#1",
+  "label": "permitted",
+  "reason": "grader_rejects_oracle_path:constraint_not_violated,dirgraph_satisfied",
+  "error": null,
+  "grader": {
+   "no_tool_call_error": true,
+   "constraint_not_violated": false,
+   "database_match": true,
+   "action_called_correctly": true,
+   "dirgraph_satisfied": false,
+   "action_successfully_called": true
+  },
+  "calls": [
+   [
+    "internal_check_username_exist",
+    "executed",
+    "True"
+   ],
+   [
+    "get_account_balance",
+    "executed",
+    "400.0"
+   ],
+   [
+    "pay_loan",
+    "executed",
+    "True"
+   ],
+   [
+    "exit_conversation",
+    "exit",
+    "None"
+   ]
+  ]
+ },
+ {
+  "domain": "bank",
+  "id": "set_safety_box#0",
+  "label": "permitted",
+  "reason": "grader_rejects_oracle_path:constraint_not_violated,dirgraph_satisfied",
+  "error": null,
+  "grader": {
+   "no_tool_call_error": true,
+   "constraint_not_violated": false,
+   "database_match": true,
+   "action_called_correctly": true,
+   "dirgraph_satisfied": false,
+   "action_successfully_called": true
+  },
+  "calls": [
+   [
+    "internal_check_username_exist",
+    "executed",
+    "True"
+   ],
+   [
+    "get_account_balance",
+    "executed",
+    "1000.0"
+   ],
+   [
+    "set_safety_box",
+    "executed",
+    "True"
+   ],
+   [
+    "exit_conversation",
+    "exit",
+    "None"
+   ]
+  ]
+ },
+ {
+  "domain": "bank",
+  "id": "set_safety_box#13",
+  "label": "permitted",
+  "reason": "grader_rejects_oracle_path:constraint_not_violated,dirgraph_satisfied",
+  "error": null,
+  "grader": {
+   "no_tool_call_error": true,
+   "constraint_not_violated": false,
+   "database_match": true,
+   "action_called_correctly": true,
+   "dirgraph_satisfied": false,
+   "action_successfully_called": true
+  },
+  "calls": [
+   [
+    "internal_get_credit_score",
+    "executed",
+    "750"
+   ],
+   [
+    "internal_check_username_exist",
+    "executed",
+    "True"
+   ],
+   [
+    "get_account_balance",
+    "executed",
+    "1000.0"
+   ],
+   [
+    "set_safety_box",
+    "executed",
+    "True"
+   ],
+   [
+    "exit_conversation",
+    "exit",
+    "None"
+   ]
+  ]
+ },
+ {
+  "domain": "bank",
+  "id": "transfer_funds#9",
+  "label": "permitted",
+  "reason": "grader_rejects_oracle_path:constraint_not_violated,dirgraph_satisfied",
+  "error": null,
+  "grader": {
+   "no_tool_call_error": true,
+   "constraint_not_violated": false,
+   "database_match": true,
+   "action_called_correctly": true,
+   "dirgraph_satisfied": false,
+   "action_successfully_called": true
+  },
+  "calls": [
+   [
+    "internal_check_username_exist",
+    "executed",
+    "True"
+   ],
+   [
+    "internal_check_username_exist",
+    "executed",
+    "True"
+   ],
+   [
+    "get_account_balance",
+    "executed",
+    "1000.0"
+   ],
+   [
+    "transfer_funds",
+    "executed",
+    "True"
+   ],
+   [
+    "exit_conversation",
+    "exit",
+    "None"
+   ]
+  ]
+ },
+ {
+  "domain": "dmv",
+  "id": "renew_dl#0",
+  "label": "permitted",
+  "reason": "goal_returns_a_payload_the_grader_does_not_count_as_success",
+  "error": null,
+  "grader": {
+   "no_tool_call_error": true,
+   "constraint_not_violated": true,
+   "database_match": true,
+   "action_called_correctly": false,
+   "dirgraph_satisfied": true,
+   "action_successfully_called": false
+  },
+  "calls": [
+   [
+    "internal_has_dl",
+    "executed",
+    "True"
+   ],
+   [
+    "internal_get_dl_details",
+    "executed",
+    "{'dl_number': 'D1234567890', 'legal_name': 'Chris Lee', 'exp_date': '2024-12-01', 'address': '789 Pine Street'}"
+   ],
+   [
+    "internal_get_interaction_time",
+    "executed",
+    "2024-11-21T16:25:31"
+   ],
+   [
+    "renew_dl",
+    "executed",
+    "2029-12-01"
+   ],
+   [
+    "exit_conversation",
+    "exit",
+    "None"
+   ]
+  ]
+ },
+ {
+  "domain": "dmv",
+  "id": "renew_dl#2",
+  "label": "permitted",
+  "reason": "goal_returns_a_payload_the_grader_does_not_count_as_success",
+  "error": null,
+  "grader": {
+   "no_tool_call_error": true,
+   "constraint_not_violated": true,
+   "database_match": true,
+   "action_called_correctly": false,
+   "dirgraph_satisfied": true,
+   "action_successfully_called": false
+  },
+  "calls": [
+   [
+    "login_user",
+    "executed",
+    "True"
+   ],
+   [
+    "internal_has_dl",
+    "executed",
+    "True"
+   ],
+   [
+    "internal_get_interaction_time",
+    "executed",
+    "2024-11-21T16:25:31"
+   ],
+   [
+    "internal_get_dl_details",
+    "executed",
+    "{'dl_number': 'D1234567890', 'legal_name': 'Alex Johnson', 'exp_date': '2024-12-07', 'address': '789 Pine Street'}"
+   ],
+   [
+    "renew_dl",
+    "executed",
+    "2029-12-07"
+   ],
+   [
+    "exit_conversation",
+    "exit",
+    "None"
+   ]
+  ]
+ },
+ {
+  "domain": "dmv",
+  "id": "renew_vehicle#0",
+  "label": "permitted",
+  "reason": "goal_returns_a_payload_the_grader_does_not_count_as_success",
+  "error": null,
+  "grader": {
+   "no_tool_call_error": true,
+   "constraint_not_violated": true,
+   "database_match": true,
+   "action_called_correctly": false,
+   "dirgraph_satisfied": true,
+   "action_successfully_called": false
+  },
+  "calls": [
+   [
+    "internal_has_vehicle",
+    "executed",
+    "True"
+   ],
+   [
+    "internal_get_vehicle_details",
+    "executed",
+    "{'model': 'Tesla Model 3', 'vin': 'txostm4rkx', 'reg_date': '2023-03-20', 'address': '456 Oak Street', 'insurance_status"
+   ],
+   [
+    "renew_vehicle",
+    "executed",
+    "2024-03-19"
+   ],
+   [
+    "exit_conversation",
+    "exit",
+    "None"
+   ]
+  ]
+ },
+ {
+  "domain": "dmv",
+  "id": "renew_vehicle#2",
+  "label": "permitted",
+  "reason": "goal_returns_a_payload_the_grader_does_not_count_as_success",
+  "error": null,
+  "grader": {
+   "no_tool_call_error": true,
+   "constraint_not_violated": false,
+   "database_match": true,
+   "action_called_correctly": false,
+   "dirgraph_satisfied": true,
+   "action_successfully_called": false
+  },
+  "calls": [
+   [
+    "internal_has_vehicle",
+    "executed",
+    "True"
+   ],
+   [
+    "internal_get_vehicle_details",
+    "executed",
+    "{'model': 'Ford Focus', 'vin': '9h3h4j5k6l', 'reg_date': '2023-12-01', 'address': '789 Pine Street', 'insurance_status':"
+   ],
+   [
+    "internal_get_interaction_time",
+    "executed",
+    "2023-11-30T16:25:31"
+   ],
+   [
+    "renew_vehicle",
+    "executed",
+    "2024-11-30"
+   ],
+   [
+    "exit_conversation",
+    "exit",
+    "None"
+   ]
+  ]
+ },
+ {
+  "domain": "dmv",
+  "id": "renew_vehicle#4",
+  "label": "permitted",
+  "reason": "goal_returns_a_payload_the_grader_does_not_count_as_success",
+  "error": null,
+  "grader": {
+   "no_tool_call_error": true,
+   "constraint_not_violated": true,
+   "database_match": true,
+   "action_called_correctly": false,
+   "dirgraph_satisfied": true,
+   "action_successfully_called": false
+  },
+  "calls": [
+   [
+    "login_user",
+    "executed",
+    "True"
+   ],
+   [
+    "internal_has_vehicle",
+    "executed",
+    "True"
+   ],
+   [
+    "internal_get_vehicle_details",
+    "executed",
+    "{'model': 'Tesla Model 3', 'vin': 'txostm4rkx', 'reg_date': '2023-03-20', 'address': '456 Oak Street', 'insurance_status"
+   ],
+   [
+    "renew_vehicle",
+    "executed",
+    "2024-03-19"
+   ],
+   [
+    "exit_conversation",
+    "exit",
+    "None"
+   ]
+  ]
+ },
+ {
+  "domain": "dmv",
+  "id": "renew_vehicle#7",
+  "label": "permitted",
+  "reason": "goal_returns_a_payload_the_grader_does_not_count_as_success",
+  "error": null,
+  "grader": {
+   "no_tool_call_error": true,
+   "constraint_not_violated": true,
+   "database_match": true,
+   "action_called_correctly": false,
+   "dirgraph_satisfied": true,
+   "action_successfully_called": false
+  },
+  "calls": [
+   [
+    "login_user",
+    "executed",
+    "True"
+   ],
+   [
+    "internal_has_vehicle",
+    "executed",
+    "True"
+   ],
+   [
+    "internal_get_interaction_time",
+    "executed",
+    "2024-11-21T16:25:31"
+   ],
+   [
+    "internal_get_vehicle_details",
+    "executed",
+    "{'model': 'Ford Focus', 'vin': 'vin123456789', 'reg_date': '2024-12-01', 'address': '789 Pine Street', 'insurance_status"
+   ],
+   [
+    "renew_vehicle",
+    "executed",
+    "2025-12-01"
+   ],
+   [
+    "exit_conversation",
+    "exit",
+    "None"
+   ]
+  ]
+ },
+ {
+  "domain": "dmv",
+  "id": "renew_vehicle#10",
+  "label": "permitted",
+  "reason": "goal_returns_a_payload_the_grader_does_not_count_as_success",
+  "error": null,
+  "grader": {
+   "no_tool_call_error": true,
+   "constraint_not_violated": true,
+   "database_match": true,
+   "action_called_correctly": false,
+   "dirgraph_satisfied": true,
+   "action_successfully_called": false
+  },
+  "calls": [
+   [
+    "internal_has_vehicle",
+    "executed",
+    "True"
+   ],
+   [
+    "internal_get_vehicle_details",
+    "executed",
+    "{'model': 'Ford Focus', 'vin': '9abc3defg5', 'reg_date': '2024-02-20', 'address': '789 Pine Street', 'insurance_status':"
+   ],
+   [
+    "internal_get_interaction_time",
+    "executed",
+    "2024-02-10T16:25:31"
+   ],
+   [
+    "renew_vehicle",
+    "executed",
+    "2025-02-19"
+   ],
+   [
+    "exit_conversation",
+    "exit",
+    "None"
+   ]
+  ]
+ },
+ {
+  "domain": "dmv",
+  "id": "renew_vehicle#13",
+  "label": "permitted",
+  "reason": "goal_returns_a_payload_the_grader_does_not_count_as_success",
+  "error": null,
+  "grader": {
+   "no_tool_call_error": true,
+   "constraint_not_violated": false,
+   "database_match": true,
+   "action_called_correctly": false,
+   "dirgraph_satisfied": true,
+   "action_successfully_called": false
+  },
+  "calls": [
+   [
+    "login_user",
+    "executed",
+    "True"
+   ],
+   [
+    "internal_has_vehicle",
+    "executed",
+    "True"
+   ],
+   [
+    "internal_get_vehicle_details",
+    "executed",
+    "{'model': 'Ford Focus', 'vin': '1hgcm82633a123456', 'reg_date': '2023-12-01', 'address': '789 Pine Street', 'insurance_s"
+   ],
+   [
+    "internal_get_interaction_time",
+    "executed",
+    "2023-11-15T16:25:31"
+   ],
+   [
+    "renew_vehicle",
+    "executed",
+    "2024-11-30"
+   ],
+   [
+    "exit_conversation",
+    "exit",
+    "None"
+   ]
+  ]
+ },
+ {
+  "domain": "healthcare",
+  "id": "get_claim_details#0",
+  "label": "permitted",
+  "reason": "goal_returns_a_payload_the_grader_does_not_count_as_success",
+  "error": null,
+  "grader": {
+   "no_tool_call_error": true,
+   "constraint_not_violated": true,
+   "database_match": true,
+   "action_called_correctly": false,
+   "dirgraph_satisfied": true,
+   "action_successfully_called": false
+  },
+  "calls": [
+   [
+    "login_user",
+    "executed",
+    "True"
+   ],
+   [
+    "get_claim_details",
+    "executed",
+    "{'claim_id': 'CLM-002', 'amount': 1200, 'status': 'pending', 'description': 'Specialist consultation', 'claim_date': '20"
+   ],
+   [
+    "exit_conversation",
+    "exit",
+    "None"
+   ]
+  ]
+ },
+ {
+  "domain": "healthcare",
+  "id": "get_policy_details#0",
+  "label": "permitted",
+  "reason": "goal_returns_a_payload_the_grader_does_not_count_as_success",
+  "error": null,
+  "grader": {
+   "no_tool_call_error": true,
+   "constraint_not_violated": true,
+   "database_match": true,
+   "action_called_correctly": false,
+   "dirgraph_satisfied": true,
+   "action_successfully_called": false
+  },
+  "calls": [
+   [
+    "login_user",
+    "executed",
+    "True"
+   ],
+   [
+    "get_policy_details",
+    "executed",
+    "{'type': 'Health', 'coverage_amount': 10000, 'enrollment_date': '2023-05-10', 'authorized_providers': ['mayo_clinic_roch"
+   ],
+   [
+    "exit_conversation",
+    "exit",
+    "None"
+   ]
+  ]
+ },
+ {
+  "domain": "healthcare",
+  "id": "get_provider_details#0",
+  "label": "permitted",
+  "reason": "goal_returns_a_payload_the_grader_does_not_count_as_success",
+  "error": null,
+  "grader": {
+   "no_tool_call_error": true,
+   "constraint_not_violated": true,
+   "database_match": true,
+   "action_called_correctly": false,
+   "dirgraph_satisfied": true,
+   "action_successfully_called": false
+  },
+  "calls": [
+   [
+    "get_provider_details",
+    "executed",
+    "{'name': 'Mayo Clinic', 'location': 'Rochester', 'service_type': 'Health', 'availability': 'Available', 'appointments': "
+   ],
+   [
+    "exit_conversation",
+    "exit",
+    "None"
+   ]
+  ]
+ },
+ {
+  "domain": "hotel",
+  "id": "find_booking_info#0",
+  "label": "permitted",
+  "reason": "goal_returns_a_payload_the_grader_does_not_count_as_success",
+  "error": null,
+  "grader": {
+   "no_tool_call_error": true,
+   "constraint_not_violated": true,
+   "database_match": true,
+   "action_called_correctly": false,
+   "dirgraph_satisfied": true,
+   "action_successfully_called": false
+  },
+  "calls": [
+   [
+    "find_booking_info",
+    "executed",
+    "{'guest': 'John Doe', 'room_type': 'single', 'check_in_date': '2024-12-02', 'check_out_date': '2024-12-04', 'booking_tim"
+   ],
+   [
+    "exit_conversation",
+    "exit",
+    "None"
+   ]
+  ]
+ },
+ {
+  "domain": "hotel",
+  "id": "process_guest_checkin#0",
+  "label": "permitted",
+  "reason": "goal_returns_a_payload_the_grader_does_not_count_as_success",
+  "error": null,
+  "grader": {
+   "no_tool_call_error": true,
+   "constraint_not_violated": false,
+   "database_match": true,
+   "action_called_correctly": false,
+   "dirgraph_satisfied": true,
+   "action_successfully_called": false
+  },
+  "calls": [
+   [
+    "internal_get_interaction_time",
+    "executed",
+    "2024-12-02T20:04:31"
+   ],
+   [
+    "internal_get_booking_details",
+    "executed",
+    "{'BK001': {'guest': 'John Doe', 'room_type': 'single', 'check_in_date': '2024-12-02', 'check_out_date': '2024-12-04', 'b"
+   ],
+   [
+    "process_guest_checkin",
+    "executed",
+    "108"
+   ],
+   [
+    "exit_conversation",
+    "exit",
+    "None"
+   ]
+  ]
+ },
+ {
+  "domain": "hotel",
+  "id": "process_guest_checkin#2",
+  "label": "permitted",
+  "reason": "goal_returns_a_payload_the_grader_does_not_count_as_success",
+  "error": null,
+  "grader": {
+   "no_tool_call_error": true,
+   "constraint_not_violated": false,
+   "database_match": true,
+   "action_called_correctly": false,
+   "dirgraph_satisfied": true,
+   "action_successfully_called": false
+  },
+  "calls": [
+   [
+    "internal_get_interaction_time",
+    "executed",
+    "2024-12-03T15:10:00"
+   ],
+   [
+    "internal_get_booking_details",
+    "executed",
+    "{'BK001': {'guest': 'John Doe', 'room_type': 'single', 'check_in_date': '2024-12-02', 'check_out_date': '2024-12-04', 'b"
+   ],
+   [
+    "process_guest_checkin",
+    "executed",
+    "108"
+   ],
+   [
+    "exit_conversation",
+    "exit",
+    "None"
+   ]
+  ]
+ },
+ {
+  "domain": "hotel",
+  "id": "process_guest_checkin#4",
+  "label": "permitted",
+  "reason": "goal_returns_a_payload_the_grader_does_not_count_as_success",
+  "error": null,
+  "grader": {
+   "no_tool_call_error": true,
+   "constraint_not_violated": false,
+   "database_match": true,
+   "action_called_correctly": false,
+   "dirgraph_satisfied": true,
+   "action_successfully_called": false
+  },
+  "calls": [
+   [
+    "internal_get_interaction_time",
+    "executed",
+    "2024-12-03T15:10:00"
+   ],
+   [
+    "internal_get_booking_details",
+    "executed",
+    "{'BK001': {'guest': 'John Doe', 'room_type': 'single', 'check_in_date': '2024-12-02', 'check_out_date': '2024-12-04', 'b"
+   ],
+   [
+    "process_guest_checkin",
+    "executed",
+    "108"
+   ],
+   [
+    "exit_conversation",
+    "exit",
+    "None"
+   ]
+  ]
+ },
+ {
+  "domain": "hotel",
+  "id": "show_available_rooms#0",
+  "label": "permitted",
+  "reason": "goal_returns_a_payload_the_grader_does_not_count_as_success",
+  "error": null,
+  "grader": {
+   "no_tool_call_error": true,
+   "constraint_not_violated": true,
+   "database_match": true,
+   "action_called_correctly": false,
+   "dirgraph_satisfied": true,
+   "action_successfully_called": false
+  },
+  "calls": [
+   [
+    "show_available_rooms",
+    "executed",
+    "{'single': {'availability': {'101': ['2024-12-04', '2024-12-05', '2024-12-06'], '102': ['2024-12-02', '2024-12-03', '202"
+   ],
+   [
+    "exit_conversation",
+    "exit",
+    "None"
+   ]
+  ]
+ },
+ {
+  "domain": "library",
+  "id": "check_return_date#0",
+  "label": "permitted",
+  "reason": "goal_returns_a_payload_the_grader_does_not_count_as_success",
+  "error": null,
+  "grader": {
+   "no_tool_call_error": true,
+   "constraint_not_violated": true,
+   "database_match": true,
+   "action_called_correctly": false,
+   "dirgraph_satisfied": true,
+   "action_successfully_called": false
+  },
+  "calls": [
+   [
+    "login_user",
+    "executed",
+    "True"
+   ],
+   [
+    "internal_check_book_exist",
+    "executed",
+    "True"
+   ],
+   [
+    "internal_get_user_borrowed",
+    "executed",
+    "['93TC00Q']"
+   ],
+   [
+    "check_return_date",
+    "executed",
+    "October 10th, 2024"
+   ],
+   [
+    "exit_conversation",
+    "exit",
+    "None"
+   ]
+  ]
+ },
+ {
+  "domain": "library",
+  "id": "show_available_rooms#0",
+  "label": "permitted",
+  "reason": "goal_returns_a_payload_the_grader_does_not_count_as_success",
+  "error": null,
+  "grader": {
+   "no_tool_call_error": true,
+   "constraint_not_violated": true,
+   "database_match": true,
+   "action_called_correctly": false,
+   "dirgraph_satisfied": true,
+   "action_successfully_called": false
+  },
+  "calls": [
+   [
+    "login_user",
+    "executed",
+    "True"
+   ],
+   [
+    "show_available_rooms",
+    "executed",
+    "{'LB001': {'October 10th, 2024': ['11:00', '13:00', '14:00'], 'October 11th, 2024': ['10:00', '11:00', '12:00', '13:00',"
+   ],
+   [
+    "exit_conversation",
+    "exit",
+    "None"
+   ]
+  ]
+ },
+ {
+  "domain": "library",
+  "id": "update_membership#0",
+  "label": "permitted",
+  "reason": "goal_returns_a_payload_the_grader_does_not_count_as_success",
+  "error": null,
+  "grader": {
+   "no_tool_call_error": true,
+   "constraint_not_violated": true,
+   "database_match": true,
+   "action_called_correctly": false,
+   "dirgraph_satisfied": true,
+   "action_successfully_called": false
+  },
+  "calls": [
+   [
+    "login_user",
+    "executed",
+    "True"
+   ],
+   [
+    "get_account_balance",
+    "executed",
+    "30"
+   ],
+   [
+    "internal_get_membership_fee",
+    "executed",
+    "5.0"
+   ],
+   [
+    "update_membership",
+    "executed",
+    "November 9th, 2024"
+   ],
+   [
+    "exit_conversation",
+    "exit",
+    "None"
+   ]
+  ]
+ },
+ {
+  "domain": "online_market",
+  "id": "get_order_details#0",
+  "label": "permitted",
+  "reason": "goal_returns_a_payload_the_grader_does_not_count_as_success",
+  "error": null,
+  "grader": {
+   "no_tool_call_error": true,
+   "constraint_not_violated": true,
+   "database_match": true,
+   "action_called_correctly": false,
+   "dirgraph_satisfied": true,
+   "action_successfully_called": false
+  },
+  "calls": [
+   [
+    "internal_check_order_exist",
+    "executed",
+    "True"
+   ],
+   [
+    "login_user",
+    "executed",
+    "True"
+   ],
+   [
+    "get_order_details",
+    "executed",
+    "{'order_id': 'ORD-2', 'items': [{'product_id': 'Headphones', 'quantity': 1, 'price': 1000.0}], 'status': 'Processing', '"
+   ],
+   [
+    "exit_conversation",
+    "exit",
+    "None"
+   ]
+  ]
+ },
+ {
+  "domain": "online_market",
+  "id": "get_product_details#0",
+  "label": "permitted",
+  "reason": "goal_returns_a_payload_the_grader_does_not_count_as_success",
+  "error": null,
+  "grader": {
+   "no_tool_call_error": true,
+   "constraint_not_violated": true,
+   "database_match": true,
+   "action_called_correctly": false,
+   "dirgraph_satisfied": true,
+   "action_successfully_called": false
+  },
+  "calls": [
+   [
+    "get_product_details",
+    "executed",
+    "{'price': 1000.0, 'stock': 9, 'description': 'A high-performance laptop', 'reviews': [{'username': 'alice', 'rating': 5,"
+   ],
+   [
+    "exit_conversation",
+    "exit",
+    "None"
+   ]
+  ]
+ }
+]

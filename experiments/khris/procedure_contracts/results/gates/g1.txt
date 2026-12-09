@@ -1,0 +1,3 @@
+G1 PASS
+   NONE: 13 episodes, 79 decisions, 0 differences; first: null
+   BASE: 13 episodes, 82 decisions, 0 differences; first: null

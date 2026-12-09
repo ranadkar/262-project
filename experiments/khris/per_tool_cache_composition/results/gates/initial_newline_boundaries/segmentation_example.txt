@@ -1,0 +1,80 @@
+
+=== S tokens [0, 37) ===
+<|im_start|>system
+# Tools
+
+You may call one or more functions to assist with the user query.
+
+You are provided with function signatures within <tools></tools> XML tags:
+<tools
+=== T1 tokens [37, 328) ===
+>
+{"type": "function", "function": {"name": "Movies_1_BuyMovieTickets", "description": "Purchase tickets for a specific movie showing, including the number of tickets, show date and time, and location.", "parameters": {"type": "object", "required": ["movie_name", "number_of_tickets", "location"], "properties": {"movie_name": {"type": "string", "description": "The title of the movie for which tickets are being purchased."}, "number_of_tickets": {"type": "integer", "description": "The total number of tickets to be bought."}, "show_date": {"type": "string", "description": "The date on which the movie is showing, in the format 'YYYY-MM-DD'.", "default": null}, "location": {"type": "string", "description": "The city in which the movie theater is located, in the format of 'City, State', such as 'Los Angeles, CA'."}, "show_time": {"type": "string", "description": "The start time of the movie showing, in 24-hour format 'HH:MM'.", "default": "20:00"}, "show_type": {"type": "string", "description": "The format of the movie showing.", "enum": ["regular", "3d", "imax"], "default": "regular"}}}}
+=== T2 tokens [328, 468) ===
+}
+{"type": "function", "function": {"name": "game_list.get_games", "description": "Get a list of video games based on release year, multiplayer functionality and ESRB rating", "parameters": {"type": "object", "properties": {"release_year": {"type": "integer", "description": "The year the game was released."}, "multiplayer": {"type": "boolean", "description": "Whether the game has multiplayer functionality."}, "ESRB_rating": {"type": "string", "description": "The ESRB rating of the game."}}, "required": ["release_year", "multiplayer", "ESRB_rating"]}}
+=== T3 tokens [468, 656) ===
+}
+{"type": "function", "function": {"name": "music_generator.generate_melody", "description": "Generate a melody based on certain musical parameters.", "parameters": {"type": "object", "properties": {"key": {"type": "string", "description": "The key of the melody. E.g., 'C' for C major."}, "start_note": {"type": "string", "description": "The first note of the melody, specified in scientific pitch notation. E.g., 'C4'."}, "length": {"type": "integer", "description": "The number of measures in the melody."}, "tempo": {"type": "integer", "description": "The tempo of the melody, in beats per minute. Optional parameter. If not specified, defaults to 120."}}, "required": ["key", "start_note", "length"]}}
+=== T4 tokens [656, 802) ===
+}
+{"type": "function", "function": {"name": "get_instrument_details", "description": "Retrieve the average price and ratings of an instrument from a particular manufacturer.", "parameters": {"type": "object", "properties": {"instrument": {"type": "string", "description": "The name of the instrument."}, "manufacturer": {"type": "string", "description": "The manufacturer of the instrument."}, "features": {"type": "array", "items": {"type": "string", "enum": ["price", "rating"]}, "description": "The features to retrieve about the instrument. Default is 'price'"}}, "required": ["instrument", "manufacturer"]}}
+=== T5 tokens [802, 947) ===
+}
+{"type": "function", "function": {"name": "linear_regression.get_r_squared", "description": "Calculate the coefficient of determination of a regression model.", "parameters": {"type": "object", "properties": {"dataset_path": {"type": "string", "description": "Path to the CSV dataset file."}, "independent_variables": {"type": "array", "items": {"type": "string"}, "description": "The independent variables to use in the regression model."}, "dependent_variable": {"type": "string", "description": "The dependent variable to predict in the regression model."}}, "required": ["dataset_path", "independent_variables", "dependent_variable"]}}
+=== T6 tokens [947, 1051) ===
+}
+{"type": "function", "function": {"name": "users_lookupByEmail", "description": "Looks up and retrieves user information based on the provided email address.", "parameters": {"type": "object", "required": ["token", "email"], "properties": {"token": {"type": "string", "description": "Authentication token to authorize the lookup operation."}, "email": {"type": "string", "description": "The email address of the user to be looked up."}}}}
+=== T7 tokens [1051, 1143) ===
+}
+{"type": "function", "function": {"name": "rectangle.area", "description": "Calculate the area of a rectangle with given length and width", "parameters": {"type": "object", "properties": {"length": {"type": "integer", "description": "Length of the rectangle"}, "width": {"type": "integer", "description": "Width of the rectangle"}}, "required": ["length", "width"]}}
+=== T8 tokens [1143, 1285) ===
+}
+{"type": "function", "function": {"name": "card_game_probability.calculate", "description": "Calculate the probability of drawing a certain card or suit from a deck of cards.", "parameters": {"type": "object", "properties": {"total_cards": {"type": "integer", "description": "Total number of cards in the deck."}, "desired_cards": {"type": "integer", "description": "Number of cards in the deck that satisfy the conditions."}, "cards_drawn": {"type": "integer", "default": 1, "description": "Number of cards drawn from the deck."}}, "required": ["total_cards", "desired_cards"]}}
+=== T9 tokens [1285, 1420) ===
+}
+{"type": "function", "function": {"name": "ride_hailing.get_rides", "description": "Find ride from source to destination with an optional cost limit", "parameters": {"type": "object", "properties": {"source": {"type": "string", "description": "The starting point of the journey"}, "destination": {"type": "string", "description": "The endpoint of the journey"}, "max_cost": {"type": "integer", "description": "The maximum cost of the ride. It is optional. Default is 1000000"}}, "required": ["source", "destination"]}}
+=== T10 tokens [1420, 1512) ===
+}
+{"type": "function", "function": {"name": "triangle.area", "description": "Calculate the area of a triangle with given base and height", "parameters": {"type": "object", "properties": {"base": {"type": "number", "description": "Base of the triangle"}, "height": {"type": "number", "description": "Height of the triangle"}}, "required": ["base", "height"]}}
+=== T11 tokens [1512, 1615) ===
+}
+{"type": "function", "function": {"name": "circle.area", "description": "Calculate the area of a circle with given radius", "parameters": {"type": "object", "properties": {"radius": {"type": "number", "description": "Radius of the circle"}, "isDiameter": {"type": "boolean", "description": "Whether the given length is the diameter of the circle, default is false", "default": false}}, "required": ["radius"]}}
+=== T12 tokens [1615, 1760) ===
+}
+{"type": "function", "function": {"name": "currency_conversion.get_rate", "description": "Get the currency conversion rate from one currency to another at a specified date.", "parameters": {"type": "object", "properties": {"from_currency": {"type": "string", "description": "The currency that you want to convert from."}, "to_currency": {"type": "string", "description": "The currency that you want to convert to."}, "date": {"type": "string", "description": "The date at which the conversion rate applies. Default is the current date.", "default": "today"}}, "required": ["from_currency", "to_currency"]}}
+=== T13 tokens [1760, 1936) ===
+}
+{"type": "function", "function": {"name": "database.modify_columns", "description": "This function allows deletion or addition of columns in a database", "parameters": {"type": "object", "properties": {"db_name": {"type": "string", "description": "The name of the database to modify."}, "table": {"type": "string", "description": "The name of the table to modify."}, "operation": {"type": "string", "description": "The operation to carry out on the table. Can be 'delete' or 'add'."}, "columns": {"type": "array", "description": "List of the columns to add or delete from the table.", "items": {"type": "string"}}}, "required": ["db_name", "table", "operation", "columns"]}}
+=== T14 tokens [1936, 2124) ===
+}
+{"type": "function", "function": {"name": "Services_1_BookAppointment", "description": "This function books an appointment with a specified hair stylist or salon on a desired date and time.", "parameters": {"type": "object", "required": ["stylist_name", "appointment_date", "appointment_time"], "properties": {"stylist_name": {"type": "string", "description": "The full name of the hair stylist or the name of the salon."}, "appointment_date": {"type": "string", "description": "The date for the appointment in the format of 'YYYY-MM-DD', such as '2023-10-05'."}, "appointment_time": {"type": "string", "description": "The time for the appointment in 24-hour format 'HH:MM', such as '14:30'."}}}}
+=== T15 tokens [2124, 2253) ===
+}
+{"type": "function", "function": {"name": "soccer_stat.get_player_stats", "description": "Retrieve soccer player statistics for a given season.", "parameters": {"type": "object", "properties": {"player_name": {"type": "string", "description": "Name of the player."}, "season": {"type": "string", "description": "Soccer season, usually specified by two years."}, "league": {"type": "string", "description": "Optional - the soccer league, defaults to all leagues if not specified."}}, "required": ["player_name", "season"]}}
+=== T16 tokens [2253, 2352) ===
+}
+{"type": "function", "function": {"name": "geometry_rectangle.calculate", "description": "Calculates the area and perimeter of a rectangle given the width and length.", "parameters": {"type": "object", "properties": {"width": {"type": "integer", "description": "The width of the rectangle."}, "length": {"type": "integer", "description": "The length of the rectangle."}}, "required": ["width", "length"]}}
+=== T17 tokens [2352, 2454) ===
+}
+{"type": "function", "function": {"name": "random.normalvariate", "description": "Generates a random number from a normal distribution given the mean and standard deviation.", "parameters": {"type": "object", "properties": {"mu": {"type": "integer", "description": "Mean of the normal distribution."}, "sigma": {"type": "integer", "description": "Standard deviation of the normal distribution."}}, "required": ["mu", "sigma"]}}
+=== T18 tokens [2454, 2599) ===
+}
+{"type": "function", "function": {"name": "forest_growth_forecast", "description": "Predicts the forest growth over the next N years based on current trends.", "parameters": {"type": "object", "properties": {"location": {"type": "string", "description": "The location where you want to predict forest growth."}, "years": {"type": "integer", "description": "The number of years for the forecast."}, "include_human_impact": {"type": "boolean", "description": "Whether or not to include the impact of human activities in the forecast. If not provided, defaults to false."}}, "required": ["location", "years"]}}
+=== T19 tokens [2599, 2776) ===
+}
+{"type": "function", "function": {"name": "RideSharing_2_GetRide", "description": "Book a cab to travel to the specified destination with a selected number of seats and ride type.", "parameters": {"type": "object", "required": ["destination", "number_of_seats", "ride_type"], "properties": {"destination": {"type": "string", "description": "The precise address or location where the cab should take the passenger, in the format of 'Street, City, State'."}, "number_of_seats": {"type": "integer", "description": "The number of seats to reserve in the cab."}, "ride_type": {"type": "string", "description": "The category of cab ride to book.", "enum": ["Pool", "Regular", "Luxury"]}}}}
+=== T20 tokens [2776, 2924) ===
+}
+{"type": "function", "function": {"name": "music.calculate_note_duration", "description": "Calculate the duration between two notes based on their frequencies and harmonic rhythm.", "parameters": {"type": "object", "properties": {"first_note_frequency": {"type": "integer", "description": "The frequency of the first note in Hz."}, "second_note_frequency": {"type": "integer", "description": "The frequency of the second note in Hz."}, "tempo": {"type": "integer", "description": "The tempo of the music in beats per minute. Defaults to 120 beats per minute."}}, "required": ["first_note_frequency", "second_note_frequency"]}}
+=== Q tokens [2924, 2996) ===
+}
+</tools>
+
+For each function call, return a json object with function name and arguments within <tool_call></tool_call> XML tags:
+<tool_call>
+{"name": <function-name>, "arguments": <args-json-object>}
+</tool_call><|im_end|>
+<|im_start|>user
+What is the area of a rectangle with length 12 meters and width 5 meters?<|im_end|>
+<|im_start|>assistant

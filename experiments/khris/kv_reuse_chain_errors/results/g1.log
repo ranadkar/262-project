@@ -1,0 +1,116 @@
+W1027 12:58:30.745000 48153 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights:   0%|          | 1/398 [00:01<06:39,  1.01s/it]Loading weights:  34%|███▍      | 135/398 [00:01<00:01, 163.22it/s]Loading weights:  51%|█████     | 201/398 [00:01<00:01, 123.75it/s]Loading weights:  61%|██████    | 241/398 [00:02<00:01, 134.13it/s]Loading weights:  68%|██████▊   | 272/398 [00:02<00:01, 119.27it/s]Loading weights:  74%|███████▍  | 295/398 [00:02<00:00, 111.77it/s]Loading weights:  79%|███████▉  | 314/398 [00:02<00:00, 104.41it/s]Loading weights:  83%|████████▎ | 329/398 [00:03<00:00, 106.48it/s]Loading weights:  86%|████████▌ | 343/398 [00:03<00:00, 76.09it/s] Loading weights:  89%|████████▉ | 354/398 [00:04<00:01, 36.44it/s]Loading weights:  91%|█████████ | 362/398 [00:04<00:00, 38.27it/s]Loading weights:  93%|█████████▎| 369/398 [00:04<00:00, 39.95it/s]Loading weights:  95%|█████████▍| 377/398 [00:04<00:00, 43.85it/s]Loading weights:  97%|█████████▋| 388/398 [00:05<00:00, 53.05it/s]Loading weights: 100%|██████████| 398/398 [00:05<00:00, 79.20it/s]
+{
+  "G1": [
+    {
+      "n": 2307,
+      "max_abs_logit": 9.632110595703125e-05,
+      "text_equal_hf": true,
+      "equal_phaseA": true
+    },
+    {
+      "n": 1698,
+      "max_abs_logit": 9.632110595703125e-05,
+      "text_equal_hf": true,
+      "equal_phaseA": true
+    },
+    {
+      "n": 1885,
+      "max_abs_logit": 9.822845458984375e-05,
+      "text_equal_hf": true,
+      "equal_phaseA": true
+    }
+  ],
+  "G2": [
+    {
+      "delta": 7,
+      "layer0_max_abs": 6.103515625e-05
+    },
+    {
+      "delta": 300,
+      "layer0_max_abs": 8.0108642578125e-05
+    },
+    {
+      "delta": 2048,
+      "layer0_max_abs": 0.0003516674041748047
+    }
+  ],
+  "G3": [
+    {
+      "case": "H/cb_all",
+      "equal": true,
+      "max_abs_logit": 7.915496826171875e-05
+    },
+    {
+      "case": "H/epic",
+      "equal": true,
+      "max_abs_logit": 7.915496826171875e-05
+    },
+    {
+      "case": "same-list H/none",
+      "equal": true,
+      "max_abs_logit": 5.7220458984375e-05
+    },
+    {
+      "case": "same-list H/epic:16",
+      "equal": true,
+      "max_abs_logit": 6.246566772460938e-05
+    },
+    {
+      "case": "same-list H/cb:0.15",
+      "equal": true,
+      "max_abs_logit": 6.866455078125e-05
+    },
+    {
+      "case": "H/cb_all",
+      "equal": true,
+      "max_abs_logit": 5.340576171875e-05
+    },
+    {
+      "case": "H/epic",
+      "equal": true,
+      "max_abs_logit": 5.340576171875e-05
+    },
+    {
+      "case": "same-list H/none",
+      "equal": true,
+      "max_abs_logit": 4.589557647705078e-05
+    },
+    {
+      "case": "same-list H/epic:16",
+      "equal": true,
+      "max_abs_logit": 4.76837158203125e-05
+    },
+    {
+      "case": "same-list H/cb:0.15",
+      "equal": true,
+      "max_abs_logit": 4.291534423828125e-05
+    },
+    {
+      "case": "H/cb_all",
+      "equal": true,
+      "max_abs_logit": 6.389617919921875e-05
+    },
+    {
+      "case": "H/epic",
+      "equal": true,
+      "max_abs_logit": 6.389617919921875e-05
+    },
+    {
+      "case": "same-list H/none",
+      "equal": true,
+      "max_abs_logit": 4.482269287109375e-05
+    },
+    {
+      "case": "same-list H/epic:16",
+      "equal": true,
+      "max_abs_logit": 4.6253204345703125e-05
+    },
+    {
+      "case": "same-list H/cb:0.15",
+      "equal": true,
+      "max_abs_logit": 4.7206878662109375e-05
+    }
+  ],
+  "pass": true
+}

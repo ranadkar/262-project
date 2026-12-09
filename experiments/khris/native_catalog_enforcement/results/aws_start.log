@@ -1,0 +1,36 @@
+attempt 1 2026-11-24T03:52:05Z
+aws: [ERROR]: An error occurred (InsufficientInstanceCapacity) when calling the StartInstances operation (reached max retries: 2): Insufficient capacity.
+attempt 2 2026-11-24T03:53:40Z
+aws: [ERROR]: An error occurred (InsufficientInstanceCapacity) when calling the StartInstances operation (reached max retries: 2): Insufficient capacity.
+attempt 3 2026-11-24T03:55:14Z
+aws: [ERROR]: An error occurred (InsufficientInstanceCapacity) when calling the StartInstances operation (reached max retries: 2): Insufficient capacity.
+attempt 4 2026-11-24T03:56:48Z
+aws: [ERROR]: An error occurred (InsufficientInstanceCapacity) when calling the StartInstances operation (reached max retries: 2): Insufficient capacity.
+attempt 5 2026-11-24T03:58:22Z
+aws: [ERROR]: An error occurred (InsufficientInstanceCapacity) when calling the StartInstances operation (reached max retries: 2): Insufficient capacity.
+attempt 6 2026-11-24T03:59:58Z
+aws: [ERROR]: An error occurred (InsufficientInstanceCapacity) when calling the StartInstances operation (reached max retries: 2): Insufficient capacity.
+attempt 7 2026-11-24T04:01:33Z
+aws: [ERROR]: An error occurred (InsufficientInstanceCapacity) when calling the StartInstances operation (reached max retries: 2): Insufficient capacity.
+attempt 8 2026-11-24T04:03:08Z
+aws: [ERROR]: An error occurred (InsufficientInstanceCapacity) when calling the StartInstances operation (reached max retries: 2): Insufficient capacity.
+attempt 9 2026-11-24T04:04:43Z
+aws: [ERROR]: An error occurred (InsufficientInstanceCapacity) when calling the StartInstances operation (reached max retries: 2): Insufficient capacity.
+attempt 10 2026-11-24T04:06:17Z
+aws: [ERROR]: An error occurred (InsufficientInstanceCapacity) when calling the StartInstances operation (reached max retries: 2): Insufficient capacity.
+attempt 11 2026-11-24T04:07:51Z
+aws: [ERROR]: An error occurred (InsufficientInstanceCapacity) when calling the StartInstances operation (reached max retries: 2): Insufficient capacity.
+attempt 12 2026-11-24T04:09:26Z
+aws: [ERROR]: An error occurred (InsufficientInstanceCapacity) when calling the StartInstances operation (reached max retries: 2): Insufficient capacity.
+attempt 13 2026-11-24T04:11:01Z
+aws: [ERROR]: An error occurred (InsufficientInstanceCapacity) when calling the StartInstances operation (reached max retries: 2): Insufficient capacity.
+attempt 14 2026-11-24T04:12:36Z
+aws: [ERROR]: An error occurred (InsufficientInstanceCapacity) when calling the StartInstances operation (reached max retries: 2): Insufficient capacity.
+attempt 15 2026-11-24T04:14:10Z
+aws: [ERROR]: An error occurred (InsufficientInstanceCapacity) when calling the StartInstances operation (reached max retries: 2): Insufficient capacity.
+attempt 16 2026-11-24T04:15:44Z
+ok: spent $0.00 + projected $16.94 ≤ $20
+pending
+Running: gpu ssh <instance-id>
+logged start <instance-id>; spent now $0.01
+STARTED 2026-11-24T04:16:01Z

@@ -1,0 +1,5 @@
+NONE {'goal done, dirgraph failed': 29, 'goal not done': 8, 'S': 5}
+BLOCK {'goal done, dirgraph failed': 29, 'goal not done': 8, 'S': 5}
+STABLE {'goal done, dirgraph failed': 27, 'goal not done': 10, 'S': 5}
+STEP {'goal done, dirgraph failed': 30, 'S': 5, 'goal not done': 7}
+APPEND {'goal done, dirgraph failed': 31, 'S': 3, 'goal not done': 8}

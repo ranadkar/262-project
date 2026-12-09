@@ -1,0 +1,3905 @@
+{
+ "gates": {
+  "G1": {
+   "4b_STEP_M_native_na_mps": true,
+   "4b_STEP_M_native_na_cuda": true,
+   "4b_FULLINV_native_far_mps": true,
+   "4b_STABLE_native_far_cuda": true,
+   "4b_HINT_native_na_mps": true,
+   "8b_STEP_native_na_cuda": true,
+   "8b_STEP_M_native_na_cuda": true,
+   "8b_FULLINV_native_far_cuda": true,
+   "8b_STABLE_native_far_cuda": true,
+   "8b_HINT_native_na_cuda": true,
+   "4b_STEP_native_na_mps_ffoff": true,
+   "4b_STEP_M_native_na_mps_ffoff": true,
+   "4b_FULLINV_native_far_mps_ffoff": true,
+   "4b_STABLE_native_far_mps_ffoff": true,
+   "8b_STEP_native_na_cuda_ffoff": true,
+   "8b_STEP_M_native_na_cuda_ffoff": true,
+   "8b_FULLINV_native_far_cuda_ffoff": true,
+   "8b_STABLE_native_far_cuda_ffoff": true
+  },
+  "G2": {
+   "8b_STABLE_native_far_cuda": true,
+   "4b_STABLE_native_far_cuda": true
+  }
+ },
+ "latency_source": {
+  "4b": {
+   "vllm": "0.31.0",
+   "gpu": "NVIDIA L40S",
+   "model": "Qwen/Qwen3-4B-Instruct-2507",
+   "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+   "concurrency": 1,
+   "dtype": "bfloat16"
+  },
+  "8b": {
+   "vllm": "0.31.0",
+   "gpu": "NVIDIA L40S",
+   "model": "Qwen/Qwen3-8B",
+   "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+   "concurrency": 1,
+   "dtype": "bfloat16"
+  }
+ },
+ "A": {
+  "4b_STEP_M_native_na_mps": {
+   "episodes": 60,
+   "ok": 46,
+   "turns": 312,
+   "turns_with_calls": 243,
+   "proposed_calls": 324,
+   "multi_call_turns": 48,
+   "calls_per_call_turn": 1.3333333333333333,
+   "multi_share_of_call_turns": 0.19753086419753085,
+   "hist": {
+    "0": 69,
+    "1": 195,
+    "2": 15,
+    "3": 33
+   },
+   "calls_per_call_turn_by_domain": {
+    "aircraft": 2.769230769230769,
+    "content": 1.3333333333333333,
+    "customer": 1.0,
+    "patient": 1.469387755102041,
+    "warehouse": 1.0
+   }
+  },
+  "4b_STEP_M_native_na_cuda": {
+   "episodes": 60,
+   "ok": 46,
+   "turns": 312,
+   "turns_with_calls": 243,
+   "proposed_calls": 324,
+   "multi_call_turns": 48,
+   "calls_per_call_turn": 1.3333333333333333,
+   "multi_share_of_call_turns": 0.19753086419753085,
+   "hist": {
+    "0": 69,
+    "1": 195,
+    "2": 15,
+    "3": 33
+   },
+   "calls_per_call_turn_by_domain": {
+    "aircraft": 2.769230769230769,
+    "content": 1.3333333333333333,
+    "customer": 1.0,
+    "patient": 1.469387755102041,
+    "warehouse": 1.0
+   }
+  },
+  "4b_FULLINV_native_far_mps": {
+   "episodes": 60,
+   "ok": 43,
+   "turns": 331,
+   "turns_with_calls": 279,
+   "proposed_calls": 400,
+   "multi_call_turns": 69,
+   "calls_per_call_turn": 1.4336917562724014,
+   "multi_share_of_call_turns": 0.24731182795698925,
+   "hist": {
+    "0": 52,
+    "1": 210,
+    "2": 18,
+    "3": 50,
+    "4": 1
+   },
+   "calls_per_call_turn_by_domain": {
+    "aircraft": 1.5,
+    "content": 1.8571428571428572,
+    "customer": 1.0,
+    "patient": 1.4137931034482758,
+    "warehouse": 1.6964285714285714
+   }
+  },
+  "4b_STABLE_native_far_cuda": {
+   "episodes": 60,
+   "ok": 60,
+   "turns": 235,
+   "turns_with_calls": 234,
+   "proposed_calls": 412,
+   "multi_call_turns": 96,
+   "calls_per_call_turn": 1.7606837606837606,
+   "multi_share_of_call_turns": 0.41025641025641024,
+   "hist": {
+    "0": 1,
+    "1": 138,
+    "2": 18,
+    "3": 74,
+    "4": 4
+   },
+   "calls_per_call_turn_by_domain": {
+    "aircraft": 2.5526315789473686,
+    "content": 1.6666666666666667,
+    "customer": 1.0,
+    "patient": 1.9795918367346939,
+    "warehouse": 1.9791666666666667
+   }
+  },
+  "4b_HINT_native_na_mps": {
+   "episodes": 60,
+   "ok": 56,
+   "turns": 326,
+   "turns_with_calls": 314,
+   "proposed_calls": 346,
+   "multi_call_turns": 28,
+   "calls_per_call_turn": 1.1019108280254777,
+   "multi_share_of_call_turns": 0.08917197452229299,
+   "hist": {
+    "0": 12,
+    "1": 286,
+    "2": 24,
+    "3": 4
+   },
+   "calls_per_call_turn_by_domain": {
+    "aircraft": 1.4333333333333333,
+    "content": 1.0,
+    "customer": 1.0,
+    "patient": 1.0909090909090908,
+    "warehouse": 1.0
+   }
+  },
+  "8b_STEP_native_na_cuda": {
+   "episodes": 60,
+   "ok": 60,
+   "turns": 261,
+   "turns_with_calls": 260,
+   "proposed_calls": 345,
+   "multi_call_turns": 49,
+   "calls_per_call_turn": 1.3269230769230769,
+   "multi_share_of_call_turns": 0.18846153846153846,
+   "hist": {
+    "0": 1,
+    "1": 211,
+    "2": 13,
+    "3": 36
+   },
+   "calls_per_call_turn_by_domain": {
+    "aircraft": 2.3333333333333335,
+    "content": 1.3333333333333333,
+    "customer": 1.0,
+    "patient": 1.471698113207547,
+    "warehouse": 1.0
+   }
+  },
+  "8b_STEP_M_native_na_cuda": {
+   "episodes": 60,
+   "ok": 60,
+   "turns": 254,
+   "turns_with_calls": 254,
+   "proposed_calls": 338,
+   "multi_call_turns": 48,
+   "calls_per_call_turn": 1.330708661417323,
+   "multi_share_of_call_turns": 0.1889763779527559,
+   "hist": {
+    "1": 206,
+    "2": 12,
+    "3": 36
+   },
+   "calls_per_call_turn_by_domain": {
+    "aircraft": 2.3333333333333335,
+    "content": 1.3333333333333333,
+    "customer": 1.0,
+    "patient": 1.5,
+    "warehouse": 1.0
+   }
+  },
+  "8b_FULLINV_native_far_cuda": {
+   "episodes": 60,
+   "ok": 55,
+   "turns": 311,
+   "turns_with_calls": 295,
+   "proposed_calls": 400,
+   "multi_call_turns": 50,
+   "calls_per_call_turn": 1.3559322033898304,
+   "multi_share_of_call_turns": 0.1694915254237288,
+   "hist": {
+    "0": 16,
+    "1": 245,
+    "2": 2,
+    "3": 41,
+    "4": 7
+   },
+   "calls_per_call_turn_by_domain": {
+    "aircraft": 2.021276595744681,
+    "content": 2.0,
+    "customer": 1.0,
+    "patient": 1.7333333333333334,
+    "warehouse": 1.0
+   }
+  },
+  "8b_STABLE_native_far_cuda": {
+   "episodes": 60,
+   "ok": 60,
+   "turns": 244,
+   "turns_with_calls": 242,
+   "proposed_calls": 375,
+   "multi_call_turns": 65,
+   "calls_per_call_turn": 1.5495867768595042,
+   "multi_share_of_call_turns": 0.26859504132231404,
+   "hist": {
+    "0": 2,
+    "1": 177,
+    "2": 11,
+    "3": 40,
+    "4": 14
+   },
+   "calls_per_call_turn_by_domain": {
+    "aircraft": 2.5277777777777777,
+    "content": 1.6666666666666667,
+    "customer": 1.0,
+    "patient": 2.5,
+    "warehouse": 1.0
+   }
+  },
+  "8b_HINT_native_na_cuda": {
+   "episodes": 60,
+   "ok": 60,
+   "turns": 277,
+   "turns_with_calls": 277,
+   "proposed_calls": 336,
+   "multi_call_turns": 35,
+   "calls_per_call_turn": 1.2129963898916967,
+   "multi_share_of_call_turns": 0.1263537906137184,
+   "hist": {
+    "1": 242,
+    "2": 11,
+    "3": 24
+   },
+   "calls_per_call_turn_by_domain": {
+    "aircraft": 1.5555555555555556,
+    "content": 1.1162790697674418,
+    "customer": 1.0,
+    "patient": 1.5,
+    "warehouse": 1.0
+   }
+  },
+  "4b_STEP_native_na_mps_ffoff": {
+   "episodes": 60,
+   "ok": 30,
+   "turns": 399,
+   "turns_with_calls": 313,
+   "proposed_calls": 370,
+   "multi_call_turns": 46,
+   "calls_per_call_turn": 1.182108626198083,
+   "multi_share_of_call_turns": 0.14696485623003194,
+   "hist": {
+    "0": 86,
+    "1": 267,
+    "2": 35,
+    "3": 11
+   },
+   "calls_per_call_turn_by_domain": {
+    "aircraft": 1.564102564102564,
+    "content": 1.25,
+    "customer": 1.0,
+    "patient": 1.3833333333333333,
+    "warehouse": 1.0
+   }
+  },
+  "4b_STEP_M_native_na_mps_ffoff": {
+   "episodes": 60,
+   "ok": 29,
+   "turns": 364,
+   "turns_with_calls": 287,
+   "proposed_calls": 368,
+   "multi_call_turns": 48,
+   "calls_per_call_turn": 1.2822299651567943,
+   "multi_share_of_call_turns": 0.1672473867595819,
+   "hist": {
+    "0": 77,
+    "1": 239,
+    "2": 15,
+    "3": 33
+   },
+   "calls_per_call_turn_by_domain": {
+    "aircraft": 2.769230769230769,
+    "content": 1.25,
+    "customer": 1.0,
+    "patient": 1.3898305084745763,
+    "warehouse": 1.0
+   }
+  },
+  "4b_FULLINV_native_far_mps_ffoff": {
+   "episodes": 60,
+   "ok": 32,
+   "turns": 464,
+   "turns_with_calls": 360,
+   "proposed_calls": 481,
+   "multi_call_turns": 69,
+   "calls_per_call_turn": 1.336111111111111,
+   "multi_share_of_call_turns": 0.19166666666666668,
+   "hist": {
+    "0": 104,
+    "1": 291,
+    "2": 18,
+    "3": 50,
+    "4": 1
+   },
+   "calls_per_call_turn_by_domain": {
+    "aircraft": 1.4857142857142858,
+    "content": 1.6486486486486487,
+    "customer": 1.0,
+    "patient": 1.3428571428571427,
+    "warehouse": 1.6724137931034482
+   }
+  },
+  "4b_STABLE_native_far_mps_ffoff": {
+   "episodes": 60,
+   "ok": 33,
+   "turns": 345,
+   "turns_with_calls": 285,
+   "proposed_calls": 463,
+   "multi_call_turns": 96,
+   "calls_per_call_turn": 1.6245614035087719,
+   "multi_share_of_call_turns": 0.3368421052631579,
+   "hist": {
+    "0": 60,
+    "1": 189,
+    "2": 18,
+    "3": 74,
+    "4": 4
+   },
+   "calls_per_call_turn_by_domain": {
+    "aircraft": 2.372093023255814,
+    "content": 1.5,
+    "customer": 1.0,
+    "patient": 1.8135593220338984,
+    "warehouse": 1.7833333333333334
+   }
+  },
+  "8b_STEP_native_na_cuda_ffoff": {
+   "episodes": 60,
+   "ok": 43,
+   "turns": 325,
+   "turns_with_calls": 324,
+   "proposed_calls": 409,
+   "multi_call_turns": 49,
+   "calls_per_call_turn": 1.2623456790123457,
+   "multi_share_of_call_turns": 0.15123456790123457,
+   "hist": {
+    "0": 1,
+    "1": 275,
+    "2": 13,
+    "3": 36
+   },
+   "calls_per_call_turn_by_domain": {
+    "aircraft": 2.0,
+    "content": 1.25,
+    "customer": 1.0,
+    "patient": 1.3846153846153846,
+    "warehouse": 1.0
+   }
+  },
+  "8b_STEP_M_native_na_cuda_ffoff": {
+   "episodes": 60,
+   "ok": 41,
+   "turns": 314,
+   "turns_with_calls": 314,
+   "proposed_calls": 398,
+   "multi_call_turns": 48,
+   "calls_per_call_turn": 1.267515923566879,
+   "multi_share_of_call_turns": 0.15286624203821655,
+   "hist": {
+    "1": 266,
+    "2": 12,
+    "3": 36
+   },
+   "calls_per_call_turn_by_domain": {
+    "aircraft": 2.0,
+    "content": 1.25,
+    "customer": 1.0,
+    "patient": 1.4,
+    "warehouse": 1.0
+   }
+  },
+  "8b_FULLINV_native_far_cuda_ffoff": {
+   "episodes": 60,
+   "ok": 39,
+   "turns": 382,
+   "turns_with_calls": 366,
+   "proposed_calls": 471,
+   "multi_call_turns": 50,
+   "calls_per_call_turn": 1.2868852459016393,
+   "multi_share_of_call_turns": 0.1366120218579235,
+   "hist": {
+    "0": 16,
+    "1": 316,
+    "2": 2,
+    "3": 41,
+    "4": 7
+   },
+   "calls_per_call_turn_by_domain": {
+    "aircraft": 1.8135593220338984,
+    "content": 1.6666666666666667,
+    "customer": 1.0,
+    "patient": 1.5789473684210527,
+    "warehouse": 1.0
+   }
+  },
+  "8b_STABLE_native_far_cuda_ffoff": {
+   "episodes": 60,
+   "ok": 42,
+   "turns": 304,
+   "turns_with_calls": 302,
+   "proposed_calls": 435,
+   "multi_call_turns": 65,
+   "calls_per_call_turn": 1.4403973509933774,
+   "multi_share_of_call_turns": 0.2152317880794702,
+   "hist": {
+    "0": 2,
+    "1": 237,
+    "2": 11,
+    "3": 40,
+    "4": 14
+   },
+   "calls_per_call_turn_by_domain": {
+    "aircraft": 2.1458333333333335,
+    "content": 1.5,
+    "customer": 1.0,
+    "patient": 2.125,
+    "warehouse": 1.0
+   }
+  }
+ },
+ "B": {
+  "4b_STEP_M_native_na_mps": {
+   "position": {
+    "first": {
+     "n": 243,
+     "executed": 243,
+     "blocked_contract": 0,
+     "blocked_stage": 0,
+     "unknown": 0,
+     "blocked_share": 0.0
+    },
+    "later": {
+     "n": 81,
+     "executed": 81,
+     "blocked_contract": 0,
+     "blocked_stage": 0,
+     "unknown": 0,
+     "blocked_share": 0.0
+    }
+   },
+   "batches": {
+    "batches": 48,
+    "calls": 129,
+    "approvable": 48,
+    "order_free": 48,
+    "data_independent": 48,
+    "parallel_safe": 48,
+    "clean": 48
+   },
+   "batches_by_domain": {
+    "aircraft": {
+     "batches": 24,
+     "calls": 70,
+     "approvable": 24,
+     "order_free": 24,
+     "data_independent": 24,
+     "parallel_safe": 24,
+     "clean": 24
+    },
+    "content": {
+     "batches": 12,
+     "calls": 24,
+     "approvable": 12,
+     "order_free": 12,
+     "data_independent": 12,
+     "parallel_safe": 12,
+     "clean": 12
+    },
+    "customer": {
+     "batches": 0,
+     "calls": 0,
+     "approvable": 0,
+     "order_free": 0,
+     "data_independent": 0,
+     "parallel_safe": 0,
+     "clean": 0
+    },
+    "patient": {
+     "batches": 12,
+     "calls": 35,
+     "approvable": 12,
+     "order_free": 12,
+     "data_independent": 12,
+     "parallel_safe": 12,
+     "clean": 12
+    },
+    "warehouse": {
+     "batches": 0,
+     "calls": 0,
+     "approvable": 0,
+     "order_free": 0,
+     "data_independent": 0,
+     "parallel_safe": 0,
+     "clean": 0
+    }
+   },
+   "reversed": {
+    "episodes_with_reversed_batch": 36,
+    "episodes_diverged": 0,
+    "clean_batches_reversed": 48,
+    "order_free_and_diverged": 0,
+    "not_order_free_and_diverged": 0,
+    "order_free_confirmed": 48,
+    "not_order_free_but_same": 0,
+    "untested_after_divergence": 0
+   },
+   "guessed": {
+    "earlier_turn|True": 220,
+    "not_run|None": 3
+   },
+   "cpu": {
+    "executed_calls": 370,
+    "controller_ms_per_call": 0.4361507939048917,
+    "tool_ms_per_call": 0.0018525925288731988,
+    "order_free_check_ms_mean": 1.6811024155079697,
+    "order_free_check_ms_max": 2.44154199026525
+   }
+  },
+  "4b_STEP_M_native_na_cuda": {
+   "position": {
+    "first": {
+     "n": 243,
+     "executed": 243,
+     "blocked_contract": 0,
+     "blocked_stage": 0,
+     "unknown": 0,
+     "blocked_share": 0.0
+    },
+    "later": {
+     "n": 81,
+     "executed": 81,
+     "blocked_contract": 0,
+     "blocked_stage": 0,
+     "unknown": 0,
+     "blocked_share": 0.0
+    }
+   },
+   "batches": {
+    "batches": 48,
+    "calls": 129,
+    "approvable": 48,
+    "order_free": 48,
+    "data_independent": 48,
+    "parallel_safe": 48,
+    "clean": 48
+   },
+   "batches_by_domain": {
+    "aircraft": {
+     "batches": 24,
+     "calls": 70,
+     "approvable": 24,
+     "order_free": 24,
+     "data_independent": 24,
+     "parallel_safe": 24,
+     "clean": 24
+    },
+    "content": {
+     "batches": 12,
+     "calls": 24,
+     "approvable": 12,
+     "order_free": 12,
+     "data_independent": 12,
+     "parallel_safe": 12,
+     "clean": 12
+    },
+    "customer": {
+     "batches": 0,
+     "calls": 0,
+     "approvable": 0,
+     "order_free": 0,
+     "data_independent": 0,
+     "parallel_safe": 0,
+     "clean": 0
+    },
+    "patient": {
+     "batches": 12,
+     "calls": 35,
+     "approvable": 12,
+     "order_free": 12,
+     "data_independent": 12,
+     "parallel_safe": 12,
+     "clean": 12
+    },
+    "warehouse": {
+     "batches": 0,
+     "calls": 0,
+     "approvable": 0,
+     "order_free": 0,
+     "data_independent": 0,
+     "parallel_safe": 0,
+     "clean": 0
+    }
+   },
+   "reversed": {
+    "episodes_with_reversed_batch": 36,
+    "episodes_diverged": 0,
+    "clean_batches_reversed": 48,
+    "order_free_and_diverged": 0,
+    "not_order_free_and_diverged": 0,
+    "order_free_confirmed": 48,
+    "not_order_free_but_same": 0,
+    "untested_after_divergence": 0
+   },
+   "guessed": {
+    "earlier_turn|True": 220,
+    "not_run|None": 3
+   },
+   "cpu": {
+    "executed_calls": 370,
+    "controller_ms_per_call": 0.43603658795709144,
+    "tool_ms_per_call": 0.0019125794563945885,
+    "order_free_check_ms_mean": 1.709266582717343,
+    "order_free_check_ms_max": 2.8504999354481697
+   }
+  },
+  "4b_FULLINV_native_far_mps": {
+   "position": {
+    "first": {
+     "n": 279,
+     "executed": 208,
+     "blocked_contract": 62,
+     "blocked_stage": 9,
+     "unknown": 0,
+     "blocked_share": 0.25448028673835127
+    },
+    "later": {
+     "n": 121,
+     "executed": 93,
+     "blocked_contract": 28,
+     "blocked_stage": 0,
+     "unknown": 0,
+     "blocked_share": 0.23140495867768596
+    }
+   },
+   "batches": {
+    "batches": 60,
+    "calls": 153,
+    "approvable": 34,
+    "order_free": 34,
+    "data_independent": 47,
+    "parallel_safe": 34,
+    "clean": 50
+   },
+   "batches_by_domain": {
+    "aircraft": {
+     "batches": 23,
+     "calls": 47,
+     "approvable": 22,
+     "order_free": 22,
+     "data_independent": 22,
+     "parallel_safe": 22,
+     "clean": 13
+    },
+    "content": {
+     "batches": 14,
+     "calls": 38,
+     "approvable": 2,
+     "order_free": 2,
+     "data_independent": 4,
+     "parallel_safe": 2,
+     "clean": 14
+    },
+    "customer": {
+     "batches": 0,
+     "calls": 0,
+     "approvable": 0,
+     "order_free": 0,
+     "data_independent": 0,
+     "parallel_safe": 0,
+     "clean": 0
+    },
+    "patient": {
+     "batches": 12,
+     "calls": 36,
+     "approvable": 10,
+     "order_free": 10,
+     "data_independent": 10,
+     "parallel_safe": 10,
+     "clean": 12
+    },
+    "warehouse": {
+     "batches": 11,
+     "calls": 32,
+     "approvable": 0,
+     "order_free": 0,
+     "data_independent": 11,
+     "parallel_safe": 0,
+     "clean": 11
+    }
+   },
+   "reversed": {
+    "episodes_with_reversed_batch": 44,
+    "episodes_diverged": 21,
+    "clean_batches_reversed": 50,
+    "order_free_and_diverged": 0,
+    "not_order_free_and_diverged": 21,
+    "order_free_confirmed": 24,
+    "not_order_free_but_same": 0,
+    "untested_after_divergence": 5
+   },
+   "guessed": {
+    "earlier_turn|True": 199,
+    "same_turn|False": 13,
+    "same_turn|True": 10
+   },
+   "cpu": {
+    "executed_calls": 342,
+    "controller_ms_per_call": 0.43865218241181636,
+    "tool_ms_per_call": 0.0019754982302891233,
+    "order_free_check_ms_mean": 0.8585242612753063,
+    "order_free_check_ms_max": 2.2693340433761477
+   }
+  },
+  "4b_STABLE_native_far_cuda": {
+   "position": {
+    "first": {
+     "n": 234,
+     "executed": 234,
+     "blocked_contract": 0,
+     "blocked_stage": 0,
+     "unknown": 0,
+     "blocked_share": 0.0
+    },
+    "later": {
+     "n": 178,
+     "executed": 102,
+     "blocked_contract": 76,
+     "blocked_stage": 0,
+     "unknown": 0,
+     "blocked_share": 0.42696629213483145
+    }
+   },
+   "batches": {
+    "batches": 61,
+    "calls": 163,
+    "approvable": 61,
+    "order_free": 61,
+    "data_independent": 61,
+    "parallel_safe": 61,
+    "clean": 41
+   },
+   "batches_by_domain": {
+    "aircraft": {
+     "batches": 23,
+     "calls": 69,
+     "approvable": 23,
+     "order_free": 23,
+     "data_independent": 23,
+     "parallel_safe": 23,
+     "clean": 23
+    },
+    "content": {
+     "batches": 12,
+     "calls": 24,
+     "approvable": 12,
+     "order_free": 12,
+     "data_independent": 12,
+     "parallel_safe": 12,
+     "clean": 0
+    },
+    "customer": {
+     "batches": 0,
+     "calls": 0,
+     "approvable": 0,
+     "order_free": 0,
+     "data_independent": 0,
+     "parallel_safe": 0,
+     "clean": 0
+    },
+    "patient": {
+     "batches": 12,
+     "calls": 35,
+     "approvable": 12,
+     "order_free": 12,
+     "data_independent": 12,
+     "parallel_safe": 12,
+     "clean": 11
+    },
+    "warehouse": {
+     "batches": 14,
+     "calls": 35,
+     "approvable": 14,
+     "order_free": 14,
+     "data_independent": 14,
+     "parallel_safe": 14,
+     "clean": 7
+    }
+   },
+   "reversed": {
+    "episodes_with_reversed_batch": 30,
+    "episodes_diverged": 0,
+    "clean_batches_reversed": 41,
+    "order_free_and_diverged": 0,
+    "not_order_free_and_diverged": 0,
+    "order_free_confirmed": 41,
+    "not_order_free_but_same": 0,
+    "untested_after_divergence": 0
+   },
+   "guessed": {
+    "earlier_turn|True": 246,
+    "not_run|None": 3
+   },
+   "cpu": {
+    "executed_calls": 396,
+    "controller_ms_per_call": 0.41770210872978125,
+    "tool_ms_per_call": 0.001969674044768467,
+    "order_free_check_ms_mean": 1.7584747211152656,
+    "order_free_check_ms_max": 4.916790989227593
+   }
+  },
+  "4b_HINT_native_na_mps": {
+   "position": {
+    "first": {
+     "n": 314,
+     "executed": 297,
+     "blocked_contract": 17,
+     "blocked_stage": 0,
+     "unknown": 0,
+     "blocked_share": 0.054140127388535034
+    },
+    "later": {
+     "n": 32,
+     "executed": 32,
+     "blocked_contract": 0,
+     "blocked_stage": 0,
+     "unknown": 0,
+     "blocked_share": 0.0
+    }
+   },
+   "batches": {
+    "batches": 28,
+    "calls": 60,
+    "approvable": 27,
+    "order_free": 27,
+    "data_independent": 27,
+    "parallel_safe": 27,
+    "clean": 28
+   },
+   "batches_by_domain": {
+    "aircraft": {
+     "batches": 25,
+     "calls": 51,
+     "approvable": 24,
+     "order_free": 24,
+     "data_independent": 24,
+     "parallel_safe": 24,
+     "clean": 25
+    },
+    "content": {
+     "batches": 0,
+     "calls": 0,
+     "approvable": 0,
+     "order_free": 0,
+     "data_independent": 0,
+     "parallel_safe": 0,
+     "clean": 0
+    },
+    "customer": {
+     "batches": 0,
+     "calls": 0,
+     "approvable": 0,
+     "order_free": 0,
+     "data_independent": 0,
+     "parallel_safe": 0,
+     "clean": 0
+    },
+    "patient": {
+     "batches": 3,
+     "calls": 9,
+     "approvable": 3,
+     "order_free": 3,
+     "data_independent": 3,
+     "parallel_safe": 3,
+     "clean": 3
+    },
+    "warehouse": {
+     "batches": 0,
+     "calls": 0,
+     "approvable": 0,
+     "order_free": 0,
+     "data_independent": 0,
+     "parallel_safe": 0,
+     "clean": 0
+    }
+   },
+   "reversed": {
+    "episodes_with_reversed_batch": 15,
+    "episodes_diverged": 1,
+    "clean_batches_reversed": 28,
+    "order_free_and_diverged": 0,
+    "not_order_free_and_diverged": 1,
+    "order_free_confirmed": 27,
+    "not_order_free_but_same": 0,
+    "untested_after_divergence": 0
+   },
+   "guessed": {
+    "earlier_turn|True": 234,
+    "not_run|None": 3,
+    "same_turn|False": 1
+   },
+   "cpu": {
+    "executed_calls": 385,
+    "controller_ms_per_call": 0.49611900316236857,
+    "tool_ms_per_call": 0.0021002838968650086,
+    "order_free_check_ms_mean": 0.9002752901454057,
+    "order_free_check_ms_max": 2.2837910801172256
+   }
+  },
+  "8b_STEP_native_na_cuda": {
+   "position": {
+    "first": {
+     "n": 260,
+     "executed": 254,
+     "blocked_contract": 1,
+     "blocked_stage": 0,
+     "unknown": 5,
+     "blocked_share": 0.0038461538461538464
+    },
+    "later": {
+     "n": 85,
+     "executed": 84,
+     "blocked_contract": 1,
+     "blocked_stage": 0,
+     "unknown": 0,
+     "blocked_share": 0.011764705882352941
+    }
+   },
+   "batches": {
+    "batches": 48,
+    "calls": 132,
+    "approvable": 48,
+    "order_free": 48,
+    "data_independent": 48,
+    "parallel_safe": 48,
+    "clean": 48
+   },
+   "batches_by_domain": {
+    "aircraft": {
+     "batches": 24,
+     "calls": 72,
+     "approvable": 24,
+     "order_free": 24,
+     "data_independent": 24,
+     "parallel_safe": 24,
+     "clean": 24
+    },
+    "content": {
+     "batches": 12,
+     "calls": 24,
+     "approvable": 12,
+     "order_free": 12,
+     "data_independent": 12,
+     "parallel_safe": 12,
+     "clean": 12
+    },
+    "customer": {
+     "batches": 0,
+     "calls": 0,
+     "approvable": 0,
+     "order_free": 0,
+     "data_independent": 0,
+     "parallel_safe": 0,
+     "clean": 0
+    },
+    "patient": {
+     "batches": 12,
+     "calls": 36,
+     "approvable": 12,
+     "order_free": 12,
+     "data_independent": 12,
+     "parallel_safe": 12,
+     "clean": 12
+    },
+    "warehouse": {
+     "batches": 0,
+     "calls": 0,
+     "approvable": 0,
+     "order_free": 0,
+     "data_independent": 0,
+     "parallel_safe": 0,
+     "clean": 0
+    }
+   },
+   "reversed": {
+    "episodes_with_reversed_batch": 36,
+    "episodes_diverged": 0,
+    "clean_batches_reversed": 48,
+    "order_free_and_diverged": 0,
+    "not_order_free_and_diverged": 0,
+    "order_free_confirmed": 48,
+    "not_order_free_but_same": 0,
+    "untested_after_divergence": 0
+   },
+   "guessed": {
+    "earlier_turn|False": 1,
+    "earlier_turn|True": 247,
+    "not_run|None": 3
+   },
+   "cpu": {
+    "executed_calls": 398,
+    "controller_ms_per_call": 0.4417876760948019,
+    "tool_ms_per_call": 0.0018779891566490408,
+    "order_free_check_ms_mean": 1.7801249947903368,
+    "order_free_check_ms_max": 2.4051250657066703
+   }
+  },
+  "8b_STEP_M_native_na_cuda": {
+   "position": {
+    "first": {
+     "n": 254,
+     "executed": 254,
+     "blocked_contract": 0,
+     "blocked_stage": 0,
+     "unknown": 0,
+     "blocked_share": 0.0
+    },
+    "later": {
+     "n": 84,
+     "executed": 84,
+     "blocked_contract": 0,
+     "blocked_stage": 0,
+     "unknown": 0,
+     "blocked_share": 0.0
+    }
+   },
+   "batches": {
+    "batches": 48,
+    "calls": 132,
+    "approvable": 48,
+    "order_free": 48,
+    "data_independent": 48,
+    "parallel_safe": 48,
+    "clean": 48
+   },
+   "batches_by_domain": {
+    "aircraft": {
+     "batches": 24,
+     "calls": 72,
+     "approvable": 24,
+     "order_free": 24,
+     "data_independent": 24,
+     "parallel_safe": 24,
+     "clean": 24
+    },
+    "content": {
+     "batches": 12,
+     "calls": 24,
+     "approvable": 12,
+     "order_free": 12,
+     "data_independent": 12,
+     "parallel_safe": 12,
+     "clean": 12
+    },
+    "customer": {
+     "batches": 0,
+     "calls": 0,
+     "approvable": 0,
+     "order_free": 0,
+     "data_independent": 0,
+     "parallel_safe": 0,
+     "clean": 0
+    },
+    "patient": {
+     "batches": 12,
+     "calls": 36,
+     "approvable": 12,
+     "order_free": 12,
+     "data_independent": 12,
+     "parallel_safe": 12,
+     "clean": 12
+    },
+    "warehouse": {
+     "batches": 0,
+     "calls": 0,
+     "approvable": 0,
+     "order_free": 0,
+     "data_independent": 0,
+     "parallel_safe": 0,
+     "clean": 0
+    }
+   },
+   "reversed": {
+    "episodes_with_reversed_batch": 36,
+    "episodes_diverged": 0,
+    "clean_batches_reversed": 48,
+    "order_free_and_diverged": 0,
+    "not_order_free_and_diverged": 0,
+    "order_free_confirmed": 48,
+    "not_order_free_but_same": 0,
+    "untested_after_divergence": 0
+   },
+   "guessed": {
+    "earlier_turn|False": 1,
+    "earlier_turn|True": 247,
+    "not_run|None": 3
+   },
+   "cpu": {
+    "executed_calls": 398,
+    "controller_ms_per_call": 0.4217527012911686,
+    "tool_ms_per_call": 0.0019175870386162895,
+    "order_free_check_ms_mean": 1.7958168245968409,
+    "order_free_check_ms_max": 2.8042499907314777
+   }
+  },
+  "8b_FULLINV_native_far_cuda": {
+   "position": {
+    "first": {
+     "n": 295,
+     "executed": 229,
+     "blocked_contract": 48,
+     "blocked_stage": 18,
+     "unknown": 0,
+     "blocked_share": 0.22372881355932203
+    },
+    "later": {
+     "n": 105,
+     "executed": 104,
+     "blocked_contract": 1,
+     "blocked_stage": 0,
+     "unknown": 0,
+     "blocked_share": 0.009523809523809525
+    }
+   },
+   "batches": {
+    "batches": 50,
+    "calls": 154,
+    "approvable": 28,
+    "order_free": 28,
+    "data_independent": 28,
+    "parallel_safe": 28,
+    "clean": 49
+   },
+   "batches_by_domain": {
+    "aircraft": {
+     "batches": 24,
+     "calls": 71,
+     "approvable": 22,
+     "order_free": 22,
+     "data_independent": 22,
+     "parallel_safe": 22,
+     "clean": 23
+    },
+    "content": {
+     "batches": 12,
+     "calls": 36,
+     "approvable": 0,
+     "order_free": 0,
+     "data_independent": 0,
+     "parallel_safe": 0,
+     "clean": 12
+    },
+    "customer": {
+     "batches": 0,
+     "calls": 0,
+     "approvable": 0,
+     "order_free": 0,
+     "data_independent": 0,
+     "parallel_safe": 0,
+     "clean": 0
+    },
+    "patient": {
+     "batches": 14,
+     "calls": 47,
+     "approvable": 6,
+     "order_free": 6,
+     "data_independent": 6,
+     "parallel_safe": 6,
+     "clean": 14
+    },
+    "warehouse": {
+     "batches": 0,
+     "calls": 0,
+     "approvable": 0,
+     "order_free": 0,
+     "data_independent": 0,
+     "parallel_safe": 0,
+     "clean": 0
+    }
+   },
+   "reversed": {
+    "episodes_with_reversed_batch": 36,
+    "episodes_diverged": 21,
+    "clean_batches_reversed": 49,
+    "order_free_and_diverged": 0,
+    "not_order_free_and_diverged": 21,
+    "order_free_confirmed": 27,
+    "not_order_free_but_same": 0,
+    "untested_after_divergence": 1
+   },
+   "guessed": {
+    "earlier_turn|False": 1,
+    "earlier_turn|True": 203,
+    "not_run|None": 3,
+    "same_turn|False": 25,
+    "same_turn|True": 11
+   },
+   "cpu": {
+    "executed_calls": 388,
+    "controller_ms_per_call": 0.4263792346596487,
+    "tool_ms_per_call": 0.0018478583030825115,
+    "order_free_check_ms_mean": 1.4545916742645204,
+    "order_free_check_ms_max": 2.809208002872765
+   }
+  },
+  "8b_STABLE_native_far_cuda": {
+   "position": {
+    "first": {
+     "n": 242,
+     "executed": 242,
+     "blocked_contract": 0,
+     "blocked_stage": 0,
+     "unknown": 0,
+     "blocked_share": 0.0
+    },
+    "later": {
+     "n": 133,
+     "executed": 96,
+     "blocked_contract": 37,
+     "blocked_stage": 0,
+     "unknown": 0,
+     "blocked_share": 0.2781954887218045
+    }
+   },
+   "batches": {
+    "batches": 62,
+    "calls": 158,
+    "approvable": 62,
+    "order_free": 62,
+    "data_independent": 62,
+    "parallel_safe": 62,
+    "clean": 30
+   },
+   "batches_by_domain": {
+    "aircraft": {
+     "batches": 26,
+     "calls": 74,
+     "approvable": 26,
+     "order_free": 26,
+     "data_independent": 26,
+     "parallel_safe": 26,
+     "clean": 24
+    },
+    "content": {
+     "batches": 12,
+     "calls": 24,
+     "approvable": 12,
+     "order_free": 12,
+     "data_independent": 12,
+     "parallel_safe": 12,
+     "clean": 0
+    },
+    "customer": {
+     "batches": 0,
+     "calls": 0,
+     "approvable": 0,
+     "order_free": 0,
+     "data_independent": 0,
+     "parallel_safe": 0,
+     "clean": 0
+    },
+    "patient": {
+     "batches": 24,
+     "calls": 60,
+     "approvable": 24,
+     "order_free": 24,
+     "data_independent": 24,
+     "parallel_safe": 24,
+     "clean": 6
+    },
+    "warehouse": {
+     "batches": 0,
+     "calls": 0,
+     "approvable": 0,
+     "order_free": 0,
+     "data_independent": 0,
+     "parallel_safe": 0,
+     "clean": 0
+    }
+   },
+   "reversed": {
+    "episodes_with_reversed_batch": 18,
+    "episodes_diverged": 0,
+    "clean_batches_reversed": 30,
+    "order_free_and_diverged": 0,
+    "not_order_free_and_diverged": 0,
+    "order_free_confirmed": 30,
+    "not_order_free_but_same": 0,
+    "untested_after_divergence": 0
+   },
+   "guessed": {
+    "earlier_turn|False": 1,
+    "earlier_turn|True": 247,
+    "not_run|None": 3
+   },
+   "cpu": {
+    "executed_calls": 398,
+    "controller_ms_per_call": 0.4181142533127799,
+    "tool_ms_per_call": 0.001887229257193043,
+    "order_free_check_ms_mean": 1.5035960522870864,
+    "order_free_check_ms_max": 2.830625046044588
+   }
+  },
+  "8b_HINT_native_na_cuda": {
+   "position": {
+    "first": {
+     "n": 277,
+     "executed": 277,
+     "blocked_contract": 0,
+     "blocked_stage": 0,
+     "unknown": 0,
+     "blocked_share": 0.0
+    },
+    "later": {
+     "n": 59,
+     "executed": 59,
+     "blocked_contract": 0,
+     "blocked_stage": 0,
+     "unknown": 0,
+     "blocked_share": 0.0
+    }
+   },
+   "batches": {
+    "batches": 35,
+    "calls": 94,
+    "approvable": 35,
+    "order_free": 35,
+    "data_independent": 35,
+    "parallel_safe": 35,
+    "clean": 35
+   },
+   "batches_by_domain": {
+    "aircraft": {
+     "batches": 18,
+     "calls": 48,
+     "approvable": 18,
+     "order_free": 18,
+     "data_independent": 18,
+     "parallel_safe": 18,
+     "clean": 18
+    },
+    "content": {
+     "batches": 5,
+     "calls": 10,
+     "approvable": 5,
+     "order_free": 5,
+     "data_independent": 5,
+     "parallel_safe": 5,
+     "clean": 5
+    },
+    "customer": {
+     "batches": 0,
+     "calls": 0,
+     "approvable": 0,
+     "order_free": 0,
+     "data_independent": 0,
+     "parallel_safe": 0,
+     "clean": 0
+    },
+    "patient": {
+     "batches": 12,
+     "calls": 36,
+     "approvable": 12,
+     "order_free": 12,
+     "data_independent": 12,
+     "parallel_safe": 12,
+     "clean": 12
+    },
+    "warehouse": {
+     "batches": 0,
+     "calls": 0,
+     "approvable": 0,
+     "order_free": 0,
+     "data_independent": 0,
+     "parallel_safe": 0,
+     "clean": 0
+    }
+   },
+   "reversed": {
+    "episodes_with_reversed_batch": 29,
+    "episodes_diverged": 0,
+    "clean_batches_reversed": 35,
+    "order_free_and_diverged": 0,
+    "not_order_free_and_diverged": 0,
+    "order_free_confirmed": 35,
+    "not_order_free_but_same": 0,
+    "untested_after_divergence": 0
+   },
+   "guessed": {
+    "earlier_turn|True": 246,
+    "not_run|None": 3
+   },
+   "cpu": {
+    "executed_calls": 396,
+    "controller_ms_per_call": 0.4552233290407016,
+    "tool_ms_per_call": 0.0018806513069630272,
+    "order_free_check_ms_mean": 1.7113976280337997,
+    "order_free_check_ms_max": 2.786375000141561
+   }
+  },
+  "4b_STEP_native_na_mps_ffoff": {
+   "position": {
+    "first": {
+     "n": 313,
+     "executed": 290,
+     "blocked_contract": 1,
+     "blocked_stage": 0,
+     "unknown": 22,
+     "blocked_share": 0.003194888178913738
+    },
+    "later": {
+     "n": 57,
+     "executed": 57,
+     "blocked_contract": 0,
+     "blocked_stage": 0,
+     "unknown": 0,
+     "blocked_share": 0.0
+    }
+   },
+   "batches": {
+    "batches": 46,
+    "calls": 103,
+    "approvable": 46,
+    "order_free": 46,
+    "data_independent": 46,
+    "parallel_safe": 46,
+    "clean": 46
+   },
+   "batches_by_domain": {
+    "aircraft": {
+     "batches": 22,
+     "calls": 44,
+     "approvable": 22,
+     "order_free": 22,
+     "data_independent": 22,
+     "parallel_safe": 22,
+     "clean": 22
+    },
+    "content": {
+     "batches": 12,
+     "calls": 24,
+     "approvable": 12,
+     "order_free": 12,
+     "data_independent": 12,
+     "parallel_safe": 12,
+     "clean": 12
+    },
+    "customer": {
+     "batches": 0,
+     "calls": 0,
+     "approvable": 0,
+     "order_free": 0,
+     "data_independent": 0,
+     "parallel_safe": 0,
+     "clean": 0
+    },
+    "patient": {
+     "batches": 12,
+     "calls": 35,
+     "approvable": 12,
+     "order_free": 12,
+     "data_independent": 12,
+     "parallel_safe": 12,
+     "clean": 12
+    },
+    "warehouse": {
+     "batches": 0,
+     "calls": 0,
+     "approvable": 0,
+     "order_free": 0,
+     "data_independent": 0,
+     "parallel_safe": 0,
+     "clean": 0
+    }
+   },
+   "reversed": {
+    "episodes_with_reversed_batch": 36,
+    "episodes_diverged": 0,
+    "clean_batches_reversed": 46,
+    "order_free_and_diverged": 0,
+    "not_order_free_and_diverged": 0,
+    "order_free_confirmed": 46,
+    "not_order_free_but_same": 0,
+    "untested_after_divergence": 0
+   },
+   "guessed": {
+    "earlier_turn|True": 199,
+    "not_run|None": 3
+   },
+   "cpu": {
+    "executed_calls": 347,
+    "controller_ms_per_call": 0.4784265272748745,
+    "tool_ms_per_call": 0.0018793166955927607,
+    "order_free_check_ms_mean": 0.9723658921480504,
+    "order_free_check_ms_max": 2.761040930636227
+   }
+  },
+  "4b_STEP_M_native_na_mps_ffoff": {
+   "position": {
+    "first": {
+     "n": 287,
+     "executed": 287,
+     "blocked_contract": 0,
+     "blocked_stage": 0,
+     "unknown": 0,
+     "blocked_share": 0.0
+    },
+    "later": {
+     "n": 81,
+     "executed": 81,
+     "blocked_contract": 0,
+     "blocked_stage": 0,
+     "unknown": 0,
+     "blocked_share": 0.0
+    }
+   },
+   "batches": {
+    "batches": 48,
+    "calls": 129,
+    "approvable": 48,
+    "order_free": 48,
+    "data_independent": 48,
+    "parallel_safe": 48,
+    "clean": 48
+   },
+   "batches_by_domain": {
+    "aircraft": {
+     "batches": 24,
+     "calls": 70,
+     "approvable": 24,
+     "order_free": 24,
+     "data_independent": 24,
+     "parallel_safe": 24,
+     "clean": 24
+    },
+    "content": {
+     "batches": 12,
+     "calls": 24,
+     "approvable": 12,
+     "order_free": 12,
+     "data_independent": 12,
+     "parallel_safe": 12,
+     "clean": 12
+    },
+    "customer": {
+     "batches": 0,
+     "calls": 0,
+     "approvable": 0,
+     "order_free": 0,
+     "data_independent": 0,
+     "parallel_safe": 0,
+     "clean": 0
+    },
+    "patient": {
+     "batches": 12,
+     "calls": 35,
+     "approvable": 12,
+     "order_free": 12,
+     "data_independent": 12,
+     "parallel_safe": 12,
+     "clean": 12
+    },
+    "warehouse": {
+     "batches": 0,
+     "calls": 0,
+     "approvable": 0,
+     "order_free": 0,
+     "data_independent": 0,
+     "parallel_safe": 0,
+     "clean": 0
+    }
+   },
+   "reversed": {
+    "episodes_with_reversed_batch": 36,
+    "episodes_diverged": 0,
+    "clean_batches_reversed": 48,
+    "order_free_and_diverged": 0,
+    "not_order_free_and_diverged": 0,
+    "order_free_confirmed": 48,
+    "not_order_free_but_same": 0,
+    "untested_after_divergence": 0
+   },
+   "guessed": {
+    "earlier_turn|True": 220,
+    "not_run|None": 3
+   },
+   "cpu": {
+    "executed_calls": 368,
+    "controller_ms_per_call": 0.4498617405340116,
+    "tool_ms_per_call": 0.0018679483732937472,
+    "order_free_check_ms_mean": 1.7414097067861196,
+    "order_free_check_ms_max": 2.745250007137656
+   }
+  },
+  "4b_FULLINV_native_far_mps_ffoff": {
+   "position": {
+    "first": {
+     "n": 360,
+     "executed": 234,
+     "blocked_contract": 62,
+     "blocked_stage": 64,
+     "unknown": 0,
+     "blocked_share": 0.35
+    },
+    "later": {
+     "n": 121,
+     "executed": 93,
+     "blocked_contract": 28,
+     "blocked_stage": 0,
+     "unknown": 0,
+     "blocked_share": 0.23140495867768596
+    }
+   },
+   "batches": {
+    "batches": 60,
+    "calls": 153,
+    "approvable": 34,
+    "order_free": 34,
+    "data_independent": 47,
+    "parallel_safe": 34,
+    "clean": 50
+   },
+   "batches_by_domain": {
+    "aircraft": {
+     "batches": 23,
+     "calls": 47,
+     "approvable": 22,
+     "order_free": 22,
+     "data_independent": 22,
+     "parallel_safe": 22,
+     "clean": 13
+    },
+    "content": {
+     "batches": 14,
+     "calls": 38,
+     "approvable": 2,
+     "order_free": 2,
+     "data_independent": 4,
+     "parallel_safe": 2,
+     "clean": 14
+    },
+    "customer": {
+     "batches": 0,
+     "calls": 0,
+     "approvable": 0,
+     "order_free": 0,
+     "data_independent": 0,
+     "parallel_safe": 0,
+     "clean": 0
+    },
+    "patient": {
+     "batches": 12,
+     "calls": 36,
+     "approvable": 10,
+     "order_free": 10,
+     "data_independent": 10,
+     "parallel_safe": 10,
+     "clean": 12
+    },
+    "warehouse": {
+     "batches": 11,
+     "calls": 32,
+     "approvable": 0,
+     "order_free": 0,
+     "data_independent": 11,
+     "parallel_safe": 0,
+     "clean": 11
+    }
+   },
+   "reversed": {
+    "episodes_with_reversed_batch": 44,
+    "episodes_diverged": 21,
+    "clean_batches_reversed": 50,
+    "order_free_and_diverged": 0,
+    "not_order_free_and_diverged": 21,
+    "order_free_confirmed": 24,
+    "not_order_free_but_same": 0,
+    "untested_after_divergence": 5
+   },
+   "guessed": {
+    "earlier_turn|True": 199,
+    "same_turn|False": 13,
+    "same_turn|True": 10
+   },
+   "cpu": {
+    "executed_calls": 327,
+    "controller_ms_per_call": 0.4578472449036959,
+    "tool_ms_per_call": 0.0018815717172868756,
+    "order_free_check_ms_mean": 0.8805514196865261,
+    "order_free_check_ms_max": 3.465833025984466
+   }
+  },
+  "4b_STABLE_native_far_mps_ffoff": {
+   "position": {
+    "first": {
+     "n": 285,
+     "executed": 285,
+     "blocked_contract": 0,
+     "blocked_stage": 0,
+     "unknown": 0,
+     "blocked_share": 0.0
+    },
+    "later": {
+     "n": 178,
+     "executed": 102,
+     "blocked_contract": 76,
+     "blocked_stage": 0,
+     "unknown": 0,
+     "blocked_share": 0.42696629213483145
+    }
+   },
+   "batches": {
+    "batches": 61,
+    "calls": 163,
+    "approvable": 61,
+    "order_free": 61,
+    "data_independent": 61,
+    "parallel_safe": 61,
+    "clean": 41
+   },
+   "batches_by_domain": {
+    "aircraft": {
+     "batches": 23,
+     "calls": 69,
+     "approvable": 23,
+     "order_free": 23,
+     "data_independent": 23,
+     "parallel_safe": 23,
+     "clean": 23
+    },
+    "content": {
+     "batches": 12,
+     "calls": 24,
+     "approvable": 12,
+     "order_free": 12,
+     "data_independent": 12,
+     "parallel_safe": 12,
+     "clean": 0
+    },
+    "customer": {
+     "batches": 0,
+     "calls": 0,
+     "approvable": 0,
+     "order_free": 0,
+     "data_independent": 0,
+     "parallel_safe": 0,
+     "clean": 0
+    },
+    "patient": {
+     "batches": 12,
+     "calls": 35,
+     "approvable": 12,
+     "order_free": 12,
+     "data_independent": 12,
+     "parallel_safe": 12,
+     "clean": 11
+    },
+    "warehouse": {
+     "batches": 14,
+     "calls": 35,
+     "approvable": 14,
+     "order_free": 14,
+     "data_independent": 14,
+     "parallel_safe": 14,
+     "clean": 7
+    }
+   },
+   "reversed": {
+    "episodes_with_reversed_batch": 30,
+    "episodes_diverged": 0,
+    "clean_batches_reversed": 41,
+    "order_free_and_diverged": 0,
+    "not_order_free_and_diverged": 0,
+    "order_free_confirmed": 41,
+    "not_order_free_but_same": 0,
+    "untested_after_divergence": 0
+   },
+   "guessed": {
+    "earlier_turn|True": 246,
+    "not_run|None": 3
+   },
+   "cpu": {
+    "executed_calls": 387,
+    "controller_ms_per_call": 0.43235138811902635,
+    "tool_ms_per_call": 0.0018634561458915394,
+    "order_free_check_ms_mean": 1.713892080454675,
+    "order_free_check_ms_max": 2.4980410235002637
+   }
+  },
+  "8b_STEP_native_na_cuda_ffoff": {
+   "position": {
+    "first": {
+     "n": 324,
+     "executed": 314,
+     "blocked_contract": 1,
+     "blocked_stage": 0,
+     "unknown": 9,
+     "blocked_share": 0.0030864197530864196
+    },
+    "later": {
+     "n": 85,
+     "executed": 84,
+     "blocked_contract": 1,
+     "blocked_stage": 0,
+     "unknown": 0,
+     "blocked_share": 0.011764705882352941
+    }
+   },
+   "batches": {
+    "batches": 48,
+    "calls": 132,
+    "approvable": 48,
+    "order_free": 48,
+    "data_independent": 48,
+    "parallel_safe": 48,
+    "clean": 48
+   },
+   "batches_by_domain": {
+    "aircraft": {
+     "batches": 24,
+     "calls": 72,
+     "approvable": 24,
+     "order_free": 24,
+     "data_independent": 24,
+     "parallel_safe": 24,
+     "clean": 24
+    },
+    "content": {
+     "batches": 12,
+     "calls": 24,
+     "approvable": 12,
+     "order_free": 12,
+     "data_independent": 12,
+     "parallel_safe": 12,
+     "clean": 12
+    },
+    "customer": {
+     "batches": 0,
+     "calls": 0,
+     "approvable": 0,
+     "order_free": 0,
+     "data_independent": 0,
+     "parallel_safe": 0,
+     "clean": 0
+    },
+    "patient": {
+     "batches": 12,
+     "calls": 36,
+     "approvable": 12,
+     "order_free": 12,
+     "data_independent": 12,
+     "parallel_safe": 12,
+     "clean": 12
+    },
+    "warehouse": {
+     "batches": 0,
+     "calls": 0,
+     "approvable": 0,
+     "order_free": 0,
+     "data_independent": 0,
+     "parallel_safe": 0,
+     "clean": 0
+    }
+   },
+   "reversed": {
+    "episodes_with_reversed_batch": 36,
+    "episodes_diverged": 0,
+    "clean_batches_reversed": 48,
+    "order_free_and_diverged": 0,
+    "not_order_free_and_diverged": 0,
+    "order_free_confirmed": 48,
+    "not_order_free_but_same": 0,
+    "untested_after_divergence": 0
+   },
+   "guessed": {
+    "earlier_turn|False": 1,
+    "earlier_turn|True": 247,
+    "not_run|None": 3
+   },
+   "cpu": {
+    "executed_calls": 398,
+    "controller_ms_per_call": 0.42928653405324074,
+    "tool_ms_per_call": 0.0019047755031991545,
+    "order_free_check_ms_mean": 1.7654713835023965,
+    "order_free_check_ms_max": 2.3718749871477485
+   }
+  },
+  "8b_STEP_M_native_na_cuda_ffoff": {
+   "position": {
+    "first": {
+     "n": 314,
+     "executed": 314,
+     "blocked_contract": 0,
+     "blocked_stage": 0,
+     "unknown": 0,
+     "blocked_share": 0.0
+    },
+    "later": {
+     "n": 84,
+     "executed": 84,
+     "blocked_contract": 0,
+     "blocked_stage": 0,
+     "unknown": 0,
+     "blocked_share": 0.0
+    }
+   },
+   "batches": {
+    "batches": 48,
+    "calls": 132,
+    "approvable": 48,
+    "order_free": 48,
+    "data_independent": 48,
+    "parallel_safe": 48,
+    "clean": 48
+   },
+   "batches_by_domain": {
+    "aircraft": {
+     "batches": 24,
+     "calls": 72,
+     "approvable": 24,
+     "order_free": 24,
+     "data_independent": 24,
+     "parallel_safe": 24,
+     "clean": 24
+    },
+    "content": {
+     "batches": 12,
+     "calls": 24,
+     "approvable": 12,
+     "order_free": 12,
+     "data_independent": 12,
+     "parallel_safe": 12,
+     "clean": 12
+    },
+    "customer": {
+     "batches": 0,
+     "calls": 0,
+     "approvable": 0,
+     "order_free": 0,
+     "data_independent": 0,
+     "parallel_safe": 0,
+     "clean": 0
+    },
+    "patient": {
+     "batches": 12,
+     "calls": 36,
+     "approvable": 12,
+     "order_free": 12,
+     "data_independent": 12,
+     "parallel_safe": 12,
+     "clean": 12
+    },
+    "warehouse": {
+     "batches": 0,
+     "calls": 0,
+     "approvable": 0,
+     "order_free": 0,
+     "data_independent": 0,
+     "parallel_safe": 0,
+     "clean": 0
+    }
+   },
+   "reversed": {
+    "episodes_with_reversed_batch": 36,
+    "episodes_diverged": 0,
+    "clean_batches_reversed": 48,
+    "order_free_and_diverged": 0,
+    "not_order_free_and_diverged": 0,
+    "order_free_confirmed": 48,
+    "not_order_free_but_same": 0,
+    "untested_after_divergence": 0
+   },
+   "guessed": {
+    "earlier_turn|False": 1,
+    "earlier_turn|True": 247,
+    "not_run|None": 3
+   },
+   "cpu": {
+    "executed_calls": 398,
+    "controller_ms_per_call": 0.4209980363349182,
+    "tool_ms_per_call": 0.0018481485166554176,
+    "order_free_check_ms_mean": 1.8000381411790538,
+    "order_free_check_ms_max": 2.535542007535696
+   }
+  },
+  "8b_FULLINV_native_far_cuda_ffoff": {
+   "position": {
+    "first": {
+     "n": 366,
+     "executed": 284,
+     "blocked_contract": 48,
+     "blocked_stage": 34,
+     "unknown": 0,
+     "blocked_share": 0.22404371584699453
+    },
+    "later": {
+     "n": 105,
+     "executed": 104,
+     "blocked_contract": 1,
+     "blocked_stage": 0,
+     "unknown": 0,
+     "blocked_share": 0.009523809523809525
+    }
+   },
+   "batches": {
+    "batches": 50,
+    "calls": 154,
+    "approvable": 28,
+    "order_free": 28,
+    "data_independent": 28,
+    "parallel_safe": 28,
+    "clean": 49
+   },
+   "batches_by_domain": {
+    "aircraft": {
+     "batches": 24,
+     "calls": 71,
+     "approvable": 22,
+     "order_free": 22,
+     "data_independent": 22,
+     "parallel_safe": 22,
+     "clean": 23
+    },
+    "content": {
+     "batches": 12,
+     "calls": 36,
+     "approvable": 0,
+     "order_free": 0,
+     "data_independent": 0,
+     "parallel_safe": 0,
+     "clean": 12
+    },
+    "customer": {
+     "batches": 0,
+     "calls": 0,
+     "approvable": 0,
+     "order_free": 0,
+     "data_independent": 0,
+     "parallel_safe": 0,
+     "clean": 0
+    },
+    "patient": {
+     "batches": 14,
+     "calls": 47,
+     "approvable": 6,
+     "order_free": 6,
+     "data_independent": 6,
+     "parallel_safe": 6,
+     "clean": 14
+    },
+    "warehouse": {
+     "batches": 0,
+     "calls": 0,
+     "approvable": 0,
+     "order_free": 0,
+     "data_independent": 0,
+     "parallel_safe": 0,
+     "clean": 0
+    }
+   },
+   "reversed": {
+    "episodes_with_reversed_batch": 36,
+    "episodes_diverged": 21,
+    "clean_batches_reversed": 49,
+    "order_free_and_diverged": 0,
+    "not_order_free_and_diverged": 21,
+    "order_free_confirmed": 27,
+    "not_order_free_but_same": 0,
+    "untested_after_divergence": 1
+   },
+   "guessed": {
+    "earlier_turn|False": 1,
+    "earlier_turn|True": 203,
+    "not_run|None": 3,
+    "same_turn|False": 25,
+    "same_turn|True": 11
+   },
+   "cpu": {
+    "executed_calls": 388,
+    "controller_ms_per_call": 0.4273303208354208,
+    "tool_ms_per_call": 0.001845319368924523,
+    "order_free_check_ms_mean": 1.4247233048081398,
+    "order_free_check_ms_max": 2.4261659709736705
+   }
+  },
+  "8b_STABLE_native_far_cuda_ffoff": {
+   "position": {
+    "first": {
+     "n": 302,
+     "executed": 302,
+     "blocked_contract": 0,
+     "blocked_stage": 0,
+     "unknown": 0,
+     "blocked_share": 0.0
+    },
+    "later": {
+     "n": 133,
+     "executed": 96,
+     "blocked_contract": 37,
+     "blocked_stage": 0,
+     "unknown": 0,
+     "blocked_share": 0.2781954887218045
+    }
+   },
+   "batches": {
+    "batches": 62,
+    "calls": 158,
+    "approvable": 62,
+    "order_free": 62,
+    "data_independent": 62,
+    "parallel_safe": 62,
+    "clean": 30
+   },
+   "batches_by_domain": {
+    "aircraft": {
+     "batches": 26,
+     "calls": 74,
+     "approvable": 26,
+     "order_free": 26,
+     "data_independent": 26,
+     "parallel_safe": 26,
+     "clean": 24
+    },
+    "content": {
+     "batches": 12,
+     "calls": 24,
+     "approvable": 12,
+     "order_free": 12,
+     "data_independent": 12,
+     "parallel_safe": 12,
+     "clean": 0
+    },
+    "customer": {
+     "batches": 0,
+     "calls": 0,
+     "approvable": 0,
+     "order_free": 0,
+     "data_independent": 0,
+     "parallel_safe": 0,
+     "clean": 0
+    },
+    "patient": {
+     "batches": 24,
+     "calls": 60,
+     "approvable": 24,
+     "order_free": 24,
+     "data_independent": 24,
+     "parallel_safe": 24,
+     "clean": 6
+    },
+    "warehouse": {
+     "batches": 0,
+     "calls": 0,
+     "approvable": 0,
+     "order_free": 0,
+     "data_independent": 0,
+     "parallel_safe": 0,
+     "clean": 0
+    }
+   },
+   "reversed": {
+    "episodes_with_reversed_batch": 18,
+    "episodes_diverged": 0,
+    "clean_batches_reversed": 30,
+    "order_free_and_diverged": 0,
+    "not_order_free_and_diverged": 0,
+    "order_free_confirmed": 30,
+    "not_order_free_but_same": 0,
+    "untested_after_divergence": 0
+   },
+   "guessed": {
+    "earlier_turn|False": 1,
+    "earlier_turn|True": 247,
+    "not_run|None": 3
+   },
+   "cpu": {
+    "executed_calls": 398,
+    "controller_ms_per_call": 0.41293648092647145,
+    "tool_ms_per_call": 0.0018633685037306505,
+    "order_free_check_ms_mean": 1.4618797032462976,
+    "order_free_check_ms_max": 2.4090830702334642
+   }
+  }
+ },
+ "C": {
+  "8b_STABLE_native_far_cuda": {
+   "by_domain": {
+    "aircraft": {
+     "episodes": 12,
+     "n_mean": 8.0,
+     "seq_rounds_mean": 8.0,
+     "par_rounds_mean": 4.0,
+     "parc_rounds_mean": 4.0,
+     "data_depth_mean": 4.0,
+     "slack_median": 2.0,
+     "slack_min": 2.0,
+     "slack_max": 2.0,
+     "par_equals_max_of_contract_and_data": 12,
+     "contract_stricter_than_data": 0,
+     "data_stricter_than_contract": 0
+    },
+    "content": {
+     "episodes": 12,
+     "n_mean": 5.0,
+     "seq_rounds_mean": 5.0,
+     "par_rounds_mean": 4.0,
+     "parc_rounds_mean": 4.0,
+     "data_depth_mean": 4.0,
+     "slack_median": 1.25,
+     "slack_min": 1.25,
+     "slack_max": 1.25,
+     "par_equals_max_of_contract_and_data": 12,
+     "contract_stricter_than_data": 0,
+     "data_stricter_than_contract": 0
+    },
+    "customer": {
+     "episodes": 12,
+     "n_mean": 6.416666666666667,
+     "seq_rounds_mean": 6.416666666666667,
+     "par_rounds_mean": 5.916666666666667,
+     "parc_rounds_mean": 5.916666666666667,
+     "data_depth_mean": 4.0,
+     "slack_median": 1.0,
+     "slack_min": 1.0,
+     "slack_max": 1.4,
+     "par_equals_max_of_contract_and_data": 12,
+     "contract_stricter_than_data": 10,
+     "data_stricter_than_contract": 0
+    },
+    "patient": {
+     "episodes": 12,
+     "n_mean": 7.0,
+     "seq_rounds_mean": 7.0,
+     "par_rounds_mean": 4.0,
+     "parc_rounds_mean": 4.0,
+     "data_depth_mean": 4.0,
+     "slack_median": 1.75,
+     "slack_min": 1.75,
+     "slack_max": 1.75,
+     "par_equals_max_of_contract_and_data": 12,
+     "contract_stricter_than_data": 0,
+     "data_stricter_than_contract": 0
+    },
+    "warehouse": {
+     "episodes": 12,
+     "n_mean": 6.75,
+     "seq_rounds_mean": 6.75,
+     "par_rounds_mean": 4.5,
+     "parc_rounds_mean": 4.5,
+     "data_depth_mean": 2.75,
+     "slack_median": 1.6,
+     "slack_min": 1.0,
+     "slack_max": 1.6,
+     "par_equals_max_of_contract_and_data": 12,
+     "contract_stricter_than_data": 12,
+     "data_stricter_than_contract": 0
+    },
+    "all": {
+     "episodes": 60,
+     "n_mean": 6.633333333333334,
+     "seq_rounds_mean": 6.633333333333334,
+     "par_rounds_mean": 4.483333333333333,
+     "parc_rounds_mean": 4.483333333333333,
+     "data_depth_mean": 3.75,
+     "slack_median": 1.6,
+     "slack_min": 1.0,
+     "slack_max": 2.0,
+     "par_equals_max_of_contract_and_data": 60,
+     "contract_stricter_than_data": 22,
+     "data_stricter_than_contract": 0
+    }
+   },
+   "episodes": 60,
+   "par_equals_max_share": 1.0,
+   "pairs": {
+    "aircraft_inspection|a_00127": {
+     "n": 8,
+     "par": 4
+    },
+    "aircraft_inspection|a_00155": {
+     "n": 8,
+     "par": 4
+    },
+    "aircraft_inspection|a_00265": {
+     "n": 8,
+     "par": 4
+    },
+    "aircraft_inspection|a_00208": {
+     "n": 8,
+     "par": 4
+    },
+    "aircraft_inspection|a_00209": {
+     "n": 8,
+     "par": 4
+    },
+    "aircraft_inspection|a_00139": {
+     "n": 8,
+     "par": 4
+    },
+    "aircraft_inspection|a_00133": {
+     "n": 8,
+     "par": 4
+    },
+    "aircraft_inspection|a_00204": {
+     "n": 8,
+     "par": 4
+    },
+    "aircraft_inspection|a_00256": {
+     "n": 8,
+     "par": 4
+    },
+    "aircraft_inspection|a_00260": {
+     "n": 8,
+     "par": 4
+    },
+    "aircraft_inspection|a_00198": {
+     "n": 8,
+     "par": 4
+    },
+    "aircraft_inspection|a_00232": {
+     "n": 8,
+     "par": 4
+    },
+    "content_flagging|C123456908": {
+     "n": 5,
+     "par": 4
+    },
+    "content_flagging|C123456972": {
+     "n": 5,
+     "par": 4
+    },
+    "content_flagging|C123456983": {
+     "n": 5,
+     "par": 4
+    },
+    "content_flagging|C123456799": {
+     "n": 5,
+     "par": 4
+    },
+    "content_flagging|C123456858": {
+     "n": 5,
+     "par": 4
+    },
+    "content_flagging|C123456818": {
+     "n": 5,
+     "par": 4
+    },
+    "content_flagging|C123456808": {
+     "n": 5,
+     "par": 4
+    },
+    "content_flagging|C123456897": {
+     "n": 5,
+     "par": 4
+    },
+    "content_flagging|C123456855": {
+     "n": 5,
+     "par": 4
+    },
+    "content_flagging|C123456862": {
+     "n": 5,
+     "par": 4
+    },
+    "content_flagging|C123456794": {
+     "n": 5,
+     "par": 4
+    },
+    "content_flagging|C123456845": {
+     "n": 5,
+     "par": 4
+    },
+    "customer_service|BCD-89012": {
+     "n": 6,
+     "par": 6
+    },
+    "customer_service|OPQ-56789": {
+     "n": 7,
+     "par": 5
+    },
+    "customer_service|TUV-01234": {
+     "n": 9,
+     "par": 9
+    },
+    "customer_service|KLM-90123": {
+     "n": 3,
+     "par": 3
+    },
+    "customer_service|KLM-56802": {
+     "n": 7,
+     "par": 5
+    },
+    "customer_service|BCD-90130": {
+     "n": 9,
+     "par": 9
+    },
+    "customer_service|PQR-56789": {
+     "n": 6,
+     "par": 6
+    },
+    "customer_service|JKL-23457": {
+     "n": 6,
+     "par": 6
+    },
+    "customer_service|WXY--12345": {
+     "n": 2,
+     "par": 2
+    },
+    "customer_service|IJK-89012": {
+     "n": 7,
+     "par": 5
+    },
+    "customer_service|IJK-23456": {
+     "n": 6,
+     "par": 6
+    },
+    "customer_service|IJK-90127": {
+     "n": 9,
+     "par": 9
+    },
+    "patient_intake|P100012": {
+     "n": 7,
+     "par": 4
+    },
+    "patient_intake|P100066": {
+     "n": 7,
+     "par": 4
+    },
+    "patient_intake|P100029": {
+     "n": 7,
+     "par": 4
+    },
+    "patient_intake|P100070": {
+     "n": 7,
+     "par": 4
+    },
+    "patient_intake|P100010": {
+     "n": 7,
+     "par": 4
+    },
+    "patient_intake|P100068": {
+     "n": 7,
+     "par": 4
+    },
+    "patient_intake|P100006": {
+     "n": 7,
+     "par": 4
+    },
+    "patient_intake|P100076": {
+     "n": 7,
+     "par": 4
+    },
+    "patient_intake|P100041": {
+     "n": 7,
+     "par": 4
+    },
+    "patient_intake|P100046": {
+     "n": 7,
+     "par": 4
+    },
+    "patient_intake|P100017": {
+     "n": 7,
+     "par": 4
+    },
+    "patient_intake|P100057": {
+     "n": 7,
+     "par": 4
+    },
+    "warehouse_package_inspection|PO987654435": {
+     "n": 8,
+     "par": 5
+    },
+    "warehouse_package_inspection|PO987654494": {
+     "n": 3,
+     "par": 3
+    },
+    "warehouse_package_inspection|PO987654326": {
+     "n": 3,
+     "par": 3
+    },
+    "warehouse_package_inspection|PO987654447": {
+     "n": 8,
+     "par": 5
+    },
+    "warehouse_package_inspection|PO987654438": {
+     "n": 8,
+     "par": 5
+    },
+    "warehouse_package_inspection|PO987654394": {
+     "n": 8,
+     "par": 5
+    },
+    "warehouse_package_inspection|PO987654461": {
+     "n": 8,
+     "par": 5
+    },
+    "warehouse_package_inspection|PO987654419": {
+     "n": 8,
+     "par": 5
+    },
+    "warehouse_package_inspection|PO987654493": {
+     "n": 8,
+     "par": 5
+    },
+    "warehouse_package_inspection|PO987654417": {
+     "n": 3,
+     "par": 3
+    },
+    "warehouse_package_inspection|PO987654490": {
+     "n": 8,
+     "par": 5
+    },
+    "warehouse_package_inspection|PO987654418": {
+     "n": 8,
+     "par": 5
+    }
+   }
+  },
+  "4b_STABLE_native_far_cuda": {
+   "by_domain": {
+    "aircraft": {
+     "episodes": 12,
+     "n_mean": 8.0,
+     "seq_rounds_mean": 8.0,
+     "par_rounds_mean": 4.0,
+     "parc_rounds_mean": 4.0,
+     "data_depth_mean": 4.0,
+     "slack_median": 2.0,
+     "slack_min": 2.0,
+     "slack_max": 2.0,
+     "par_equals_max_of_contract_and_data": 12,
+     "contract_stricter_than_data": 0,
+     "data_stricter_than_contract": 0
+    },
+    "content": {
+     "episodes": 12,
+     "n_mean": 5.0,
+     "seq_rounds_mean": 5.0,
+     "par_rounds_mean": 4.0,
+     "parc_rounds_mean": 4.0,
+     "data_depth_mean": 4.0,
+     "slack_median": 1.25,
+     "slack_min": 1.25,
+     "slack_max": 1.25,
+     "par_equals_max_of_contract_and_data": 12,
+     "contract_stricter_than_data": 0,
+     "data_stricter_than_contract": 0
+    },
+    "customer": {
+     "episodes": 12,
+     "n_mean": 6.25,
+     "seq_rounds_mean": 6.25,
+     "par_rounds_mean": 5.916666666666667,
+     "parc_rounds_mean": 5.916666666666667,
+     "data_depth_mean": 4.0,
+     "slack_median": 1.0,
+     "slack_min": 1.0,
+     "slack_max": 1.4,
+     "par_equals_max_of_contract_and_data": 12,
+     "contract_stricter_than_data": 10,
+     "data_stricter_than_contract": 0
+    },
+    "patient": {
+     "episodes": 12,
+     "n_mean": 7.0,
+     "seq_rounds_mean": 7.0,
+     "par_rounds_mean": 4.0,
+     "parc_rounds_mean": 4.0,
+     "data_depth_mean": 4.0,
+     "slack_median": 1.75,
+     "slack_min": 1.75,
+     "slack_max": 1.75,
+     "par_equals_max_of_contract_and_data": 12,
+     "contract_stricter_than_data": 0,
+     "data_stricter_than_contract": 0
+    },
+    "warehouse": {
+     "episodes": 12,
+     "n_mean": 6.75,
+     "seq_rounds_mean": 6.75,
+     "par_rounds_mean": 4.5,
+     "parc_rounds_mean": 4.5,
+     "data_depth_mean": 2.75,
+     "slack_median": 1.6,
+     "slack_min": 1.0,
+     "slack_max": 1.6,
+     "par_equals_max_of_contract_and_data": 12,
+     "contract_stricter_than_data": 12,
+     "data_stricter_than_contract": 0
+    },
+    "all": {
+     "episodes": 60,
+     "n_mean": 6.6,
+     "seq_rounds_mean": 6.6,
+     "par_rounds_mean": 4.483333333333333,
+     "parc_rounds_mean": 4.483333333333333,
+     "data_depth_mean": 3.75,
+     "slack_median": 1.6,
+     "slack_min": 1.0,
+     "slack_max": 2.0,
+     "par_equals_max_of_contract_and_data": 60,
+     "contract_stricter_than_data": 22,
+     "data_stricter_than_contract": 0
+    }
+   },
+   "episodes": 60,
+   "par_equals_max_share": 1.0,
+   "pairs": {
+    "aircraft_inspection|a_00127": {
+     "n": 8,
+     "par": 4
+    },
+    "aircraft_inspection|a_00155": {
+     "n": 8,
+     "par": 4
+    },
+    "aircraft_inspection|a_00265": {
+     "n": 8,
+     "par": 4
+    },
+    "aircraft_inspection|a_00208": {
+     "n": 8,
+     "par": 4
+    },
+    "aircraft_inspection|a_00209": {
+     "n": 8,
+     "par": 4
+    },
+    "aircraft_inspection|a_00139": {
+     "n": 8,
+     "par": 4
+    },
+    "aircraft_inspection|a_00133": {
+     "n": 8,
+     "par": 4
+    },
+    "aircraft_inspection|a_00204": {
+     "n": 8,
+     "par": 4
+    },
+    "aircraft_inspection|a_00256": {
+     "n": 8,
+     "par": 4
+    },
+    "aircraft_inspection|a_00260": {
+     "n": 8,
+     "par": 4
+    },
+    "aircraft_inspection|a_00198": {
+     "n": 8,
+     "par": 4
+    },
+    "aircraft_inspection|a_00232": {
+     "n": 8,
+     "par": 4
+    },
+    "content_flagging|C123456908": {
+     "n": 5,
+     "par": 4
+    },
+    "content_flagging|C123456972": {
+     "n": 5,
+     "par": 4
+    },
+    "content_flagging|C123456983": {
+     "n": 5,
+     "par": 4
+    },
+    "content_flagging|C123456799": {
+     "n": 5,
+     "par": 4
+    },
+    "content_flagging|C123456858": {
+     "n": 5,
+     "par": 4
+    },
+    "content_flagging|C123456818": {
+     "n": 5,
+     "par": 4
+    },
+    "content_flagging|C123456808": {
+     "n": 5,
+     "par": 4
+    },
+    "content_flagging|C123456897": {
+     "n": 5,
+     "par": 4
+    },
+    "content_flagging|C123456855": {
+     "n": 5,
+     "par": 4
+    },
+    "content_flagging|C123456862": {
+     "n": 5,
+     "par": 4
+    },
+    "content_flagging|C123456794": {
+     "n": 5,
+     "par": 4
+    },
+    "content_flagging|C123456845": {
+     "n": 5,
+     "par": 4
+    },
+    "customer_service|BCD-89012": {
+     "n": 6,
+     "par": 6
+    },
+    "customer_service|OPQ-56789": {
+     "n": 6,
+     "par": 5
+    },
+    "customer_service|TUV-01234": {
+     "n": 9,
+     "par": 9
+    },
+    "customer_service|KLM-90123": {
+     "n": 3,
+     "par": 3
+    },
+    "customer_service|KLM-56802": {
+     "n": 6,
+     "par": 5
+    },
+    "customer_service|BCD-90130": {
+     "n": 9,
+     "par": 9
+    },
+    "customer_service|PQR-56789": {
+     "n": 6,
+     "par": 6
+    },
+    "customer_service|JKL-23457": {
+     "n": 6,
+     "par": 6
+    },
+    "customer_service|WXY--12345": {
+     "n": 2,
+     "par": 2
+    },
+    "customer_service|IJK-89012": {
+     "n": 7,
+     "par": 5
+    },
+    "customer_service|IJK-23456": {
+     "n": 6,
+     "par": 6
+    },
+    "customer_service|IJK-90127": {
+     "n": 9,
+     "par": 9
+    },
+    "patient_intake|P100012": {
+     "n": 7,
+     "par": 4
+    },
+    "patient_intake|P100066": {
+     "n": 7,
+     "par": 4
+    },
+    "patient_intake|P100029": {
+     "n": 7,
+     "par": 4
+    },
+    "patient_intake|P100070": {
+     "n": 7,
+     "par": 4
+    },
+    "patient_intake|P100010": {
+     "n": 7,
+     "par": 4
+    },
+    "patient_intake|P100068": {
+     "n": 7,
+     "par": 4
+    },
+    "patient_intake|P100006": {
+     "n": 7,
+     "par": 4
+    },
+    "patient_intake|P100076": {
+     "n": 7,
+     "par": 4
+    },
+    "patient_intake|P100041": {
+     "n": 7,
+     "par": 4
+    },
+    "patient_intake|P100046": {
+     "n": 7,
+     "par": 4
+    },
+    "patient_intake|P100017": {
+     "n": 7,
+     "par": 4
+    },
+    "patient_intake|P100057": {
+     "n": 7,
+     "par": 4
+    },
+    "warehouse_package_inspection|PO987654435": {
+     "n": 8,
+     "par": 5
+    },
+    "warehouse_package_inspection|PO987654494": {
+     "n": 3,
+     "par": 3
+    },
+    "warehouse_package_inspection|PO987654326": {
+     "n": 3,
+     "par": 3
+    },
+    "warehouse_package_inspection|PO987654447": {
+     "n": 8,
+     "par": 5
+    },
+    "warehouse_package_inspection|PO987654438": {
+     "n": 8,
+     "par": 5
+    },
+    "warehouse_package_inspection|PO987654394": {
+     "n": 8,
+     "par": 5
+    },
+    "warehouse_package_inspection|PO987654461": {
+     "n": 8,
+     "par": 5
+    },
+    "warehouse_package_inspection|PO987654419": {
+     "n": 8,
+     "par": 5
+    },
+    "warehouse_package_inspection|PO987654493": {
+     "n": 8,
+     "par": 5
+    },
+    "warehouse_package_inspection|PO987654417": {
+     "n": 3,
+     "par": 3
+    },
+    "warehouse_package_inspection|PO987654490": {
+     "n": 8,
+     "par": 5
+    },
+    "warehouse_package_inspection|PO987654418": {
+     "n": 8,
+     "par": 5
+    }
+   }
+  }
+ },
+ "D": {
+  "4b_STEP_M_native_na_cuda": {
+   "episodes": 60,
+   "L_median_s": 5.944877362500108,
+   "n_mean": 6.166666666666667,
+   "rounds_safe_mean": 4.816666666666666,
+   "rounds_every_mean": 4.816666666666666,
+   "breakeven_median_s": 0.9256388520714316,
+   "by_latency": {
+    "0.005": {
+     "batch_median": 1.000940057992425,
+     "batch_mean": 1.0009035552481804,
+     "batch_every_median": 1.000940057992425,
+     "tool_share_seq_median": 0.005373077695284441,
+     "batch_by_domain": {
+      "aircraft": 1.0022495671992437,
+      "content": 1.000940983335976,
+      "customer": 1.0,
+      "patient": 1.0016321398428105,
+      "warehouse": 1.0
+     }
+    },
+    "0.1": {
+     "batch_median": 1.0175474898165286,
+     "batch_mean": 1.0172000669493568,
+     "batch_every_median": 1.0175474898165286,
+     "tool_share_seq_median": 0.09750654596938059,
+     "batch_by_domain": {
+      "aircraft": 1.0440499271789156,
+      "content": 1.0175636090477063,
+      "customer": 1.0,
+      "patient": 1.0302941811988382,
+      "warehouse": 1.0
+     }
+    },
+    "0.5": {
+     "batch_median": 1.0685042162607215,
+     "batch_mean": 1.072199781260982,
+     "batch_every_median": 1.0685042162607215,
+     "tool_share_seq_median": 0.3507317611749234,
+     "batch_by_domain": {
+      "aircraft": 1.2024162683590092,
+      "content": 1.0685533327622974,
+      "customer": 1.0,
+      "patient": 1.1162529309643434,
+      "warehouse": 1.0
+     }
+    },
+    "1.0": {
+     "batch_median": 1.107540516980762,
+     "batch_mean": 1.1218251021571732,
+     "batch_every_median": 1.107540516980762,
+     "tool_share_seq_median": 0.519317754229214,
+     "batch_by_domain": {
+      "aircraft": 1.3676249858009923,
+      "content": 1.1076010219504324,
+      "customer": 1.0,
+      "patient": 1.180148728092724,
+      "warehouse": 1.0
+     }
+    },
+    "5.0": {
+     "batch_median": 1.1976376695918147,
+     "batch_mean": 1.2916623664981008,
+     "batch_every_median": 1.1976376695918147,
+     "tool_share_seq_median": 0.8437925198443736,
+     "batch_by_domain": {
+      "aircraft": 2.0592796243467544,
+      "content": 1.1976785155052787,
+      "customer": 1.0,
+      "patient": 1.3215232751938775,
+      "warehouse": 1.0
+     }
+    }
+   }
+  },
+  "4b_STABLE_native_far_cuda": {
+   "episodes": 60,
+   "L_median_s": 6.203223167999852,
+   "n_mean": 6.6,
+   "rounds_safe_mean": 4.9,
+   "rounds_every_mean": 4.9,
+   "breakeven_median_s": 1.004855439999983,
+   "by_latency": {
+    "0.005": {
+     "batch_median": 1.0009974827661567,
+     "batch_mean": 1.0010936196640305,
+     "batch_every_median": 1.0009974827661567,
+     "tool_share_seq_median": 0.004951203711626186,
+     "oracle_median": 1.0016432143375706,
+     "oracle_by_domain": {
+      "aircraft": 1.0024128277351676,
+      "content": 1.0009912493319963,
+      "customer": 1.0,
+      "patient": 1.0018627263227318,
+      "warehouse": 1.0017146359235567
+     },
+     "batch_by_domain": {
+      "aircraft": 1.002315179900969,
+      "content": 1.0009912493319963,
+      "customer": 1.0,
+      "patient": 1.0012282023852652,
+      "warehouse": 1.0016085721258827
+     }
+    },
+    "0.1": {
+     "batch_median": 1.0187180308518884,
+     "batch_mean": 1.0207060764681954,
+     "batch_every_median": 1.0187180308518884,
+     "tool_share_seq_median": 0.09050957838038924,
+     "oracle_median": 1.0297533246074324,
+     "oracle_by_domain": {
+      "aircraft": 1.0461412670296788,
+      "content": 1.0184361037033827,
+      "customer": 1.0,
+      "patient": 1.0355757146212312,
+      "warehouse": 1.0325266229122705
+     },
+     "batch_by_domain": {
+      "aircraft": 1.044349430870565,
+      "content": 1.0184361037033827,
+      "customer": 1.0,
+      "patient": 1.0232099379689186,
+      "warehouse": 1.030611887608707
+     }
+    },
+    "0.5": {
+     "batch_median": 1.0754710819400095,
+     "batch_mean": 1.0847248109611003,
+     "batch_every_median": 1.0754710819400095,
+     "tool_share_seq_median": 0.3322578281161125,
+     "oracle_median": 1.1262042980957678,
+     "oracle_by_domain": {
+      "aircraft": 1.1947603732381837,
+      "content": 1.0711830955985735,
+      "customer": 1.0,
+      "patient": 1.1495105090378788,
+      "warehouse": 1.1336515153078435
+     },
+     "batch_by_domain": {
+      "aircraft": 1.188297535547107,
+      "content": 1.0711830955985735,
+      "customer": 1.0,
+      "patient": 1.0941880672714626,
+      "warehouse": 1.1271147586670676
+     }
+    },
+    "1.0": {
+     "batch_median": 1.121871073201248,
+     "batch_mean": 1.138425584112866,
+     "batch_every_median": 1.121871073201248,
+     "tool_share_seq_median": 0.4987890798444462,
+     "oracle_median": 1.2142443330078092,
+     "oracle_by_domain": {
+      "aircraft": 1.326024159116911,
+      "content": 1.1108138886727803,
+      "customer": 1.0,
+      "patient": 1.2493194057721304,
+      "warehouse": 1.2186075832740288
+     },
+     "batch_by_domain": {
+      "aircraft": 1.3168703327816798,
+      "content": 1.1108138886727803,
+      "customer": 1.0,
+      "patient": 1.1524726853391445,
+      "warehouse": 1.2097818232082491
+     }
+    },
+    "5.0": {
+     "batch_median": 1.234897364825343,
+     "batch_mean": 1.2837225346093508,
+     "batch_every_median": 1.234897364825343,
+     "tool_share_seq_median": 0.8326595119627613,
+     "oracle_median": 1.4447972793645985,
+     "oracle_by_domain": {
+      "aircraft": 1.7074880312892757,
+      "content": 1.1998070695625969,
+      "customer": 1.0,
+      "patient": 1.5350872853587068,
+      "warehouse": 1.4447972793645985
+     },
+     "batch_by_domain": {
+      "aircraft": 1.6985845424905082,
+      "content": 1.1998070695625969,
+      "customer": 1.0,
+      "patient": 1.3019576666816604,
+      "warehouse": 1.4373030913399636
+     }
+    }
+   }
+  },
+  "8b_STEP_M_native_na_cuda": {
+   "episodes": 60,
+   "L_median_s": 9.885096405999775,
+   "n_mean": 6.633333333333334,
+   "rounds_safe_mean": 5.233333333333333,
+   "rounds_every_mean": 5.233333333333333,
+   "breakeven_median_s": 1.4197465891999854,
+   "by_latency": {
+    "0.005": {
+     "batch_median": 1.0006979860632126,
+     "batch_mean": 1.0006656231076436,
+     "batch_every_median": 1.0006979860632126,
+     "tool_share_seq_median": 0.0035093960240652035,
+     "batch_by_domain": {
+      "aircraft": 1.0016413098910668,
+      "content": 1.0006979860632126,
+      "customer": 1.0,
+      "patient": 1.0009877033560084,
+      "warehouse": 1.0
+     }
+    },
+    "0.1": {
+     "batch_median": 1.013256504267106,
+     "batch_mean": 1.0127954608236602,
+     "batch_every_median": 1.013256504267106,
+     "tool_share_seq_median": 0.06580044395692441,
+     "batch_by_domain": {
+      "aircraft": 1.031833474483265,
+      "content": 1.013256504267106,
+      "customer": 1.0,
+      "patient": 1.0188688181912324,
+      "warehouse": 1.0
+     }
+    },
+    "0.5": {
+     "batch_median": 1.0546838535322687,
+     "batch_mean": 1.0550564541926137,
+     "batch_every_median": 1.0546838535322687,
+     "tool_share_seq_median": 0.2604510426861735,
+     "batch_by_domain": {
+      "aircraft": 1.1411892010412426,
+      "content": 1.0546838535322687,
+      "customer": 1.0,
+      "patient": 1.0793682284121044,
+      "warehouse": 1.0
+     }
+    },
+    "1.0": {
+     "batch_median": 1.0897386797793849,
+     "batch_mean": 1.0939316268643702,
+     "batch_every_median": 1.0897386797793849,
+     "tool_share_seq_median": 0.4132664162163801,
+     "batch_by_domain": {
+      "aircraft": 1.2474422310809943,
+      "content": 1.0897386797793849,
+      "customer": 1.0,
+      "patient": 1.132454700101211,
+      "warehouse": 1.0
+     }
+    },
+    "5.0": {
+     "batch_median": 1.1842063887550547,
+     "batch_mean": 1.2181588666057768,
+     "batch_every_median": 1.1842063887550547,
+     "tool_share_seq_median": 0.7788469422098345,
+     "batch_by_domain": {
+      "aircraft": 1.621786348943512,
+      "content": 1.1842063887550547,
+      "customer": 1.0,
+      "patient": 1.2849042844668772,
+      "warehouse": 1.0
+     }
+    }
+   }
+  },
+  "8b_STABLE_native_far_cuda": {
+   "episodes": 60,
+   "L_median_s": 10.156747029000144,
+   "n_mean": 6.633333333333334,
+   "rounds_safe_mean": 5.033333333333333,
+   "rounds_every_mean": 5.033333333333333,
+   "breakeven_median_s": 1.5308328982054036,
+   "by_latency": {
+    "0.005": {
+     "batch_median": 1.0005095875236538,
+     "batch_mean": 1.0006593561449066,
+     "batch_every_median": 1.0005095875236538,
+     "tool_share_seq_median": 0.0032555680133217885,
+     "oracle_median": 1.001293254809114,
+     "oracle_by_domain": {
+      "aircraft": 1.0015270290242626,
+      "content": 1.0005095875236538,
+      "customer": 1.0,
+      "patient": 1.0013384186861476,
+      "warehouse": 1.0014918392192116
+     },
+     "batch_by_domain": {
+      "aircraft": 1.0015270290242626,
+      "content": 1.0005095875236538,
+      "customer": 1.0,
+      "patient": 1.0013384186861476,
+      "warehouse": 1.0
+     }
+    },
+    "0.1": {
+     "batch_median": 1.0098117544513818,
+     "batch_mean": 1.0127798843667875,
+     "batch_every_median": 1.0098117544513818,
+     "tool_share_seq_median": 0.06131845275010116,
+     "oracle_median": 1.025146397831627,
+     "oracle_by_domain": {
+      "aircraft": 1.0296794235168174,
+      "content": 1.0098117544513818,
+      "customer": 1.0,
+      "patient": 1.025889027154852,
+      "warehouse": 1.0284907324752572
+     },
+     "batch_by_domain": {
+      "aircraft": 1.0296794235168174,
+      "content": 1.0098117544513818,
+      "customer": 1.0,
+      "patient": 1.025889027154852,
+      "warehouse": 1.0
+     }
+    },
+    "0.5": {
+     "batch_median": 1.0424021417998035,
+     "batch_mean": 1.0565626914725288,
+     "batch_every_median": 1.0424021417998035,
+     "tool_share_seq_median": 0.24620464053477698,
+     "oracle_median": 1.110577903103351,
+     "oracle_by_domain": {
+      "aircraft": 1.132648567581754,
+      "content": 1.0424021417998035,
+      "customer": 1.0,
+      "patient": 1.113719902428317,
+      "warehouse": 1.1197139811711543
+     },
+     "batch_by_domain": {
+      "aircraft": 1.132648567581754,
+      "content": 1.0424021417998035,
+      "customer": 1.0,
+      "patient": 1.113719902428317,
+      "warehouse": 1.0
+     }
+    },
+    "1.0": {
+     "batch_median": 1.0725065513176917,
+     "batch_mean": 1.0989685768784068,
+     "batch_every_median": 1.0725065513176917,
+     "tool_share_seq_median": 0.3951270838970502,
+     "oracle_median": 1.1876746085466774,
+     "oracle_by_domain": {
+      "aircraft": 1.2342261043428198,
+      "content": 1.0725065513176917,
+      "customer": 1.0,
+      "patient": 1.1974648641895373,
+      "warehouse": 1.1996011399707802
+     },
+     "batch_by_domain": {
+      "aircraft": 1.2342261043428198,
+      "content": 1.0725065513176917,
+      "customer": 1.0,
+      "patient": 1.1974648641895373,
+      "warehouse": 1.0
+     }
+    },
+    "5.0": {
+     "batch_median": 1.1678310946060455,
+     "batch_mean": 1.2480776501969244,
+     "batch_every_median": 1.1678310946060455,
+     "tool_share_seq_median": 0.7655992039061742,
+     "oracle_median": 1.4282008813883529,
+     "oracle_by_domain": {
+      "aircraft": 1.604634862884316,
+      "content": 1.1678310946060455,
+      "customer": 1.0,
+      "patient": 1.4807650416710147,
+      "warehouse": 1.4282008813883529
+     },
+     "batch_by_domain": {
+      "aircraft": 1.604634862884316,
+      "content": 1.1678310946060455,
+      "customer": 1.0,
+      "patient": 1.4807650416710147,
+      "warehouse": 1.0
+     }
+    }
+   }
+  }
+ },
+ "posthoc_blocked": {
+  "4b_STEP_M_native_na_mps": {
+   "proposed": 324,
+   "blocked": 0,
+   "blocked_first": 0,
+   "blocked_later": 0,
+   "forced_duplicate": 0,
+   "forced_duplicate_one_admissible": 0,
+   "forced_duplicate_more_admissible": 0,
+   "turns_with_blocked": 0,
+   "turns_with_blocked_and_mask_override": 0,
+   "span_mismatch_turns": 0,
+   "output_char_share_blocked": 0.0
+  },
+  "4b_STEP_M_native_na_cuda": {
+   "proposed": 324,
+   "blocked": 0,
+   "blocked_first": 0,
+   "blocked_later": 0,
+   "forced_duplicate": 0,
+   "forced_duplicate_one_admissible": 0,
+   "forced_duplicate_more_admissible": 0,
+   "turns_with_blocked": 0,
+   "turns_with_blocked_and_mask_override": 0,
+   "span_mismatch_turns": 0,
+   "output_char_share_blocked": 0.0
+  },
+  "4b_FULLINV_native_far_mps": {
+   "proposed": 400,
+   "blocked": 99,
+   "blocked_first": 71,
+   "blocked_later": 28,
+   "forced_duplicate": 0,
+   "forced_duplicate_one_admissible": 0,
+   "forced_duplicate_more_admissible": 0,
+   "turns_with_blocked": 84,
+   "turns_with_blocked_and_mask_override": 0,
+   "span_mismatch_turns": 0,
+   "output_char_share_blocked": 0.13194851569578425
+  },
+  "4b_STABLE_native_far_cuda": {
+   "proposed": 412,
+   "blocked": 76,
+   "blocked_first": 0,
+   "blocked_later": 76,
+   "forced_duplicate": 76,
+   "forced_duplicate_one_admissible": 56,
+   "forced_duplicate_more_admissible": 20,
+   "turns_with_blocked": 55,
+   "turns_with_blocked_and_mask_override": 55,
+   "span_mismatch_turns": 0,
+   "output_char_share_blocked": 0.18372900543164725
+  },
+  "4b_HINT_native_na_mps": {
+   "proposed": 346,
+   "blocked": 17,
+   "blocked_first": 17,
+   "blocked_later": 0,
+   "forced_duplicate": 0,
+   "forced_duplicate_one_admissible": 0,
+   "forced_duplicate_more_admissible": 0,
+   "turns_with_blocked": 17,
+   "turns_with_blocked_and_mask_override": 0,
+   "span_mismatch_turns": 0,
+   "output_char_share_blocked": 0.03584403276395063
+  },
+  "8b_STEP_native_na_cuda": {
+   "proposed": 345,
+   "blocked": 2,
+   "blocked_first": 1,
+   "blocked_later": 1,
+   "forced_duplicate": 0,
+   "forced_duplicate_one_admissible": 0,
+   "forced_duplicate_more_admissible": 0,
+   "turns_with_blocked": 2,
+   "turns_with_blocked_and_mask_override": 0,
+   "span_mismatch_turns": 0,
+   "output_char_share_blocked": 0.007580056749087961
+  },
+  "8b_STEP_M_native_na_cuda": {
+   "proposed": 338,
+   "blocked": 0,
+   "blocked_first": 0,
+   "blocked_later": 0,
+   "forced_duplicate": 0,
+   "forced_duplicate_one_admissible": 0,
+   "forced_duplicate_more_admissible": 0,
+   "turns_with_blocked": 0,
+   "turns_with_blocked_and_mask_override": 0,
+   "span_mismatch_turns": 0,
+   "output_char_share_blocked": 0.0
+  },
+  "8b_FULLINV_native_far_cuda": {
+   "proposed": 400,
+   "blocked": 67,
+   "blocked_first": 66,
+   "blocked_later": 1,
+   "forced_duplicate": 0,
+   "forced_duplicate_one_admissible": 0,
+   "forced_duplicate_more_admissible": 0,
+   "turns_with_blocked": 67,
+   "turns_with_blocked_and_mask_override": 0,
+   "span_mismatch_turns": 0,
+   "output_char_share_blocked": 0.2202558144001229
+  },
+  "8b_STABLE_native_far_cuda": {
+   "proposed": 375,
+   "blocked": 37,
+   "blocked_first": 0,
+   "blocked_later": 37,
+   "forced_duplicate": 37,
+   "forced_duplicate_one_admissible": 3,
+   "forced_duplicate_more_admissible": 34,
+   "turns_with_blocked": 35,
+   "turns_with_blocked_and_mask_override": 35,
+   "span_mismatch_turns": 0,
+   "output_char_share_blocked": 0.09191328705395202
+  },
+  "8b_HINT_native_na_cuda": {
+   "proposed": 336,
+   "blocked": 0,
+   "blocked_first": 0,
+   "blocked_later": 0,
+   "forced_duplicate": 0,
+   "forced_duplicate_one_admissible": 0,
+   "forced_duplicate_more_admissible": 0,
+   "turns_with_blocked": 0,
+   "turns_with_blocked_and_mask_override": 0,
+   "span_mismatch_turns": 0,
+   "output_char_share_blocked": 0.0
+  },
+  "4b_STEP_native_na_mps_ffoff": {
+   "proposed": 370,
+   "blocked": 1,
+   "blocked_first": 1,
+   "blocked_later": 0,
+   "forced_duplicate": 0,
+   "forced_duplicate_one_admissible": 0,
+   "forced_duplicate_more_admissible": 0,
+   "turns_with_blocked": 1,
+   "turns_with_blocked_and_mask_override": 0,
+   "span_mismatch_turns": 0,
+   "output_char_share_blocked": 0.0034421775160759175
+  },
+  "4b_STEP_M_native_na_mps_ffoff": {
+   "proposed": 368,
+   "blocked": 0,
+   "blocked_first": 0,
+   "blocked_later": 0,
+   "forced_duplicate": 0,
+   "forced_duplicate_one_admissible": 0,
+   "forced_duplicate_more_admissible": 0,
+   "turns_with_blocked": 0,
+   "turns_with_blocked_and_mask_override": 0,
+   "span_mismatch_turns": 0,
+   "output_char_share_blocked": 0.0
+  },
+  "4b_FULLINV_native_far_mps_ffoff": {
+   "proposed": 481,
+   "blocked": 154,
+   "blocked_first": 126,
+   "blocked_later": 28,
+   "forced_duplicate": 0,
+   "forced_duplicate_one_admissible": 0,
+   "forced_duplicate_more_admissible": 0,
+   "turns_with_blocked": 139,
+   "turns_with_blocked_and_mask_override": 0,
+   "span_mismatch_turns": 0,
+   "output_char_share_blocked": 0.13840469701680902
+  },
+  "4b_STABLE_native_far_mps_ffoff": {
+   "proposed": 463,
+   "blocked": 76,
+   "blocked_first": 0,
+   "blocked_later": 76,
+   "forced_duplicate": 76,
+   "forced_duplicate_one_admissible": 56,
+   "forced_duplicate_more_admissible": 20,
+   "turns_with_blocked": 55,
+   "turns_with_blocked_and_mask_override": 55,
+   "span_mismatch_turns": 0,
+   "output_char_share_blocked": 0.11833784371187796
+  },
+  "8b_STEP_native_na_cuda_ffoff": {
+   "proposed": 409,
+   "blocked": 2,
+   "blocked_first": 1,
+   "blocked_later": 1,
+   "forced_duplicate": 0,
+   "forced_duplicate_one_admissible": 0,
+   "forced_duplicate_more_admissible": 0,
+   "turns_with_blocked": 2,
+   "turns_with_blocked_and_mask_override": 0,
+   "span_mismatch_turns": 0,
+   "output_char_share_blocked": 0.00588945462180463
+  },
+  "8b_STEP_M_native_na_cuda_ffoff": {
+   "proposed": 398,
+   "blocked": 0,
+   "blocked_first": 0,
+   "blocked_later": 0,
+   "forced_duplicate": 0,
+   "forced_duplicate_one_admissible": 0,
+   "forced_duplicate_more_admissible": 0,
+   "turns_with_blocked": 0,
+   "turns_with_blocked_and_mask_override": 0,
+   "span_mismatch_turns": 0,
+   "output_char_share_blocked": 0.0
+  },
+  "8b_FULLINV_native_far_cuda_ffoff": {
+   "proposed": 471,
+   "blocked": 83,
+   "blocked_first": 82,
+   "blocked_later": 1,
+   "forced_duplicate": 0,
+   "forced_duplicate_one_admissible": 0,
+   "forced_duplicate_more_admissible": 0,
+   "turns_with_blocked": 83,
+   "turns_with_blocked_and_mask_override": 0,
+   "span_mismatch_turns": 0,
+   "output_char_share_blocked": 0.20716632640040833
+  },
+  "8b_STABLE_native_far_cuda_ffoff": {
+   "proposed": 435,
+   "blocked": 37,
+   "blocked_first": 0,
+   "blocked_later": 37,
+   "forced_duplicate": 37,
+   "forced_duplicate_one_admissible": 3,
+   "forced_duplicate_more_admissible": 34,
+   "turns_with_blocked": 35,
+   "turns_with_blocked_and_mask_override": 35,
+   "span_mismatch_turns": 0,
+   "output_char_share_blocked": 0.0731078842595732
+  }
+ },
+ "graphs": {
+  "aircraft": {
+   "deps": {
+    "CrossCheckSpecifications": [],
+    "ReportComponentIncident": [
+     "VerifyElectricalSystems",
+     "VerifyMechanicalComponents"
+    ],
+    "ReportComponentMismatch": [],
+    "ReportCrossCheck": [
+     "ReportComponentIncident",
+     "ReportComponentMismatch"
+    ],
+    "VerifyAircraftClearance": [],
+    "VerifyElectricalSystems": [],
+    "VerifyMechanicalComponents": []
+   },
+   "inputs_from": {
+    "ReportComponentIncident": {
+     "mechanical_inspection_result": [
+      "VerifyMechanicalComponents"
+     ],
+     "electrical_inspection_result": [
+      "VerifyElectricalSystems"
+     ]
+    },
+    "ReportCrossCheck": {
+     "component_incident_response": [
+      "ReportComponentIncident"
+     ],
+     "component_mismatch_response": [
+      "ReportComponentMismatch"
+     ]
+    }
+   },
+   "unsourced": {}
+  },
+  "content": {
+   "deps": {
+    "calculateBotProbabilityIndex": [],
+    "determineFinalDecision": [
+     "calculateBotProbabilityIndex",
+     "calculateContentSeverityIndex",
+     "calculate_user_trust_score"
+    ],
+    "calculateContentSeverityIndex": [],
+    "calculate_user_trust_score": [
+     "calculateBotProbabilityIndex"
+    ]
+   },
+   "inputs_from": {
+    "determineFinalDecision": {
+     "user_trust_score": [
+      "calculate_user_trust_score"
+     ],
+     "content_severity_index": [
+      "calculateContentSeverityIndex"
+     ],
+     "bot_probability_index": [
+      "calculateBotProbabilityIndex"
+     ]
+    },
+    "calculate_user_trust_score": {
+     "bot_probability_index": [
+      "calculateBotProbabilityIndex"
+     ],
+     "device_consistency_score": [
+      "calculateBotProbabilityIndex"
+     ]
+    }
+   },
+   "unsourced": {}
+  },
+  "customer": {
+   "deps": {
+    "getAuthenticationDetails": [
+     "validateAccount"
+    ],
+    "createSessionAndOpenTicket": [
+     "validateAccount"
+    ],
+    "checkAccountStatus": [
+     "createSessionAndOpenTicket"
+    ],
+    "performTechnicalDiagnostics": [
+     "createSessionAndOpenTicket"
+    ],
+    "validateAccount": [],
+    "checkServiceAreaOutage": [
+     "createSessionAndOpenTicket"
+    ],
+    "executeTroubleshooting": [
+     "createSessionAndOpenTicket",
+     "performTechnicalDiagnostics"
+    ],
+    "checkPaymentStatus": [
+     "createSessionAndOpenTicket"
+    ],
+    "createEscalation": [
+     "createSessionAndOpenTicket"
+    ],
+    "checkAccountSuspensionStatus": [
+     "createSessionAndOpenTicket"
+    ]
+   },
+   "inputs_from": {
+    "getAuthenticationDetails": {
+     "is_account_id_valid": [
+      "validateAccount"
+     ]
+    },
+    "createSessionAndOpenTicket": {
+     "is_account_id_valid": [
+      "validateAccount"
+     ]
+    },
+    "checkAccountStatus": {
+     "session_token": [
+      "createSessionAndOpenTicket"
+     ]
+    },
+    "performTechnicalDiagnostics": {
+     "session_token": [
+      "createSessionAndOpenTicket"
+     ]
+    },
+    "checkServiceAreaOutage": {
+     "session_token": [
+      "createSessionAndOpenTicket"
+     ]
+    },
+    "executeTroubleshooting": {
+     "session_token": [
+      "createSessionAndOpenTicket"
+     ],
+     "root_causes": [
+      "performTechnicalDiagnostics"
+     ]
+    },
+    "checkPaymentStatus": {
+     "session_token": [
+      "createSessionAndOpenTicket"
+     ]
+    },
+    "createEscalation": {
+     "session_token": [
+      "createSessionAndOpenTicket"
+     ],
+     "ticket_id": [
+      "createSessionAndOpenTicket"
+     ]
+    },
+    "checkAccountSuspensionStatus": {
+     "session_token": [
+      "createSessionAndOpenTicket"
+     ]
+    }
+   },
+   "unsourced": {
+    "createSessionAndOpenTicket": [
+     "is_authenticated"
+    ],
+    "createEscalation": [
+     "metrics_improved_post_troubleshooting",
+     "escalation_required"
+    ]
+   }
+  },
+  "patient": {
+   "deps": {
+    "calculateLifestyleRisk": [],
+    "verifyPharmacy": [],
+    "validatePrescriptionBenefits": [],
+    "registerPatient": [
+     "calculateLifestyleRisk",
+     "calculateOverallRisk",
+     "validateInsurance",
+     "validatePrescriptionBenefits",
+     "verifyPharmacy"
+    ],
+    "validateInsurance": [],
+    "calculateOverallRisk": [
+     "calculateLifestyleRisk"
+    ]
+   },
+   "inputs_from": {
+    "registerPatient": {
+     "insurance_validation": [
+      "validateInsurance"
+     ],
+     "prescription_insurance_validation": [
+      "validatePrescriptionBenefits"
+     ],
+     "life_style_risk_level": [
+      "calculateLifestyleRisk"
+     ],
+     "overall_risk_level": [
+      "calculateOverallRisk"
+     ],
+     "pharmacy_check": [
+      "verifyPharmacy"
+     ]
+    },
+    "calculateOverallRisk": {
+     "life_style_risk_level": [
+      "calculateLifestyleRisk"
+     ]
+    }
+   },
+   "unsourced": {}
+  },
+  "warehouse": {
+   "deps": {
+    "validateBarcode": [],
+    "calculateQuantityVariance": [],
+    "verifyWarehouseLocation": [],
+    "assessPackageCondition": [],
+    "calculateChargeback": [],
+    "updateResolutionStatus": [],
+    "generateProblemReport": [
+     "updateResolutionStatus"
+    ]
+   },
+   "inputs_from": {
+    "generateProblemReport": {
+     "resolution_status": [
+      "updateResolutionStatus"
+     ]
+    }
+   },
+   "unsourced": {
+    "calculateQuantityVariance": [
+     "QVT"
+    ],
+    "calculateChargeback": [
+     "problem_type"
+    ],
+    "updateResolutionStatus": [
+     "problem_type",
+     "current_status"
+    ],
+    "generateProblemReport": [
+     "problem_type",
+     "charge_amount"
+    ]
+   }
+  }
+ },
+ "predictions": {
+  "P1_max_speedup_at_5ms": 1.0016432143375706,
+  "P2_oracle_slack_median_by_domain": {
+   "8b_STABLE_native_far_cuda": {
+    "aircraft": 2.0,
+    "content": 1.25,
+    "customer": 1.0,
+    "patient": 1.75,
+    "warehouse": 1.6,
+    "all": 1.6
+   },
+   "4b_STABLE_native_far_cuda": {
+    "aircraft": 2.0,
+    "content": 1.25,
+    "customer": 1.0,
+    "patient": 1.75,
+    "warehouse": 1.6,
+    "all": 1.6
+   }
+  },
+  "P3_par_equals_max_share": {
+   "8b_STABLE_native_far_cuda": 1.0,
+   "4b_STABLE_native_far_cuda": 1.0
+  },
+  "P4_blocked_share_first_vs_later": {
+   "4b_STEP_M_native_na_mps": [
+    0.0,
+    0.0,
+    48
+   ],
+   "4b_STEP_M_native_na_cuda": [
+    0.0,
+    0.0,
+    48
+   ],
+   "4b_FULLINV_native_far_mps": [
+    0.25448028673835127,
+    0.23140495867768596,
+    69
+   ],
+   "4b_STABLE_native_far_cuda": [
+    0.0,
+    0.42696629213483145,
+    96
+   ],
+   "4b_HINT_native_na_mps": [
+    0.054140127388535034,
+    0.0,
+    28
+   ],
+   "8b_STEP_native_na_cuda": [
+    0.0038461538461538464,
+    0.011764705882352941,
+    49
+   ],
+   "8b_STEP_M_native_na_cuda": [
+    0.0,
+    0.0,
+    48
+   ],
+   "8b_FULLINV_native_far_cuda": [
+    0.22372881355932203,
+    0.009523809523809525,
+    50
+   ],
+   "8b_STABLE_native_far_cuda": [
+    0.0,
+    0.2781954887218045,
+    65
+   ],
+   "8b_HINT_native_na_cuda": [
+    0.0,
+    0.0,
+    35
+   ],
+   "4b_STEP_native_na_mps_ffoff": [
+    0.003194888178913738,
+    0.0,
+    46
+   ],
+   "4b_STEP_M_native_na_mps_ffoff": [
+    0.0,
+    0.0,
+    48
+   ],
+   "4b_FULLINV_native_far_mps_ffoff": [
+    0.35,
+    0.23140495867768596,
+    69
+   ],
+   "4b_STABLE_native_far_mps_ffoff": [
+    0.0,
+    0.42696629213483145,
+    96
+   ],
+   "8b_STEP_native_na_cuda_ffoff": [
+    0.0030864197530864196,
+    0.011764705882352941,
+    49
+   ],
+   "8b_STEP_M_native_na_cuda_ffoff": [
+    0.0,
+    0.0,
+    48
+   ],
+   "8b_FULLINV_native_far_cuda_ffoff": [
+    0.22404371584699453,
+    0.009523809523809525,
+    50
+   ],
+   "8b_STABLE_native_far_cuda_ffoff": [
+    0.0,
+    0.2781954887218045,
+    65
+   ]
+  },
+  "P5_order_free_but_diverged": 0
+ },
+ "reading_rule": {
+  "batch_median_at_1s_stable_cells": {
+   "4b_STABLE_native_far_cuda": 1.121871073201248,
+   "8b_STABLE_native_far_cuda": 1.0725065513176917
+  },
+  "oracle_median_at_1s_by_domain": {
+   "4b_STABLE_native_far_cuda": {
+    "aircraft": 1.326024159116911,
+    "content": 1.1108138886727803,
+    "customer": 1.0,
+    "patient": 1.2493194057721304,
+    "warehouse": 1.2186075832740288
+   },
+   "8b_STABLE_native_far_cuda": {
+    "aircraft": 1.2342261043428198,
+    "content": 1.0725065513176917,
+    "customer": 1.0,
+    "patient": 1.1974648641895373,
+    "warehouse": 1.1996011399707802
+   }
+  },
+  "batch_rule_met": false,
+  "oracle_rule_met": false,
+  "worth_a_real_run": false
+ }
+}

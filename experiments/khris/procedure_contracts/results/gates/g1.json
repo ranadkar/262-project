@@ -1,0 +1,21 @@
+{
+ "pairs": {
+  "NONE": {
+   "kv6_cell": "4b_NONE_native_mps",
+   "episodes": 13,
+   "decisions_compared": 79,
+   "differences": 0,
+   "first_difference": null,
+   "kv6_sha256": "41e768fc3f118e611fb5796b5158d0b5338a32a8b76057802fc59c945938b08c"
+  },
+  "BASE": {
+   "kv6_cell": "4b_BLOCK_native_mps",
+   "episodes": 13,
+   "decisions_compared": 82,
+   "differences": 0,
+   "first_difference": null,
+   "kv6_sha256": "2cf340f946406f09065af53e329959176468f93b85f48fb7a4add3a7c1ded554"
+  }
+ },
+ "PASS": true
+}

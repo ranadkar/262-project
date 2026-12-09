@@ -1,0 +1,38 @@
+{
+ "machine": {
+  "host": "<workstation>",
+  "platform": "macOS-27.0.1-arm64-arm-64bit",
+  "processor": "arm",
+  "device": "mps",
+  "note": "Apple M5 Max (AGENTS.md); all inference on this Mac, MPS, float32"
+ },
+ "python": "3.12.10",
+ "venv": "<runtime>/KV2_acorn_kv_reuse/.runtime/venv (read-only)",
+ "torch": "2.14.1",
+ "transformers": "5.20.2",
+ "model": {
+  "id": "Qwen/Qwen3-4B-Instruct-2507",
+  "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+  "dtype": "float32",
+  "attention": "eager",
+  "decoding": "greedy",
+  "max_new": 1024,
+  "prefix_reuse": true,
+  "hf_cache": "<runtime>/KV7_procedure_duties/.runtime/hf (APFS clone of KV6's)"
+ },
+ "sopbench": {
+  "repo": "github.com/Leezekun/SOPBench",
+  "commit": "8790ed7406acbd22270f90bd1c4038de3fc5db8f",
+  "path": "<runtime>/KV6_native_catalog/.runtime/src/SOPBench (KV6's clone, not modified)"
+ },
+ "contragent": {
+  "commit": "e517b35963bb405923fc627a8c3e49a8084011af",
+  "path": "vendor/ContrAgent (copied from KV6, hashes in configs/provenance.json)"
+ },
+ "episodes_json_sha256": "ca3e3d07a7e7e32eebcc4d2a06b4beecca8b585e5264f478dcca31c5a158de40",
+ "seeds": {
+  "episode_draw": 20261124,
+  "bootstrap": 20261124,
+  "B": 5000
+ }
+}

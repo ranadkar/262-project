@@ -1,0 +1,42 @@
+{
+ "experiment": "KV6_native_catalog",
+ "status": "complete",
+ "date": "2026-11-24",
+ "stages": {
+  "stage1": {
+   "cells": 10,
+   "catalog": "native",
+   "models": [
+    "4b",
+    "8b"
+   ],
+   "episodes_per_cell": 84,
+   "stop_rule": "OK all"
+  },
+  "stage2": {
+   "cells": 5,
+   "catalog": "pooled",
+   "models": [
+    "4b"
+   ],
+   "episodes_per_cell": 84,
+   "stop_rule": "OK all"
+  }
+ },
+ "not_run": [
+  "8B pooled (fp32 OOM on L40S; amendment A2)"
+ ],
+ "episodes_sha256": "7cd697177d13c5f6d8155df1550c640ab36237e7f43d3ca4eba0139554740a27",
+ "analysis_sha256": "51296e3f429d347ec6820fe65f223f11fc9aaa7f6e5cb5119b07203797ac8bd6",
+ "outputs": "results/final/summary.{md,json}",
+ "aws_spend_usd": 31.96,
+ "aws_cap_usd": 39.0,
+ "instances": "<instance-id> stopped, <instance-id> stopped (kept, not deleted)",
+ "amendments": [
+  "N1",
+  "A1",
+  "A2"
+ ],
+ "checksums": "checksums.json",
+ "n_checksummed_files": 213
+}

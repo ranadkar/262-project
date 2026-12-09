@@ -1,0 +1,12 @@
+W1027 13:04:50.853000 49059 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights:   0%|          | 1/398 [00:00<04:57,  1.33it/s]Loading weights:  37%|███▋      | 146/398 [00:00<00:01, 222.17it/s]Loading weights:  53%|█████▎    | 212/398 [00:01<00:00, 263.33it/s]Loading weights:  78%|███████▊  | 311/398 [00:01<00:00, 395.78it/s]Loading weights: 100%|██████████| 398/398 [00:01<00:00, 320.98it/s]
+EXACT_H/exact aircraft_inspection a_00127: ok=False calls=6 blocked=0 57.63s total=58s
+EXACT_H/exact aircraft_inspection a_00155: ok=False calls=6 blocked=0 45.41s total=103s
+EXACT_H/exact content_flagging C123456908: ok=True calls=4 blocked=0 27.28s total=130s
+EXACT_H/exact content_flagging C123456972: ok=True calls=4 blocked=0 26.99s total=157s
+EXACT_H/exact customer_service BCD-89012: ok=True calls=5 blocked=0 21.44s total=179s
+EXACT_H/exact customer_service OPQ-56789: ok=True calls=7 blocked=0 30.49s total=209s
+EXACT_H/exact patient_intake P100012: ok=True calls=4 blocked=0 29.81s total=239s
+EXACT_H/exact patient_intake P100066: ok=True calls=4 blocked=0 31.36s total=270s
+EXACT_H/exact warehouse_package_inspection PO987654435: ok=True calls=8 blocked=0 35.51s total=306s
+EXACT_H/exact warehouse_package_inspection PO987654494: ok=True calls=2 blocked=0 8.79s total=315s

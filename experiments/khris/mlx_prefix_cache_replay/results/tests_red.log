@@ -1,0 +1,73 @@
+FFFF.                                                                    [100%]
+=================================== FAILURES ===================================
+__________________ test_availability_balanced_and_common_call __________________
+
+    def test_availability_balanced_and_common_call():
+     for n in (8,32,128):
+>     a=available_tools(n,0);b=available_tools(n,1)
+        ^^^^^^^^^^^^^^^^^^^^
+
+Experiments/E5_2026-10-05/tests/test_e5.py:11: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+args = (8, 0)
+
+>   def available_tools(*args):raise NotImplementedError
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^
+E   NotImplementedError
+
+Experiments/E5_2026-10-05/scripts/e5_domain.py:1: NotImplementedError
+____________________ test_schema_excludes_disallowed_names _____________________
+
+    def test_schema_excludes_disallowed_names():
+>    s=schema(available_tools(8,1))
+              ^^^^^^^^^^^^^^^^^^^^
+
+Experiments/E5_2026-10-05/tests/test_e5.py:17: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+args = (8, 1)
+
+>   def available_tools(*args):raise NotImplementedError
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^
+E   NotImplementedError
+
+Experiments/E5_2026-10-05/scripts/e5_domain.py:1: NotImplementedError
+__________________________ test_prefix_token_boundary __________________________
+
+    def test_prefix_token_boundary():
+>    assert common_prefix([1,2,3],[1,2,4])==2
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Experiments/E5_2026-10-05/tests/test_e5.py:22: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+args = ([1, 2, 3], [1, 2, 4])
+
+>   def common_prefix(*args):raise NotImplementedError
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^
+E   NotImplementedError
+
+Experiments/E5_2026-10-05/scripts/e5_domain.py:3: NotImplementedError
+____________________ test_bitmask_signed_words_and_padding _____________________
+
+    def test_bitmask_signed_words_and_padding():
+>    assert decode_bitmask([1,-2147483648,-1],65)==[0,63,64]
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Experiments/E5_2026-10-05/tests/test_e5.py:27: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+args = ([1, -2147483648, -1], 65)
+
+>   def decode_bitmask(*args):raise NotImplementedError
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^
+E   NotImplementedError
+
+Experiments/E5_2026-10-05/scripts/e5_domain.py:4: NotImplementedError
+=========================== short test summary info ============================
+FAILED Experiments/E5_2026-10-05/tests/test_e5.py::test_availability_balanced_and_common_call
+FAILED Experiments/E5_2026-10-05/tests/test_e5.py::test_schema_excludes_disallowed_names
+FAILED Experiments/E5_2026-10-05/tests/test_e5.py::test_prefix_token_boundary
+FAILED Experiments/E5_2026-10-05/tests/test_e5.py::test_bitmask_signed_words_and_padding
+4 failed, 1 passed in 1.38s

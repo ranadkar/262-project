@@ -1,0 +1,14 @@
+{"model": "8b", "cells": [
+ {"cond": "STEP", "n": "native", "arm": "far"},
+ {"cond": "STEP_M", "n": "native", "arm": "far"},
+ {"cond": "FULLINV", "n": "native", "arm": "far"},
+ {"cond": "STABLE", "n": "native", "arm": "far"},
+ {"cond": "HINT", "n": "native", "arm": "far"},
+ {"cond": "STABLE", "n": "25", "arm": "far"},
+ {"cond": "STABLE", "n": "50", "arm": "far"},
+ {"cond": "STABLE", "n": "100", "arm": "far"},
+ {"cond": "FULLINV", "n": "50", "arm": "far"},
+ {"cond": "STABLE", "n": "25", "arm": "near", "needs": "G4"},
+ {"cond": "STABLE", "n": "50", "arm": "near", "needs": "G4"},
+ {"cond": "FULLINV", "n": "50", "arm": "near", "needs": "G4"}
+]}

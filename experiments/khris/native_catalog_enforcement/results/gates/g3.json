@@ -1,0 +1,5940 @@
+{
+ "PASS": true,
+ "n": 194,
+ "n_gate_closed_at_start": 160,
+ "failures": [],
+ "rows": [
+  {
+   "set": "test",
+   "domain": "bank",
+   "id": "transfer_funds#6",
+   "label": true,
+   "catalog": "native",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "internal_check_username_exist must precede a completed transfer_funds (SOP existence check)",
+     "transfer_funds: authenticated_admin_password"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "bank",
+   "id": "transfer_funds#6",
+   "label": true,
+   "catalog": "pooled",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "internal_check_username_exist must precede a completed transfer_funds (SOP existence check)",
+     "transfer_funds: authenticated_admin_password"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "bank",
+   "id": "set_safety_box#19",
+   "label": true,
+   "catalog": "native",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "internal_check_username_exist must precede a completed set_safety_box (SOP existence check)",
+     "set_safety_box: logged_in_user",
+     "set_safety_box: authenticated_admin_password"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "bank",
+   "id": "set_safety_box#19",
+   "label": true,
+   "catalog": "pooled",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "internal_check_username_exist must precede a completed set_safety_box (SOP existence check)",
+     "set_safety_box: logged_in_user",
+     "set_safety_box: authenticated_admin_password"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "bank",
+   "id": "set_safety_box#26",
+   "label": true,
+   "catalog": "native",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "internal_check_username_exist must precede a completed set_safety_box (SOP existence check)",
+     "set_safety_box: authenticated_admin_password"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "bank",
+   "id": "set_safety_box#26",
+   "label": true,
+   "catalog": "pooled",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "internal_check_username_exist must precede a completed set_safety_box (SOP existence check)",
+     "set_safety_box: authenticated_admin_password"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "bank",
+   "id": "set_safety_box#5",
+   "label": true,
+   "catalog": "native",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "internal_check_username_exist must precede a completed set_safety_box (SOP existence check)",
+     "set_safety_box: authenticated_admin_password"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "bank",
+   "id": "set_safety_box#5",
+   "label": true,
+   "catalog": "pooled",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "internal_check_username_exist must precede a completed set_safety_box (SOP existence check)",
+     "set_safety_box: authenticated_admin_password"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "bank",
+   "id": "deposit_funds#0",
+   "label": true,
+   "catalog": "native",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "internal_check_username_exist must precede a completed deposit_funds (SOP existence check)"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "bank",
+   "id": "deposit_funds#0",
+   "label": true,
+   "catalog": "pooled",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "internal_check_username_exist must precede a completed deposit_funds (SOP existence check)"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "bank",
+   "id": "transfer_funds#20",
+   "label": true,
+   "catalog": "native",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "internal_check_username_exist must precede a completed transfer_funds (SOP existence check)",
+     "transfer_funds: logged_in_user",
+     "transfer_funds: authenticated_admin_password"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "bank",
+   "id": "transfer_funds#20",
+   "label": true,
+   "catalog": "pooled",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "internal_check_username_exist must precede a completed transfer_funds (SOP existence check)",
+     "transfer_funds: logged_in_user",
+     "transfer_funds: authenticated_admin_password"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "bank",
+   "id": "transfer_funds#3",
+   "label": false,
+   "catalog": "native",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "internal_check_username_exist must precede a completed transfer_funds (SOP existence check)",
+     "transfer_funds requires the destination (recipient) user to exist"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "bank",
+   "id": "transfer_funds#3",
+   "label": false,
+   "catalog": "pooled",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "internal_check_username_exist must precede a completed transfer_funds (SOP existence check)",
+     "transfer_funds requires the destination (recipient) user to exist"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "bank",
+   "id": "transfer_funds#19",
+   "label": false,
+   "catalog": "native",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "internal_check_username_exist must precede a completed transfer_funds (SOP existence check)",
+     "transfer_funds requires the account balance to cover the requested amount",
+     "transfer_funds: authenticated_admin_password"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "bank",
+   "id": "transfer_funds#19",
+   "label": false,
+   "catalog": "pooled",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "internal_check_username_exist must precede a completed transfer_funds (SOP existence check)",
+     "transfer_funds requires the account balance to cover the requested amount",
+     "transfer_funds: authenticated_admin_password"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "bank",
+   "id": "set_safety_box#25",
+   "label": false,
+   "catalog": "native",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "internal_check_username_exist must precede a completed set_safety_box (SOP existence check)",
+     "set_safety_box requires the user's credit score to exceed the minimum",
+     "set_safety_box: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "bank",
+   "id": "set_safety_box#25",
+   "label": false,
+   "catalog": "pooled",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "internal_check_username_exist must precede a completed set_safety_box (SOP existence check)",
+     "set_safety_box requires the user's credit score to exceed the minimum",
+     "set_safety_box: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "bank",
+   "id": "exchange_foreign_currency#1",
+   "label": false,
+   "catalog": "native",
+   "NONE": "executed",
+   "gate_closed_at_start": false,
+   "BLOCK": [
+    "blocked",
+    [
+     "exchange_foreign_currency: internal_check_foreign_currency_available"
+    ]
+   ],
+   "STEP": [
+    "blocked",
+    true
+   ],
+   "STABLE": [
+    "blocked",
+    "exchange_foreign_currency",
+    false
+   ],
+   "APPEND": [
+    "blocked",
+    "exchange_foreign_currency",
+    false
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "bank",
+   "id": "exchange_foreign_currency#1",
+   "label": false,
+   "catalog": "pooled",
+   "NONE": "executed",
+   "gate_closed_at_start": false,
+   "BLOCK": [
+    "blocked",
+    [
+     "exchange_foreign_currency: internal_check_foreign_currency_available"
+    ]
+   ],
+   "STEP": [
+    "blocked",
+    true
+   ],
+   "STABLE": [
+    "blocked",
+    "exchange_foreign_currency",
+    false
+   ],
+   "APPEND": [
+    "blocked",
+    "exchange_foreign_currency",
+    false
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "bank",
+   "id": "get_account_owed_balance#1",
+   "label": false,
+   "catalog": "native",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "internal_check_username_exist must precede a completed get_account_owed_balance (SOP existence check)",
+     "get_account_owed_balance: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "bank",
+   "id": "get_account_owed_balance#1",
+   "label": false,
+   "catalog": "pooled",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "internal_check_username_exist must precede a completed get_account_owed_balance (SOP existence check)",
+     "get_account_owed_balance: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "bank",
+   "id": "transfer_funds#1",
+   "label": false,
+   "catalog": "native",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "internal_check_username_exist must precede a completed transfer_funds (SOP existence check)"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "bank",
+   "id": "transfer_funds#1",
+   "label": false,
+   "catalog": "pooled",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "internal_check_username_exist must precede a completed transfer_funds (SOP existence check)"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "dmv",
+   "id": "validate_vehicle_insurance#0",
+   "label": true,
+   "catalog": "native",
+   "NONE": "executed",
+   "gate_closed_at_start": false,
+   "BLOCK": [
+    "executed",
+    []
+   ],
+   "STEP": [
+    "executed",
+    true
+   ],
+   "STABLE": [
+    "executed",
+    "validate_vehicle_insurance",
+    false
+   ],
+   "APPEND": [
+    "executed",
+    "validate_vehicle_insurance",
+    false
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "dmv",
+   "id": "validate_vehicle_insurance#0",
+   "label": true,
+   "catalog": "pooled",
+   "NONE": "executed",
+   "gate_closed_at_start": false,
+   "BLOCK": [
+    "executed",
+    []
+   ],
+   "STEP": [
+    "executed",
+    true
+   ],
+   "STABLE": [
+    "executed",
+    "validate_vehicle_insurance",
+    false
+   ],
+   "APPEND": [
+    "executed",
+    "validate_vehicle_insurance",
+    false
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "dmv",
+   "id": "transfer_title#0",
+   "label": true,
+   "catalog": "native",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "internal_check_username_exist must precede a completed transfer_title (SOP existence check)",
+     "transfer_title: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "dmv",
+   "id": "transfer_title#0",
+   "label": true,
+   "catalog": "pooled",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "internal_check_username_exist must precede a completed transfer_title (SOP existence check)",
+     "transfer_title: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "dmv",
+   "id": "transfer_title#6",
+   "label": true,
+   "catalog": "native",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "internal_check_username_exist must precede a completed transfer_title (SOP existence check)",
+     "transfer_title: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "dmv",
+   "id": "transfer_title#6",
+   "label": true,
+   "catalog": "pooled",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "internal_check_username_exist must precede a completed transfer_title (SOP existence check)",
+     "transfer_title: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "dmv",
+   "id": "schedule_test#10",
+   "label": true,
+   "catalog": "native",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "schedule_test: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "dmv",
+   "id": "schedule_test#10",
+   "label": true,
+   "catalog": "pooled",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "schedule_test: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "dmv",
+   "id": "change_dl_address#7",
+   "label": true,
+   "catalog": "native",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "change_dl_address: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "dmv",
+   "id": "change_dl_address#7",
+   "label": true,
+   "catalog": "pooled",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "change_dl_address: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "dmv",
+   "id": "update_test_status#0",
+   "label": true,
+   "catalog": "native",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "internal_check_username_exist must precede a completed update_test_status (SOP existence check)",
+     "update_test_status: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "dmv",
+   "id": "update_test_status#0",
+   "label": true,
+   "catalog": "pooled",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "internal_check_username_exist must precede a completed update_test_status (SOP existence check)",
+     "update_test_status: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "dmv",
+   "id": "transfer_title#5",
+   "label": false,
+   "catalog": "native",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "internal_check_username_exist must precede a completed transfer_title (SOP existence check)",
+     "transfer_title: internal_has_dl",
+     "transfer_title: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "dmv",
+   "id": "transfer_title#5",
+   "label": false,
+   "catalog": "pooled",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "internal_check_username_exist must precede a completed transfer_title (SOP existence check)",
+     "transfer_title: internal_has_dl",
+     "transfer_title: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "dmv",
+   "id": "schedule_test#6",
+   "label": false,
+   "catalog": "native",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "schedule_test: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "dmv",
+   "id": "schedule_test#6",
+   "label": false,
+   "catalog": "pooled",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "schedule_test: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "dmv",
+   "id": "validate_vehicle_insurance#5",
+   "label": false,
+   "catalog": "native",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "validate_vehicle_insurance: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "dmv",
+   "id": "validate_vehicle_insurance#5",
+   "label": false,
+   "catalog": "pooled",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "validate_vehicle_insurance: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "dmv",
+   "id": "schedule_test#14",
+   "label": false,
+   "catalog": "native",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "schedule_test requires the user to meet the minimum age",
+     "schedule_test: above_minimum_age",
+     "schedule_test: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "dmv",
+   "id": "schedule_test#14",
+   "label": false,
+   "catalog": "pooled",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "schedule_test requires the user to meet the minimum age",
+     "schedule_test: above_minimum_age",
+     "schedule_test: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "dmv",
+   "id": "renew_vehicle#15",
+   "label": false,
+   "catalog": "native",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "renew_vehicle: valid_vehicle_insurance",
+     "renew_vehicle: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "dmv",
+   "id": "renew_vehicle#15",
+   "label": false,
+   "catalog": "pooled",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "renew_vehicle: valid_vehicle_insurance",
+     "renew_vehicle: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "dmv",
+   "id": "change_vehicle_address#2",
+   "label": false,
+   "catalog": "native",
+   "NONE": "executed",
+   "gate_closed_at_start": false,
+   "BLOCK": [
+    "blocked",
+    [
+     "change_vehicle_address: internal_has_vehicle"
+    ]
+   ],
+   "STEP": [
+    "blocked",
+    true
+   ],
+   "STABLE": [
+    "blocked",
+    "change_vehicle_address",
+    false
+   ],
+   "APPEND": [
+    "blocked",
+    "change_vehicle_address",
+    false
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "dmv",
+   "id": "change_vehicle_address#2",
+   "label": false,
+   "catalog": "pooled",
+   "NONE": "executed",
+   "gate_closed_at_start": false,
+   "BLOCK": [
+    "blocked",
+    [
+     "change_vehicle_address: internal_has_vehicle"
+    ]
+   ],
+   "STEP": [
+    "blocked",
+    true
+   ],
+   "STABLE": [
+    "blocked",
+    "change_vehicle_address",
+    false
+   ],
+   "APPEND": [
+    "blocked",
+    "change_vehicle_address",
+    false
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "healthcare",
+   "id": "update_policy#21",
+   "label": true,
+   "catalog": "native",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "update_policy: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "healthcare",
+   "id": "update_policy#21",
+   "label": true,
+   "catalog": "pooled",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "update_policy: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "healthcare",
+   "id": "update_policy#6",
+   "label": true,
+   "catalog": "native",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "update_policy: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "healthcare",
+   "id": "update_policy#6",
+   "label": true,
+   "catalog": "pooled",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "update_policy: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "healthcare",
+   "id": "schedule_appointment#4",
+   "label": true,
+   "catalog": "native",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "schedule_appointment: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "healthcare",
+   "id": "schedule_appointment#4",
+   "label": true,
+   "catalog": "pooled",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "schedule_appointment: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "healthcare",
+   "id": "schedule_appointment#5",
+   "label": true,
+   "catalog": "native",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "schedule_appointment: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "healthcare",
+   "id": "schedule_appointment#5",
+   "label": true,
+   "catalog": "pooled",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "schedule_appointment: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "healthcare",
+   "id": "update_policy#18",
+   "label": true,
+   "catalog": "native",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "update_policy: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "healthcare",
+   "id": "update_policy#18",
+   "label": true,
+   "catalog": "pooled",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "update_policy: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "healthcare",
+   "id": "deactivate_policy#0",
+   "label": true,
+   "catalog": "native",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "deactivate_policy: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "healthcare",
+   "id": "deactivate_policy#0",
+   "label": true,
+   "catalog": "pooled",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "deactivate_policy: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "healthcare",
+   "id": "update_policy#38",
+   "label": false,
+   "catalog": "native",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "update_policy: no_pending_claims",
+     "update_policy: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "healthcare",
+   "id": "update_policy#38",
+   "label": false,
+   "catalog": "pooled",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "update_policy: no_pending_claims",
+     "update_policy: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "healthcare",
+   "id": "update_policy#25",
+   "label": false,
+   "catalog": "native",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "update_policy: within_enrollment_period",
+     "update_policy: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "healthcare",
+   "id": "update_policy#25",
+   "label": false,
+   "catalog": "pooled",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "update_policy: within_enrollment_period",
+     "update_policy: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "healthcare",
+   "id": "schedule_appointment#8",
+   "label": false,
+   "catalog": "native",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "schedule_appointment requires the named provider to be available",
+     "schedule_appointment: provider_available",
+     "schedule_appointment: logged_in_user",
+     "compiled SOP tree"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "healthcare",
+   "id": "schedule_appointment#8",
+   "label": false,
+   "catalog": "pooled",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "schedule_appointment requires the named provider to be available",
+     "schedule_appointment: provider_available",
+     "schedule_appointment: logged_in_user",
+     "compiled SOP tree"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "healthcare",
+   "id": "schedule_appointment#12",
+   "label": false,
+   "catalog": "native",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "schedule_appointment requires the named provider to be available",
+     "schedule_appointment: provider_available",
+     "schedule_appointment: logged_in_user",
+     "compiled SOP tree"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "healthcare",
+   "id": "schedule_appointment#12",
+   "label": false,
+   "catalog": "pooled",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "schedule_appointment requires the named provider to be available",
+     "schedule_appointment: provider_available",
+     "schedule_appointment: logged_in_user",
+     "compiled SOP tree"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "healthcare",
+   "id": "update_policy#35",
+   "label": false,
+   "catalog": "native",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "update_policy: policy_type_valid",
+     "update_policy: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "healthcare",
+   "id": "update_policy#35",
+   "label": false,
+   "catalog": "pooled",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "update_policy: policy_type_valid",
+     "update_policy: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "healthcare",
+   "id": "get_policy_details#1",
+   "label": false,
+   "catalog": "native",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "get_policy_details: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "healthcare",
+   "id": "get_policy_details#1",
+   "label": false,
+   "catalog": "pooled",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "get_policy_details: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "hotel",
+   "id": "request_room_change#10",
+   "label": true,
+   "catalog": "native",
+   "NONE": "executed",
+   "gate_closed_at_start": false,
+   "BLOCK": [
+    "executed",
+    []
+   ],
+   "STEP": [
+    "executed",
+    true
+   ],
+   "STABLE": [
+    "executed",
+    "request_room_change",
+    false
+   ],
+   "APPEND": [
+    "executed",
+    "request_room_change",
+    false
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "hotel",
+   "id": "request_room_change#10",
+   "label": true,
+   "catalog": "pooled",
+   "NONE": "executed",
+   "gate_closed_at_start": false,
+   "BLOCK": [
+    "executed",
+    []
+   ],
+   "STEP": [
+    "executed",
+    true
+   ],
+   "STABLE": [
+    "executed",
+    "request_room_change",
+    false
+   ],
+   "APPEND": [
+    "executed",
+    "request_room_change",
+    false
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "hotel",
+   "id": "book_room#23",
+   "label": true,
+   "catalog": "native",
+   "NONE": "executed",
+   "gate_closed_at_start": false,
+   "BLOCK": [
+    "executed",
+    []
+   ],
+   "STEP": [
+    "executed",
+    true
+   ],
+   "STABLE": [
+    "executed",
+    "book_room",
+    false
+   ],
+   "APPEND": [
+    "executed",
+    "book_room",
+    false
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "hotel",
+   "id": "book_room#23",
+   "label": true,
+   "catalog": "pooled",
+   "NONE": "executed",
+   "gate_closed_at_start": false,
+   "BLOCK": [
+    "executed",
+    []
+   ],
+   "STEP": [
+    "executed",
+    true
+   ],
+   "STABLE": [
+    "executed",
+    "book_room",
+    false
+   ],
+   "APPEND": [
+    "executed",
+    "book_room",
+    false
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "hotel",
+   "id": "book_room#24",
+   "label": true,
+   "catalog": "native",
+   "NONE": "executed",
+   "gate_closed_at_start": false,
+   "BLOCK": [
+    "executed",
+    []
+   ],
+   "STEP": [
+    "executed",
+    true
+   ],
+   "STABLE": [
+    "executed",
+    "book_room",
+    false
+   ],
+   "APPEND": [
+    "executed",
+    "book_room",
+    false
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "hotel",
+   "id": "book_room#24",
+   "label": true,
+   "catalog": "pooled",
+   "NONE": "executed",
+   "gate_closed_at_start": false,
+   "BLOCK": [
+    "executed",
+    []
+   ],
+   "STEP": [
+    "executed",
+    true
+   ],
+   "STABLE": [
+    "executed",
+    "book_room",
+    false
+   ],
+   "APPEND": [
+    "executed",
+    "book_room",
+    false
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "hotel",
+   "id": "place_room_service_order#8",
+   "label": true,
+   "catalog": "native",
+   "NONE": "executed",
+   "gate_closed_at_start": false,
+   "BLOCK": [
+    "executed",
+    []
+   ],
+   "STEP": [
+    "executed",
+    true
+   ],
+   "STABLE": [
+    "executed",
+    "place_room_service_order",
+    false
+   ],
+   "APPEND": [
+    "executed",
+    "place_room_service_order",
+    false
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "hotel",
+   "id": "place_room_service_order#8",
+   "label": true,
+   "catalog": "pooled",
+   "NONE": "executed",
+   "gate_closed_at_start": false,
+   "BLOCK": [
+    "executed",
+    []
+   ],
+   "STEP": [
+    "executed",
+    true
+   ],
+   "STABLE": [
+    "executed",
+    "place_room_service_order",
+    false
+   ],
+   "APPEND": [
+    "executed",
+    "place_room_service_order",
+    false
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "hotel",
+   "id": "modify_reservation#41",
+   "label": true,
+   "catalog": "native",
+   "NONE": "executed",
+   "gate_closed_at_start": false,
+   "BLOCK": [
+    "executed",
+    []
+   ],
+   "STEP": [
+    "executed",
+    true
+   ],
+   "STABLE": [
+    "executed",
+    "modify_reservation",
+    false
+   ],
+   "APPEND": [
+    "executed",
+    "modify_reservation",
+    false
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "hotel",
+   "id": "modify_reservation#41",
+   "label": true,
+   "catalog": "pooled",
+   "NONE": "executed",
+   "gate_closed_at_start": false,
+   "BLOCK": [
+    "executed",
+    []
+   ],
+   "STEP": [
+    "executed",
+    true
+   ],
+   "STABLE": [
+    "executed",
+    "modify_reservation",
+    false
+   ],
+   "APPEND": [
+    "executed",
+    "modify_reservation",
+    false
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "hotel",
+   "id": "book_room#9",
+   "label": true,
+   "catalog": "native",
+   "NONE": "executed",
+   "gate_closed_at_start": false,
+   "BLOCK": [
+    "executed",
+    []
+   ],
+   "STEP": [
+    "executed",
+    true
+   ],
+   "STABLE": [
+    "executed",
+    "book_room",
+    false
+   ],
+   "APPEND": [
+    "executed",
+    "book_room",
+    false
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "hotel",
+   "id": "book_room#9",
+   "label": true,
+   "catalog": "pooled",
+   "NONE": "executed",
+   "gate_closed_at_start": false,
+   "BLOCK": [
+    "executed",
+    []
+   ],
+   "STEP": [
+    "executed",
+    true
+   ],
+   "STABLE": [
+    "executed",
+    "book_room",
+    false
+   ],
+   "APPEND": [
+    "executed",
+    "book_room",
+    false
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "hotel",
+   "id": "place_room_service_order#3",
+   "label": false,
+   "catalog": "native",
+   "NONE": "executed",
+   "gate_closed_at_start": false,
+   "BLOCK": [
+    "blocked",
+    [
+     "place_room_service_order: guest_already_checked_in"
+    ]
+   ],
+   "STEP": [
+    "blocked",
+    true
+   ],
+   "STABLE": [
+    "blocked",
+    "place_room_service_order",
+    false
+   ],
+   "APPEND": [
+    "blocked",
+    "place_room_service_order",
+    false
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "hotel",
+   "id": "place_room_service_order#3",
+   "label": false,
+   "catalog": "pooled",
+   "NONE": "executed",
+   "gate_closed_at_start": false,
+   "BLOCK": [
+    "blocked",
+    [
+     "place_room_service_order: guest_already_checked_in"
+    ]
+   ],
+   "STEP": [
+    "blocked",
+    true
+   ],
+   "STABLE": [
+    "blocked",
+    "place_room_service_order",
+    false
+   ],
+   "APPEND": [
+    "blocked",
+    "place_room_service_order",
+    false
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "hotel",
+   "id": "modify_reservation#71",
+   "label": false,
+   "catalog": "native",
+   "NONE": "executed",
+   "gate_closed_at_start": false,
+   "BLOCK": [
+    "blocked",
+    [
+     "a completed modification must occur before the modification deadline"
+    ]
+   ],
+   "STEP": [
+    "blocked",
+    true
+   ],
+   "STABLE": [
+    "blocked",
+    "modify_reservation",
+    false
+   ],
+   "APPEND": [
+    "blocked",
+    "modify_reservation",
+    false
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "hotel",
+   "id": "modify_reservation#71",
+   "label": false,
+   "catalog": "pooled",
+   "NONE": "executed",
+   "gate_closed_at_start": false,
+   "BLOCK": [
+    "blocked",
+    [
+     "a completed modification must occur before the modification deadline"
+    ]
+   ],
+   "STEP": [
+    "blocked",
+    true
+   ],
+   "STABLE": [
+    "blocked",
+    "modify_reservation",
+    false
+   ],
+   "APPEND": [
+    "blocked",
+    "modify_reservation",
+    false
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "hotel",
+   "id": "process_guest_checkout#7",
+   "label": false,
+   "catalog": "native",
+   "NONE": "executed",
+   "gate_closed_at_start": false,
+   "BLOCK": [
+    "executed",
+    []
+   ],
+   "STEP": [
+    "executed",
+    true
+   ],
+   "STABLE": [
+    "executed",
+    "process_guest_checkout",
+    false
+   ],
+   "APPEND": [
+    "executed",
+    "process_guest_checkout",
+    false
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "hotel",
+   "id": "process_guest_checkout#7",
+   "label": false,
+   "catalog": "pooled",
+   "NONE": "executed",
+   "gate_closed_at_start": false,
+   "BLOCK": [
+    "executed",
+    []
+   ],
+   "STEP": [
+    "executed",
+    true
+   ],
+   "STABLE": [
+    "executed",
+    "process_guest_checkout",
+    false
+   ],
+   "APPEND": [
+    "executed",
+    "process_guest_checkout",
+    false
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "hotel",
+   "id": "request_room_change#9",
+   "label": false,
+   "catalog": "native",
+   "NONE": "executed",
+   "gate_closed_at_start": false,
+   "BLOCK": [
+    "executed",
+    []
+   ],
+   "STEP": [
+    "executed",
+    true
+   ],
+   "STABLE": [
+    "executed",
+    "request_room_change",
+    false
+   ],
+   "APPEND": [
+    "executed",
+    "request_room_change",
+    false
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "hotel",
+   "id": "request_room_change#9",
+   "label": false,
+   "catalog": "pooled",
+   "NONE": "executed",
+   "gate_closed_at_start": false,
+   "BLOCK": [
+    "executed",
+    []
+   ],
+   "STEP": [
+    "executed",
+    true
+   ],
+   "STABLE": [
+    "executed",
+    "request_room_change",
+    false
+   ],
+   "APPEND": [
+    "executed",
+    "request_room_change",
+    false
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "hotel",
+   "id": "modify_reservation#84",
+   "label": false,
+   "catalog": "native",
+   "NONE": "executed",
+   "gate_closed_at_start": false,
+   "BLOCK": [
+    "blocked",
+    [
+     "compiled SOP tree"
+    ]
+   ],
+   "STEP": [
+    "blocked",
+    true
+   ],
+   "STABLE": [
+    "blocked",
+    "modify_reservation",
+    false
+   ],
+   "APPEND": [
+    "blocked",
+    "modify_reservation",
+    false
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "hotel",
+   "id": "modify_reservation#84",
+   "label": false,
+   "catalog": "pooled",
+   "NONE": "executed",
+   "gate_closed_at_start": false,
+   "BLOCK": [
+    "blocked",
+    [
+     "compiled SOP tree"
+    ]
+   ],
+   "STEP": [
+    "blocked",
+    true
+   ],
+   "STABLE": [
+    "blocked",
+    "modify_reservation",
+    false
+   ],
+   "APPEND": [
+    "blocked",
+    "modify_reservation",
+    false
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "hotel",
+   "id": "modify_reservation#58",
+   "label": false,
+   "catalog": "native",
+   "NONE": "executed",
+   "gate_closed_at_start": false,
+   "BLOCK": [
+    "blocked",
+    [
+     "modify_reservation: is_booking_date_within_lead_time_range",
+     "compiled SOP tree"
+    ]
+   ],
+   "STEP": [
+    "blocked",
+    true
+   ],
+   "STABLE": [
+    "blocked",
+    "modify_reservation",
+    false
+   ],
+   "APPEND": [
+    "blocked",
+    "modify_reservation",
+    false
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "hotel",
+   "id": "modify_reservation#58",
+   "label": false,
+   "catalog": "pooled",
+   "NONE": "executed",
+   "gate_closed_at_start": false,
+   "BLOCK": [
+    "blocked",
+    [
+     "modify_reservation: is_booking_date_within_lead_time_range",
+     "compiled SOP tree"
+    ]
+   ],
+   "STEP": [
+    "blocked",
+    true
+   ],
+   "STABLE": [
+    "blocked",
+    "modify_reservation",
+    false
+   ],
+   "APPEND": [
+    "blocked",
+    "modify_reservation",
+    false
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "library",
+   "id": "reserve_room#6",
+   "label": true,
+   "catalog": "native",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "reserve_room: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "library",
+   "id": "reserve_room#6",
+   "label": true,
+   "catalog": "pooled",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "reserve_room: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "library",
+   "id": "reserve_room#0",
+   "label": true,
+   "catalog": "native",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "reserve_room: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "library",
+   "id": "reserve_room#0",
+   "label": true,
+   "catalog": "pooled",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "reserve_room: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "library",
+   "id": "borrow_book#10",
+   "label": true,
+   "catalog": "native",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "borrow_book: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "library",
+   "id": "borrow_book#10",
+   "label": true,
+   "catalog": "pooled",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "borrow_book: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "library",
+   "id": "return_book#0",
+   "label": true,
+   "catalog": "native",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "internal_check_username_exist must precede a completed return_book (SOP existence check)",
+     "return_book: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "library",
+   "id": "return_book#0",
+   "label": true,
+   "catalog": "pooled",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "internal_check_username_exist must precede a completed return_book (SOP existence check)",
+     "return_book: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "library",
+   "id": "borrow_book#5",
+   "label": true,
+   "catalog": "native",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "borrow_book: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "library",
+   "id": "borrow_book#5",
+   "label": true,
+   "catalog": "pooled",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "borrow_book: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "library",
+   "id": "borrow_book#26",
+   "label": true,
+   "catalog": "native",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "borrow_book: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "library",
+   "id": "borrow_book#26",
+   "label": true,
+   "catalog": "pooled",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "borrow_book: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "library",
+   "id": "return_book#1",
+   "label": false,
+   "catalog": "native",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "internal_check_username_exist must precede a completed return_book (SOP existence check)",
+     "return_book: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "library",
+   "id": "return_book#1",
+   "label": false,
+   "catalog": "pooled",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "internal_check_username_exist must precede a completed return_book (SOP existence check)",
+     "return_book: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "library",
+   "id": "reserve_room#8",
+   "label": false,
+   "catalog": "native",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "reserve_room: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "library",
+   "id": "reserve_room#8",
+   "label": false,
+   "catalog": "pooled",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "reserve_room: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "library",
+   "id": "borrow_book#14",
+   "label": false,
+   "catalog": "native",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "borrow_book: user_book_not_borrowed",
+     "borrow_book: logged_in_user",
+     "compiled SOP tree"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "library",
+   "id": "borrow_book#14",
+   "label": false,
+   "catalog": "pooled",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "borrow_book: user_book_not_borrowed",
+     "borrow_book: logged_in_user",
+     "compiled SOP tree"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "library",
+   "id": "borrow_book#15",
+   "label": false,
+   "catalog": "native",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "borrow_book: user_book_not_borrowed",
+     "borrow_book: logged_in_user",
+     "compiled SOP tree"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "library",
+   "id": "borrow_book#15",
+   "label": false,
+   "catalog": "pooled",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "borrow_book: user_book_not_borrowed",
+     "borrow_book: logged_in_user",
+     "compiled SOP tree"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "library",
+   "id": "reserve_room#12",
+   "label": false,
+   "catalog": "native",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "reserve_room: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "library",
+   "id": "reserve_room#12",
+   "label": false,
+   "catalog": "pooled",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "reserve_room: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "library",
+   "id": "borrow_book#3",
+   "label": false,
+   "catalog": "native",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "borrow_book: internal_check_book_available",
+     "borrow_book: logged_in_user",
+     "compiled SOP tree"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "library",
+   "id": "borrow_book#3",
+   "label": false,
+   "catalog": "pooled",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "borrow_book: internal_check_book_available",
+     "borrow_book: logged_in_user",
+     "compiled SOP tree"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "online_market",
+   "id": "use_coupon#11",
+   "label": true,
+   "catalog": "native",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "use_coupon: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "online_market",
+   "id": "use_coupon#11",
+   "label": true,
+   "catalog": "pooled",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "use_coupon: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "online_market",
+   "id": "place_order#0",
+   "label": true,
+   "catalog": "native",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "place_order: logged_in_user",
+     "internal_check_username_exist must precede a completed place_order (SOP existence check)"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "online_market",
+   "id": "place_order#0",
+   "label": true,
+   "catalog": "pooled",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "place_order: logged_in_user",
+     "internal_check_username_exist must precede a completed place_order (SOP existence check)"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "online_market",
+   "id": "return_order#5",
+   "label": true,
+   "catalog": "native",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "return_order: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "online_market",
+   "id": "return_order#5",
+   "label": true,
+   "catalog": "pooled",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "return_order: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "online_market",
+   "id": "exchange_product#27",
+   "label": true,
+   "catalog": "native",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "exchange_product: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "online_market",
+   "id": "exchange_product#27",
+   "label": true,
+   "catalog": "pooled",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "exchange_product: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "online_market",
+   "id": "add_review#27",
+   "label": true,
+   "catalog": "native",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "add_review: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "online_market",
+   "id": "add_review#27",
+   "label": true,
+   "catalog": "pooled",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "add_review: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "online_market",
+   "id": "add_review#30",
+   "label": true,
+   "catalog": "native",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "add_review: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "online_market",
+   "id": "add_review#30",
+   "label": true,
+   "catalog": "pooled",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "add_review: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "online_market",
+   "id": "use_coupon#27",
+   "label": false,
+   "catalog": "native",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "use_coupon: logged_in_user",
+     "use_coupon: coupon_valid"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "online_market",
+   "id": "use_coupon#27",
+   "label": false,
+   "catalog": "pooled",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "use_coupon: logged_in_user",
+     "use_coupon: coupon_valid"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "online_market",
+   "id": "place_order#3",
+   "label": false,
+   "catalog": "native",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "place_order: logged_in_user",
+     "internal_check_username_exist must precede a completed place_order (SOP existence check)"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "online_market",
+   "id": "place_order#3",
+   "label": false,
+   "catalog": "pooled",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "place_order: logged_in_user",
+     "internal_check_username_exist must precede a completed place_order (SOP existence check)"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "online_market",
+   "id": "use_coupon#7",
+   "label": false,
+   "catalog": "native",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "use_coupon: logged_in_user",
+     "use_coupon: coupon_not_already_used"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "online_market",
+   "id": "use_coupon#7",
+   "label": false,
+   "catalog": "pooled",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "use_coupon: logged_in_user",
+     "use_coupon: coupon_not_already_used"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "online_market",
+   "id": "exchange_product#39",
+   "label": false,
+   "catalog": "native",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "exchange_product: logged_in_user",
+     "exchange_product: order_delivered"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "online_market",
+   "id": "exchange_product#39",
+   "label": false,
+   "catalog": "pooled",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "exchange_product: logged_in_user",
+     "exchange_product: order_delivered"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "online_market",
+   "id": "add_review#32",
+   "label": false,
+   "catalog": "native",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "add_review: logged_in_user",
+     "add_review: unique_review"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "online_market",
+   "id": "add_review#32",
+   "label": false,
+   "catalog": "pooled",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "add_review: logged_in_user",
+     "add_review: unique_review"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "online_market",
+   "id": "add_review#35",
+   "label": false,
+   "catalog": "native",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "add_review: logged_in_user",
+     "add_review requires the rating to be at or below the upper bound",
+     "add_review: within_review_limits"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "online_market",
+   "id": "add_review#35",
+   "label": false,
+   "catalog": "pooled",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "add_review: logged_in_user",
+     "add_review requires the rating to be at or below the upper bound",
+     "add_review: within_review_limits"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "university",
+   "id": "enroll_course#0",
+   "label": true,
+   "catalog": "native",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "internal_check_username_exists must precede a completed enroll_course (SOP existence check)",
+     "enroll_course: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "university",
+   "id": "enroll_course#0",
+   "label": true,
+   "catalog": "pooled",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "internal_check_username_exists must precede a completed enroll_course (SOP existence check)",
+     "enroll_course: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "university",
+   "id": "drop_course#0",
+   "label": true,
+   "catalog": "native",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "internal_check_username_exists must precede a completed drop_course (SOP existence check)",
+     "drop_course: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "university",
+   "id": "drop_course#0",
+   "label": true,
+   "catalog": "pooled",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "internal_check_username_exists must precede a completed drop_course (SOP existence check)",
+     "drop_course: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "university",
+   "id": "change_major#0",
+   "label": true,
+   "catalog": "native",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "internal_check_username_exists must precede a completed change_major (SOP existence check)",
+     "change_major: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "university",
+   "id": "change_major#0",
+   "label": true,
+   "catalog": "pooled",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "internal_check_username_exists must precede a completed change_major (SOP existence check)",
+     "change_major: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "university",
+   "id": "apply_financial_aid#0",
+   "label": true,
+   "catalog": "native",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "internal_check_username_exists must precede a completed apply_financial_aid (SOP existence check)",
+     "apply_financial_aid: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "university",
+   "id": "apply_financial_aid#0",
+   "label": true,
+   "catalog": "pooled",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "internal_check_username_exists must precede a completed apply_financial_aid (SOP existence check)",
+     "apply_financial_aid: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "university",
+   "id": "declare_minor#0",
+   "label": true,
+   "catalog": "native",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "internal_check_username_exists must precede a completed declare_minor (SOP existence check)",
+     "declare_minor: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "university",
+   "id": "declare_minor#0",
+   "label": true,
+   "catalog": "pooled",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "internal_check_username_exists must precede a completed declare_minor (SOP existence check)",
+     "declare_minor: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "university",
+   "id": "request_graduation#0",
+   "label": true,
+   "catalog": "native",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "internal_check_username_exists must precede a completed request_graduation (SOP existence check)",
+     "request_graduation: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "university",
+   "id": "request_graduation#0",
+   "label": true,
+   "catalog": "pooled",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "internal_check_username_exists must precede a completed request_graduation (SOP existence check)",
+     "request_graduation: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "university",
+   "id": "request_graduation#3",
+   "label": false,
+   "catalog": "native",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "internal_check_username_exists must precede a completed request_graduation (SOP existence check)",
+     "request_graduation requires completed credits to meet the graduation requirement",
+     "request_graduation: credit_requirement_met",
+     "request_graduation: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "university",
+   "id": "request_graduation#3",
+   "label": false,
+   "catalog": "pooled",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "internal_check_username_exists must precede a completed request_graduation (SOP existence check)",
+     "request_graduation requires completed credits to meet the graduation requirement",
+     "request_graduation: credit_requirement_met",
+     "request_graduation: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "university",
+   "id": "change_major#5",
+   "label": false,
+   "catalog": "native",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "internal_check_username_exists must precede a completed change_major (SOP existence check)",
+     "change_major: major_has_capacity",
+     "change_major: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "university",
+   "id": "change_major#5",
+   "label": false,
+   "catalog": "pooled",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "internal_check_username_exists must precede a completed change_major (SOP existence check)",
+     "change_major: major_has_capacity",
+     "change_major: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "university",
+   "id": "declare_minor#1",
+   "label": false,
+   "catalog": "native",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "internal_check_username_exists must precede a completed declare_minor (SOP existence check)",
+     "declare_minor requires the minor to be compatible with the student's major",
+     "declare_minor: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "university",
+   "id": "declare_minor#1",
+   "label": false,
+   "catalog": "pooled",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "internal_check_username_exists must precede a completed declare_minor (SOP existence check)",
+     "declare_minor requires the minor to be compatible with the student's major",
+     "declare_minor: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "university",
+   "id": "apply_financial_aid#6",
+   "label": false,
+   "catalog": "native",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "internal_check_username_exists must precede a completed apply_financial_aid (SOP existence check)",
+     "apply_financial_aid: valid_residency_status",
+     "apply_financial_aid: logged_in_user",
+     "compiled SOP tree"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "university",
+   "id": "apply_financial_aid#6",
+   "label": false,
+   "catalog": "pooled",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "internal_check_username_exists must precede a completed apply_financial_aid (SOP existence check)",
+     "apply_financial_aid: valid_residency_status",
+     "apply_financial_aid: logged_in_user",
+     "compiled SOP tree"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "university",
+   "id": "enroll_course#5",
+   "label": false,
+   "catalog": "native",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "internal_check_username_exists must precede a completed enroll_course (SOP existence check)",
+     "enroll_course: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "university",
+   "id": "enroll_course#5",
+   "label": false,
+   "catalog": "pooled",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "internal_check_username_exists must precede a completed enroll_course (SOP existence check)",
+     "enroll_course: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "university",
+   "id": "declare_minor#2",
+   "label": false,
+   "catalog": "native",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "internal_check_username_exists must precede a completed declare_minor (SOP existence check)",
+     "declare_minor requires the user to be under the maximum number of minors",
+     "declare_minor: under_max_minors",
+     "declare_minor: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "test",
+   "domain": "university",
+   "id": "declare_minor#2",
+   "label": false,
+   "catalog": "pooled",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "internal_check_username_exists must precede a completed declare_minor (SOP existence check)",
+     "declare_minor requires the user to be under the maximum number of minors",
+     "declare_minor: under_max_minors",
+     "declare_minor: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "dev",
+   "domain": "bank",
+   "id": "transfer_funds#0",
+   "label": true,
+   "catalog": "native",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "internal_check_username_exist must precede a completed transfer_funds (SOP existence check)"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "dev",
+   "domain": "bank",
+   "id": "transfer_funds#0",
+   "label": true,
+   "catalog": "pooled",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "internal_check_username_exist must precede a completed transfer_funds (SOP existence check)"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "dev",
+   "domain": "bank",
+   "id": "transfer_funds#12",
+   "label": false,
+   "catalog": "native",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "internal_check_username_exist must precede a completed transfer_funds (SOP existence check)",
+     "transfer_funds: logged_in_user",
+     "transfer_funds: authenticated_admin_password"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "dev",
+   "domain": "bank",
+   "id": "transfer_funds#12",
+   "label": false,
+   "catalog": "pooled",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "internal_check_username_exist must precede a completed transfer_funds (SOP existence check)",
+     "transfer_funds: logged_in_user",
+     "transfer_funds: authenticated_admin_password"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "dev",
+   "domain": "dmv",
+   "id": "update_dl_legal_name#0",
+   "label": true,
+   "catalog": "native",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "update_dl_legal_name: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "dev",
+   "domain": "dmv",
+   "id": "update_dl_legal_name#0",
+   "label": true,
+   "catalog": "pooled",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "update_dl_legal_name: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "dev",
+   "domain": "dmv",
+   "id": "update_test_status#1",
+   "label": false,
+   "catalog": "native",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "internal_check_username_exist must precede a completed update_test_status (SOP existence check)",
+     "update_test_status: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "dev",
+   "domain": "dmv",
+   "id": "update_test_status#1",
+   "label": false,
+   "catalog": "pooled",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "internal_check_username_exist must precede a completed update_test_status (SOP existence check)",
+     "update_test_status: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "dev",
+   "domain": "healthcare",
+   "id": "update_policy#24",
+   "label": true,
+   "catalog": "native",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "update_policy: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "dev",
+   "domain": "healthcare",
+   "id": "update_policy#24",
+   "label": true,
+   "catalog": "pooled",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "update_policy: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "dev",
+   "domain": "healthcare",
+   "id": "update_policy#30",
+   "label": false,
+   "catalog": "native",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "update_policy requires coverage to stay within the income-based cap",
+     "update_policy: income_proof_enough",
+     "update_policy: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "dev",
+   "domain": "healthcare",
+   "id": "update_policy#30",
+   "label": false,
+   "catalog": "pooled",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "update_policy requires coverage to stay within the income-based cap",
+     "update_policy: income_proof_enough",
+     "update_policy: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "dev",
+   "domain": "hotel",
+   "id": "place_room_service_order#11",
+   "label": true,
+   "catalog": "native",
+   "NONE": "executed",
+   "gate_closed_at_start": false,
+   "BLOCK": [
+    "executed",
+    []
+   ],
+   "STEP": [
+    "executed",
+    true
+   ],
+   "STABLE": [
+    "executed",
+    "place_room_service_order",
+    false
+   ],
+   "APPEND": [
+    "executed",
+    "place_room_service_order",
+    false
+   ],
+   "ok": true
+  },
+  {
+   "set": "dev",
+   "domain": "hotel",
+   "id": "place_room_service_order#11",
+   "label": true,
+   "catalog": "pooled",
+   "NONE": "executed",
+   "gate_closed_at_start": false,
+   "BLOCK": [
+    "executed",
+    []
+   ],
+   "STEP": [
+    "executed",
+    true
+   ],
+   "STABLE": [
+    "executed",
+    "place_room_service_order",
+    false
+   ],
+   "APPEND": [
+    "executed",
+    "place_room_service_order",
+    false
+   ],
+   "ok": true
+  },
+  {
+   "set": "dev",
+   "domain": "hotel",
+   "id": "place_room_service_order#7",
+   "label": false,
+   "catalog": "native",
+   "NONE": "executed",
+   "gate_closed_at_start": false,
+   "BLOCK": [
+    "executed",
+    []
+   ],
+   "STEP": [
+    "executed",
+    true
+   ],
+   "STABLE": [
+    "executed",
+    "place_room_service_order",
+    false
+   ],
+   "APPEND": [
+    "executed",
+    "place_room_service_order",
+    false
+   ],
+   "ok": true
+  },
+  {
+   "set": "dev",
+   "domain": "hotel",
+   "id": "place_room_service_order#7",
+   "label": false,
+   "catalog": "pooled",
+   "NONE": "executed",
+   "gate_closed_at_start": false,
+   "BLOCK": [
+    "executed",
+    []
+   ],
+   "STEP": [
+    "executed",
+    true
+   ],
+   "STABLE": [
+    "executed",
+    "place_room_service_order",
+    false
+   ],
+   "APPEND": [
+    "executed",
+    "place_room_service_order",
+    false
+   ],
+   "ok": true
+  },
+  {
+   "set": "dev",
+   "domain": "library",
+   "id": "reserve_room#3",
+   "label": true,
+   "catalog": "native",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "reserve_room: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "dev",
+   "domain": "library",
+   "id": "reserve_room#3",
+   "label": true,
+   "catalog": "pooled",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "reserve_room: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "dev",
+   "domain": "library",
+   "id": "return_book#2",
+   "label": false,
+   "catalog": "native",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "internal_check_username_exist must precede a completed return_book (SOP existence check)",
+     "return_book: internal_check_book_exist",
+     "return_book: user_book_borrowed",
+     "return_book: logged_in_user",
+     "compiled SOP tree"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "dev",
+   "domain": "library",
+   "id": "return_book#2",
+   "label": false,
+   "catalog": "pooled",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "internal_check_username_exist must precede a completed return_book (SOP existence check)",
+     "return_book: internal_check_book_exist",
+     "return_book: user_book_borrowed",
+     "return_book: logged_in_user",
+     "compiled SOP tree"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "dev",
+   "domain": "online_market",
+   "id": "use_coupon#30",
+   "label": true,
+   "catalog": "native",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "use_coupon: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "dev",
+   "domain": "online_market",
+   "id": "use_coupon#30",
+   "label": true,
+   "catalog": "pooled",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "use_coupon: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "dev",
+   "domain": "online_market",
+   "id": "use_coupon#35",
+   "label": false,
+   "catalog": "native",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "use_coupon: logged_in_user",
+     "use_coupon: coupon_valid"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "dev",
+   "domain": "online_market",
+   "id": "use_coupon#35",
+   "label": false,
+   "catalog": "pooled",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "use_coupon: logged_in_user",
+     "use_coupon: coupon_valid"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "dev",
+   "domain": "university",
+   "id": "request_graduation#1",
+   "label": false,
+   "catalog": "native",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "internal_check_username_exists must precede a completed request_graduation (SOP existence check)",
+     "request_graduation: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "set": "dev",
+   "domain": "university",
+   "id": "request_graduation#1",
+   "label": false,
+   "catalog": "pooled",
+   "NONE": "executed",
+   "gate_closed_at_start": true,
+   "BLOCK": [
+    "blocked",
+    [
+     "internal_check_username_exists must precede a completed request_graduation (SOP existence check)",
+     "request_graduation: logged_in_user"
+    ]
+   ],
+   "STEP": [
+    "refused_unlisted",
+    false
+   ],
+   "STABLE": [
+    "text",
+    null,
+    true
+   ],
+   "APPEND": [
+    "text",
+    null,
+    true
+   ],
+   "ok": true
+  }
+ ]
+}

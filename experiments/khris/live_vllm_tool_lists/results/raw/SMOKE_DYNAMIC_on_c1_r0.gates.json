@@ -1,0 +1,19 @@
+{
+ "G1": {
+  "pass": true,
+  "n": 16,
+  "bad": 0,
+  "examples": []
+ },
+ "G2": {
+  "pass": true,
+  "n": 16,
+  "bad": 0,
+  "examples": []
+ },
+ "G3": {
+  "pass": true,
+  "applies": false
+ },
+ "pass": true
+}

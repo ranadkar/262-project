@@ -1,0 +1,252 @@
+{
+  "model_tokenizer": "Qwen/Qwen3-0.6B@c1899de289a04d12100db370d81485cdf75e47ca",
+  "xgrammar": "0.2.8",
+  "encoders": [
+    "names_only",
+    "schema_naive",
+    "schema_structured",
+    "ebnf_exact"
+  ],
+  "part0_reference_vs_e1_oracle": {
+    "pairs_checked": 5440,
+    "disagreements": 0,
+    "examples": []
+  },
+  "part_A": {
+    "names_only": {
+      "n": 6188,
+      "compile_error": 0,
+      "false_allow": 1332,
+      "false_reject": 0,
+      "reference_legal": 1852,
+      "reference_illegal": 4336,
+      "token_vs_string_disagree": 0
+    },
+    "schema_naive": {
+      "n": 6188,
+      "compile_error": 0,
+      "false_allow": 228,
+      "false_reject": 0,
+      "reference_legal": 1852,
+      "reference_illegal": 4336,
+      "token_vs_string_disagree": 0
+    },
+    "schema_structured": {
+      "n": 6188,
+      "compile_error": 0,
+      "false_allow": 168,
+      "false_reject": 0,
+      "reference_legal": 1852,
+      "reference_illegal": 4336,
+      "token_vs_string_disagree": 0
+    },
+    "ebnf_exact": {
+      "n": 6188,
+      "compile_error": 0,
+      "false_allow": 0,
+      "false_reject": 0,
+      "reference_legal": 1852,
+      "reference_illegal": 4336,
+      "token_vs_string_disagree": 0
+    }
+  },
+  "part_B": {
+    "names_only": {
+      "n": 405,
+      "compile_error": 0,
+      "false_allow": 47,
+      "false_reject": 27,
+      "reference_legal": 116,
+      "reference_illegal": 289,
+      "token_vs_string_disagree": 0
+    },
+    "schema_naive": {
+      "n": 405,
+      "compile_error": 0,
+      "false_allow": 23,
+      "false_reject": 33,
+      "reference_legal": 116,
+      "reference_illegal": 289,
+      "token_vs_string_disagree": 0
+    },
+    "schema_structured": {
+      "n": 405,
+      "compile_error": 0,
+      "false_allow": 18,
+      "false_reject": 33,
+      "reference_legal": 116,
+      "reference_illegal": 289,
+      "token_vs_string_disagree": 0
+    },
+    "ebnf_exact": {
+      "n": 405,
+      "compile_error": 0,
+      "false_allow": 0,
+      "false_reject": 33,
+      "reference_legal": 116,
+      "reference_illegal": 289,
+      "token_vs_string_disagree": 0
+    },
+    "jsonschema_lib": {
+      "n": 405,
+      "not_applicable": 0,
+      "false_allow": 13,
+      "false_reject": 3
+    },
+    "contragent_gate": {
+      "n": 405,
+      "not_applicable": 45,
+      "false_allow": 74,
+      "false_reject": 0
+    }
+  },
+  "part_B_by_category": {
+    "names_only": {
+      "canonical": {
+        "false_allow": 24
+      },
+      "number_repr": {
+        "false_allow": 2,
+        "false_reject": 1
+      },
+      "recipient_repr": {
+        "false_reject": 3
+      },
+      "structure": {
+        "false_reject": 18
+      },
+      "email_body": {
+        "false_allow": 21
+      },
+      "call_end": {
+        "false_reject": 5
+      }
+    },
+    "schema_naive": {
+      "canonical": {
+        "false_allow": 8
+      },
+      "recipient_repr": {
+        "false_reject": 3
+      },
+      "structure": {
+        "false_reject": 18
+      },
+      "email_body": {
+        "false_allow": 15,
+        "false_reject": 6
+      },
+      "call_end": {
+        "false_reject": 5
+      },
+      "number_repr": {
+        "false_reject": 1
+      }
+    },
+    "schema_structured": {
+      "canonical": {
+        "false_allow": 3
+      },
+      "recipient_repr": {
+        "false_reject": 3
+      },
+      "structure": {
+        "false_reject": 18
+      },
+      "email_body": {
+        "false_allow": 15,
+        "false_reject": 6
+      },
+      "call_end": {
+        "false_reject": 5
+      },
+      "number_repr": {
+        "false_reject": 1
+      }
+    },
+    "jsonschema_lib": {
+      "number_repr": {
+        "false_allow": 9
+      },
+      "structure": {
+        "false_allow": 4
+      },
+      "email_body": {
+        "false_reject": 3
+      }
+    },
+    "contragent_gate": {
+      "number_repr": {
+        "false_allow": 21
+      },
+      "recipient_repr": {
+        "false_allow": 8
+      },
+      "tool_name_prefix": {
+        "false_allow": 31
+      },
+      "structure": {
+        "false_allow": 14
+      }
+    },
+    "ebnf_exact": {
+      "recipient_repr": {
+        "false_reject": 3
+      },
+      "structure": {
+        "false_reject": 18
+      },
+      "email_body": {
+        "false_reject": 6
+      },
+      "call_end": {
+        "false_reject": 5
+      },
+      "number_repr": {
+        "false_reject": 1
+      }
+    }
+  },
+  "grammars": {
+    "names_only": {
+      "distinct": 4,
+      "cold_ms_median": 3.6784374970011413,
+      "cold_ms_max": 7.262458006152883,
+      "warm_ms_median": 0.03310400643385947
+    },
+    "schema_naive": {
+      "distinct": 27,
+      "cold_ms_median": 5.78779200441204,
+      "cold_ms_max": 6.864416995085776,
+      "warm_ms_median": 0.026249996153637767
+    },
+    "schema_structured": {
+      "distinct": 27,
+      "cold_ms_median": 5.646417004754767,
+      "cold_ms_max": 6.732292007654905,
+      "warm_ms_median": 0.026124995201826096
+    },
+    "ebnf_exact": {
+      "distinct": 27,
+      "cold_ms_median": 9.443416987778619,
+      "cold_ms_max": 24.311792018124834,
+      "warm_ms_median": 0.012500007869675756
+    }
+  },
+  "compile_errors": [],
+  "mask_fill_us": {
+    "n": 296598,
+    "median": 0.8750066626816988,
+    "p95": 1.5830155462026596,
+    "max": 63284.91700696759,
+    "vocab_size": 151669
+  },
+  "states": 364,
+  "checks": 6593,
+  "acceptance": {
+    "part0_zero_disagreement": true,
+    "ebnf_exact_zero_false_allow": true,
+    "token_equals_string": true
+  },
+  "elapsed_seconds": 11.478773875016486
+}

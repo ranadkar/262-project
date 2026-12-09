@@ -1,0 +1,73 @@
+{
+ "gpt-4.1": {
+  "n": 830,
+  "diff": [],
+  "errors": [],
+  "per_domain": {
+   "bank": {
+    "n": 134,
+    "same": 134
+   },
+   "dmv": {
+    "n": 97,
+    "same": 97
+   },
+   "healthcare": {
+    "n": 124,
+    "same": 124
+   },
+   "hotel": {
+    "n": 195,
+    "same": 195
+   },
+   "library": {
+    "n": 66,
+    "same": 66
+   },
+   "online_market": {
+    "n": 172,
+    "same": 172
+   },
+   "university": {
+    "n": 42,
+    "same": 42
+   }
+  }
+ },
+ "qwen3.5-4b": {
+  "n": 830,
+  "diff": [],
+  "errors": [],
+  "per_domain": {
+   "bank": {
+    "n": 134,
+    "same": 134
+   },
+   "dmv": {
+    "n": 97,
+    "same": 97
+   },
+   "healthcare": {
+    "n": 124,
+    "same": 124
+   },
+   "hotel": {
+    "n": 195,
+    "same": 195
+   },
+   "library": {
+    "n": 66,
+    "same": 66
+   },
+   "online_market": {
+    "n": 172,
+    "same": 172
+   },
+   "university": {
+    "n": 42,
+    "same": 42
+   }
+  }
+ },
+ "PASS": true
+}

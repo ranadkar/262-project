@@ -1,0 +1,22 @@
+{
+ "cell": "4b_APPEND_native_mps",
+ "pid": 32179,
+ "n_total": 1,
+ "n_done": 1,
+ "state": "done",
+ "machine": {
+  "host": "<workstation>",
+  "platform": "macOS-27.0.1-arm64-arm-64bit",
+  "device": "mps",
+  "python": "3.12.10"
+ },
+ "started": "2026-11-23T19:26:14",
+ "current": "bank:transfer_funds#0",
+ "last": {
+  "id": "bank:transfer_funds#0",
+  "S": false,
+  "error": null,
+  "seconds": 19.5
+ },
+ "finished": "2026-11-23T19:26:37"
+}

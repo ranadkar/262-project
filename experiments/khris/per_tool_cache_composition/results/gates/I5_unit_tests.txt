@@ -1,0 +1,43 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.12.10, pytest-9.1.1, pluggy-1.7.0 -- <capstone>/Experiments/KV1_tool_pic_pilot/.runtime/venv/bin/python
+cachedir: .pytest_cache
+rootdir: <capstone>/Experiments/KV1_tool_pic_pilot
+plugins: anyio-4.15.1
+collecting ... collected 34 items
+
+tests/test_analysis.py::test_paired_exact_and_rescues PASSED             [  2%]
+tests/test_analysis.py::test_fidelity_uses_common_A_support PASSED       [  5%]
+tests/test_data_scoring.py::test_converter_official_entries[0] PASSED    [  8%]
+tests/test_data_scoring.py::test_converter_official_entries[1] PASSED    [ 11%]
+tests/test_data_scoring.py::test_converter_official_entries[2] PASSED    [ 14%]
+tests/test_data_scoring.py::test_converter_official_entries[3] PASSED    [ 17%]
+tests/test_data_scoring.py::test_converter_official_entries[4] PASSED    [ 20%]
+tests/test_data_scoring.py::test_official_gold_and_corrupted[0] PASSED   [ 23%]
+tests/test_data_scoring.py::test_official_gold_and_corrupted[1] PASSED   [ 26%]
+tests/test_data_scoring.py::test_official_gold_and_corrupted[2] PASSED   [ 29%]
+tests/test_data_scoring.py::test_official_gold_and_corrupted[3] PASSED   [ 32%]
+tests/test_data_scoring.py::test_official_gold_and_corrupted[4] PASSED   [ 35%]
+tests/test_data_scoring.py::test_official_gold_and_corrupted[5] PASSED   [ 38%]
+tests/test_data_scoring.py::test_official_gold_and_corrupted[6] PASSED   [ 41%]
+tests/test_data_scoring.py::test_official_gold_and_corrupted[7] PASSED   [ 44%]
+tests/test_data_scoring.py::test_official_gold_and_corrupted[8] PASSED   [ 47%]
+tests/test_data_scoring.py::test_official_gold_and_corrupted[9] PASSED   [ 50%]
+tests/test_data_scoring.py::test_parser_failure[hello-no_call] PASSED    [ 52%]
+tests/test_data_scoring.py::test_parser_failure[<tool_call>{bad}</tool_call>-parse_error] PASSED [ 55%]
+tests/test_data_scoring.py::test_parser_failure[<tool_call>{"name":"f","arguments":[]}</tool_call>-parse_error] PASSED [ 58%]
+tests/test_data_scoring.py::test_parser_failure[<tool_call>{-parse_error] PASSED [ 61%]
+tests/test_data_scoring.py::test_failure_priority PASSED                 [ 64%]
+tests/test_engine.py::test_masks_use_indices_and_block_all_stale_copies PASSED [ 67%]
+tests/test_engine.py::test_full_recompute_excludes_prefix PASSED         [ 70%]
+tests/test_float32_gates.py::test_revised_default_precision_and_deadline PASSED [ 73%]
+tests/test_float32_gates.py::test_near_tie_rule_is_strict_and_only_one_is_allowed PASSED [ 76%]
+tests/test_main_guard.py::test_main_refuses_incomplete_or_stale_gates PASSED [ 79%]
+tests/test_main_guard.py::test_analysis_refuses_mixed_or_stale_result_provenance PASSED [ 82%]
+tests/test_model_routine.py::test_tiny_full_recompute_and_true_pic_restore_expected_caches PASSED [ 85%]
+tests/test_model_routine.py::test_teacher_forcing_replays_reference_prefix_for_divergence_logits PASSED [ 88%]
+tests/test_segmentation.py::test_approved_json_line_and_following_newline_boundaries PASSED [ 91%]
+tests/test_segmentation.py::test_i0_detects_order_dependent_tool_tokens PASSED [ 94%]
+tests/test_segmentation.py::test_i0_rejects_even_one_straddle_under_updated_gate PASSED [ 97%]
+tests/test_watchdog.py::test_hard_watchdog_stops_blocked_call_before_later_work PASSED [100%]
+
+============================== 34 passed in 3.27s ==============================

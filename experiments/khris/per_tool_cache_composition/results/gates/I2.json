@@ -1,0 +1,90 @@
+{
+  "gate": "I2",
+  "dtype": "float32",
+  "tolerance": 0.01,
+  "comparisons": [
+    {
+      "id": "multiple_140",
+      "regime": "random",
+      "text_equal": true,
+      "token_ids_equal": true,
+      "first_logits_max_abs_diff": 8.869171142578125e-05,
+      "passed": true
+    },
+    {
+      "id": "live_multiple_634-161-2",
+      "regime": "random",
+      "text_equal": true,
+      "token_ids_equal": true,
+      "first_logits_max_abs_diff": 0.0001201629638671875,
+      "passed": true
+    },
+    {
+      "id": "live_multiple_474-145-25",
+      "regime": "random",
+      "text_equal": true,
+      "token_ids_equal": true,
+      "first_logits_max_abs_diff": 0.0001888275146484375,
+      "passed": true
+    },
+    {
+      "id": "multiple_153",
+      "regime": "random",
+      "text_equal": true,
+      "token_ids_equal": true,
+      "first_logits_max_abs_diff": 7.867813110351562e-05,
+      "passed": true
+    },
+    {
+      "id": "live_multiple_380-136-1",
+      "regime": "random",
+      "text_equal": true,
+      "token_ids_equal": true,
+      "first_logits_max_abs_diff": 0.00010776519775390625,
+      "passed": true
+    },
+    {
+      "id": "live_multiple_934-191-22",
+      "regime": "similar",
+      "text_equal": true,
+      "token_ids_equal": true,
+      "first_logits_max_abs_diff": 0.000102996826171875,
+      "passed": true
+    },
+    {
+      "id": "multiple_50",
+      "regime": "similar",
+      "text_equal": true,
+      "token_ids_equal": true,
+      "first_logits_max_abs_diff": 8.678436279296875e-05,
+      "passed": true
+    },
+    {
+      "id": "multiple_75",
+      "regime": "similar",
+      "text_equal": true,
+      "token_ids_equal": true,
+      "first_logits_max_abs_diff": 9.059906005859375e-05,
+      "passed": true
+    },
+    {
+      "id": "multiple_19",
+      "regime": "similar",
+      "text_equal": true,
+      "token_ids_equal": true,
+      "first_logits_max_abs_diff": 9.059906005859375e-05,
+      "passed": true
+    },
+    {
+      "id": "multiple_1",
+      "regime": "similar",
+      "text_equal": true,
+      "token_ids_equal": true,
+      "first_logits_max_abs_diff": 9.250640869140625e-05,
+      "passed": true
+    }
+  ],
+  "kv_comparisons": [],
+  "near_ties": [],
+  "passed": true
+}

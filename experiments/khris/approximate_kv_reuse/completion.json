@@ -1,0 +1,17 @@
+{
+  "experiment": "KV2",
+  "status": "complete",
+  "completed_at": "2026-10-27",
+  "model": "Qwen3-4B-Instruct-2507 @ cdbee75f17c01a7cc42f958dc650907174af0554, fp32, MPS",
+  "agent": "ACORN 416bf99 (step masking), ContrAgent e517b35, unmodified",
+  "phaseA_episodes": 60,
+  "phaseB_decisions": 269,
+  "phaseB_aligned": 269,
+  "phaseC_episodes_per_mode": {"STABLE": 60, "PC_H": 60, "CB15_H": 60},
+  "gates": {"G1": true, "G2": true, "G3": true, "G4": true},
+  "unit_tests": "7 passed",
+  "report": "README.md (results first); no PDF yet",
+  "posthoc_metrics_labelled": true,
+  "not_run": ["EPIC16_H closed loop", "progressive per-layer CacheBlend"],
+  "source_frozen": true
+}

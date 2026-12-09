@@ -1,0 +1,27 @@
+Loading bf16 Qwen3 on MPS
+W1019 21:37:13.643000 80023 .runtime/venv/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights: 100%|██████████| 398/398 [00:00<00:00, 9377.33it/s]
+bf16 I1 1 {'id': 'multiple_140', 'regime': 'random'}
+bf16 I1 2 {'id': 'live_multiple_634-161-2', 'regime': 'random'}
+bf16 I1 3 {'id': 'live_multiple_474-145-25', 'regime': 'random'}
+bf16 I1 4 {'id': 'multiple_153', 'regime': 'random'}
+bf16 I1 5 {'id': 'live_multiple_380-136-1', 'regime': 'random'}
+bf16 I1 6 {'id': 'live_multiple_934-191-22', 'regime': 'similar'}
+bf16 I1 7 {'id': 'multiple_50', 'regime': 'similar'}
+bf16 I1 8 {'id': 'multiple_75', 'regime': 'similar'}
+bf16 I1 9 {'id': 'multiple_19', 'regime': 'similar'}
+bf16 I1 10 {'id': 'multiple_1', 'regime': 'similar'}
+bf16 I2 1 {'id': 'multiple_140', 'regime': 'random'}
+bf16 I2 2 {'id': 'live_multiple_634-161-2', 'regime': 'random'}
+bf16 I2 3 {'id': 'live_multiple_474-145-25', 'regime': 'random'}
+bf16 I2 4 {'id': 'multiple_153', 'regime': 'random'}
+bf16 I2 5 {'id': 'live_multiple_380-136-1', 'regime': 'random'}
+bf16 I2 6 {'id': 'live_multiple_934-191-22', 'regime': 'similar'}
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "<capstone>/Experiments/KV1_tool_pic_pilot/scripts/gates.py", line 124, in <module>
+    run_gates()
+  File "<capstone>/Experiments/KV1_tool_pic_pilot/scripts/gates.py", line 75, in run_gates
+    raise GateFailure(f'{gate} bf16 greedy text identity failed for {row["id"]}/{row["regime"]}')
+GateFailure: I2 bf16 greedy text identity failed for live_multiple_934-191-22/similar

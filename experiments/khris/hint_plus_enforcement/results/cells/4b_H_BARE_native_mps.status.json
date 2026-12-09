@@ -1,0 +1,22 @@
+{
+ "cell": "4b_H_BARE_native_mps",
+ "pid": 60694,
+ "n_total": 96,
+ "n_done": 96,
+ "state": "done",
+ "machine": {
+  "host": "<workstation>",
+  "platform": "macOS-27.0.1-arm64-arm-64bit",
+  "device": "mps",
+  "python": "3.12.10"
+ },
+ "started": "2026-12-01T04:07:35",
+ "current": "university:declare_minor#6",
+ "last": {
+  "id": "university:declare_minor#6",
+  "S": true,
+  "error": null,
+  "seconds": 37.5
+ },
+ "finished": "2026-12-01T04:56:57"
+}

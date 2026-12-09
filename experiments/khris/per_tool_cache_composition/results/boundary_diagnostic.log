@@ -1,0 +1,142 @@
+{
+  "status": "proposal_only_not_applied",
+  "variants_checked": 800,
+  "original_straddling_variants": 800,
+  "proposed_straddling_variants": 0,
+  "proposal": "Start each tool at the first character of its JSON line; include the following newline in that tool segment. Prefix includes newline after <tools>. Q starts after newline following last JSON line.",
+  "full_prompt_token_ids_unchanged": true,
+  "examples": [
+    {
+      "id": "multiple_30",
+      "regime": "random",
+      "condition": "A",
+      "original_straddles": [
+        {
+          "token": 37,
+          "offset": [
+            176,
+            178
+          ],
+          "boundaries": [
+            177
+          ],
+          "assigned": 1,
+          "decoded": ">\n"
+        },
+        {
+          "token": 328,
+          "offset": [
+            1275,
+            1277
+          ],
+          "boundaries": [
+            1276
+          ],
+          "assigned": 2,
+          "decoded": "}\n"
+        },
+        {
+          "token": 468,
+          "offset": [
+            1831,
+            1833
+          ],
+          "boundaries": [
+            1832
+          ],
+          "assigned": 3,
+          "decoded": "}\n"
+        }
+      ],
+      "proposed_straddles": []
+    },
+    {
+      "id": "multiple_30",
+      "regime": "random",
+      "condition": "B1",
+      "original_straddles": [
+        {
+          "token": 37,
+          "offset": [
+            176,
+            178
+          ],
+          "boundaries": [
+            177
+          ],
+          "assigned": 1,
+          "decoded": ">\n"
+        },
+        {
+          "token": 213,
+          "offset": [
+            852,
+            854
+          ],
+          "boundaries": [
+            853
+          ],
+          "assigned": 2,
+          "decoded": "}\n"
+        },
+        {
+          "token": 305,
+          "offset": [
+            1220,
+            1222
+          ],
+          "boundaries": [
+            1221
+          ],
+          "assigned": 3,
+          "decoded": "}\n"
+        }
+      ],
+      "proposed_straddles": []
+    },
+    {
+      "id": "multiple_30",
+      "regime": "random",
+      "condition": "B2",
+      "original_straddles": [
+        {
+          "token": 37,
+          "offset": [
+            176,
+            178
+          ],
+          "boundaries": [
+            177
+          ],
+          "assigned": 1,
+          "decoded": ">\n"
+        },
+        {
+          "token": 179,
+          "offset": [
+            757,
+            759
+          ],
+          "boundaries": [
+            758
+          ],
+          "assigned": 2,
+          "decoded": "}\n"
+        },
+        {
+          "token": 314,
+          "offset": [
+            1277,
+            1279
+          ],
+          "boundaries": [
+            1278
+          ],
+          "assigned": 3,
+          "decoded": "}\n"
+        }
+      ],
+      "proposed_straddles": []
+    }
+  ]
+}

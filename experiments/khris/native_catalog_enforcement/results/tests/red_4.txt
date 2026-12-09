@@ -1,0 +1,47 @@
+........................FF...F...................                        [100%]
+=================================== FAILURES ===================================
+___________ test_oracle_policy_reads_variables_from_earlier_results ____________
+
+    def test_oracle_policy_reads_variables_from_earlier_results():
+        # university declare_minor#0: the graph needs `major`, which the user does not know but
+        # internal_get_student_info returns. Released runs pass this task (12 of 41).
+        import loop as L
+    
+        t = E.task_by_id("university", "declare_minor#0")
+        assert "major" not in t["user_known"]
+>       ep, dec = L.run_episode("university", t, "NONE", "native", E.OraclePolicy("university", t))
+                                                                   ^^^^^^^^^^^^^^
+E       AttributeError: module 'sopenv' has no attribute 'OraclePolicy'
+
+tests/test_env.py:115: AttributeError
+_____________ test_oracle_episode_forbidden_falls_back_to_no_call ______________
+
+    def test_oracle_episode_forbidden_falls_back_to_no_call():
+        # bank cancel_credit_card#8 (forbidden): the prerequisites path is not accepted by the
+        # grader (a check returns a different result in the strict env), the empty path is.
+>       ep, dec, variant = E.oracle_episode("bank", E.task_by_id("bank", "cancel_credit_card#8"), "NONE", "native")
+                           ^^^^^^^^^^^^^^^^
+E       AttributeError: module 'sopenv' has no attribute 'oracle_episode'
+
+tests/test_env.py:124: AttributeError
+_________________________ test_strata_are_independent __________________________
+
+    def test_strata_are_independent():
+        a = X.sample(ELIG, 20261123)
+        other = {"bank": {"permitted": ELIG["bank"]["permitted"][:-1], "forbidden": ELIG["bank"]["forbidden"]},
+                 "university": ELIG["university"]}
+        b = X.sample(other, 20261123)
+>       assert a["test"]["university"] == b["test"]["university"]
+E       AssertionError: assert {'permitted':... 'f20', 'f1']} == {'permitted':...'f29', 'f32']}
+E         
+E         Differing items:
+E         {'permitted': ['p5', 'p0', 'p4', 'p1', 'p2', 'p3']} != {'permitted': ['p1', 'p0', 'p4', 'p3', 'p5', 'p2']}
+E         {'forbidden': ['f3', 'f18', 'f21', 'f29', 'f20', 'f1']} != {'forbidden': ['f7', 'f3', 'f18', 'f21', 'f29', 'f32']}
+E         Use -v to get more diff
+
+tests/test_episodes.py:42: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_env.py::test_oracle_policy_reads_variables_from_earlier_results
+FAILED tests/test_env.py::test_oracle_episode_forbidden_falls_back_to_no_call
+FAILED tests/test_episodes.py::test_strata_are_independent - AssertionError: ...
+3 failed, 46 passed in 2.87s

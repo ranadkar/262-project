@@ -1,0 +1,15 @@
+{
+ "PASS": true,
+ "cases": 84,
+ "checks": 344736,
+ "n_fail": 0,
+ "failures": [],
+ "variants": [
+  "AC",
+  "AC_LTL",
+  "CA_G",
+  "CA_L"
+ ],
+ "seconds": 715.6907479763031,
+ "oracle_blocked_share": 0.16645271715875054
+}
