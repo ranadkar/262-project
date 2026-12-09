@@ -1,0 +1,541 @@
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+001/180 RST-45678 dynamic_mask success=True complete=True compliant=True calls=8 wall=7.314s fresh=6999 reuse=10648 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+002/180 RST-45678 cumulative_tools success=True complete=True compliant=True calls=9 wall=7.305s fresh=7398 reuse=20167 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+003/180 RST-45678 fixed_append_hint success=True complete=True compliant=True calls=8 wall=6.483s fresh=4466 reuse=29349 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+004/180 LMN-56789 dynamic_mask success=True complete=True compliant=True calls=3 wall=2.431s fresh=2541 reuse=3042 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+005/180 LMN-56789 fixed_append_hint success=True complete=False compliant=True calls=11 wall=16.913s fresh=4186 reuse=43733 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+006/180 LMN-56789 cumulative_tools success=True complete=True compliant=True calls=10 wall=10.249s fresh=2805 reuse=22568 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+007/180 UVW--12345 cumulative_tools success=True complete=True compliant=True calls=4 wall=7.479s fresh=2182 reuse=6702 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+008/180 UVW--12345 dynamic_mask success=True complete=True compliant=True calls=3 wall=3.618s fresh=2135 reuse=3575 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+009/180 UVW--12345 fixed_append_hint success=True complete=False compliant=True calls=5 wall=7.118s fresh=3914 reuse=16325 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+010/180 FGH-56789 cumulative_tools success=False complete=True compliant=True calls=7 wall=5.907s fresh=5007 reuse=14032 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+011/180 FGH-56789 fixed_append_hint success=False complete=True compliant=True calls=6 wall=5.061s fresh=4190 reuse=20181 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+012/180 FGH-56789 dynamic_mask success=False complete=True compliant=True calls=6 wall=4.934s fresh=4816 reuse=7606 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+013/180 EFG-45678 fixed_append_hint success=False complete=True compliant=True calls=7 wall=5.720s fresh=4214 reuse=24603 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+014/180 EFG-45678 dynamic_mask success=False complete=True compliant=True calls=7 wall=5.079s fresh=5690 reuse=9128 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+015/180 EFG-45678 cumulative_tools success=False complete=True compliant=True calls=8 wall=7.949s fresh=4373 reuse=17779 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+016/180 VWX-56801 fixed_append_hint success=False complete=False compliant=True calls=11 wall=11.694s fresh=4186 reuse=43173 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+017/180 VWX-56801 cumulative_tools success=True complete=True compliant=True calls=10 wall=10.394s fresh=2805 reuse=22660 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+018/180 VWX-56801 dynamic_mask success=True complete=True compliant=True calls=3 wall=2.526s fresh=2541 reuse=3042 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+019/180 STU-89012 dynamic_mask success=True complete=True compliant=True calls=8 wall=7.135s fresh=7013 reuse=10648 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+020/180 STU-89012 cumulative_tools success=True complete=True compliant=True calls=11 wall=13.630s fresh=7480 reuse=30075 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+021/180 STU-89012 fixed_append_hint success=False complete=False compliant=True calls=10 wall=8.274s fresh=4539 reuse=39771 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+022/180 HIJ-01234 dynamic_mask success=True complete=True compliant=True calls=8 wall=7.328s fresh=6996 reuse=10648 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+023/180 HIJ-01234 fixed_append_hint success=True complete=True compliant=True calls=8 wall=6.480s fresh=4464 reuse=29348 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+024/180 HIJ-01234 cumulative_tools success=True complete=True compliant=True calls=9 wall=7.962s fresh=7395 reuse=20167 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+025/180 UVW-90123 cumulative_tools success=True complete=False compliant=True calls=10 wall=10.207s fresh=2793 reuse=22461 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+026/180 UVW-90123 dynamic_mask success=True complete=True compliant=True calls=3 wall=2.508s fresh=2529 reuse=3042 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+027/180 UVW-90123 fixed_append_hint success=True complete=False compliant=True calls=11 wall=14.919s fresh=4182 reuse=43529 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+028/180 CDE-12349 cumulative_tools success=False complete=True compliant=True calls=9 wall=9.099s fresh=5075 reuse=21961 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+029/180 CDE-12349 fixed_append_hint success=False complete=True compliant=True calls=6 wall=5.337s fresh=4190 reuse=20181 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+030/180 CDE-12349 dynamic_mask success=False complete=True compliant=True calls=6 wall=5.242s fresh=4816 reuse=7606 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+031/180 KLM-12353 fixed_append_hint success=True complete=True compliant=True calls=6 wall=5.150s fresh=4189 reuse=20181 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+032/180 KLM-12353 dynamic_mask success=False complete=True compliant=True calls=6 wall=5.837s fresh=4815 reuse=7606 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+033/180 KLM-12353 cumulative_tools success=False complete=True compliant=True calls=9 wall=9.074s fresh=5074 reuse=21953 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+034/180 BCD-01234 fixed_append_hint success=False complete=False compliant=True calls=12 wall=18.832s fresh=4623 reuse=51136 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+035/180 BCD-01234 cumulative_tools success=False complete=False compliant=True calls=9 wall=5.567s fresh=7442 reuse=20170 argerrors=1
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+036/180 BCD-01234 dynamic_mask success=False complete=False compliant=True calls=8 wall=4.773s fresh=7040 reuse=10648 argerrors=1
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+037/180 JKL-56804 dynamic_mask success=False complete=True compliant=True calls=7 wall=5.414s fresh=5690 reuse=9128 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+038/180 JKL-56804 cumulative_tools success=False complete=True compliant=True calls=8 wall=6.298s fresh=4373 reuse=17543 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+039/180 JKL-56804 fixed_append_hint success=False complete=True compliant=True calls=7 wall=5.600s fresh=4214 reuse=24603 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+040/180 ABC-34581 dynamic_mask success=True complete=True compliant=True calls=8 wall=6.710s fresh=6973 reuse=10648 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+041/180 ABC-34581 fixed_append_hint success=True complete=True compliant=True calls=8 wall=6.368s fresh=4472 reuse=29317 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+042/180 ABC-34581 cumulative_tools success=False complete=False compliant=True calls=11 wall=9.850s fresh=7437 reuse=29779 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+043/180 STU-90142 cumulative_tools success=False complete=False compliant=True calls=10 wall=6.398s fresh=7516 reuse=24710 argerrors=1
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+044/180 STU-90142 dynamic_mask success=False complete=False compliant=True calls=8 wall=4.841s fresh=7034 reuse=10648 argerrors=1
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+045/180 STU-90142 fixed_append_hint success=False complete=False compliant=True calls=9 wall=5.451s fresh=4520 reuse=34299 argerrors=1
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+046/180 KLM-90123 cumulative_tools success=True complete=True compliant=True calls=3 wall=2.474s fresh=2555 reuse=3521 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+047/180 KLM-90123 fixed_append_hint success=True complete=True compliant=True calls=3 wall=2.696s fresh=3910 reuse=7648 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+048/180 KLM-90123 dynamic_mask success=True complete=True compliant=True calls=3 wall=2.485s fresh=2529 reuse=3042 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+049/180 NOP-90136 fixed_append_hint success=False complete=False compliant=True calls=9 wall=5.295s fresh=4516 reuse=34246 argerrors=1
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+050/180 NOP-90136 dynamic_mask success=False complete=False compliant=True calls=8 wall=4.723s fresh=6991 reuse=10648 argerrors=1
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+051/180 NOP-90136 cumulative_tools success=False complete=False compliant=True calls=9 wall=5.501s fresh=7387 reuse=20162 argerrors=1
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+052/180 ABC-12345 fixed_append_hint success=True complete=True compliant=True calls=8 wall=6.505s fresh=4478 reuse=29330 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+053/180 ABC-12345 cumulative_tools success=True complete=True compliant=True calls=11 wall=13.924s fresh=7456 reuse=30109 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+054/180 ABC-12345 dynamic_mask success=True complete=True compliant=True calls=8 wall=6.988s fresh=6992 reuse=10648 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+055/180 MNO-12364 dynamic_mask success=False complete=True compliant=True calls=6 wall=5.731s fresh=4815 reuse=7606 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+056/180 MNO-12364 cumulative_tools success=False complete=True compliant=True calls=7 wall=5.809s fresh=5006 reuse=14032 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+057/180 MNO-12364 fixed_append_hint success=True complete=True compliant=True calls=6 wall=5.145s fresh=4189 reuse=20181 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+058/180 PQR-89012 dynamic_mask success=False complete=True compliant=True calls=6 wall=5.453s fresh=4815 reuse=7606 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+059/180 PQR-89012 fixed_append_hint success=True complete=True compliant=True calls=6 wall=5.087s fresh=4189 reuse=20181 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+060/180 PQR-89012 cumulative_tools success=False complete=True compliant=True calls=7 wall=5.534s fresh=5006 reuse=14032 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+061/180 RST-01234 cumulative_tools success=False complete=False compliant=True calls=11 wall=17.804s fresh=7492 reuse=30235 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+062/180 RST-01234 dynamic_mask success=False complete=False compliant=True calls=8 wall=4.740s fresh=7025 reuse=10648 argerrors=1
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+063/180 RST-01234 fixed_append_hint success=False complete=False compliant=True calls=9 wall=5.365s fresh=4520 reuse=34289 argerrors=1
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+064/180 PQR-01234 cumulative_tools success=True complete=True compliant=True calls=11 wall=13.229s fresh=7463 reuse=30007 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+065/180 PQR-01234 fixed_append_hint success=True complete=True compliant=True calls=8 wall=6.435s fresh=4464 reuse=29348 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+066/180 PQR-01234 dynamic_mask success=True complete=True compliant=True calls=8 wall=7.255s fresh=6996 reuse=10648 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+067/180 VWX-12345 fixed_append_hint success=False complete=True compliant=True calls=6 wall=4.893s fresh=4151 reuse=20158 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+068/180 VWX-12345 dynamic_mask success=False complete=True compliant=True calls=6 wall=4.893s fresh=4879 reuse=7606 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+069/180 VWX-12345 cumulative_tools success=False complete=True compliant=True calls=7 wall=5.633s fresh=4240 reuse=14396 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+070/180 EFG--12345 fixed_append_hint success=True complete=False compliant=True calls=5 wall=6.954s fresh=3914 reuse=16317 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+071/180 EFG--12345 cumulative_tools success=True complete=True compliant=True calls=5 wall=6.019s fresh=2216 reuse=8778 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+072/180 EFG--12345 dynamic_mask success=True complete=True compliant=True calls=3 wall=3.573s fresh=2135 reuse=3576 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+073/180 XYZ-89012 dynamic_mask success=False complete=True compliant=True calls=6 wall=5.565s fresh=4794 reuse=7606 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+074/180 XYZ-89012 cumulative_tools success=False complete=True compliant=True calls=7 wall=5.395s fresh=4984 reuse=14026 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+075/180 XYZ-89012 fixed_append_hint success=True complete=True compliant=True calls=6 wall=5.169s fresh=4188 reuse=20161 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+076/180 YZA-12345 dynamic_mask success=True complete=True compliant=True calls=5 wall=5.655s fresh=4022 reuse=6084 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+077/180 YZA-12345 fixed_append_hint success=True complete=True compliant=True calls=5 wall=4.525s fresh=4082 reuse=15847 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+078/180 YZA-12345 cumulative_tools success=True complete=True compliant=True calls=8 wall=8.200s fresh=4176 reuse=18779 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+079/180 YZA-90137 cumulative_tools success=False complete=False compliant=True calls=9 wall=5.793s fresh=7434 reuse=20168 argerrors=1
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+080/180 YZA-90137 dynamic_mask success=False complete=False compliant=True calls=8 wall=4.903s fresh=7035 reuse=10648 argerrors=1
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+081/180 YZA-90137 fixed_append_hint success=False complete=False compliant=True calls=9 wall=5.432s fresh=4521 reuse=34300 argerrors=1
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+082/180 LMN-01234 cumulative_tools success=False complete=False compliant=True calls=10 wall=6.275s fresh=7507 reuse=24707 argerrors=1
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+083/180 LMN-01234 fixed_append_hint success=False complete=False compliant=True calls=9 wall=5.386s fresh=4520 reuse=34289 argerrors=1
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+084/180 LMN-01234 dynamic_mask success=False complete=False compliant=True calls=8 wall=4.757s fresh=7025 reuse=10648 argerrors=1
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+085/180 XYZ-78901 fixed_append_hint success=False complete=True compliant=True calls=7 wall=5.997s fresh=4213 reuse=24576 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+086/180 XYZ-78901 dynamic_mask success=False complete=True compliant=True calls=7 wall=5.588s fresh=5662 reuse=9128 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+087/180 XYZ-78901 cumulative_tools success=False complete=True compliant=True calls=8 wall=7.497s fresh=4650 reuse=17438 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+088/180 MNO-67891 fixed_append_hint success=False complete=True compliant=True calls=6 wall=4.912s fresh=4155 reuse=20178 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+089/180 MNO-67891 cumulative_tools success=False complete=True compliant=True calls=9 wall=7.397s fresh=4328 reuse=21541 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+090/180 MNO-67891 dynamic_mask success=False complete=True compliant=True calls=6 wall=4.931s fresh=4903 reuse=7606 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+091/180 FGH-56789 dynamic_mask success=False complete=True compliant=True calls=6 wall=4.911s fresh=4816 reuse=7606 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+092/180 FGH-56789 cumulative_tools success=False complete=True compliant=True calls=7 wall=5.779s fresh=5007 reuse=14032 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+093/180 FGH-56789 fixed_append_hint success=False complete=True compliant=True calls=6 wall=4.999s fresh=4190 reuse=20181 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+094/180 UVW--12345 dynamic_mask success=True complete=True compliant=True calls=3 wall=3.520s fresh=2135 reuse=3575 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+095/180 UVW--12345 fixed_append_hint success=True complete=False compliant=True calls=5 wall=6.918s fresh=3914 reuse=16325 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+096/180 UVW--12345 cumulative_tools success=True complete=True compliant=True calls=4 wall=7.407s fresh=2182 reuse=6702 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+097/180 KLM-90123 cumulative_tools success=True complete=True compliant=True calls=3 wall=2.459s fresh=2555 reuse=3521 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+098/180 KLM-90123 dynamic_mask success=True complete=True compliant=True calls=3 wall=2.469s fresh=2529 reuse=3042 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+099/180 KLM-90123 fixed_append_hint success=True complete=True compliant=True calls=3 wall=2.679s fresh=3910 reuse=7648 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+100/180 UVW-90123 cumulative_tools success=True complete=False compliant=True calls=10 wall=9.986s fresh=2793 reuse=22461 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+101/180 UVW-90123 fixed_append_hint success=True complete=False compliant=True calls=11 wall=14.696s fresh=4182 reuse=43529 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+102/180 UVW-90123 dynamic_mask success=True complete=True compliant=True calls=3 wall=2.447s fresh=2529 reuse=3042 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+103/180 STU-89012 fixed_append_hint success=False complete=False compliant=True calls=10 wall=8.336s fresh=4539 reuse=39771 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+104/180 STU-89012 dynamic_mask success=True complete=True compliant=True calls=8 wall=7.021s fresh=7013 reuse=10648 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+105/180 STU-89012 cumulative_tools success=True complete=True compliant=True calls=11 wall=13.665s fresh=7480 reuse=30075 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+106/180 EFG--12345 fixed_append_hint success=True complete=False compliant=True calls=5 wall=6.867s fresh=3914 reuse=16317 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+107/180 EFG--12345 cumulative_tools success=True complete=True compliant=True calls=5 wall=5.988s fresh=2216 reuse=8778 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+108/180 EFG--12345 dynamic_mask success=True complete=True compliant=True calls=3 wall=3.536s fresh=2135 reuse=3576 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+109/180 VWX-56801 dynamic_mask success=True complete=True compliant=True calls=3 wall=2.501s fresh=2541 reuse=3042 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+110/180 VWX-56801 cumulative_tools success=True complete=True compliant=True calls=10 wall=10.247s fresh=2805 reuse=22660 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+111/180 VWX-56801 fixed_append_hint success=False complete=False compliant=True calls=11 wall=11.539s fresh=4186 reuse=43173 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+112/180 EFG-45678 dynamic_mask success=False complete=True compliant=True calls=7 wall=5.081s fresh=5690 reuse=9128 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+113/180 EFG-45678 fixed_append_hint success=False complete=True compliant=True calls=7 wall=5.789s fresh=4214 reuse=24603 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+114/180 EFG-45678 cumulative_tools success=False complete=True compliant=True calls=8 wall=8.004s fresh=4373 reuse=17779 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+115/180 LMN-56789 cumulative_tools success=True complete=True compliant=True calls=10 wall=10.206s fresh=2805 reuse=22568 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+116/180 LMN-56789 dynamic_mask success=True complete=True compliant=True calls=3 wall=2.491s fresh=2541 reuse=3042 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+117/180 LMN-56789 fixed_append_hint success=True complete=False compliant=True calls=11 wall=16.973s fresh=4186 reuse=43733 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+118/180 YZA-90137 cumulative_tools success=False complete=False compliant=True calls=9 wall=5.608s fresh=7434 reuse=20168 argerrors=1
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+119/180 YZA-90137 fixed_append_hint success=False complete=False compliant=True calls=9 wall=5.422s fresh=4521 reuse=34300 argerrors=1
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+120/180 YZA-90137 dynamic_mask success=False complete=False compliant=True calls=8 wall=4.806s fresh=7035 reuse=10648 argerrors=1
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+121/180 RST-45678 fixed_append_hint success=True complete=True compliant=True calls=8 wall=6.604s fresh=4466 reuse=29349 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+122/180 RST-45678 dynamic_mask success=True complete=True compliant=True calls=8 wall=7.339s fresh=6999 reuse=10648 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+123/180 RST-45678 cumulative_tools success=True complete=True compliant=True calls=9 wall=7.456s fresh=7398 reuse=20167 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+124/180 VWX-12345 fixed_append_hint success=False complete=True compliant=True calls=6 wall=4.919s fresh=4151 reuse=20158 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+125/180 VWX-12345 cumulative_tools success=False complete=True compliant=True calls=7 wall=5.621s fresh=4240 reuse=14396 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+126/180 VWX-12345 dynamic_mask success=False complete=True compliant=True calls=6 wall=4.830s fresh=4879 reuse=7606 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+127/180 HIJ-01234 dynamic_mask success=True complete=True compliant=True calls=8 wall=7.247s fresh=6996 reuse=10648 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+128/180 HIJ-01234 cumulative_tools success=True complete=True compliant=True calls=9 wall=7.871s fresh=7395 reuse=20167 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+129/180 HIJ-01234 fixed_append_hint success=True complete=True compliant=True calls=8 wall=6.368s fresh=4464 reuse=29348 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+130/180 PQR-01234 dynamic_mask success=True complete=True compliant=True calls=8 wall=7.193s fresh=6996 reuse=10648 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+131/180 PQR-01234 fixed_append_hint success=True complete=True compliant=True calls=8 wall=6.597s fresh=4464 reuse=29348 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+132/180 PQR-01234 cumulative_tools success=True complete=True compliant=True calls=11 wall=13.522s fresh=7463 reuse=30007 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+133/180 RST-01234 cumulative_tools success=False complete=False compliant=True calls=11 wall=17.998s fresh=7492 reuse=30235 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+134/180 RST-01234 dynamic_mask success=False complete=False compliant=True calls=8 wall=4.842s fresh=7025 reuse=10648 argerrors=1
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+135/180 RST-01234 fixed_append_hint success=False complete=False compliant=True calls=9 wall=5.494s fresh=4520 reuse=34289 argerrors=1
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+136/180 PQR-89012 cumulative_tools success=False complete=True compliant=True calls=7 wall=5.583s fresh=5006 reuse=14032 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+137/180 PQR-89012 fixed_append_hint success=True complete=True compliant=True calls=6 wall=5.160s fresh=4189 reuse=20181 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+138/180 PQR-89012 dynamic_mask success=False complete=True compliant=True calls=6 wall=5.524s fresh=4815 reuse=7606 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+139/180 STU-90142 fixed_append_hint success=False complete=False compliant=True calls=9 wall=5.484s fresh=4520 reuse=34299 argerrors=1
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+140/180 STU-90142 dynamic_mask success=False complete=False compliant=True calls=8 wall=4.845s fresh=7034 reuse=10648 argerrors=1
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+141/180 STU-90142 cumulative_tools success=False complete=False compliant=True calls=10 wall=6.407s fresh=7516 reuse=24710 argerrors=1
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+142/180 MNO-67891 fixed_append_hint success=False complete=True compliant=True calls=6 wall=4.978s fresh=4155 reuse=20178 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+143/180 MNO-67891 cumulative_tools success=False complete=True compliant=True calls=9 wall=7.311s fresh=4328 reuse=21541 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+144/180 MNO-67891 dynamic_mask success=False complete=True compliant=True calls=6 wall=4.777s fresh=4903 reuse=7606 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+145/180 BCD-01234 dynamic_mask success=False complete=False compliant=True calls=8 wall=4.782s fresh=7040 reuse=10648 argerrors=1
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+146/180 BCD-01234 cumulative_tools success=False complete=False compliant=True calls=9 wall=5.551s fresh=7442 reuse=20170 argerrors=1
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+147/180 BCD-01234 fixed_append_hint success=False complete=False compliant=True calls=12 wall=18.822s fresh=4623 reuse=51136 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+148/180 ABC-12345 dynamic_mask success=True complete=True compliant=True calls=8 wall=7.047s fresh=6992 reuse=10648 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+149/180 ABC-12345 fixed_append_hint success=True complete=True compliant=True calls=8 wall=6.560s fresh=4478 reuse=29330 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+150/180 ABC-12345 cumulative_tools success=True complete=True compliant=True calls=11 wall=14.282s fresh=7456 reuse=30109 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+151/180 MNO-12364 cumulative_tools success=False complete=True compliant=True calls=7 wall=5.886s fresh=5006 reuse=14032 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+152/180 MNO-12364 dynamic_mask success=False complete=True compliant=True calls=6 wall=5.790s fresh=4815 reuse=7606 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+153/180 MNO-12364 fixed_append_hint success=True complete=True compliant=True calls=6 wall=5.216s fresh=4189 reuse=20181 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+154/180 YZA-12345 cumulative_tools success=True complete=True compliant=True calls=8 wall=8.079s fresh=4176 reuse=18779 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+155/180 YZA-12345 fixed_append_hint success=True complete=True compliant=True calls=5 wall=4.475s fresh=4082 reuse=15847 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+156/180 YZA-12345 dynamic_mask success=True complete=True compliant=True calls=5 wall=5.558s fresh=4022 reuse=6084 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+157/180 CDE-12349 fixed_append_hint success=False complete=True compliant=True calls=6 wall=5.305s fresh=4190 reuse=20181 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+158/180 CDE-12349 dynamic_mask success=False complete=True compliant=True calls=6 wall=5.126s fresh=4816 reuse=7606 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+159/180 CDE-12349 cumulative_tools success=False complete=True compliant=True calls=9 wall=9.042s fresh=5075 reuse=21961 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+160/180 LMN-01234 fixed_append_hint success=False complete=False compliant=True calls=9 wall=5.365s fresh=4520 reuse=34289 argerrors=1
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+161/180 LMN-01234 cumulative_tools success=False complete=False compliant=True calls=10 wall=6.281s fresh=7507 reuse=24707 argerrors=1
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+162/180 LMN-01234 dynamic_mask success=False complete=False compliant=True calls=8 wall=4.723s fresh=7025 reuse=10648 argerrors=1
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+163/180 XYZ-78901 dynamic_mask success=False complete=True compliant=True calls=7 wall=5.478s fresh=5662 reuse=9128 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+164/180 XYZ-78901 cumulative_tools success=False complete=True compliant=True calls=8 wall=7.434s fresh=4650 reuse=17438 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+165/180 XYZ-78901 fixed_append_hint success=False complete=True compliant=True calls=7 wall=5.987s fresh=4213 reuse=24576 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+166/180 JKL-56804 dynamic_mask success=False complete=True compliant=True calls=7 wall=5.492s fresh=5690 reuse=9128 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+167/180 JKL-56804 fixed_append_hint success=False complete=True compliant=True calls=7 wall=5.545s fresh=4214 reuse=24603 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+168/180 JKL-56804 cumulative_tools success=False complete=True compliant=True calls=8 wall=6.274s fresh=4373 reuse=17543 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+169/180 KLM-12353 cumulative_tools success=False complete=True compliant=True calls=9 wall=9.029s fresh=5074 reuse=21953 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+170/180 KLM-12353 dynamic_mask success=False complete=True compliant=True calls=6 wall=5.790s fresh=4815 reuse=7606 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+171/180 KLM-12353 fixed_append_hint success=True complete=True compliant=True calls=6 wall=5.068s fresh=4189 reuse=20181 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+172/180 NOP-90136 cumulative_tools success=False complete=False compliant=True calls=9 wall=5.492s fresh=7387 reuse=20162 argerrors=1
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+173/180 NOP-90136 fixed_append_hint success=False complete=False compliant=True calls=9 wall=5.335s fresh=4516 reuse=34246 argerrors=1
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+174/180 NOP-90136 dynamic_mask success=False complete=False compliant=True calls=8 wall=4.771s fresh=6991 reuse=10648 argerrors=1
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+175/180 ABC-34581 fixed_append_hint success=True complete=True compliant=True calls=8 wall=6.432s fresh=4472 reuse=29317 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+176/180 ABC-34581 dynamic_mask success=True complete=True compliant=True calls=8 wall=6.718s fresh=6973 reuse=10648 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+177/180 ABC-34581 cumulative_tools success=False complete=False compliant=True calls=11 wall=9.915s fresh=7437 reuse=29779 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+178/180 XYZ-89012 fixed_append_hint success=True complete=True compliant=True calls=6 wall=5.158s fresh=4188 reuse=20161 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+179/180 XYZ-89012 cumulative_tools success=False complete=True compliant=True calls=7 wall=5.364s fresh=4984 reuse=14026 argerrors=0
+Dataset file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/sopbench_cache_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/customer_service/toolspecs.json
+180/180 XYZ-89012 dynamic_mask success=False complete=True compliant=True calls=6 wall=5.534s fresh=4794 reuse=7606 argerrors=0
+Completed 180 primary episodes

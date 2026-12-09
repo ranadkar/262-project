@@ -1,0 +1,11 @@
+{
+  "primary_episodes": 360,
+  "cache_off_control_episodes": 30,
+  "requests": 1868,
+  "original_files_unchanged": 88,
+  "all_episode_first_requests_cold": true,
+  "cache_off_reused_tokens": 0,
+  "executed_policy_violations": 0,
+  "symbolic_actions": 0,
+  "matched_success_tasks": 20
+}

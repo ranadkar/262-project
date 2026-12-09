@@ -1,0 +1,15 @@
+{
+  "measured_episodes": 360,
+  "requests": 1254,
+  "all_six_cells_have_60_episodes": true,
+  "all_episode_first_requests_cold": true,
+  "cache_off_reused_tokens": 0,
+  "mask_only_symbolic_actions": 0,
+  "position_balance_per_cell": 10,
+  "original_files_preserved": 43,
+  "measured_source_hashes_match": true,
+  "framework_repositories_unmodified": {
+    "ACORN": true,
+    "ContrAgent": true
+  }
+}

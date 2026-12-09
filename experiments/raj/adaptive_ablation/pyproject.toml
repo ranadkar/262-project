@@ -1,0 +1,17 @@
+[project]
+name = "adaptive-ablation"
+version = "0.1.0"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "acorn-agents", "contragent", "amazon-sop-bench",
+  "httpx>=0.28", "jsonschema>=4.23", "matplotlib==3.10.8",
+  "pandas>=2", "rich>=13", "python-dotenv>=1", "boto3>=1.28", "pytest>=8",
+]
+
+[tool.uv.sources]
+acorn-agents = { path = "../../../dependencies/sources/ACORN" }
+contragent = { path = "../../../dependencies/sources/ContrAgent" }
+amazon-sop-bench = { path = "../adaptive_tool_exposure/vendor/SOP-Bench" }
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

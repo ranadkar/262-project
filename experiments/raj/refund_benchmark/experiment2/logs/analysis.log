@@ -1,0 +1,9 @@
+| Condition | KV | Success | Viol. | Calls | Schemas/call | Input tok. | Prefill tok. | Reused tok. | Wall mean s | Median s |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| contragent | off | 54/60 | 0 | 3.75 | 8.00 | 2650 | 2650 | 0 | 0.864 | 0.805 |
+| contragent | on | 54/60 | 0 | 3.75 | 8.00 | 2651 | 735 | 1916 | 0.662 | 0.594 |
+| mask_only | off | 54/60 | 3 | 3.80 | 5.24 | 2147 | 2147 | 0 | 0.803 | 0.751 |
+| mask_only | on | 54/60 | 3 | 3.80 | 5.24 | 2147 | 1491 | 656 | 0.734 | 0.678 |
+| acorn_full | off | 57/60 | 0 | 2.90 | 6.66 | 1785 | 1785 | 0 | 0.646 | 0.571 |
+| acorn_full | on | 57/60 | 0 | 2.90 | 6.66 | 1785 | 1287 | 498 | 0.592 | 0.517 |
+Matched-success blocks: 51 Cache-output differences: 18 Success differences: 0

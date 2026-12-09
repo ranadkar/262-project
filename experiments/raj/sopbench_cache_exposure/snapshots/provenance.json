@@ -1,0 +1,10 @@
+{
+  "framework_commits": {
+    "ACORN": "416bf9918025e98470d99da3180fe91b3cd37ee3",
+    "ContrAgent": "f4f17309a0d378591c33c5c0eec490090eca1d86"
+  },
+  "dataset_repository": "https://github.com/amazon-science/SOP-Bench",
+  "dataset_commit": "f6d43858b94cf439854038101bce0eecd3e16eae",
+  "reuse_source": "/home/raj/capstone/experiments/cache_friendly_exposure",
+  "selection": "30 smallest SHA256(20261110|customer_service|official_row_index|account_id); pilot: first by account_id outside primary in each of PENDING_ACTION, RESOLVED, ESCALATED. No observed model outcomes used."
+}

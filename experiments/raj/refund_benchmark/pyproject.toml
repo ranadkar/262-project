@@ -1,0 +1,18 @@
+[project]
+name = "refund-benchmark"
+version = "0.1.0"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+  "contragent",
+  "acorn-agents",
+  "httpx>=0.28",
+  "huggingface-hub>=0.30",
+  "pytest>=8",
+]
+
+[tool.uv.sources]
+contragent = { path = "../../../dependencies/sources/ContrAgent" }
+acorn-agents = { path = "../../../dependencies/sources/ACORN" }
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

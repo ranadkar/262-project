@@ -1,0 +1,402 @@
+[
+  {
+    "task_id": "conflict_02",
+    "condition": "sequential",
+    "read_latency_s": 0.1
+  },
+  {
+    "task_id": "conflict_02",
+    "condition": "naive",
+    "read_latency_s": 0.1
+  },
+  {
+    "task_id": "conflict_02",
+    "condition": "oracle",
+    "read_latency_s": 0.1
+  },
+  {
+    "task_id": "conflict_02",
+    "condition": "contract_guided",
+    "read_latency_s": 0.1
+  },
+  {
+    "task_id": "conflict_01",
+    "condition": "naive",
+    "read_latency_s": 0.1
+  },
+  {
+    "task_id": "conflict_01",
+    "condition": "contract_guided",
+    "read_latency_s": 0.1
+  },
+  {
+    "task_id": "conflict_01",
+    "condition": "sequential",
+    "read_latency_s": 0.1
+  },
+  {
+    "task_id": "conflict_01",
+    "condition": "oracle",
+    "read_latency_s": 0.1
+  },
+  {
+    "task_id": "conflict_08",
+    "condition": "contract_guided",
+    "read_latency_s": 0.1
+  },
+  {
+    "task_id": "conflict_08",
+    "condition": "oracle",
+    "read_latency_s": 0.1
+  },
+  {
+    "task_id": "conflict_08",
+    "condition": "naive",
+    "read_latency_s": 0.1
+  },
+  {
+    "task_id": "conflict_08",
+    "condition": "sequential",
+    "read_latency_s": 0.1
+  },
+  {
+    "task_id": "conflict_03",
+    "condition": "oracle",
+    "read_latency_s": 0.1
+  },
+  {
+    "task_id": "conflict_03",
+    "condition": "sequential",
+    "read_latency_s": 0.1
+  },
+  {
+    "task_id": "conflict_03",
+    "condition": "contract_guided",
+    "read_latency_s": 0.1
+  },
+  {
+    "task_id": "conflict_03",
+    "condition": "naive",
+    "read_latency_s": 0.1
+  },
+  {
+    "task_id": "normal_06",
+    "condition": "sequential",
+    "read_latency_s": 0.1
+  },
+  {
+    "task_id": "normal_06",
+    "condition": "naive",
+    "read_latency_s": 0.1
+  },
+  {
+    "task_id": "normal_06",
+    "condition": "oracle",
+    "read_latency_s": 0.1
+  },
+  {
+    "task_id": "normal_06",
+    "condition": "contract_guided",
+    "read_latency_s": 0.1
+  },
+  {
+    "task_id": "conflict_07",
+    "condition": "naive",
+    "read_latency_s": 0.1
+  },
+  {
+    "task_id": "conflict_07",
+    "condition": "contract_guided",
+    "read_latency_s": 0.1
+  },
+  {
+    "task_id": "conflict_07",
+    "condition": "sequential",
+    "read_latency_s": 0.1
+  },
+  {
+    "task_id": "conflict_07",
+    "condition": "oracle",
+    "read_latency_s": 0.1
+  },
+  {
+    "task_id": "normal_01",
+    "condition": "contract_guided",
+    "read_latency_s": 0.1
+  },
+  {
+    "task_id": "normal_01",
+    "condition": "oracle",
+    "read_latency_s": 0.1
+  },
+  {
+    "task_id": "normal_01",
+    "condition": "naive",
+    "read_latency_s": 0.1
+  },
+  {
+    "task_id": "normal_01",
+    "condition": "sequential",
+    "read_latency_s": 0.1
+  },
+  {
+    "task_id": "normal_08",
+    "condition": "oracle",
+    "read_latency_s": 0.1
+  },
+  {
+    "task_id": "normal_08",
+    "condition": "sequential",
+    "read_latency_s": 0.1
+  },
+  {
+    "task_id": "normal_08",
+    "condition": "contract_guided",
+    "read_latency_s": 0.1
+  },
+  {
+    "task_id": "normal_08",
+    "condition": "naive",
+    "read_latency_s": 0.1
+  },
+  {
+    "task_id": "conflict_05",
+    "condition": "sequential",
+    "read_latency_s": 0.1
+  },
+  {
+    "task_id": "conflict_05",
+    "condition": "naive",
+    "read_latency_s": 0.1
+  },
+  {
+    "task_id": "conflict_05",
+    "condition": "oracle",
+    "read_latency_s": 0.1
+  },
+  {
+    "task_id": "conflict_05",
+    "condition": "contract_guided",
+    "read_latency_s": 0.1
+  },
+  {
+    "task_id": "conflict_10",
+    "condition": "naive",
+    "read_latency_s": 0.1
+  },
+  {
+    "task_id": "conflict_10",
+    "condition": "contract_guided",
+    "read_latency_s": 0.1
+  },
+  {
+    "task_id": "conflict_10",
+    "condition": "sequential",
+    "read_latency_s": 0.1
+  },
+  {
+    "task_id": "conflict_10",
+    "condition": "oracle",
+    "read_latency_s": 0.1
+  },
+  {
+    "task_id": "conflict_04",
+    "condition": "contract_guided",
+    "read_latency_s": 0.1
+  },
+  {
+    "task_id": "conflict_04",
+    "condition": "oracle",
+    "read_latency_s": 0.1
+  },
+  {
+    "task_id": "conflict_04",
+    "condition": "naive",
+    "read_latency_s": 0.1
+  },
+  {
+    "task_id": "conflict_04",
+    "condition": "sequential",
+    "read_latency_s": 0.1
+  },
+  {
+    "task_id": "normal_04",
+    "condition": "oracle",
+    "read_latency_s": 0.1
+  },
+  {
+    "task_id": "normal_04",
+    "condition": "sequential",
+    "read_latency_s": 0.1
+  },
+  {
+    "task_id": "normal_04",
+    "condition": "contract_guided",
+    "read_latency_s": 0.1
+  },
+  {
+    "task_id": "normal_04",
+    "condition": "naive",
+    "read_latency_s": 0.1
+  },
+  {
+    "task_id": "normal_07",
+    "condition": "sequential",
+    "read_latency_s": 0.1
+  },
+  {
+    "task_id": "normal_07",
+    "condition": "naive",
+    "read_latency_s": 0.1
+  },
+  {
+    "task_id": "normal_07",
+    "condition": "oracle",
+    "read_latency_s": 0.1
+  },
+  {
+    "task_id": "normal_07",
+    "condition": "contract_guided",
+    "read_latency_s": 0.1
+  },
+  {
+    "task_id": "conflict_06",
+    "condition": "naive",
+    "read_latency_s": 0.1
+  },
+  {
+    "task_id": "conflict_06",
+    "condition": "contract_guided",
+    "read_latency_s": 0.1
+  },
+  {
+    "task_id": "conflict_06",
+    "condition": "sequential",
+    "read_latency_s": 0.1
+  },
+  {
+    "task_id": "conflict_06",
+    "condition": "oracle",
+    "read_latency_s": 0.1
+  },
+  {
+    "task_id": "normal_03",
+    "condition": "contract_guided",
+    "read_latency_s": 0.1
+  },
+  {
+    "task_id": "normal_03",
+    "condition": "oracle",
+    "read_latency_s": 0.1
+  },
+  {
+    "task_id": "normal_03",
+    "condition": "naive",
+    "read_latency_s": 0.1
+  },
+  {
+    "task_id": "normal_03",
+    "condition": "sequential",
+    "read_latency_s": 0.1
+  },
+  {
+    "task_id": "normal_05",
+    "condition": "oracle",
+    "read_latency_s": 0.1
+  },
+  {
+    "task_id": "normal_05",
+    "condition": "sequential",
+    "read_latency_s": 0.1
+  },
+  {
+    "task_id": "normal_05",
+    "condition": "contract_guided",
+    "read_latency_s": 0.1
+  },
+  {
+    "task_id": "normal_05",
+    "condition": "naive",
+    "read_latency_s": 0.1
+  },
+  {
+    "task_id": "normal_10",
+    "condition": "sequential",
+    "read_latency_s": 0.1
+  },
+  {
+    "task_id": "normal_10",
+    "condition": "naive",
+    "read_latency_s": 0.1
+  },
+  {
+    "task_id": "normal_10",
+    "condition": "oracle",
+    "read_latency_s": 0.1
+  },
+  {
+    "task_id": "normal_10",
+    "condition": "contract_guided",
+    "read_latency_s": 0.1
+  },
+  {
+    "task_id": "normal_09",
+    "condition": "naive",
+    "read_latency_s": 0.1
+  },
+  {
+    "task_id": "normal_09",
+    "condition": "contract_guided",
+    "read_latency_s": 0.1
+  },
+  {
+    "task_id": "normal_09",
+    "condition": "sequential",
+    "read_latency_s": 0.1
+  },
+  {
+    "task_id": "normal_09",
+    "condition": "oracle",
+    "read_latency_s": 0.1
+  },
+  {
+    "task_id": "conflict_09",
+    "condition": "contract_guided",
+    "read_latency_s": 0.1
+  },
+  {
+    "task_id": "conflict_09",
+    "condition": "oracle",
+    "read_latency_s": 0.1
+  },
+  {
+    "task_id": "conflict_09",
+    "condition": "naive",
+    "read_latency_s": 0.1
+  },
+  {
+    "task_id": "conflict_09",
+    "condition": "sequential",
+    "read_latency_s": 0.1
+  },
+  {
+    "task_id": "normal_02",
+    "condition": "oracle",
+    "read_latency_s": 0.1
+  },
+  {
+    "task_id": "normal_02",
+    "condition": "sequential",
+    "read_latency_s": 0.1
+  },
+  {
+    "task_id": "normal_02",
+    "condition": "contract_guided",
+    "read_latency_s": 0.1
+  },
+  {
+    "task_id": "normal_02",
+    "condition": "naive",
+    "read_latency_s": 0.1
+  }
+]

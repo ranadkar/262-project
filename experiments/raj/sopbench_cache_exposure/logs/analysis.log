@@ -1,0 +1,4 @@
+Analyzed 180 primary episodes and 1342 requests; common completed tasks 6
+dynamic_mask {'wall_s_mean': 5.085324511449956, 'prefill_tokens_mean': 5274.866666666667, 'official_success_count': 26, 'correct_completed_compliant_count': 26, 'compliant_count': 60}
+cumulative_tools {'wall_s_mean': 8.1266055114333, 'prefill_tokens_mean': 5368.5, 'official_success_count': 24, 'correct_completed_compliant_count': 22, 'compliant_count': 60}
+fixed_append_hint {'wall_s_mean': 6.97143662266664, 'prefill_tokens_mean': 4285.3, 'official_success_count': 30, 'correct_completed_compliant_count': 22, 'compliant_count': 60}

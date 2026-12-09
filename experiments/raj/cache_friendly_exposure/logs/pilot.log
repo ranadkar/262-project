@@ -1,0 +1,29 @@
+Cache validation cache_off [(0, 850), (0, 850), (0, 865), (0, 850)]
+Cache validation cache_on [(0, 850), (849, 1), (851, 14), (0, 850)]
+001/20 conflict_05 dynamic_mask/cache_off success=True compliance=True calls=4 prefill=2264 reused=0 wall=0.830s
+002/20 conflict_05 dynamic_mask/cache_on success=True compliance=True calls=4 prefill=1562 reused=702 wall=0.738s
+003/20 conflict_05 fixed_append_hint/cache_on success=True compliance=True calls=5 prefill=1020 reused=3474 wall=0.801s
+004/20 conflict_05 cumulative_tools/cache_off success=False compliance=False calls=4 prefill=2665 reused=0 wall=0.820s
+005/20 conflict_05 fixed_append_hint/cache_off success=True compliance=True calls=5 prefill=4494 reused=0 wall=1.176s
+006/20 conflict_05 cumulative_tools/cache_on success=True compliance=True calls=5 prefill=1007 reused=2507 wall=1.068s
+007/20 conflict_05 fixed_mutable_hint/cache_on success=True compliance=True calls=5 prefill=3000 reused=752 wall=1.090s
+008/20 conflict_05 fixed_full/cache_off success=True compliance=True calls=5 prefill=3644 reused=0 wall=1.082s
+009/20 conflict_05 fixed_mutable_hint/cache_off success=True compliance=True calls=5 prefill=3752 reused=0 wall=1.165s
+010/20 conflict_05 fixed_full/cache_on success=True compliance=True calls=5 prefill=787 reused=2857 wall=0.761s
+011/20 normal_01 dynamic_mask/cache_on success=True compliance=True calls=4 prefill=1494 reused=702 wall=0.694s
+012/20 normal_01 cumulative_tools/cache_off success=True compliance=True calls=4 prefill=2537 reused=0 wall=0.794s
+013/20 normal_01 dynamic_mask/cache_off success=True compliance=True calls=4 prefill=2196 reused=0 wall=0.770s
+014/20 normal_01 cumulative_tools/cache_on success=True compliance=True calls=4 prefill=870 reused=1667 wall=0.610s
+015/20 normal_01 fixed_append_hint/cache_on success=True compliance=True calls=4 prefill=917 reused=2419 wall=0.631s
+016/20 normal_01 fixed_full/cache_off success=True compliance=True calls=4 prefill=2667 reused=0 wall=0.806s
+017/20 normal_01 fixed_append_hint/cache_off success=True compliance=True calls=4 prefill=3336 reused=0 wall=0.878s
+018/20 normal_01 fixed_full/cache_on success=True compliance=True calls=4 prefill=684 reused=1983 wall=0.602s
+019/20 normal_01 fixed_mutable_hint/cache_on success=True compliance=True calls=4 prefill=2744 reused=24 wall=0.818s
+020/20 normal_01 fixed_mutable_hint/cache_off success=True compliance=True calls=4 prefill=2768 reused=0 wall=0.815s
+Traceback (most recent call last):
+  File "/home/raj/capstone/experiments/cache_friendly_exposure/run.py", line 284, in <module>
+    main()
+  File "/home/raj/capstone/experiments/cache_friendly_exposure/run.py", line 274, in main
+    assert all(ep["task_success"] for ep in episodes)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

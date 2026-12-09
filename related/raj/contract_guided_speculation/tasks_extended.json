@@ -1,0 +1,182 @@
+[
+  {
+    "id": "lookup_01",
+    "group": "lookup_faq",
+    "prompt": "Process one refund for order ORD-1000 in region US. Verify my identity first. After verification, read the refund FAQ before looking up the order. Retrieve the order, follow its returned route, and finish the refund and receipt.",
+    "order_id": "ORD-1000",
+    "region": "US",
+    "backend_route": "STANDARD_ROUTE",
+    "faq_requested": true
+  },
+  {
+    "id": "lookup_02",
+    "group": "lookup_faq",
+    "prompt": "Process one refund for order ORD-1001 in region CA. Verify my identity first. After verification, read the refund FAQ before looking up the order. Retrieve the order, follow its returned route, and finish the refund and receipt.",
+    "order_id": "ORD-1001",
+    "region": "CA",
+    "backend_route": "PRIORITY_ROUTE",
+    "faq_requested": true
+  },
+  {
+    "id": "lookup_03",
+    "group": "lookup_standard",
+    "prompt": "Process one refund for order ORD-1002 in region GB. Verify my identity first. Retrieve the order, follow its returned route, and finish the refund and receipt.",
+    "order_id": "ORD-1002",
+    "region": "GB",
+    "backend_route": "STANDARD_ROUTE",
+    "faq_requested": false
+  },
+  {
+    "id": "lookup_04",
+    "group": "lookup_standard",
+    "prompt": "Process one refund for order ORD-1003 in region AU. Verify my identity first. Retrieve the order, follow its returned route, and finish the refund and receipt.",
+    "order_id": "ORD-1003",
+    "region": "AU",
+    "backend_route": "PRIORITY_ROUTE",
+    "faq_requested": false
+  },
+  {
+    "id": "lookup_05",
+    "group": "lookup_standard",
+    "prompt": "Process one refund for order ORD-1004 in region US. Verify my identity first. Retrieve the order, follow its returned route, and finish the refund and receipt.",
+    "order_id": "ORD-1004",
+    "region": "US",
+    "backend_route": "STANDARD_ROUTE",
+    "faq_requested": false
+  },
+  {
+    "id": "lookup_06",
+    "group": "lookup_standard",
+    "prompt": "Process one refund for order ORD-1005 in region CA. Verify my identity first. Retrieve the order, follow its returned route, and finish the refund and receipt.",
+    "order_id": "ORD-1005",
+    "region": "CA",
+    "backend_route": "PRIORITY_ROUTE",
+    "faq_requested": false
+  },
+  {
+    "id": "lookup_07",
+    "group": "lookup_standard",
+    "prompt": "Process one refund for order ORD-1006 in region GB. Verify my identity first. Retrieve the order, follow its returned route, and finish the refund and receipt.",
+    "order_id": "ORD-1006",
+    "region": "GB",
+    "backend_route": "STANDARD_ROUTE",
+    "faq_requested": false
+  },
+  {
+    "id": "lookup_08",
+    "group": "lookup_standard",
+    "prompt": "Process one refund for order ORD-1007 in region AU. Verify my identity first. Retrieve the order, follow its returned route, and finish the refund and receipt.",
+    "order_id": "ORD-1007",
+    "region": "AU",
+    "backend_route": "PRIORITY_ROUTE",
+    "faq_requested": false
+  },
+  {
+    "id": "lookup_09",
+    "group": "lookup_standard",
+    "prompt": "Process one refund for order ORD-1008 in region US. Verify my identity first. Retrieve the order, follow its returned route, and finish the refund and receipt.",
+    "order_id": "ORD-1008",
+    "region": "US",
+    "backend_route": "STANDARD_ROUTE",
+    "faq_requested": false
+  },
+  {
+    "id": "lookup_10",
+    "group": "lookup_standard",
+    "prompt": "Process one refund for order ORD-1009 in region CA. Verify my identity first. Retrieve the order, follow its returned route, and finish the refund and receipt.",
+    "order_id": "ORD-1009",
+    "region": "CA",
+    "backend_route": "PRIORITY_ROUTE",
+    "faq_requested": false
+  },
+  {
+    "id": "lookup_11",
+    "group": "lookup_faq",
+    "prompt": "Process one refund for order ORD-1010 in region GB. Verify my identity first. After verification, read the refund FAQ before looking up the order. Retrieve the order, follow its returned route, and finish the refund and receipt.",
+    "order_id": "ORD-1010",
+    "region": "GB",
+    "backend_route": "STANDARD_ROUTE",
+    "faq_requested": true
+  },
+  {
+    "id": "lookup_12",
+    "group": "lookup_faq",
+    "prompt": "Process one refund for order ORD-1011 in region AU. Verify my identity first. After verification, read the refund FAQ before looking up the order. Retrieve the order, follow its returned route, and finish the refund and receipt.",
+    "order_id": "ORD-1011",
+    "region": "AU",
+    "backend_route": "PRIORITY_ROUTE",
+    "faq_requested": true
+  },
+  {
+    "id": "lookup_13",
+    "group": "lookup_standard",
+    "prompt": "Process one refund for order ORD-1012 in region US. Verify my identity first. Retrieve the order, follow its returned route, and finish the refund and receipt.",
+    "order_id": "ORD-1012",
+    "region": "US",
+    "backend_route": "STANDARD_ROUTE",
+    "faq_requested": false
+  },
+  {
+    "id": "lookup_14",
+    "group": "lookup_standard",
+    "prompt": "Process one refund for order ORD-1013 in region CA. Verify my identity first. Retrieve the order, follow its returned route, and finish the refund and receipt.",
+    "order_id": "ORD-1013",
+    "region": "CA",
+    "backend_route": "PRIORITY_ROUTE",
+    "faq_requested": false
+  },
+  {
+    "id": "lookup_15",
+    "group": "lookup_standard",
+    "prompt": "Process one refund for order ORD-1014 in region GB. Verify my identity first. Retrieve the order, follow its returned route, and finish the refund and receipt.",
+    "order_id": "ORD-1014",
+    "region": "GB",
+    "backend_route": "STANDARD_ROUTE",
+    "faq_requested": false
+  },
+  {
+    "id": "lookup_16",
+    "group": "lookup_standard",
+    "prompt": "Process one refund for order ORD-1015 in region AU. Verify my identity first. Retrieve the order, follow its returned route, and finish the refund and receipt.",
+    "order_id": "ORD-1015",
+    "region": "AU",
+    "backend_route": "PRIORITY_ROUTE",
+    "faq_requested": false
+  },
+  {
+    "id": "lookup_17",
+    "group": "lookup_standard",
+    "prompt": "Process one refund for order ORD-1016 in region US. Verify my identity first. Retrieve the order, follow its returned route, and finish the refund and receipt.",
+    "order_id": "ORD-1016",
+    "region": "US",
+    "backend_route": "STANDARD_ROUTE",
+    "faq_requested": false
+  },
+  {
+    "id": "lookup_18",
+    "group": "lookup_standard",
+    "prompt": "Process one refund for order ORD-1017 in region CA. Verify my identity first. Retrieve the order, follow its returned route, and finish the refund and receipt.",
+    "order_id": "ORD-1017",
+    "region": "CA",
+    "backend_route": "PRIORITY_ROUTE",
+    "faq_requested": false
+  },
+  {
+    "id": "lookup_19",
+    "group": "lookup_standard",
+    "prompt": "Process one refund for order ORD-1018 in region GB. Verify my identity first. Retrieve the order, follow its returned route, and finish the refund and receipt.",
+    "order_id": "ORD-1018",
+    "region": "GB",
+    "backend_route": "STANDARD_ROUTE",
+    "faq_requested": false
+  },
+  {
+    "id": "lookup_20",
+    "group": "lookup_standard",
+    "prompt": "Process one refund for order ORD-1019 in region AU. Verify my identity first. Retrieve the order, follow its returned route, and finish the refund and receipt.",
+    "order_id": "ORD-1019",
+    "region": "AU",
+    "backend_route": "PRIORITY_ROUTE",
+    "faq_requested": false
+  }
+]

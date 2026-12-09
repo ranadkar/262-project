@@ -1,0 +1,13 @@
+{
+  "ok": true,
+  "checks": {
+    "episodes": 480,
+    "live_model_requests": 2780,
+    "speculative_reads": 616,
+    "exact_result_reuses": 568,
+    "behavior_equivalence": 480
+  },
+  "accuracy_matched_control_pairs": 80,
+  "all_issued_and_committed_traces_compliant": true,
+  "all_live_behaviors_match_sequential_reference": true
+}

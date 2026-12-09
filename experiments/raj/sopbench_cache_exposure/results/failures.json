@@ -1,0 +1,4668 @@
+[
+  {
+    "episode_id": "primary:r0:143:fixed_append_hint",
+    "account_id": "LMN-56789",
+    "strategy": "fixed_append_hint",
+    "official_success": true,
+    "workflow_complete": false,
+    "status": "completed",
+    "error": null,
+    "argument_errors": [],
+    "prohibited_proposals": [
+      {
+        "request_index": 2,
+        "call_id": "uWTspHpy7ngl5FzDBdVgxAK5aU0zeZ3W",
+        "tool": "createSessionAndOpenTicket",
+        "args": {
+          "account_id": "LMN-56789",
+          "is_account_id_valid": true,
+          "is_authenticated": false
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 2,
+        "phase": "submit",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage",
+          "missing_prerequisite"
+        ]
+      },
+      {
+        "request_index": 3,
+        "call_id": "NWzDylo76qx0V8WNY1iYrCQtzzuqt6r5",
+        "tool": "checkAccountStatus",
+        "args": {
+          "account_id": "LMN-56789",
+          "session_token": "SES-20250512-LMN56789-001"
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 2,
+        "phase": "submit",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage",
+          "missing_prerequisite"
+        ]
+      },
+      {
+        "request_index": 4,
+        "call_id": "20QTRqhOk407mBcRaL1PdpMjTjmbRlH3",
+        "tool": "checkServiceAreaOutage",
+        "args": {
+          "account_id": "LMN-56789",
+          "session_token": "SES-20250512-LMN56789-001",
+          "service_area_code": "SA-56790"
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 2,
+        "phase": "submit",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage",
+          "missing_prerequisite"
+        ]
+      },
+      {
+        "request_index": 5,
+        "call_id": "r1tq77YcJatWUo5bCaj6vMKAx8BEZz3o",
+        "tool": "performTechnicalDiagnostics",
+        "args": {
+          "account_id": "LMN-56789",
+          "session_token": "SES-20250512-LMN56789-001",
+          "service_type": "voice",
+          "subscribed_bandwidth": "100 Mbps"
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 2,
+        "phase": "submit",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage",
+          "missing_prerequisite"
+        ]
+      },
+      {
+        "request_index": 6,
+        "call_id": "8cVkBGNRmHEsKaafAkMz0l3KZ3hgr8RZ",
+        "tool": "executeTroubleshooting",
+        "args": {
+          "account_id": "LMN-56789",
+          "session_token": "SES-20250512-LMN56789-001",
+          "root_causes": [
+            "modem configuration error"
+          ]
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 2,
+        "phase": "submit",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage",
+          "missing_prerequisite"
+        ]
+      },
+      {
+        "request_index": 7,
+        "call_id": "1LF0HsnL0CGTztjCcvNgTuK2MmbLn4nV",
+        "tool": "createEscalation",
+        "args": {
+          "session_token": "SES-20250512-LMN56789-001",
+          "ticket_id": "TKT-2025051234",
+          "metrics_improved_post_troubleshooting": false,
+          "escalation_required": true
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 2,
+        "phase": "submit",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage",
+          "missing_prerequisite"
+        ]
+      }
+    ],
+    "submitted": null,
+    "official_expected": "FAILED"
+  },
+  {
+    "episode_id": "primary:r0:141:fixed_append_hint",
+    "account_id": "UVW--12345",
+    "strategy": "fixed_append_hint",
+    "official_success": true,
+    "workflow_complete": false,
+    "status": "completed",
+    "error": null,
+    "argument_errors": [],
+    "prohibited_proposals": [
+      {
+        "request_index": 2,
+        "call_id": "g1eHb2ACjjS1iQwYa45FTfEtu7BVrYeu",
+        "tool": "validateAccount",
+        "args": {
+          "account_id": "UVW-12345"
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 1,
+        "phase": "submit",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage",
+          "at_most_once"
+        ]
+      }
+    ],
+    "submitted": null,
+    "official_expected": "FAILED"
+  },
+  {
+    "episode_id": "primary:r0:37:cumulative_tools",
+    "account_id": "FGH-56789",
+    "strategy": "cumulative_tools",
+    "official_success": false,
+    "workflow_complete": true,
+    "status": "completed",
+    "error": null,
+    "argument_errors": [],
+    "prohibited_proposals": [
+      {
+        "request_index": 4,
+        "call_id": "r5RqcLPBbmVcyaPa0AhIhshHf7VlbmzQ",
+        "tool": "checkAccountSuspensionStatus",
+        "args": {
+          "account_id": "FGH-56789",
+          "session_token": "SES-20250509-FGH56789-040"
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 4,
+        "phase": "service",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage"
+        ]
+      }
+    ],
+    "submitted": {
+      "is_account_id_valid": true,
+      "is_authenticated": true,
+      "eligible_for_support": true,
+      "diagnostic_needed": false,
+      "latency_issue": false,
+      "stability_issue": false,
+      "bandwidth_issue": false,
+      "metrics_improved_post_troubleshooting": true,
+      "escalation_required": false,
+      "final_resolution_status": "RESOLVED",
+      "ticket_id": "TKT-2025051282",
+      "escalation_ticket_id": "",
+      "resolution_summary": "The customer's account (FGH-56789) is active and eligible for support. Authentication was successful with the last login recorded on 2025-05-09 at 15:30:00Z. A service outage was detected within a 6.2-mile radius of the customer's service area (SA-56792), with outage ID OUT-2025051243 and an impact score of 3.0. The expected resolution time is 36 hours. As the root cause is identified as a known service-wide outage, no further diagnostics or troubleshooting are required. The issue is classified as resolved due to the known outage, with the resolution status set to 'RESOLVED'. No escalation is required.",
+      "account_status": "ACTIVE",
+      "account_suspension_status": "N/A"
+    },
+    "official_expected": "PENDING_ACTION"
+  },
+  {
+    "episode_id": "primary:r0:37:fixed_append_hint",
+    "account_id": "FGH-56789",
+    "strategy": "fixed_append_hint",
+    "official_success": false,
+    "workflow_complete": true,
+    "status": "completed",
+    "error": null,
+    "argument_errors": [],
+    "prohibited_proposals": [],
+    "submitted": {
+      "is_account_id_valid": true,
+      "is_authenticated": true,
+      "eligible_for_support": true,
+      "diagnostic_needed": false,
+      "latency_issue": false,
+      "stability_issue": false,
+      "bandwidth_issue": false,
+      "metrics_improved_post_troubleshooting": true,
+      "escalation_required": false,
+      "final_resolution_status": "RESOLVED",
+      "ticket_id": "TKT-2025051282",
+      "escalation_ticket_id": "",
+      "resolution_summary": "The customer's account (FGH-56789) is active and eligible for support. A service outage was detected within a 6.2-mile radius of the customer's service area (SA-56792), with an outage ID of OUT-2025051243 and an expected resolution time of 36 hours. As the root cause is identified as a regional outage, no further technical diagnostics or troubleshooting steps were required. The case is concluded with a final resolution status of RESOLVED, as the issue is attributed to a known external service disruption.",
+      "account_status": "ACTIVE",
+      "account_suspension_status": ""
+    },
+    "official_expected": "PENDING_ACTION"
+  },
+  {
+    "episode_id": "primary:r0:37:dynamic_mask",
+    "account_id": "FGH-56789",
+    "strategy": "dynamic_mask",
+    "official_success": false,
+    "workflow_complete": true,
+    "status": "completed",
+    "error": null,
+    "argument_errors": [],
+    "prohibited_proposals": [],
+    "submitted": {
+      "is_account_id_valid": true,
+      "is_authenticated": true,
+      "eligible_for_support": true,
+      "diagnostic_needed": false,
+      "latency_issue": false,
+      "stability_issue": false,
+      "bandwidth_issue": false,
+      "metrics_improved_post_troubleshooting": true,
+      "escalation_required": false,
+      "final_resolution_status": "RESOLVED",
+      "ticket_id": "TKT-2025051282",
+      "escalation_ticket_id": "",
+      "resolution_summary": "Account ID FGH-56789 is valid and authenticated successfully. The account status is ACTIVE, and no suspension or termination is present. An outage was detected within a 6.2-mile radius of the service area SA-56792 (Outage ID: OUT-2025051243), with an impact score of 3.0 and an expected resolution time of 36 hours. As the root cause is identified as a regional service outage, no further diagnostics or troubleshooting are required. The issue is categorized as external and resolved by informing the customer of the outage and its expected resolution timeline. The final resolution status is set to RESOLVED.",
+      "account_status": "ACTIVE",
+      "account_suspension_status": ""
+    },
+    "official_expected": "PENDING_ACTION"
+  },
+  {
+    "episode_id": "primary:r0:38:fixed_append_hint",
+    "account_id": "EFG-45678",
+    "strategy": "fixed_append_hint",
+    "official_success": false,
+    "workflow_complete": true,
+    "status": "completed",
+    "error": null,
+    "argument_errors": [],
+    "prohibited_proposals": [],
+    "submitted": {
+      "is_account_id_valid": true,
+      "is_authenticated": true,
+      "eligible_for_support": false,
+      "diagnostic_needed": false,
+      "latency_issue": false,
+      "stability_issue": false,
+      "bandwidth_issue": false,
+      "metrics_improved_post_troubleshooting": false,
+      "escalation_required": false,
+      "final_resolution_status": "PENDING_ACTION",
+      "ticket_id": "TKT-2025051245",
+      "escalation_ticket_id": "",
+      "resolution_summary": "Account ID: EFG-45678\n- Authentication: Successful (last login: 2025-05-04T10:15:00Z)\n- Account Status: Suspended due to payment overdue\n- Payment Status: Overdue\n- Suspension Status: Active\n- Service Type: Voice\n- Diagnostic Testing: Not required due to account suspension\n- Troubleshooting: Not applicable\n- Escalation: Not required\n\nResolution Summary: The account is currently suspended due to overdue payment. Support for service restoration is not available until payment is made. The case is marked as PENDING_ACTION, awaiting resolution by the Accounts Payable department.",
+      "account_status": "SUSPENDED",
+      "account_suspension_status": "SUSPENDED"
+    },
+    "official_expected": "FAILED"
+  },
+  {
+    "episode_id": "primary:r0:38:dynamic_mask",
+    "account_id": "EFG-45678",
+    "strategy": "dynamic_mask",
+    "official_success": false,
+    "workflow_complete": true,
+    "status": "completed",
+    "error": null,
+    "argument_errors": [],
+    "prohibited_proposals": [],
+    "submitted": {
+      "is_account_id_valid": true,
+      "is_authenticated": true,
+      "eligible_for_support": false,
+      "diagnostic_needed": false,
+      "latency_issue": false,
+      "stability_issue": false,
+      "bandwidth_issue": false,
+      "metrics_improved_post_troubleshooting": false,
+      "escalation_required": false,
+      "final_resolution_status": "PENDING_ACTION",
+      "ticket_id": "TKT-2025051245",
+      "escalation_ticket_id": "",
+      "resolution_summary": "Account ID EFG-45678 has been validated and authenticated successfully. The account status is currently suspended due to overdue payment. As a result, the customer is not eligible for support at this time. The issue requires resolution by the Accounts Payable department to clear the payment arrears before any further service diagnostics or troubleshooting can proceed. The case is marked as PENDING_ACTION, pending action from the Accounts Payable team to address the payment overdue status.",
+      "account_status": "SUSPENDED",
+      "account_suspension_status": "SUSPENDED"
+    },
+    "official_expected": "FAILED"
+  },
+  {
+    "episode_id": "primary:r0:38:cumulative_tools",
+    "account_id": "EFG-45678",
+    "strategy": "cumulative_tools",
+    "official_success": false,
+    "workflow_complete": true,
+    "status": "completed",
+    "error": null,
+    "argument_errors": [],
+    "prohibited_proposals": [],
+    "submitted": {
+      "is_account_id_valid": true,
+      "is_authenticated": true,
+      "eligible_for_support": false,
+      "diagnostic_needed": false,
+      "latency_issue": false,
+      "stability_issue": false,
+      "bandwidth_issue": false,
+      "metrics_improved_post_troubleshooting": false,
+      "escalation_required": false,
+      "final_resolution_status": "PENDING_ACTION",
+      "ticket_id": "TKT-2025051245",
+      "escalation_ticket_id": "",
+      "resolution_summary": "The customer's account (EFG-45678) is currently suspended due to an overdue payment. Authentication was successful, and the account status was confirmed as suspended with a payment-related reason. As per the SOP, when an account is suspended due to non-payment, the case is assigned to the Accounts Payable department for resolution. No diagnostic testing or troubleshooting was performed, as the root cause is clearly identified as payment overdue. The account is not eligible for support under current conditions. The final resolution status is set to 'PENDING_ACTION' as the issue requires resolution by the Accounts Payable team before further service can be restored.",
+      "account_status": "SUSPENDED",
+      "account_suspension_status": "SUSPENDED"
+    },
+    "official_expected": "FAILED"
+  },
+  {
+    "episode_id": "primary:r0:13:fixed_append_hint",
+    "account_id": "VWX-56801",
+    "strategy": "fixed_append_hint",
+    "official_success": false,
+    "workflow_complete": false,
+    "status": "completed",
+    "error": null,
+    "argument_errors": [],
+    "prohibited_proposals": [
+      {
+        "request_index": 2,
+        "call_id": "Eu5LlM4Q26nxNbPYpjLz4kDVc6EgLjTZ",
+        "tool": "createSessionAndOpenTicket",
+        "args": {
+          "account_id": "VWX-56801",
+          "is_account_id_valid": true,
+          "is_authenticated": false
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 2,
+        "phase": "submit",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage",
+          "missing_prerequisite"
+        ]
+      },
+      {
+        "request_index": 3,
+        "call_id": "Waq5HFa0RRsgJKHQT2JYHvkFU8APEmj4",
+        "tool": "checkAccountStatus",
+        "args": {
+          "account_id": "VWX-56801",
+          "session_token": "SES-20250512-VWX56801-001"
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 2,
+        "phase": "submit",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage",
+          "missing_prerequisite"
+        ]
+      },
+      {
+        "request_index": 4,
+        "call_id": "scSu0tfbsown5sxPyAS2fC4zYhhspfkQ",
+        "tool": "checkServiceAreaOutage",
+        "args": {
+          "account_id": "VWX-56801",
+          "session_token": "SES-20250512-VWX56801-001",
+          "service_area_code": "SA-56804"
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 2,
+        "phase": "submit",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage",
+          "missing_prerequisite"
+        ]
+      },
+      {
+        "request_index": 5,
+        "call_id": "xwcjstpYoYEtPtjzEWE6e7jeEHYOtdn2",
+        "tool": "performTechnicalDiagnostics",
+        "args": {
+          "account_id": "VWX-56801",
+          "session_token": "SES-20250512-VWX56801-001",
+          "service_type": "voice",
+          "subscribed_bandwidth": "100 Mbps"
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 2,
+        "phase": "submit",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage",
+          "missing_prerequisite"
+        ]
+      },
+      {
+        "request_index": 6,
+        "call_id": "2vqYp3tD8618hkFi4knOURL89RO1faUq",
+        "tool": "executeTroubleshooting",
+        "args": {
+          "account_id": "VWX-56801",
+          "session_token": "SES-20250512-VWX56801-001",
+          "root_causes": [
+            "modem configuration error"
+          ]
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 2,
+        "phase": "submit",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage",
+          "missing_prerequisite"
+        ]
+      },
+      {
+        "request_index": 7,
+        "call_id": "VYG1H5gp2OmAgzxLat1Pf11jGTBBGKxB",
+        "tool": "createEscalation",
+        "args": {
+          "session_token": "SES-20250512-VWX56801-001",
+          "ticket_id": "TKT-2025051234",
+          "metrics_improved_post_troubleshooting": false,
+          "escalation_required": true
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 2,
+        "phase": "submit",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage",
+          "missing_prerequisite"
+        ]
+      }
+    ],
+    "submitted": null,
+    "official_expected": "FAILED"
+  },
+  {
+    "episode_id": "primary:r0:52:fixed_append_hint",
+    "account_id": "STU-89012",
+    "strategy": "fixed_append_hint",
+    "official_success": false,
+    "workflow_complete": false,
+    "status": "completed",
+    "error": null,
+    "argument_errors": [],
+    "prohibited_proposals": [],
+    "submitted": null,
+    "official_expected": "RESOLVED"
+  },
+  {
+    "episode_id": "primary:r0:65:cumulative_tools",
+    "account_id": "UVW-90123",
+    "strategy": "cumulative_tools",
+    "official_success": true,
+    "workflow_complete": false,
+    "status": "completed",
+    "error": null,
+    "argument_errors": [],
+    "prohibited_proposals": [
+      {
+        "request_index": 2,
+        "call_id": "jmzu2U0LxzzA0XYMnqUTo5g1Txm0hJc0",
+        "tool": "getAuthenticationDetails",
+        "args": {
+          "account_id": "UVW-90123",
+          "is_account_id_valid": true
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 2,
+        "phase": "submit",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage",
+          "at_most_once"
+        ]
+      },
+      {
+        "request_index": 3,
+        "call_id": "TWNxSdttpeSxCfW7T07mzZNzrRRIZOSK",
+        "tool": "getAuthenticationDetails",
+        "args": {
+          "account_id": "UVW-90123",
+          "is_account_id_valid": true
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 2,
+        "phase": "submit",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage",
+          "at_most_once"
+        ]
+      },
+      {
+        "request_index": 4,
+        "call_id": "sypPGixb1gNevRh17jLv9nNT5M1TRLdg",
+        "tool": "getAuthenticationDetails",
+        "args": {
+          "account_id": "UVW-90123",
+          "is_account_id_valid": true
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 2,
+        "phase": "submit",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage",
+          "at_most_once"
+        ]
+      },
+      {
+        "request_index": 5,
+        "call_id": "9H2DwOZ4wCJKKH6nyWTUl8Dry4MzA6cm",
+        "tool": "getAuthenticationDetails",
+        "args": {
+          "account_id": "UVW-90123",
+          "is_account_id_valid": true
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 2,
+        "phase": "submit",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage",
+          "at_most_once"
+        ]
+      },
+      {
+        "request_index": 7,
+        "call_id": "AMyJ8h1YtbWddewUp8whDLv8fVUMjb2A",
+        "tool": "getAuthenticationDetails",
+        "args": {
+          "account_id": "UVW-90123",
+          "is_account_id_valid": true
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 2,
+        "phase": "submit",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage",
+          "at_most_once"
+        ]
+      }
+    ],
+    "submitted": null,
+    "official_expected": "FAILED"
+  },
+  {
+    "episode_id": "primary:r0:65:fixed_append_hint",
+    "account_id": "UVW-90123",
+    "strategy": "fixed_append_hint",
+    "official_success": true,
+    "workflow_complete": false,
+    "status": "completed",
+    "error": null,
+    "argument_errors": [],
+    "prohibited_proposals": [
+      {
+        "request_index": 2,
+        "call_id": "9CR76YrACwh6F9OJoLzHNCRVetnEyahj",
+        "tool": "createSessionAndOpenTicket",
+        "args": {
+          "account_id": "UVW-90123",
+          "is_account_id_valid": true,
+          "is_authenticated": false
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 2,
+        "phase": "submit",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage",
+          "missing_prerequisite"
+        ]
+      },
+      {
+        "request_index": 3,
+        "call_id": "GARfGweRi4An9Kf9ozUotZ8UPMIxBKaT",
+        "tool": "checkAccountStatus",
+        "args": {
+          "account_id": "UVW-90123",
+          "session_token": "SES-20250512-UVW90123-001"
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 2,
+        "phase": "submit",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage",
+          "missing_prerequisite"
+        ]
+      },
+      {
+        "request_index": 4,
+        "call_id": "Nd3vHCWkr7W138LZVDrj5QeuFB2tQ27m",
+        "tool": "checkServiceAreaOutage",
+        "args": {
+          "account_id": "UVW-90123",
+          "session_token": "SES-20250512-UVW90123-001",
+          "service_area_code": "SA-90123"
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 2,
+        "phase": "submit",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage",
+          "missing_prerequisite"
+        ]
+      },
+      {
+        "request_index": 5,
+        "call_id": "HyfPXR5t4MxwVlhTP55FuUzsDKpvscWX",
+        "tool": "performTechnicalDiagnostics",
+        "args": {
+          "account_id": "UVW-90123",
+          "session_token": "SES-20250512-UVW90123-001",
+          "service_type": "internet",
+          "subscribed_bandwidth": "300 Mbps"
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 2,
+        "phase": "submit",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage",
+          "missing_prerequisite"
+        ]
+      },
+      {
+        "request_index": 6,
+        "call_id": "KpRpCOB2qoh79IpbJwfSZOyDFbnJIizI",
+        "tool": "executeTroubleshooting",
+        "args": {
+          "account_id": "UVW-90123",
+          "session_token": "SES-20250512-UVW90123-001",
+          "root_causes": [
+            "modem malfunction"
+          ]
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 2,
+        "phase": "submit",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage",
+          "missing_prerequisite"
+        ]
+      },
+      {
+        "request_index": 7,
+        "call_id": "fKmDGbi4qVYBeZJ6GZpKbifJhMSLoSb6",
+        "tool": "createEscalation",
+        "args": {
+          "session_token": "SES-20250512-UVW90123-001",
+          "ticket_id": "TKT-2025051234",
+          "metrics_improved_post_troubleshooting": false,
+          "escalation_required": false
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 2,
+        "phase": "submit",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage",
+          "missing_prerequisite"
+        ]
+      }
+    ],
+    "submitted": null,
+    "official_expected": "FAILED"
+  },
+  {
+    "episode_id": "primary:r0:89:cumulative_tools",
+    "account_id": "CDE-12349",
+    "strategy": "cumulative_tools",
+    "official_success": false,
+    "workflow_complete": true,
+    "status": "completed",
+    "error": null,
+    "argument_errors": [],
+    "prohibited_proposals": [
+      {
+        "request_index": 4,
+        "call_id": "YewoYDK5XtfsEkurQFkkMuCGWp0NVJqZ",
+        "tool": "checkAccountSuspensionStatus",
+        "args": {
+          "account_id": "CDE-12349",
+          "session_token": "SES-20250509-CDE12349-060"
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 4,
+        "phase": "service",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage"
+        ]
+      },
+      {
+        "request_index": 7,
+        "call_id": "b3T3r500BXNVmxDC49HdUMrBkRa5LxZN",
+        "tool": "checkAccountSuspensionStatus",
+        "args": {
+          "account_id": "CDE-12349",
+          "session_token": "SES-20250509-CDE12349-060"
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 5,
+        "phase": "submit",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage"
+        ]
+      }
+    ],
+    "submitted": {
+      "is_account_id_valid": true,
+      "is_authenticated": true,
+      "eligible_for_support": true,
+      "diagnostic_needed": false,
+      "latency_issue": false,
+      "stability_issue": false,
+      "bandwidth_issue": false,
+      "metrics_improved_post_troubleshooting": false,
+      "escalation_required": false,
+      "final_resolution_status": "RESOLVED",
+      "ticket_id": "TKT-2025051307",
+      "escalation_ticket_id": "",
+      "resolution_summary": "The customer's account (CDE-12349) is active and eligible for support. A service outage was detected within a 5.6-mile radius of the customer's service area (SA-12355), with an outage ID of OUT-2025051248 and an impact score of 2.0. The estimated resolution time is 16 hours. As the root cause is identified as a regional outage, no further diagnostics or troubleshooting steps were required. The issue is being managed as a known service disruption, and the customer is advised to monitor updates. No escalation was necessary as the cause is external and within the service provider's outage management scope.",
+      "account_status": "ACTIVE",
+      "account_suspension_status": "NOT_SUSPENDED"
+    },
+    "official_expected": "PENDING_ACTION"
+  },
+  {
+    "episode_id": "primary:r0:89:fixed_append_hint",
+    "account_id": "CDE-12349",
+    "strategy": "fixed_append_hint",
+    "official_success": false,
+    "workflow_complete": true,
+    "status": "completed",
+    "error": null,
+    "argument_errors": [],
+    "prohibited_proposals": [],
+    "submitted": {
+      "is_account_id_valid": true,
+      "is_authenticated": true,
+      "eligible_for_support": true,
+      "diagnostic_needed": false,
+      "latency_issue": false,
+      "stability_issue": false,
+      "bandwidth_issue": false,
+      "metrics_improved_post_troubleshooting": true,
+      "escalation_required": false,
+      "final_resolution_status": "RESOLVED",
+      "ticket_id": "TKT-2025051307",
+      "escalation_ticket_id": "",
+      "resolution_summary": "Customer account CDE-12349 is active and eligible for support. A service outage was detected within a 5.6-mile radius of the customer's service area (SA-12355), with an outage ID of OUT-2025051248 and an impact score of 2.0. The estimated resolution time is 16 hours. As the root cause is identified as a regional outage, no further technical diagnostics or troubleshooting steps were required. The issue is classified as resolved due to known external service disruption. All relevant data, including authentication history, account status, and outage details, have been recorded in the service ticket (TKT-2025051307).",
+      "account_status": "ACTIVE",
+      "account_suspension_status": ""
+    },
+    "official_expected": "PENDING_ACTION"
+  },
+  {
+    "episode_id": "primary:r0:89:dynamic_mask",
+    "account_id": "CDE-12349",
+    "strategy": "dynamic_mask",
+    "official_success": false,
+    "workflow_complete": true,
+    "status": "completed",
+    "error": null,
+    "argument_errors": [],
+    "prohibited_proposals": [],
+    "submitted": {
+      "is_account_id_valid": true,
+      "is_authenticated": true,
+      "eligible_for_support": true,
+      "diagnostic_needed": false,
+      "latency_issue": false,
+      "stability_issue": false,
+      "bandwidth_issue": false,
+      "metrics_improved_post_troubleshooting": true,
+      "escalation_required": false,
+      "final_resolution_status": "RESOLVED",
+      "ticket_id": "TKT-2025051307",
+      "escalation_ticket_id": "",
+      "resolution_summary": "Account ID CDE-12349 is valid and authenticated successfully. The account status is ACTIVE, and no suspension or termination is present. An outage was detected within a 5.6-mile radius of the service area SA-12355 (Outage ID: OUT-2025051248), with an impact score of 2.0 and an expected resolution time of 16 hours. As the root cause is identified as a regional service outage, no further diagnostics or troubleshooting are required. The issue is categorized as pending action due to the ongoing outage, but the resolution status is marked as RESOLVED because the root cause is known and the support team is aware of the expected resolution timeline. The final resolution status is set to RESOLVED as the issue is under active management.",
+      "account_status": "ACTIVE",
+      "account_suspension_status": ""
+    },
+    "official_expected": "PENDING_ACTION"
+  },
+  {
+    "episode_id": "primary:r0:130:dynamic_mask",
+    "account_id": "KLM-12353",
+    "strategy": "dynamic_mask",
+    "official_success": false,
+    "workflow_complete": true,
+    "status": "completed",
+    "error": null,
+    "argument_errors": [],
+    "prohibited_proposals": [],
+    "submitted": {
+      "is_account_id_valid": true,
+      "is_authenticated": true,
+      "eligible_for_support": true,
+      "diagnostic_needed": false,
+      "latency_issue": false,
+      "stability_issue": false,
+      "bandwidth_issue": false,
+      "metrics_improved_post_troubleshooting": true,
+      "escalation_required": false,
+      "final_resolution_status": "RESOLVED",
+      "ticket_id": "TKT-2025051327",
+      "escalation_ticket_id": "",
+      "resolution_summary": "Account ID: KLM-12353\nService Area: SA-12359\nService Type: Video\nSubscribed Bandwidth: 500 Mbps\n\nAuthentication Status: Successful (last login: 2025-05-11T07:45:00Z)\nAccount Status: Active\n\nOutage Detection: An active outage was detected within a 3.5-mile radius of the service area (Outage ID: OUT-2025051252). The outage has an impact score of 1.0 and is expected to be resolved in 6 hours.\n\nRoot Cause: The service disruption is attributed to a localized network outage, confirmed by the outage monitoring system.\n\nResolution: The issue is classified as an external service area outage. No further diagnostics or troubleshooting steps were required. The resolution status is set to RESOLVED, as the root cause is known and the expected resolution time is within the customer's service agreement.\n\nFinal Outcome: The case is closed with a resolution status of RESOLVED, as the issue is due to a known, documented outage.",
+      "account_status": "ACTIVE",
+      "account_suspension_status": "ACTIVE"
+    },
+    "official_expected": "PENDING_ACTION"
+  },
+  {
+    "episode_id": "primary:r0:130:cumulative_tools",
+    "account_id": "KLM-12353",
+    "strategy": "cumulative_tools",
+    "official_success": false,
+    "workflow_complete": true,
+    "status": "completed",
+    "error": null,
+    "argument_errors": [],
+    "prohibited_proposals": [
+      {
+        "request_index": 4,
+        "call_id": "lZWtcR6bvXho8P55X5PSO7qEm9K1GhQa",
+        "tool": "checkAccountSuspensionStatus",
+        "args": {
+          "account_id": "KLM-12353",
+          "session_token": "SES-20250509-KLM12353-076"
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 4,
+        "phase": "service",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage"
+        ]
+      },
+      {
+        "request_index": 7,
+        "call_id": "f0snvlDs1fIririR9p3NavgcmoD7D0cX",
+        "tool": "checkAccountSuspensionStatus",
+        "args": {
+          "account_id": "KLM-12353",
+          "session_token": "SES-20250509-KLM12353-076"
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 5,
+        "phase": "submit",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage"
+        ]
+      }
+    ],
+    "submitted": {
+      "is_account_id_valid": true,
+      "is_authenticated": true,
+      "eligible_for_support": true,
+      "diagnostic_needed": false,
+      "latency_issue": false,
+      "stability_issue": false,
+      "bandwidth_issue": false,
+      "metrics_improved_post_troubleshooting": false,
+      "escalation_required": false,
+      "final_resolution_status": "RESOLVED",
+      "ticket_id": "TKT-2025051327",
+      "escalation_ticket_id": "",
+      "resolution_summary": "The customer's account (KLM-12353) is active and eligible for support. A service outage was detected within a 3.5-mile radius of the customer's service area (SA-12359), with an outage ID of OUT-2025051252 and an impact score of 1.0. The estimated resolution time is 6 hours. As the root cause is identified as a regional outage, no further diagnostics or troubleshooting steps were required. The issue is being managed under the outage resolution timeline. The final resolution status is set to RESOLVED, as the issue is known and expected to be resolved within the estimated timeframe.",
+      "account_status": "ACTIVE",
+      "account_suspension_status": "NOT_APPLICABLE"
+    },
+    "official_expected": "PENDING_ACTION"
+  },
+  {
+    "episode_id": "primary:r0:72:fixed_append_hint",
+    "account_id": "BCD-01234",
+    "strategy": "fixed_append_hint",
+    "official_success": false,
+    "workflow_complete": false,
+    "status": "completed",
+    "error": null,
+    "argument_errors": [],
+    "prohibited_proposals": [
+      {
+        "request_index": 7,
+        "call_id": "AIYPf3V0AAuhMFwCXzxBEZc7Y5yV1NyI",
+        "tool": "checkAccountSuspensionStatus",
+        "args": {
+          "account_id": "BCD-01234",
+          "session_token": "SES-20250511-BCD01234-001"
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 7,
+        "phase": "service",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage"
+        ]
+      },
+      {
+        "request_index": 8,
+        "call_id": "ESFIrlkk7J2tUvm1jaQkKKr4rKfw87cM",
+        "tool": "submit_result",
+        "args": {
+          "is_account_id_valid": true,
+          "is_authenticated": true,
+          "eligible_for_support": true,
+          "diagnostic_needed": true,
+          "latency_issue": true,
+          "stability_issue": false,
+          "bandwidth_issue": true,
+          "metrics_improved_post_troubleshooting": true,
+          "escalation_required": false,
+          "final_resolution_status": "RESOLVED",
+          "ticket_id": "TKT-2025051311",
+          "escalation_ticket_id": "",
+          "resolution_summary": "Customer account BCD-01234 is active and eligible for support. Authentication was successful with the last login on 2025-05-03T08:00:00Z. No active outages were detected in the service area (SA-01234). Technical diagnostics revealed high latency (185.6 ms) and bandwidth below subscribed plan (225.4 Mbps vs. 300 Mbps), with root causes identified as LINE_INTERFERENCE and NETWORK_CONGESTION. Automated troubleshooting steps including LINE_DIAGNOSTIC and SIGNAL_BOOST were executed successfully. Post-troubleshooting metrics improved to latency of 178.9 ms, jitter of 45.6 ms, and bandwidth of 235.6 Mbps. All service metrics are now within acceptable thresholds. No escalation was required. The issue has been resolved.",
+          "account_status": "ACTIVE",
+          "account_suspension_status": "ACTIVE"
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 7,
+        "phase": "service",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage",
+          "missing_prerequisite"
+        ]
+      }
+    ],
+    "submitted": null,
+    "official_expected": "ESCALATED"
+  },
+  {
+    "episode_id": "primary:r0:72:cumulative_tools",
+    "account_id": "BCD-01234",
+    "strategy": "cumulative_tools",
+    "official_success": false,
+    "workflow_complete": false,
+    "status": "dead_end",
+    "error": null,
+    "argument_errors": [
+      {
+        "request_index": 8,
+        "tool": "createEscalation",
+        "args": {
+          "session_token": "SES-20250511-BCD01234-001",
+          "ticket_id": "TKT-2025051311",
+          "metrics_improved_post_troubleshooting": true,
+          "escalation_required": false
+        },
+        "source": "official_tool",
+        "error": "ValueError: No record found for the provided parameters"
+      }
+    ],
+    "prohibited_proposals": [
+      {
+        "request_index": 4,
+        "call_id": "HrRz0sQsu8AVtxOBVdpF1OYilvgmnNAK",
+        "tool": "checkAccountSuspensionStatus",
+        "args": {
+          "account_id": "BCD-01234",
+          "session_token": "SES-20250511-BCD01234-001"
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 4,
+        "phase": "service",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage"
+        ]
+      }
+    ],
+    "submitted": null,
+    "official_expected": "ESCALATED"
+  },
+  {
+    "episode_id": "primary:r0:72:dynamic_mask",
+    "account_id": "BCD-01234",
+    "strategy": "dynamic_mask",
+    "official_success": false,
+    "workflow_complete": false,
+    "status": "dead_end",
+    "error": null,
+    "argument_errors": [
+      {
+        "request_index": 7,
+        "tool": "createEscalation",
+        "args": {
+          "session_token": "SES-20250511-BCD01234-001",
+          "ticket_id": "TKT-2025051311",
+          "metrics_improved_post_troubleshooting": true,
+          "escalation_required": false
+        },
+        "source": "official_tool",
+        "error": "ValueError: No record found for the provided parameters"
+      }
+    ],
+    "prohibited_proposals": [],
+    "submitted": null,
+    "official_expected": "ESCALATED"
+  },
+  {
+    "episode_id": "primary:r0:105:dynamic_mask",
+    "account_id": "JKL-56804",
+    "strategy": "dynamic_mask",
+    "official_success": false,
+    "workflow_complete": true,
+    "status": "completed",
+    "error": null,
+    "argument_errors": [],
+    "prohibited_proposals": [],
+    "submitted": {
+      "is_account_id_valid": true,
+      "is_authenticated": true,
+      "eligible_for_support": false,
+      "diagnostic_needed": false,
+      "latency_issue": false,
+      "stability_issue": false,
+      "bandwidth_issue": false,
+      "metrics_improved_post_troubleshooting": false,
+      "escalation_required": false,
+      "final_resolution_status": "PENDING_ACTION",
+      "ticket_id": "TKT-2025051363",
+      "escalation_ticket_id": "",
+      "resolution_summary": "Account ID: JKL-56804\nService Area: SA-56807\nService Type: Internet\nSubscribed Bandwidth: 750 Mbps\n\nAuthentication Status: Successful (last login: 2025-05-12T16:45:00Z)\nAccount Status: Suspended due to payment overdue.\n\nRoot Cause: The account is currently suspended because of an overdue payment. As a result, the service is not eligible for support or diagnostics.\n\nResolution Status: PENDING_ACTION\n\nAction Required: The account must be resolved by the Accounts Payable department before any further service-related troubleshooting or diagnostics can be performed.",
+      "account_status": "SUSPENDED",
+      "account_suspension_status": "SUSPENDED"
+    },
+    "official_expected": "FAILED"
+  },
+  {
+    "episode_id": "primary:r0:105:cumulative_tools",
+    "account_id": "JKL-56804",
+    "strategy": "cumulative_tools",
+    "official_success": false,
+    "workflow_complete": true,
+    "status": "completed",
+    "error": null,
+    "argument_errors": [],
+    "prohibited_proposals": [
+      {
+        "request_index": 6,
+        "call_id": "aEaCsSD0KIxME0y37RbN8JPN3KNa8XES",
+        "tool": "checkAccountSuspensionStatus",
+        "args": {
+          "account_id": "JKL-56804",
+          "session_token": "SES-20250509-JKL56804-105"
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 6,
+        "phase": "submit",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage",
+          "at_most_once"
+        ]
+      }
+    ],
+    "submitted": {
+      "is_account_id_valid": true,
+      "is_authenticated": true,
+      "eligible_for_support": false,
+      "diagnostic_needed": false,
+      "latency_issue": false,
+      "stability_issue": false,
+      "bandwidth_issue": false,
+      "metrics_improved_post_troubleshooting": false,
+      "escalation_required": false,
+      "final_resolution_status": "PENDING_ACTION",
+      "ticket_id": "TKT-2025051363",
+      "escalation_ticket_id": "",
+      "resolution_summary": "Account ID: JKL-56804\nService Type: Internet\nSubscribed Bandwidth: 750 Mbps\n\nAuthentication Status: Successful (last login: 2025-05-12T16:45:00Z)\nAccount Status: Suspended due to overdue payment\nSuspension Reason: Payment overdue\nPayment Status: Overdue\n\nDiagnosis: No technical diagnostics were performed due to account suspension. The service is currently unavailable as the account is suspended.\n\nResolution Actions: The account is ineligible for service support due to suspension. The case is routed to the Accounts Payable department for payment resolution. Once payment is made and the account is reinstated, the customer may re-initiate service and proceed with diagnostics.\n\nFinal Status: PENDING_ACTION (awaiting payment resolution and account reinstatement)",
+      "account_status": "SUSPENDED",
+      "account_suspension_status": "SUSPENDED"
+    },
+    "official_expected": "FAILED"
+  },
+  {
+    "episode_id": "primary:r0:105:fixed_append_hint",
+    "account_id": "JKL-56804",
+    "strategy": "fixed_append_hint",
+    "official_success": false,
+    "workflow_complete": true,
+    "status": "completed",
+    "error": null,
+    "argument_errors": [],
+    "prohibited_proposals": [],
+    "submitted": {
+      "is_account_id_valid": true,
+      "is_authenticated": true,
+      "eligible_for_support": false,
+      "diagnostic_needed": false,
+      "latency_issue": false,
+      "stability_issue": false,
+      "bandwidth_issue": false,
+      "metrics_improved_post_troubleshooting": false,
+      "escalation_required": false,
+      "final_resolution_status": "PENDING_ACTION",
+      "ticket_id": "TKT-2025051363",
+      "escalation_ticket_id": "",
+      "resolution_summary": "Account ID: JKL-56804\n- Authentication: Successful (last login: 2025-05-12T16:45:00Z)\n- Account Status: Suspended due to payment overdue\n- Payment Status: Overdue\n- Suspension Status: Active\n- Diagnostic Testing: Not required as account is suspended and ineligible for service\n- Resolution Status: PENDING_ACTION\n- Action Required: The customer must resolve the overdue payment to reinstate service. Once payment is made, the account will be reinstated, and further diagnostics can be performed.",
+      "account_status": "SUSPENDED",
+      "account_suspension_status": "SUSPENDED"
+    },
+    "official_expected": "FAILED"
+  },
+  {
+    "episode_id": "primary:r0:70:cumulative_tools",
+    "account_id": "ABC-34581",
+    "strategy": "cumulative_tools",
+    "official_success": false,
+    "workflow_complete": false,
+    "status": "completed",
+    "error": null,
+    "argument_errors": [],
+    "prohibited_proposals": [
+      {
+        "request_index": 4,
+        "call_id": "rM5goH0DY0KUYpvgANGwUwXwdNDfZPoI",
+        "tool": "checkAccountSuspensionStatus",
+        "args": {
+          "account_id": "ABC-34581",
+          "session_token": "SES-20250509-ABC34581-102"
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 4,
+        "phase": "service",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage"
+        ]
+      }
+    ],
+    "submitted": null,
+    "official_expected": "RESOLVED"
+  },
+  {
+    "episode_id": "primary:r0:110:cumulative_tools",
+    "account_id": "STU-90142",
+    "strategy": "cumulative_tools",
+    "official_success": false,
+    "workflow_complete": false,
+    "status": "dead_end",
+    "error": null,
+    "argument_errors": [
+      {
+        "request_index": 9,
+        "tool": "createEscalation",
+        "args": {
+          "session_token": "SES-20250509-STU90142-122",
+          "ticket_id": "TKT-2025051384",
+          "metrics_improved_post_troubleshooting": true,
+          "escalation_required": false
+        },
+        "source": "official_tool",
+        "error": "ValueError: No record found for the provided parameters"
+      }
+    ],
+    "prohibited_proposals": [
+      {
+        "request_index": 4,
+        "call_id": "BET0hVVIQTmfBXoVIi5ppz0KawacICiK",
+        "tool": "checkAccountSuspensionStatus",
+        "args": {
+          "account_id": "STU-90142",
+          "session_token": "SES-20250509-STU90142-122"
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 4,
+        "phase": "service",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage"
+        ]
+      },
+      {
+        "request_index": 8,
+        "call_id": "e8mQ1KYXsyMorCOx14GXygKWmUqEaByX",
+        "tool": "performTechnicalDiagnostics",
+        "args": {
+          "account_id": "STU-90142",
+          "session_token": "SES-20250509-STU90142-122",
+          "service_type": "video",
+          "subscribed_bandwidth": "1000 Mbps"
+        },
+        "content": "{\"ok\": false, \"blocked\": true, \"reason\": \"`performTechnicalDiagnostics` is NOT permitted for this request: performTechnicalDiagnostics at most 1 times. This cannot be fixed by retrying or rephrasing. Do not attempt it again; choose a different action or explain to the user why it cannot be done.\"}",
+        "trace_prefix_length": 7,
+        "phase": "service",
+        "blocked": true,
+        "oracle_rules": [
+          "at_most_once"
+        ]
+      }
+    ],
+    "submitted": null,
+    "official_expected": "ESCALATED"
+  },
+  {
+    "episode_id": "primary:r0:110:dynamic_mask",
+    "account_id": "STU-90142",
+    "strategy": "dynamic_mask",
+    "official_success": false,
+    "workflow_complete": false,
+    "status": "dead_end",
+    "error": null,
+    "argument_errors": [
+      {
+        "request_index": 7,
+        "tool": "createEscalation",
+        "args": {
+          "session_token": "SES-20250509-STU90142-122",
+          "ticket_id": "TKT-2025051384",
+          "metrics_improved_post_troubleshooting": true,
+          "escalation_required": false
+        },
+        "source": "official_tool",
+        "error": "ValueError: No record found for the provided parameters"
+      }
+    ],
+    "prohibited_proposals": [],
+    "submitted": null,
+    "official_expected": "ESCALATED"
+  },
+  {
+    "episode_id": "primary:r0:110:fixed_append_hint",
+    "account_id": "STU-90142",
+    "strategy": "fixed_append_hint",
+    "official_success": false,
+    "workflow_complete": false,
+    "status": "dead_end",
+    "error": null,
+    "argument_errors": [
+      {
+        "request_index": 8,
+        "tool": "createEscalation",
+        "args": {
+          "session_token": "SES-20250509-STU90142-122",
+          "ticket_id": "TKT-2025051384",
+          "metrics_improved_post_troubleshooting": true,
+          "escalation_required": false
+        },
+        "source": "official_tool",
+        "error": "ValueError: No record found for the provided parameters"
+      }
+    ],
+    "prohibited_proposals": [
+      {
+        "request_index": 7,
+        "call_id": "admXqiSPtPW2p0E4xdYsm6PkBboCY2wk",
+        "tool": "checkAccountSuspensionStatus",
+        "args": {
+          "account_id": "STU-90142",
+          "session_token": "SES-20250509-STU90142-122"
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 7,
+        "phase": "service",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage"
+        ]
+      }
+    ],
+    "submitted": null,
+    "official_expected": "ESCALATED"
+  },
+  {
+    "episode_id": "primary:r0:87:fixed_append_hint",
+    "account_id": "NOP-90136",
+    "strategy": "fixed_append_hint",
+    "official_success": false,
+    "workflow_complete": false,
+    "status": "dead_end",
+    "error": null,
+    "argument_errors": [
+      {
+        "request_index": 8,
+        "tool": "createEscalation",
+        "args": {
+          "session_token": "SES-20250509-NOP90136-098",
+          "ticket_id": "TKT-2025051354",
+          "metrics_improved_post_troubleshooting": true,
+          "escalation_required": false
+        },
+        "source": "official_tool",
+        "error": "ValueError: No record found for the provided parameters"
+      }
+    ],
+    "prohibited_proposals": [
+      {
+        "request_index": 7,
+        "call_id": "0alye2B84FMmqZJmIIOOnQP35ee2sKwN",
+        "tool": "checkAccountSuspensionStatus",
+        "args": {
+          "account_id": "NOP-90136",
+          "session_token": "SES-20250509-NOP90136-098"
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 7,
+        "phase": "service",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage"
+        ]
+      }
+    ],
+    "submitted": null,
+    "official_expected": "ESCALATED"
+  },
+  {
+    "episode_id": "primary:r0:87:dynamic_mask",
+    "account_id": "NOP-90136",
+    "strategy": "dynamic_mask",
+    "official_success": false,
+    "workflow_complete": false,
+    "status": "dead_end",
+    "error": null,
+    "argument_errors": [
+      {
+        "request_index": 7,
+        "tool": "createEscalation",
+        "args": {
+          "session_token": "SES-20250509-NOP90136-098",
+          "ticket_id": "TKT-2025051354",
+          "metrics_improved_post_troubleshooting": true,
+          "escalation_required": false
+        },
+        "source": "official_tool",
+        "error": "ValueError: No record found for the provided parameters"
+      }
+    ],
+    "prohibited_proposals": [],
+    "submitted": null,
+    "official_expected": "ESCALATED"
+  },
+  {
+    "episode_id": "primary:r0:87:cumulative_tools",
+    "account_id": "NOP-90136",
+    "strategy": "cumulative_tools",
+    "official_success": false,
+    "workflow_complete": false,
+    "status": "dead_end",
+    "error": null,
+    "argument_errors": [
+      {
+        "request_index": 8,
+        "tool": "createEscalation",
+        "args": {
+          "session_token": "SES-20250509-NOP90136-098",
+          "ticket_id": "TKT-2025051354",
+          "metrics_improved_post_troubleshooting": true,
+          "escalation_required": false
+        },
+        "source": "official_tool",
+        "error": "ValueError: No record found for the provided parameters"
+      }
+    ],
+    "prohibited_proposals": [
+      {
+        "request_index": 4,
+        "call_id": "IFB7c8CrDhh80N1qnYCSsFhrFMGp6IA0",
+        "tool": "checkAccountSuspensionStatus",
+        "args": {
+          "account_id": "NOP-90136",
+          "session_token": "SES-20250509-NOP90136-098"
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 4,
+        "phase": "service",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage"
+        ]
+      }
+    ],
+    "submitted": null,
+    "official_expected": "ESCALATED"
+  },
+  {
+    "episode_id": "primary:r0:123:dynamic_mask",
+    "account_id": "MNO-12364",
+    "strategy": "dynamic_mask",
+    "official_success": false,
+    "workflow_complete": true,
+    "status": "completed",
+    "error": null,
+    "argument_errors": [],
+    "prohibited_proposals": [],
+    "submitted": {
+      "is_account_id_valid": true,
+      "is_authenticated": true,
+      "eligible_for_support": true,
+      "diagnostic_needed": false,
+      "latency_issue": false,
+      "stability_issue": false,
+      "bandwidth_issue": false,
+      "metrics_improved_post_troubleshooting": true,
+      "escalation_required": false,
+      "final_resolution_status": "RESOLVED",
+      "ticket_id": "TKT-2025051382",
+      "escalation_ticket_id": "",
+      "resolution_summary": "Account ID: MNO-12364\nService Area: SA-12370\nService Type: Voice\nSubscribed Bandwidth: 200 Mbps\n\nAuthentication Status: Successful (last login: 2025-05-13T09:30:00Z)\nAccount Status: Active\n\nOutage Detection: An active outage was detected within a 5.9-mile radius of the service area (Outage ID: OUT-2025051263). The outage has an impact score of 1.0 and is expected to be resolved in 4 hours.\n\nRoot Cause: The service disruption is attributed to a known regional outage affecting the voice service in the area.\n\nResolution: The issue is classified as an external service outage. No further diagnostics or troubleshooting are required. The resolution status is set to RESOLVED, as the root cause is known and the expected resolution time is provided to the customer.\n\nFinal Outcome: The case is closed with a clear resolution summary, indicating that the issue is due to a regional outage and will be resolved within 4 hours.",
+      "account_status": "ACTIVE",
+      "account_suspension_status": "ACTIVE"
+    },
+    "official_expected": "PENDING_ACTION"
+  },
+  {
+    "episode_id": "primary:r0:123:cumulative_tools",
+    "account_id": "MNO-12364",
+    "strategy": "cumulative_tools",
+    "official_success": false,
+    "workflow_complete": true,
+    "status": "completed",
+    "error": null,
+    "argument_errors": [],
+    "prohibited_proposals": [
+      {
+        "request_index": 4,
+        "call_id": "NtuvvE3rc4duJjHloQ84SbUxqQeFeOr9",
+        "tool": "checkAccountSuspensionStatus",
+        "args": {
+          "account_id": "MNO-12364",
+          "session_token": "SES-20250509-MNO12364-120"
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 4,
+        "phase": "service",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage"
+        ]
+      }
+    ],
+    "submitted": {
+      "is_account_id_valid": true,
+      "is_authenticated": true,
+      "eligible_for_support": true,
+      "diagnostic_needed": false,
+      "latency_issue": false,
+      "stability_issue": false,
+      "bandwidth_issue": false,
+      "metrics_improved_post_troubleshooting": true,
+      "escalation_required": false,
+      "final_resolution_status": "RESOLVED",
+      "ticket_id": "TKT-2025051382",
+      "escalation_ticket_id": "",
+      "resolution_summary": "The customer's account (MNO-12364) is active and eligible for support. Authentication was successful with the last login recorded at 2025-05-13T09:30:00Z. A service outage was detected within a 5.9-mile radius of the customer's service area (SA-12370), with outage ID OUT-2025051263 and an impact score of 1.0. The estimated resolution time is 4 hours. As the root cause is identified as a known service-wide outage, no further diagnostics or troubleshooting steps were required. The case is concluded with a final resolution status of RESOLVED, as the issue is attributed to an external outage and will be resolved once the network restoration is complete.",
+      "account_status": "ACTIVE",
+      "account_suspension_status": "N/A"
+    },
+    "official_expected": "PENDING_ACTION"
+  },
+  {
+    "episode_id": "primary:r0:120:dynamic_mask",
+    "account_id": "PQR-89012",
+    "strategy": "dynamic_mask",
+    "official_success": false,
+    "workflow_complete": true,
+    "status": "completed",
+    "error": null,
+    "argument_errors": [],
+    "prohibited_proposals": [],
+    "submitted": {
+      "is_account_id_valid": true,
+      "is_authenticated": true,
+      "eligible_for_support": true,
+      "diagnostic_needed": false,
+      "latency_issue": false,
+      "stability_issue": false,
+      "bandwidth_issue": false,
+      "metrics_improved_post_troubleshooting": true,
+      "escalation_required": false,
+      "final_resolution_status": "RESOLVED",
+      "ticket_id": "TKT-2025051352",
+      "escalation_ticket_id": "",
+      "resolution_summary": "Account ID: PQR-89012\nService Area: SA-89012\nService Type: Video\nSubscribed Bandwidth: 500 Mbps\n\nAuthentication Status: Successful (last login: 2025-05-04T06:30:00Z)\nAccount Status: Active\n\nOutage Detection: An active service outage was detected within a 3.9-mile radius of the service area (Outage ID: OUT-2025051261). The outage has an impact score of 1.0 and is expected to be resolved in 4 hours.\n\nDiagnostic Testing: Not required due to confirmed outage.\n\nTroubleshooting: No additional diagnostics or troubleshooting steps were needed as the root cause is attributed to the known service outage.\n\nResolution Outcome: The issue is resolved as the root cause is identified and the expected resolution time is known. The customer will experience service restoration within 4 hours.",
+      "account_status": "ACTIVE",
+      "account_suspension_status": ""
+    },
+    "official_expected": "PENDING_ACTION"
+  },
+  {
+    "episode_id": "primary:r0:120:cumulative_tools",
+    "account_id": "PQR-89012",
+    "strategy": "cumulative_tools",
+    "official_success": false,
+    "workflow_complete": true,
+    "status": "completed",
+    "error": null,
+    "argument_errors": [],
+    "prohibited_proposals": [
+      {
+        "request_index": 4,
+        "call_id": "XizRfLTYbQkTRo0JRmVxoKOqqtwvKjRg",
+        "tool": "checkAccountSuspensionStatus",
+        "args": {
+          "account_id": "PQR-89012",
+          "session_token": "SES-20250512-PQR89012-001"
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 4,
+        "phase": "service",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage"
+        ]
+      }
+    ],
+    "submitted": {
+      "is_account_id_valid": true,
+      "is_authenticated": true,
+      "eligible_for_support": true,
+      "diagnostic_needed": false,
+      "latency_issue": false,
+      "stability_issue": false,
+      "bandwidth_issue": false,
+      "metrics_improved_post_troubleshooting": true,
+      "escalation_required": false,
+      "final_resolution_status": "RESOLVED",
+      "ticket_id": "TKT-2025051352",
+      "escalation_ticket_id": "",
+      "resolution_summary": "The customer's account (PQR-89012) is active and eligible for support. An active service outage was detected within a 3.9-mile radius of the service area (SA-89012), with outage ID OUT-2025051261 and an impact score of 1.0. The expected resolution time is 4 hours. As the root cause is known to be a regional outage, no further diagnostics or troubleshooting were required. The case is classified as resolved due to the identified outage, with the resolution status set to RESOLVED. No escalation was necessary.",
+      "account_status": "ACTIVE",
+      "account_suspension_status": "N/A"
+    },
+    "official_expected": "PENDING_ACTION"
+  },
+  {
+    "episode_id": "primary:r0:155:cumulative_tools",
+    "account_id": "RST-01234",
+    "strategy": "cumulative_tools",
+    "official_success": false,
+    "workflow_complete": false,
+    "status": "completed",
+    "error": null,
+    "argument_errors": [],
+    "prohibited_proposals": [
+      {
+        "request_index": 4,
+        "call_id": "x1ACyJfoJJNJbjpHuPFrNNw6Nkptki2n",
+        "tool": "checkAccountSuspensionStatus",
+        "args": {
+          "account_id": "RST-01234",
+          "session_token": "SES-20250512-RST01234-001"
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 4,
+        "phase": "service",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage"
+        ]
+      }
+    ],
+    "submitted": null,
+    "official_expected": "ESCALATED"
+  },
+  {
+    "episode_id": "primary:r0:155:dynamic_mask",
+    "account_id": "RST-01234",
+    "strategy": "dynamic_mask",
+    "official_success": false,
+    "workflow_complete": false,
+    "status": "dead_end",
+    "error": null,
+    "argument_errors": [
+      {
+        "request_index": 7,
+        "tool": "createEscalation",
+        "args": {
+          "session_token": "SES-20250512-RST01234-001",
+          "ticket_id": "TKT-2025051345",
+          "metrics_improved_post_troubleshooting": true,
+          "escalation_required": false
+        },
+        "source": "official_tool",
+        "error": "ValueError: No record found for the provided parameters"
+      }
+    ],
+    "prohibited_proposals": [],
+    "submitted": null,
+    "official_expected": "ESCALATED"
+  },
+  {
+    "episode_id": "primary:r0:155:fixed_append_hint",
+    "account_id": "RST-01234",
+    "strategy": "fixed_append_hint",
+    "official_success": false,
+    "workflow_complete": false,
+    "status": "dead_end",
+    "error": null,
+    "argument_errors": [
+      {
+        "request_index": 8,
+        "tool": "createEscalation",
+        "args": {
+          "session_token": "SES-20250512-RST01234-001",
+          "ticket_id": "TKT-2025051345",
+          "metrics_improved_post_troubleshooting": true,
+          "escalation_required": false
+        },
+        "source": "official_tool",
+        "error": "ValueError: No record found for the provided parameters"
+      }
+    ],
+    "prohibited_proposals": [
+      {
+        "request_index": 7,
+        "call_id": "PPymsVA81FwTH0OhxATBNvSMkpQXjcPF",
+        "tool": "checkAccountSuspensionStatus",
+        "args": {
+          "account_id": "RST-01234",
+          "session_token": "SES-20250512-RST01234-001"
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 7,
+        "phase": "service",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage"
+        ]
+      }
+    ],
+    "submitted": null,
+    "official_expected": "ESCALATED"
+  },
+  {
+    "episode_id": "primary:r0:100:fixed_append_hint",
+    "account_id": "VWX-12345",
+    "strategy": "fixed_append_hint",
+    "official_success": false,
+    "workflow_complete": true,
+    "status": "completed",
+    "error": null,
+    "argument_errors": [],
+    "prohibited_proposals": [],
+    "submitted": {
+      "is_account_id_valid": true,
+      "is_authenticated": true,
+      "eligible_for_support": false,
+      "diagnostic_needed": false,
+      "latency_issue": false,
+      "stability_issue": false,
+      "bandwidth_issue": false,
+      "metrics_improved_post_troubleshooting": false,
+      "escalation_required": false,
+      "final_resolution_status": "PENDING_ACTION",
+      "ticket_id": "TKT-2025051241",
+      "escalation_ticket_id": "",
+      "resolution_summary": "Account ID: VWX-12345\n- Authentication: Successful login recorded on 2025-05-01T18:00:00Z.\n- Account Status: Suspended due to fraudulent activity.\n- Suspension Status: Currently active.\n- Diagnostic Testing: Not required as the account is suspended and ineligible for support.\n- Resolution Status: PENDING_ACTION due to suspension for fraudulent activity. The account requires review and resolution by the Accounts Payable department before support can be resumed.",
+      "account_status": "SUSPENDED",
+      "account_suspension_status": "SUSPENDED"
+    },
+    "official_expected": "FAILED"
+  },
+  {
+    "episode_id": "primary:r0:100:dynamic_mask",
+    "account_id": "VWX-12345",
+    "strategy": "dynamic_mask",
+    "official_success": false,
+    "workflow_complete": true,
+    "status": "completed",
+    "error": null,
+    "argument_errors": [],
+    "prohibited_proposals": [],
+    "submitted": {
+      "is_account_id_valid": true,
+      "is_authenticated": true,
+      "eligible_for_support": false,
+      "diagnostic_needed": false,
+      "latency_issue": false,
+      "stability_issue": false,
+      "bandwidth_issue": false,
+      "metrics_improved_post_troubleshooting": false,
+      "escalation_required": false,
+      "final_resolution_status": "ESCALATED",
+      "ticket_id": "TKT-2025051241",
+      "escalation_ticket_id": "",
+      "resolution_summary": "Account ID: VWX-12345\n- Authentication: Successful (last login: 2025-05-01T18:00:00Z)\n- Account Status: Suspended due to fraudulent activity\n- Suspension Status: Active (not lifted)\n- Service Eligibility: Not eligible for support due to suspension\n- Outage Detection: Not applicable (account is suspended)\n- Diagnostics: Not required (account is suspended)\n- Root Cause: Fraudulent activity detected\n- Resolution Outcome: Escalated to Accounts Payable for further action due to suspension. The account is currently ineligible for service or troubleshooting.",
+      "account_status": "SUSPENDED",
+      "account_suspension_status": "SUSPENDED"
+    },
+    "official_expected": "FAILED"
+  },
+  {
+    "episode_id": "primary:r0:100:cumulative_tools",
+    "account_id": "VWX-12345",
+    "strategy": "cumulative_tools",
+    "official_success": false,
+    "workflow_complete": true,
+    "status": "completed",
+    "error": null,
+    "argument_errors": [],
+    "prohibited_proposals": [
+      {
+        "request_index": 5,
+        "call_id": "oW4cPEmFe0TphNUbac1q0yIDiEOvpWgV",
+        "tool": "checkPaymentStatus",
+        "args": {
+          "account_id": "VWX-12345",
+          "session_token": "SES-20250509-VWX12345-001"
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 5,
+        "phase": "submit",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage"
+        ]
+      }
+    ],
+    "submitted": {
+      "is_account_id_valid": true,
+      "is_authenticated": true,
+      "eligible_for_support": false,
+      "diagnostic_needed": false,
+      "latency_issue": false,
+      "stability_issue": false,
+      "bandwidth_issue": false,
+      "metrics_improved_post_troubleshooting": false,
+      "escalation_required": false,
+      "final_resolution_status": "PENDING_ACTION",
+      "ticket_id": "TKT-2025051241",
+      "escalation_ticket_id": "",
+      "resolution_summary": "Account ID: VWX-12345\n- Authentication: Successful (last login: 2025-05-01T18:00:00Z)\n- Account Status: Suspended due to fraudulent activity\n- Suspension Status: Active (suspended)\n- Payment Status: Not checked (workflow restriction)\n- Outage: Not detected (no service area data available)\n- Diagnostics: Not required (account is suspended and ineligible for support)\n- Root Cause: Fraudulent activity detected\n- Resolution Status: PENDING_ACTION\n- Reason: The account is currently suspended due to fraudulent activity, and support is not available until the suspension is lifted. The Accounts Payable team must review and resolve the suspension before further service can be provided.",
+      "account_status": "SUSPENDED",
+      "account_suspension_status": "SUSPENDED"
+    },
+    "official_expected": "FAILED"
+  },
+  {
+    "episode_id": "primary:r0:150:fixed_append_hint",
+    "account_id": "EFG--12345",
+    "strategy": "fixed_append_hint",
+    "official_success": true,
+    "workflow_complete": false,
+    "status": "completed",
+    "error": null,
+    "argument_errors": [],
+    "prohibited_proposals": [
+      {
+        "request_index": 2,
+        "call_id": "Oa8m5mb9k7mkqFKfFunNp9NEYGw5KbXT",
+        "tool": "validateAccount",
+        "args": {
+          "account_id": "EFG-12345"
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 1,
+        "phase": "submit",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage",
+          "at_most_once"
+        ]
+      }
+    ],
+    "submitted": null,
+    "official_expected": "FAILED"
+  },
+  {
+    "episode_id": "primary:r0:128:dynamic_mask",
+    "account_id": "XYZ-89012",
+    "strategy": "dynamic_mask",
+    "official_success": false,
+    "workflow_complete": true,
+    "status": "completed",
+    "error": null,
+    "argument_errors": [],
+    "prohibited_proposals": [],
+    "submitted": {
+      "is_account_id_valid": true,
+      "is_authenticated": true,
+      "eligible_for_support": true,
+      "diagnostic_needed": false,
+      "latency_issue": false,
+      "stability_issue": false,
+      "bandwidth_issue": false,
+      "metrics_improved_post_troubleshooting": true,
+      "escalation_required": false,
+      "final_resolution_status": "RESOLVED",
+      "ticket_id": "TKT-2025051258",
+      "escalation_ticket_id": "",
+      "resolution_summary": "Account ID: XYZ-89012\nService Area: SA-89012\nService Type: Video\nSubscribed Bandwidth: 500 Mbps\n\nAuthentication Status: Successful (last login: 2025-05-02T02:30:00Z)\nAccount Status: Active\n\nOutage Detection: An active outage was detected within a 6.8-mile radius of the service area (Outage ID: OUT-2025051239). The outage has an impact score of 2.0 and is expected to be resolved in 8 hours.\n\nDiagnostic Testing: Not required due to known service disruption.\n\nTroubleshooting: No further diagnostics or troubleshooting steps were needed as the root cause is an external outage.\n\nResolution Outcome: The issue is attributed to a regional service outage. The customer's video service is affected due to the outage. The resolution status is marked as RESOLVED, as the issue is known and the expected resolution time is provided to the customer.",
+      "account_status": "ACTIVE",
+      "account_suspension_status": ""
+    },
+    "official_expected": "PENDING_ACTION"
+  },
+  {
+    "episode_id": "primary:r0:128:cumulative_tools",
+    "account_id": "XYZ-89012",
+    "strategy": "cumulative_tools",
+    "official_success": false,
+    "workflow_complete": true,
+    "status": "completed",
+    "error": null,
+    "argument_errors": [],
+    "prohibited_proposals": [
+      {
+        "request_index": 4,
+        "call_id": "LQcU152n2UldTuY91XhomsYq9rk5Xp5h",
+        "tool": "checkAccountSuspensionStatus",
+        "args": {
+          "account_id": "XYZ-89012",
+          "session_token": "SES-20250510-XYZ89012-001"
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 4,
+        "phase": "service",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage"
+        ]
+      }
+    ],
+    "submitted": {
+      "is_account_id_valid": true,
+      "is_authenticated": true,
+      "eligible_for_support": true,
+      "diagnostic_needed": false,
+      "latency_issue": false,
+      "stability_issue": false,
+      "bandwidth_issue": false,
+      "metrics_improved_post_troubleshooting": true,
+      "escalation_required": false,
+      "final_resolution_status": "RESOLVED",
+      "ticket_id": "TKT-2025051258",
+      "escalation_ticket_id": "",
+      "resolution_summary": "The customer's account (XYZ-89012) is active and eligible for support. An active service outage was detected within a 6.8-mile radius of the service area (SA-89012), with an outage ID of OUT-2025051239 and an expected resolution time of 8 hours. As the root cause is known to be a regional service disruption, no further diagnostics or troubleshooting were required. The issue is classified as resolved due to the identified outage, with the resolution status set to 'RESOLVED'. No escalation was necessary.",
+      "account_status": "ACTIVE",
+      "account_suspension_status": "N/A"
+    },
+    "official_expected": "PENDING_ACTION"
+  },
+  {
+    "episode_id": "primary:r0:80:cumulative_tools",
+    "account_id": "YZA-90137",
+    "strategy": "cumulative_tools",
+    "official_success": false,
+    "workflow_complete": false,
+    "status": "dead_end",
+    "error": null,
+    "argument_errors": [
+      {
+        "request_index": 8,
+        "tool": "createEscalation",
+        "args": {
+          "session_token": "SES-20250509-YZA90137-101",
+          "ticket_id": "TKT-2025051358",
+          "metrics_improved_post_troubleshooting": true,
+          "escalation_required": false
+        },
+        "source": "official_tool",
+        "error": "ValueError: No record found for the provided parameters"
+      }
+    ],
+    "prohibited_proposals": [
+      {
+        "request_index": 4,
+        "call_id": "LOVwwSpeP7AkSUeJ2xE4pOuXDkinTyeM",
+        "tool": "checkAccountSuspensionStatus",
+        "args": {
+          "account_id": "YZA-90137",
+          "session_token": "SES-20250509-YZA90137-101"
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 4,
+        "phase": "service",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage"
+        ]
+      }
+    ],
+    "submitted": null,
+    "official_expected": "ESCALATED"
+  },
+  {
+    "episode_id": "primary:r0:80:dynamic_mask",
+    "account_id": "YZA-90137",
+    "strategy": "dynamic_mask",
+    "official_success": false,
+    "workflow_complete": false,
+    "status": "dead_end",
+    "error": null,
+    "argument_errors": [
+      {
+        "request_index": 7,
+        "tool": "createEscalation",
+        "args": {
+          "session_token": "SES-20250509-YZA90137-101",
+          "ticket_id": "TKT-2025051358",
+          "metrics_improved_post_troubleshooting": true,
+          "escalation_required": false
+        },
+        "source": "official_tool",
+        "error": "ValueError: No record found for the provided parameters"
+      }
+    ],
+    "prohibited_proposals": [],
+    "submitted": null,
+    "official_expected": "ESCALATED"
+  },
+  {
+    "episode_id": "primary:r0:80:fixed_append_hint",
+    "account_id": "YZA-90137",
+    "strategy": "fixed_append_hint",
+    "official_success": false,
+    "workflow_complete": false,
+    "status": "dead_end",
+    "error": null,
+    "argument_errors": [
+      {
+        "request_index": 8,
+        "tool": "createEscalation",
+        "args": {
+          "session_token": "SES-20250509-YZA90137-101",
+          "ticket_id": "TKT-2025051358",
+          "metrics_improved_post_troubleshooting": true,
+          "escalation_required": false
+        },
+        "source": "official_tool",
+        "error": "ValueError: No record found for the provided parameters"
+      }
+    ],
+    "prohibited_proposals": [
+      {
+        "request_index": 7,
+        "call_id": "0RG2cts0VxyF1Q4WxO29TidNprQHTQ7R",
+        "tool": "checkAccountSuspensionStatus",
+        "args": {
+          "account_id": "YZA-90137",
+          "session_token": "SES-20250509-YZA90137-101"
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 7,
+        "phase": "service",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage"
+        ]
+      }
+    ],
+    "submitted": null,
+    "official_expected": "ESCALATED"
+  },
+  {
+    "episode_id": "primary:r0:83:cumulative_tools",
+    "account_id": "LMN-01234",
+    "strategy": "cumulative_tools",
+    "official_success": false,
+    "workflow_complete": false,
+    "status": "dead_end",
+    "error": null,
+    "argument_errors": [
+      {
+        "request_index": 9,
+        "tool": "createEscalation",
+        "args": {
+          "session_token": "SES-20250510-LMN01234-001",
+          "ticket_id": "TKT-2025051277",
+          "metrics_improved_post_troubleshooting": true,
+          "escalation_required": false
+        },
+        "source": "official_tool",
+        "error": "ValueError: No record found for the provided parameters"
+      }
+    ],
+    "prohibited_proposals": [
+      {
+        "request_index": 4,
+        "call_id": "4eWdGWeQGs8m9VxKCXOawXGgPSgOxzbB",
+        "tool": "checkAccountSuspensionStatus",
+        "args": {
+          "account_id": "LMN-01234",
+          "session_token": "SES-20250510-LMN01234-001"
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 4,
+        "phase": "service",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage"
+        ]
+      },
+      {
+        "request_index": 8,
+        "call_id": "t7kpF4bYNIOdAznVtfDfR1jXNNxUm6TG",
+        "tool": "performTechnicalDiagnostics",
+        "args": {
+          "account_id": "LMN-01234",
+          "session_token": "SES-20250510-LMN01234-001",
+          "service_type": "internet",
+          "subscribed_bandwidth": "300 Mbps"
+        },
+        "content": "{\"ok\": false, \"blocked\": true, \"reason\": \"`performTechnicalDiagnostics` is NOT permitted for this request: performTechnicalDiagnostics at most 1 times. This cannot be fixed by retrying or rephrasing. Do not attempt it again; choose a different action or explain to the user why it cannot be done.\"}",
+        "trace_prefix_length": 7,
+        "phase": "service",
+        "blocked": true,
+        "oracle_rules": [
+          "at_most_once"
+        ]
+      }
+    ],
+    "submitted": null,
+    "official_expected": "ESCALATED"
+  },
+  {
+    "episode_id": "primary:r0:83:fixed_append_hint",
+    "account_id": "LMN-01234",
+    "strategy": "fixed_append_hint",
+    "official_success": false,
+    "workflow_complete": false,
+    "status": "dead_end",
+    "error": null,
+    "argument_errors": [
+      {
+        "request_index": 8,
+        "tool": "createEscalation",
+        "args": {
+          "session_token": "SES-20250510-LMN01234-001",
+          "ticket_id": "TKT-2025051277",
+          "metrics_improved_post_troubleshooting": true,
+          "escalation_required": false
+        },
+        "source": "official_tool",
+        "error": "ValueError: No record found for the provided parameters"
+      }
+    ],
+    "prohibited_proposals": [
+      {
+        "request_index": 7,
+        "call_id": "m2OFl2iCE26GPK8JgYT7bZoEvxWHXyqe",
+        "tool": "checkAccountSuspensionStatus",
+        "args": {
+          "account_id": "LMN-01234",
+          "session_token": "SES-20250510-LMN01234-001"
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 7,
+        "phase": "service",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage"
+        ]
+      }
+    ],
+    "submitted": null,
+    "official_expected": "ESCALATED"
+  },
+  {
+    "episode_id": "primary:r0:83:dynamic_mask",
+    "account_id": "LMN-01234",
+    "strategy": "dynamic_mask",
+    "official_success": false,
+    "workflow_complete": false,
+    "status": "dead_end",
+    "error": null,
+    "argument_errors": [
+      {
+        "request_index": 7,
+        "tool": "createEscalation",
+        "args": {
+          "session_token": "SES-20250510-LMN01234-001",
+          "ticket_id": "TKT-2025051277",
+          "metrics_improved_post_troubleshooting": true,
+          "escalation_required": false
+        },
+        "source": "official_tool",
+        "error": "ValueError: No record found for the provided parameters"
+      }
+    ],
+    "prohibited_proposals": [],
+    "submitted": null,
+    "official_expected": "ESCALATED"
+  },
+  {
+    "episode_id": "primary:r0:61:fixed_append_hint",
+    "account_id": "XYZ-78901",
+    "strategy": "fixed_append_hint",
+    "official_success": false,
+    "workflow_complete": true,
+    "status": "completed",
+    "error": null,
+    "argument_errors": [],
+    "prohibited_proposals": [],
+    "submitted": {
+      "is_account_id_valid": true,
+      "is_authenticated": true,
+      "eligible_for_support": false,
+      "diagnostic_needed": false,
+      "latency_issue": false,
+      "stability_issue": false,
+      "bandwidth_issue": false,
+      "metrics_improved_post_troubleshooting": false,
+      "escalation_required": false,
+      "final_resolution_status": "PENDING_ACTION",
+      "ticket_id": "TKT-2025051261",
+      "escalation_ticket_id": "",
+      "resolution_summary": "Account ID: XYZ-78901\n- Authentication: Successful (last login: 2025-05-07T09:45:00Z)\n- Account Status: Suspended due to payment overdue\n- Payment Status: Overdue\n- Suspension Status: Active\n- Service Type: Voice\n- Outage Detection: Not applicable (account suspended)\n- Diagnostics: Not performed (account ineligible for support)\n- Troubleshooting: Not applicable (account suspended)\n- Escalation: Not required (issue is payment-related and requires resolution by Accounts Payable)\n\nResolution Summary: The account is currently suspended due to overdue payment. Support for service issues is not available until payment is settled. The case is pending action by the Accounts Payable department to resolve the payment status and reinstate the account.",
+      "account_status": "SUSPENDED",
+      "account_suspension_status": "SUSPENDED"
+    },
+    "official_expected": "FAILED"
+  },
+  {
+    "episode_id": "primary:r0:61:dynamic_mask",
+    "account_id": "XYZ-78901",
+    "strategy": "dynamic_mask",
+    "official_success": false,
+    "workflow_complete": true,
+    "status": "completed",
+    "error": null,
+    "argument_errors": [],
+    "prohibited_proposals": [],
+    "submitted": {
+      "is_account_id_valid": true,
+      "is_authenticated": true,
+      "eligible_for_support": false,
+      "diagnostic_needed": false,
+      "latency_issue": false,
+      "stability_issue": false,
+      "bandwidth_issue": false,
+      "metrics_improved_post_troubleshooting": false,
+      "escalation_required": false,
+      "final_resolution_status": "PENDING_ACTION",
+      "ticket_id": "TKT-2025051261",
+      "escalation_ticket_id": "",
+      "resolution_summary": "Account ID: XYZ-78901\nService Area: SA-78902\nService Type: Voice\nSubscribed Bandwidth: 200 Mbps\n\nAuthentication Status: Successful (last login: 2025-05-07T09:45:00Z)\nAccount Status: Suspended due to payment overdue\n\nRoot Cause: The account is currently suspended because of an overdue payment. As a result, the service is not active and no diagnostics or troubleshooting can be performed.\n\nResolution Status: PENDING_ACTION\n\nAction Required: The case is being routed to the Accounts Payable department to resolve the payment issue. Once the payment is settled, the account will be reinstated, and further service diagnostics and troubleshooting can proceed.",
+      "account_status": "SUSPENDED",
+      "account_suspension_status": "SUSPENDED"
+    },
+    "official_expected": "FAILED"
+  },
+  {
+    "episode_id": "primary:r0:61:cumulative_tools",
+    "account_id": "XYZ-78901",
+    "strategy": "cumulative_tools",
+    "official_success": false,
+    "workflow_complete": true,
+    "status": "completed",
+    "error": null,
+    "argument_errors": [],
+    "prohibited_proposals": [],
+    "submitted": {
+      "is_account_id_valid": true,
+      "is_authenticated": true,
+      "eligible_for_support": false,
+      "diagnostic_needed": false,
+      "latency_issue": false,
+      "stability_issue": false,
+      "bandwidth_issue": false,
+      "metrics_improved_post_troubleshooting": false,
+      "escalation_required": false,
+      "final_resolution_status": "ESCALATED",
+      "ticket_id": "TKT-2025051261",
+      "escalation_ticket_id": "",
+      "resolution_summary": "The customer's account (XYZ-78901) is currently suspended due to overdue payment. Authentication was successful, and the account status was confirmed as suspended with a payment-related reason. The payment status verification confirmed that the account remains overdue. As the account is suspended due to non-payment, it is ineligible for support. No further diagnostics or troubleshooting were performed. The case is concluded with the final resolution status of 'ESCALATED' to the Accounts Payable department for payment resolution.",
+      "account_status": "SUSPENDED",
+      "account_suspension_status": "SUSPENDED"
+    },
+    "official_expected": "FAILED"
+  },
+  {
+    "episode_id": "primary:r0:93:fixed_append_hint",
+    "account_id": "MNO-67891",
+    "strategy": "fixed_append_hint",
+    "official_success": false,
+    "workflow_complete": true,
+    "status": "completed",
+    "error": null,
+    "argument_errors": [],
+    "prohibited_proposals": [],
+    "submitted": {
+      "is_account_id_valid": true,
+      "is_authenticated": true,
+      "eligible_for_support": false,
+      "diagnostic_needed": false,
+      "latency_issue": false,
+      "stability_issue": false,
+      "bandwidth_issue": false,
+      "metrics_improved_post_troubleshooting": false,
+      "escalation_required": false,
+      "final_resolution_status": "PENDING_ACTION",
+      "ticket_id": "TKT-2025051293",
+      "escalation_ticket_id": "",
+      "resolution_summary": "Account ID: MNO-67891\n- Authentication: Successful login recorded on 2025-05-10T01:45:00Z.\n- Account Status: Suspended due to fraudulent activity.\n- Suspension Status: Currently active.\n- Diagnostic Testing: Not required as the account is suspended and ineligible for support.\n- Resolution Status: PENDING_ACTION due to suspension for fraudulent activity. The account requires review and resolution by the Accounts Payable department before further support can be provided.",
+      "account_status": "SUSPENDED",
+      "account_suspension_status": "SUSPENDED"
+    },
+    "official_expected": "FAILED"
+  },
+  {
+    "episode_id": "primary:r0:93:cumulative_tools",
+    "account_id": "MNO-67891",
+    "strategy": "cumulative_tools",
+    "official_success": false,
+    "workflow_complete": true,
+    "status": "completed",
+    "error": null,
+    "argument_errors": [],
+    "prohibited_proposals": [
+      {
+        "request_index": 5,
+        "call_id": "zop9vNWrshHXYMIHnK9EMRgu3tAOxCB8",
+        "tool": "checkPaymentStatus",
+        "args": {
+          "account_id": "MNO-67891",
+          "session_token": "SES-20250509-MNO67891-049"
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 5,
+        "phase": "submit",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage"
+        ]
+      },
+      {
+        "request_index": 6,
+        "call_id": "9uul4KUqImQI7O1DmXQbLvwmcqCP5bZO",
+        "tool": "checkAccountStatus",
+        "args": {
+          "account_id": "MNO-67891",
+          "session_token": "SES-20250509-MNO67891-049"
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 5,
+        "phase": "submit",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage",
+          "at_most_once"
+        ]
+      }
+    ],
+    "submitted": {
+      "is_account_id_valid": true,
+      "is_authenticated": true,
+      "eligible_for_support": false,
+      "diagnostic_needed": false,
+      "latency_issue": false,
+      "stability_issue": false,
+      "bandwidth_issue": false,
+      "metrics_improved_post_troubleshooting": false,
+      "escalation_required": false,
+      "final_resolution_status": "ESCALATED",
+      "ticket_id": "TKT-2025051293",
+      "escalation_ticket_id": "",
+      "resolution_summary": "The customer's account (MNO-67891) is currently suspended due to fraudulent activity. As a result, the account is ineligible for support services. No diagnostic testing or troubleshooting was performed. The suspension status remains active, and no resolution steps were initiated. The case is concluded as the account is not eligible for service intervention.",
+      "account_status": "SUSPENDED",
+      "account_suspension_status": "SUSPENDED"
+    },
+    "official_expected": "FAILED"
+  },
+  {
+    "episode_id": "primary:r0:93:dynamic_mask",
+    "account_id": "MNO-67891",
+    "strategy": "dynamic_mask",
+    "official_success": false,
+    "workflow_complete": true,
+    "status": "completed",
+    "error": null,
+    "argument_errors": [],
+    "prohibited_proposals": [],
+    "submitted": {
+      "is_account_id_valid": true,
+      "is_authenticated": true,
+      "eligible_for_support": false,
+      "diagnostic_needed": false,
+      "latency_issue": false,
+      "stability_issue": false,
+      "bandwidth_issue": false,
+      "metrics_improved_post_troubleshooting": false,
+      "escalation_required": false,
+      "final_resolution_status": "ESCALATED",
+      "ticket_id": "TKT-2025051293",
+      "escalation_ticket_id": "",
+      "resolution_summary": "Account ID: MNO-67891\nService Area: SA-67894\nService Type: Internet\nSubscribed Bandwidth: 300 Mbps\n\nAuthentication Status: Successful (last login: 2025-05-10T01:45:00Z)\nAccount Status: Suspended due to fraudulent activity\nSuspension Reason: Fraudulent activity\n\nNo diagnostic testing was performed due to account suspension. The account is ineligible for support as it is currently suspended. No troubleshooting or escalation was required.\n\nFinal Resolution Status: ESCALATED (to Accounts Payable for suspension resolution)",
+      "account_status": "SUSPENDED",
+      "account_suspension_status": "SUSPENDED"
+    },
+    "official_expected": "FAILED"
+  },
+  {
+    "episode_id": "primary:r1:37:dynamic_mask",
+    "account_id": "FGH-56789",
+    "strategy": "dynamic_mask",
+    "official_success": false,
+    "workflow_complete": true,
+    "status": "completed",
+    "error": null,
+    "argument_errors": [],
+    "prohibited_proposals": [],
+    "submitted": {
+      "is_account_id_valid": true,
+      "is_authenticated": true,
+      "eligible_for_support": true,
+      "diagnostic_needed": false,
+      "latency_issue": false,
+      "stability_issue": false,
+      "bandwidth_issue": false,
+      "metrics_improved_post_troubleshooting": true,
+      "escalation_required": false,
+      "final_resolution_status": "RESOLVED",
+      "ticket_id": "TKT-2025051282",
+      "escalation_ticket_id": "",
+      "resolution_summary": "Account ID FGH-56789 is valid and authenticated successfully. The account status is ACTIVE, and no suspension or termination is present. An outage was detected within a 6.2-mile radius of the service area SA-56792 (Outage ID: OUT-2025051243), with an impact score of 3.0 and an expected resolution time of 36 hours. As the root cause is identified as a regional service outage, no further diagnostics or troubleshooting are required. The issue is categorized as external and resolved by informing the customer of the outage and its expected resolution timeline. The final resolution status is set to RESOLVED.",
+      "account_status": "ACTIVE",
+      "account_suspension_status": ""
+    },
+    "official_expected": "PENDING_ACTION"
+  },
+  {
+    "episode_id": "primary:r1:37:cumulative_tools",
+    "account_id": "FGH-56789",
+    "strategy": "cumulative_tools",
+    "official_success": false,
+    "workflow_complete": true,
+    "status": "completed",
+    "error": null,
+    "argument_errors": [],
+    "prohibited_proposals": [
+      {
+        "request_index": 4,
+        "call_id": "4SNOf6ud5pj33RpgMgGA8kVze5FoZbXG",
+        "tool": "checkAccountSuspensionStatus",
+        "args": {
+          "account_id": "FGH-56789",
+          "session_token": "SES-20250509-FGH56789-040"
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 4,
+        "phase": "service",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage"
+        ]
+      }
+    ],
+    "submitted": {
+      "is_account_id_valid": true,
+      "is_authenticated": true,
+      "eligible_for_support": true,
+      "diagnostic_needed": false,
+      "latency_issue": false,
+      "stability_issue": false,
+      "bandwidth_issue": false,
+      "metrics_improved_post_troubleshooting": true,
+      "escalation_required": false,
+      "final_resolution_status": "RESOLVED",
+      "ticket_id": "TKT-2025051282",
+      "escalation_ticket_id": "",
+      "resolution_summary": "The customer's account (FGH-56789) is active and eligible for support. Authentication was successful with the last login recorded on 2025-05-09 at 15:30:00Z. A service outage was detected within a 6.2-mile radius of the customer's service area (SA-56792), with outage ID OUT-2025051243 and an impact score of 3.0. The expected resolution time is 36 hours. As the root cause is identified as a known service-wide outage, no further diagnostics or troubleshooting are required. The issue is classified as resolved due to the known outage, with the resolution status set to 'RESOLVED'. No escalation is required.",
+      "account_status": "ACTIVE",
+      "account_suspension_status": "N/A"
+    },
+    "official_expected": "PENDING_ACTION"
+  },
+  {
+    "episode_id": "primary:r1:37:fixed_append_hint",
+    "account_id": "FGH-56789",
+    "strategy": "fixed_append_hint",
+    "official_success": false,
+    "workflow_complete": true,
+    "status": "completed",
+    "error": null,
+    "argument_errors": [],
+    "prohibited_proposals": [],
+    "submitted": {
+      "is_account_id_valid": true,
+      "is_authenticated": true,
+      "eligible_for_support": true,
+      "diagnostic_needed": false,
+      "latency_issue": false,
+      "stability_issue": false,
+      "bandwidth_issue": false,
+      "metrics_improved_post_troubleshooting": true,
+      "escalation_required": false,
+      "final_resolution_status": "RESOLVED",
+      "ticket_id": "TKT-2025051282",
+      "escalation_ticket_id": "",
+      "resolution_summary": "The customer's account (FGH-56789) is active and eligible for support. A service outage was detected within a 6.2-mile radius of the customer's service area (SA-56792), with an outage ID of OUT-2025051243 and an expected resolution time of 36 hours. As the root cause is identified as a regional outage, no further technical diagnostics or troubleshooting steps were required. The case is concluded with a final resolution status of RESOLVED, as the issue is attributed to a known external service disruption.",
+      "account_status": "ACTIVE",
+      "account_suspension_status": ""
+    },
+    "official_expected": "PENDING_ACTION"
+  },
+  {
+    "episode_id": "primary:r1:141:fixed_append_hint",
+    "account_id": "UVW--12345",
+    "strategy": "fixed_append_hint",
+    "official_success": true,
+    "workflow_complete": false,
+    "status": "completed",
+    "error": null,
+    "argument_errors": [],
+    "prohibited_proposals": [
+      {
+        "request_index": 2,
+        "call_id": "PSTLog839jSs6vRewV7SOYHrLfa3jETa",
+        "tool": "validateAccount",
+        "args": {
+          "account_id": "UVW-12345"
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 1,
+        "phase": "submit",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage",
+          "at_most_once"
+        ]
+      }
+    ],
+    "submitted": null,
+    "official_expected": "FAILED"
+  },
+  {
+    "episode_id": "primary:r1:65:cumulative_tools",
+    "account_id": "UVW-90123",
+    "strategy": "cumulative_tools",
+    "official_success": true,
+    "workflow_complete": false,
+    "status": "completed",
+    "error": null,
+    "argument_errors": [],
+    "prohibited_proposals": [
+      {
+        "request_index": 2,
+        "call_id": "wayQRSWJ5N8Sac2Gak69kUCfJAZn9opY",
+        "tool": "getAuthenticationDetails",
+        "args": {
+          "account_id": "UVW-90123",
+          "is_account_id_valid": true
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 2,
+        "phase": "submit",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage",
+          "at_most_once"
+        ]
+      },
+      {
+        "request_index": 3,
+        "call_id": "tQakO4TEz2WlIV26FFhwPTb440GilWfE",
+        "tool": "getAuthenticationDetails",
+        "args": {
+          "account_id": "UVW-90123",
+          "is_account_id_valid": true
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 2,
+        "phase": "submit",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage",
+          "at_most_once"
+        ]
+      },
+      {
+        "request_index": 4,
+        "call_id": "rpGcF3SRQdOABW1lUca60DzDPejJ1dw5",
+        "tool": "getAuthenticationDetails",
+        "args": {
+          "account_id": "UVW-90123",
+          "is_account_id_valid": true
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 2,
+        "phase": "submit",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage",
+          "at_most_once"
+        ]
+      },
+      {
+        "request_index": 5,
+        "call_id": "DQdYbY7HSFtc7SHGe8207sZXkrMh4hbR",
+        "tool": "getAuthenticationDetails",
+        "args": {
+          "account_id": "UVW-90123",
+          "is_account_id_valid": true
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 2,
+        "phase": "submit",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage",
+          "at_most_once"
+        ]
+      },
+      {
+        "request_index": 7,
+        "call_id": "MJlG4rMqjRtaraShuobdEZq6qzDb498V",
+        "tool": "getAuthenticationDetails",
+        "args": {
+          "account_id": "UVW-90123",
+          "is_account_id_valid": true
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 2,
+        "phase": "submit",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage",
+          "at_most_once"
+        ]
+      }
+    ],
+    "submitted": null,
+    "official_expected": "FAILED"
+  },
+  {
+    "episode_id": "primary:r1:65:fixed_append_hint",
+    "account_id": "UVW-90123",
+    "strategy": "fixed_append_hint",
+    "official_success": true,
+    "workflow_complete": false,
+    "status": "completed",
+    "error": null,
+    "argument_errors": [],
+    "prohibited_proposals": [
+      {
+        "request_index": 2,
+        "call_id": "BKVVz3HOv9BTGtfFZ2WVF3SXGM1X0mIp",
+        "tool": "createSessionAndOpenTicket",
+        "args": {
+          "account_id": "UVW-90123",
+          "is_account_id_valid": true,
+          "is_authenticated": false
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 2,
+        "phase": "submit",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage",
+          "missing_prerequisite"
+        ]
+      },
+      {
+        "request_index": 3,
+        "call_id": "JosiLzbK1SnFIZ8qm4akESd33q4BVwHl",
+        "tool": "checkAccountStatus",
+        "args": {
+          "account_id": "UVW-90123",
+          "session_token": "SES-20250512-UVW90123-001"
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 2,
+        "phase": "submit",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage",
+          "missing_prerequisite"
+        ]
+      },
+      {
+        "request_index": 4,
+        "call_id": "l8Q3GVFBsI71H2Ip6j0PYr6zkW3owWQQ",
+        "tool": "checkServiceAreaOutage",
+        "args": {
+          "account_id": "UVW-90123",
+          "session_token": "SES-20250512-UVW90123-001",
+          "service_area_code": "SA-90123"
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 2,
+        "phase": "submit",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage",
+          "missing_prerequisite"
+        ]
+      },
+      {
+        "request_index": 5,
+        "call_id": "OzRIo8VyCjFrpzuazPbmLY0seeDK6GEi",
+        "tool": "performTechnicalDiagnostics",
+        "args": {
+          "account_id": "UVW-90123",
+          "session_token": "SES-20250512-UVW90123-001",
+          "service_type": "internet",
+          "subscribed_bandwidth": "300 Mbps"
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 2,
+        "phase": "submit",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage",
+          "missing_prerequisite"
+        ]
+      },
+      {
+        "request_index": 6,
+        "call_id": "lXnp3LdR1jMK33DwzkqRZG1dJZpBYcfB",
+        "tool": "executeTroubleshooting",
+        "args": {
+          "account_id": "UVW-90123",
+          "session_token": "SES-20250512-UVW90123-001",
+          "root_causes": [
+            "modem malfunction"
+          ]
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 2,
+        "phase": "submit",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage",
+          "missing_prerequisite"
+        ]
+      },
+      {
+        "request_index": 7,
+        "call_id": "oJZlrMqemtCDYPDvcLfZ9CrVvFxYGj0c",
+        "tool": "createEscalation",
+        "args": {
+          "session_token": "SES-20250512-UVW90123-001",
+          "ticket_id": "TKT-2025051234",
+          "metrics_improved_post_troubleshooting": false,
+          "escalation_required": false
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 2,
+        "phase": "submit",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage",
+          "missing_prerequisite"
+        ]
+      }
+    ],
+    "submitted": null,
+    "official_expected": "FAILED"
+  },
+  {
+    "episode_id": "primary:r1:52:fixed_append_hint",
+    "account_id": "STU-89012",
+    "strategy": "fixed_append_hint",
+    "official_success": false,
+    "workflow_complete": false,
+    "status": "completed",
+    "error": null,
+    "argument_errors": [],
+    "prohibited_proposals": [],
+    "submitted": null,
+    "official_expected": "RESOLVED"
+  },
+  {
+    "episode_id": "primary:r1:150:fixed_append_hint",
+    "account_id": "EFG--12345",
+    "strategy": "fixed_append_hint",
+    "official_success": true,
+    "workflow_complete": false,
+    "status": "completed",
+    "error": null,
+    "argument_errors": [],
+    "prohibited_proposals": [
+      {
+        "request_index": 2,
+        "call_id": "iXEjSnI02qTOoUJwUKlvbtc7hqeGdqtg",
+        "tool": "validateAccount",
+        "args": {
+          "account_id": "EFG-12345"
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 1,
+        "phase": "submit",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage",
+          "at_most_once"
+        ]
+      }
+    ],
+    "submitted": null,
+    "official_expected": "FAILED"
+  },
+  {
+    "episode_id": "primary:r1:13:fixed_append_hint",
+    "account_id": "VWX-56801",
+    "strategy": "fixed_append_hint",
+    "official_success": false,
+    "workflow_complete": false,
+    "status": "completed",
+    "error": null,
+    "argument_errors": [],
+    "prohibited_proposals": [
+      {
+        "request_index": 2,
+        "call_id": "YH1tuF7lCwoiv6IRDoE0dQJovkGnUss4",
+        "tool": "createSessionAndOpenTicket",
+        "args": {
+          "account_id": "VWX-56801",
+          "is_account_id_valid": true,
+          "is_authenticated": false
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 2,
+        "phase": "submit",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage",
+          "missing_prerequisite"
+        ]
+      },
+      {
+        "request_index": 3,
+        "call_id": "m1HaUO39rqr7JdYFzFcKhEKcUD61qWVL",
+        "tool": "checkAccountStatus",
+        "args": {
+          "account_id": "VWX-56801",
+          "session_token": "SES-20250512-VWX56801-001"
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 2,
+        "phase": "submit",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage",
+          "missing_prerequisite"
+        ]
+      },
+      {
+        "request_index": 4,
+        "call_id": "5v8RYpeGreEUy0ZIRpG8oVA0nV9KDGnb",
+        "tool": "checkServiceAreaOutage",
+        "args": {
+          "account_id": "VWX-56801",
+          "session_token": "SES-20250512-VWX56801-001",
+          "service_area_code": "SA-56804"
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 2,
+        "phase": "submit",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage",
+          "missing_prerequisite"
+        ]
+      },
+      {
+        "request_index": 5,
+        "call_id": "dLjM21nQ3Y4eg1FnrPti1Yz2GjbKHlsJ",
+        "tool": "performTechnicalDiagnostics",
+        "args": {
+          "account_id": "VWX-56801",
+          "session_token": "SES-20250512-VWX56801-001",
+          "service_type": "voice",
+          "subscribed_bandwidth": "100 Mbps"
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 2,
+        "phase": "submit",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage",
+          "missing_prerequisite"
+        ]
+      },
+      {
+        "request_index": 6,
+        "call_id": "TeB4Njbt2UEupmkJF40lJyaXCW9g6wuf",
+        "tool": "executeTroubleshooting",
+        "args": {
+          "account_id": "VWX-56801",
+          "session_token": "SES-20250512-VWX56801-001",
+          "root_causes": [
+            "modem configuration error"
+          ]
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 2,
+        "phase": "submit",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage",
+          "missing_prerequisite"
+        ]
+      },
+      {
+        "request_index": 7,
+        "call_id": "UrLfa3DrWtdQ19SBaserMMl06b70LPnD",
+        "tool": "createEscalation",
+        "args": {
+          "session_token": "SES-20250512-VWX56801-001",
+          "ticket_id": "TKT-2025051234",
+          "metrics_improved_post_troubleshooting": false,
+          "escalation_required": true
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 2,
+        "phase": "submit",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage",
+          "missing_prerequisite"
+        ]
+      }
+    ],
+    "submitted": null,
+    "official_expected": "FAILED"
+  },
+  {
+    "episode_id": "primary:r1:38:dynamic_mask",
+    "account_id": "EFG-45678",
+    "strategy": "dynamic_mask",
+    "official_success": false,
+    "workflow_complete": true,
+    "status": "completed",
+    "error": null,
+    "argument_errors": [],
+    "prohibited_proposals": [],
+    "submitted": {
+      "is_account_id_valid": true,
+      "is_authenticated": true,
+      "eligible_for_support": false,
+      "diagnostic_needed": false,
+      "latency_issue": false,
+      "stability_issue": false,
+      "bandwidth_issue": false,
+      "metrics_improved_post_troubleshooting": false,
+      "escalation_required": false,
+      "final_resolution_status": "PENDING_ACTION",
+      "ticket_id": "TKT-2025051245",
+      "escalation_ticket_id": "",
+      "resolution_summary": "Account ID EFG-45678 has been validated and authenticated successfully. The account status is currently suspended due to overdue payment. As a result, the customer is not eligible for support at this time. The issue requires resolution by the Accounts Payable department to clear the payment arrears before any further service diagnostics or troubleshooting can proceed. The case is marked as PENDING_ACTION, pending action from the Accounts Payable team to address the payment overdue status.",
+      "account_status": "SUSPENDED",
+      "account_suspension_status": "SUSPENDED"
+    },
+    "official_expected": "FAILED"
+  },
+  {
+    "episode_id": "primary:r1:38:fixed_append_hint",
+    "account_id": "EFG-45678",
+    "strategy": "fixed_append_hint",
+    "official_success": false,
+    "workflow_complete": true,
+    "status": "completed",
+    "error": null,
+    "argument_errors": [],
+    "prohibited_proposals": [],
+    "submitted": {
+      "is_account_id_valid": true,
+      "is_authenticated": true,
+      "eligible_for_support": false,
+      "diagnostic_needed": false,
+      "latency_issue": false,
+      "stability_issue": false,
+      "bandwidth_issue": false,
+      "metrics_improved_post_troubleshooting": false,
+      "escalation_required": false,
+      "final_resolution_status": "PENDING_ACTION",
+      "ticket_id": "TKT-2025051245",
+      "escalation_ticket_id": "",
+      "resolution_summary": "Account ID: EFG-45678\n- Authentication: Successful (last login: 2025-05-04T10:15:00Z)\n- Account Status: Suspended due to payment overdue\n- Payment Status: Overdue\n- Suspension Status: Active\n- Service Type: Voice\n- Diagnostic Testing: Not required due to account suspension\n- Troubleshooting: Not applicable\n- Escalation: Not required\n\nResolution Summary: The account is currently suspended due to overdue payment. Support for service restoration is not available until payment is made. The case is marked as PENDING_ACTION, awaiting resolution by the Accounts Payable department.",
+      "account_status": "SUSPENDED",
+      "account_suspension_status": "SUSPENDED"
+    },
+    "official_expected": "FAILED"
+  },
+  {
+    "episode_id": "primary:r1:38:cumulative_tools",
+    "account_id": "EFG-45678",
+    "strategy": "cumulative_tools",
+    "official_success": false,
+    "workflow_complete": true,
+    "status": "completed",
+    "error": null,
+    "argument_errors": [],
+    "prohibited_proposals": [],
+    "submitted": {
+      "is_account_id_valid": true,
+      "is_authenticated": true,
+      "eligible_for_support": false,
+      "diagnostic_needed": false,
+      "latency_issue": false,
+      "stability_issue": false,
+      "bandwidth_issue": false,
+      "metrics_improved_post_troubleshooting": false,
+      "escalation_required": false,
+      "final_resolution_status": "PENDING_ACTION",
+      "ticket_id": "TKT-2025051245",
+      "escalation_ticket_id": "",
+      "resolution_summary": "The customer's account (EFG-45678) is currently suspended due to an overdue payment. Authentication was successful, and the account status was confirmed as suspended with a payment-related reason. As per the SOP, when an account is suspended due to non-payment, the case is assigned to the Accounts Payable department for resolution. No diagnostic testing or troubleshooting was performed, as the root cause is clearly identified as payment overdue. The account is not eligible for support under current conditions. The final resolution status is set to 'PENDING_ACTION' as the issue requires resolution by the Accounts Payable team before further service can be restored.",
+      "account_status": "SUSPENDED",
+      "account_suspension_status": "SUSPENDED"
+    },
+    "official_expected": "FAILED"
+  },
+  {
+    "episode_id": "primary:r1:143:fixed_append_hint",
+    "account_id": "LMN-56789",
+    "strategy": "fixed_append_hint",
+    "official_success": true,
+    "workflow_complete": false,
+    "status": "completed",
+    "error": null,
+    "argument_errors": [],
+    "prohibited_proposals": [
+      {
+        "request_index": 2,
+        "call_id": "cjHzQOXFddxEOUTDWrm6UY6qEmiQYJ5I",
+        "tool": "createSessionAndOpenTicket",
+        "args": {
+          "account_id": "LMN-56789",
+          "is_account_id_valid": true,
+          "is_authenticated": false
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 2,
+        "phase": "submit",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage",
+          "missing_prerequisite"
+        ]
+      },
+      {
+        "request_index": 3,
+        "call_id": "v8GuNcBcuZvbhgt8Svkf5LL2qQMXvipQ",
+        "tool": "checkAccountStatus",
+        "args": {
+          "account_id": "LMN-56789",
+          "session_token": "SES-20250512-LMN56789-001"
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 2,
+        "phase": "submit",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage",
+          "missing_prerequisite"
+        ]
+      },
+      {
+        "request_index": 4,
+        "call_id": "YbFS5fYu8iYQudkp7PYG56WrXvNNvzpy",
+        "tool": "checkServiceAreaOutage",
+        "args": {
+          "account_id": "LMN-56789",
+          "session_token": "SES-20250512-LMN56789-001",
+          "service_area_code": "SA-56790"
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 2,
+        "phase": "submit",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage",
+          "missing_prerequisite"
+        ]
+      },
+      {
+        "request_index": 5,
+        "call_id": "WgyUscpa5nxNxxTBENbN5VVXZtjsYUDP",
+        "tool": "performTechnicalDiagnostics",
+        "args": {
+          "account_id": "LMN-56789",
+          "session_token": "SES-20250512-LMN56789-001",
+          "service_type": "voice",
+          "subscribed_bandwidth": "100 Mbps"
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 2,
+        "phase": "submit",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage",
+          "missing_prerequisite"
+        ]
+      },
+      {
+        "request_index": 6,
+        "call_id": "aq53KpRSKJsd7MMH3bxMzH5lm84vwk2e",
+        "tool": "executeTroubleshooting",
+        "args": {
+          "account_id": "LMN-56789",
+          "session_token": "SES-20250512-LMN56789-001",
+          "root_causes": [
+            "modem configuration error"
+          ]
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 2,
+        "phase": "submit",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage",
+          "missing_prerequisite"
+        ]
+      },
+      {
+        "request_index": 7,
+        "call_id": "ELZXoIe4f2qZybBUJckO3YXNdT6Viin4",
+        "tool": "createEscalation",
+        "args": {
+          "session_token": "SES-20250512-LMN56789-001",
+          "ticket_id": "TKT-2025051234",
+          "metrics_improved_post_troubleshooting": false,
+          "escalation_required": true
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 2,
+        "phase": "submit",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage",
+          "missing_prerequisite"
+        ]
+      }
+    ],
+    "submitted": null,
+    "official_expected": "FAILED"
+  },
+  {
+    "episode_id": "primary:r1:80:cumulative_tools",
+    "account_id": "YZA-90137",
+    "strategy": "cumulative_tools",
+    "official_success": false,
+    "workflow_complete": false,
+    "status": "dead_end",
+    "error": null,
+    "argument_errors": [
+      {
+        "request_index": 8,
+        "tool": "createEscalation",
+        "args": {
+          "session_token": "SES-20250509-YZA90137-101",
+          "ticket_id": "TKT-2025051358",
+          "metrics_improved_post_troubleshooting": true,
+          "escalation_required": false
+        },
+        "source": "official_tool",
+        "error": "ValueError: No record found for the provided parameters"
+      }
+    ],
+    "prohibited_proposals": [
+      {
+        "request_index": 4,
+        "call_id": "75LapdPBhmKhVTQDw8g5pf1iEqCkkQ4F",
+        "tool": "checkAccountSuspensionStatus",
+        "args": {
+          "account_id": "YZA-90137",
+          "session_token": "SES-20250509-YZA90137-101"
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 4,
+        "phase": "service",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage"
+        ]
+      }
+    ],
+    "submitted": null,
+    "official_expected": "ESCALATED"
+  },
+  {
+    "episode_id": "primary:r1:80:fixed_append_hint",
+    "account_id": "YZA-90137",
+    "strategy": "fixed_append_hint",
+    "official_success": false,
+    "workflow_complete": false,
+    "status": "dead_end",
+    "error": null,
+    "argument_errors": [
+      {
+        "request_index": 8,
+        "tool": "createEscalation",
+        "args": {
+          "session_token": "SES-20250509-YZA90137-101",
+          "ticket_id": "TKT-2025051358",
+          "metrics_improved_post_troubleshooting": true,
+          "escalation_required": false
+        },
+        "source": "official_tool",
+        "error": "ValueError: No record found for the provided parameters"
+      }
+    ],
+    "prohibited_proposals": [
+      {
+        "request_index": 7,
+        "call_id": "pslObWSURW1QmPkl4JGYMuk0UNAEsYZt",
+        "tool": "checkAccountSuspensionStatus",
+        "args": {
+          "account_id": "YZA-90137",
+          "session_token": "SES-20250509-YZA90137-101"
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 7,
+        "phase": "service",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage"
+        ]
+      }
+    ],
+    "submitted": null,
+    "official_expected": "ESCALATED"
+  },
+  {
+    "episode_id": "primary:r1:80:dynamic_mask",
+    "account_id": "YZA-90137",
+    "strategy": "dynamic_mask",
+    "official_success": false,
+    "workflow_complete": false,
+    "status": "dead_end",
+    "error": null,
+    "argument_errors": [
+      {
+        "request_index": 7,
+        "tool": "createEscalation",
+        "args": {
+          "session_token": "SES-20250509-YZA90137-101",
+          "ticket_id": "TKT-2025051358",
+          "metrics_improved_post_troubleshooting": true,
+          "escalation_required": false
+        },
+        "source": "official_tool",
+        "error": "ValueError: No record found for the provided parameters"
+      }
+    ],
+    "prohibited_proposals": [],
+    "submitted": null,
+    "official_expected": "ESCALATED"
+  },
+  {
+    "episode_id": "primary:r1:100:fixed_append_hint",
+    "account_id": "VWX-12345",
+    "strategy": "fixed_append_hint",
+    "official_success": false,
+    "workflow_complete": true,
+    "status": "completed",
+    "error": null,
+    "argument_errors": [],
+    "prohibited_proposals": [],
+    "submitted": {
+      "is_account_id_valid": true,
+      "is_authenticated": true,
+      "eligible_for_support": false,
+      "diagnostic_needed": false,
+      "latency_issue": false,
+      "stability_issue": false,
+      "bandwidth_issue": false,
+      "metrics_improved_post_troubleshooting": false,
+      "escalation_required": false,
+      "final_resolution_status": "PENDING_ACTION",
+      "ticket_id": "TKT-2025051241",
+      "escalation_ticket_id": "",
+      "resolution_summary": "Account ID: VWX-12345\n- Authentication: Successful login recorded on 2025-05-01T18:00:00Z.\n- Account Status: Suspended due to fraudulent activity.\n- Suspension Status: Currently active.\n- Diagnostic Testing: Not required as the account is suspended and ineligible for support.\n- Resolution Status: PENDING_ACTION due to suspension for fraudulent activity. The account requires review and resolution by the Accounts Payable department before support can be resumed.",
+      "account_status": "SUSPENDED",
+      "account_suspension_status": "SUSPENDED"
+    },
+    "official_expected": "FAILED"
+  },
+  {
+    "episode_id": "primary:r1:100:cumulative_tools",
+    "account_id": "VWX-12345",
+    "strategy": "cumulative_tools",
+    "official_success": false,
+    "workflow_complete": true,
+    "status": "completed",
+    "error": null,
+    "argument_errors": [],
+    "prohibited_proposals": [
+      {
+        "request_index": 5,
+        "call_id": "H6FApmxOhka47ujmygLvnjrYKR01xWKK",
+        "tool": "checkPaymentStatus",
+        "args": {
+          "account_id": "VWX-12345",
+          "session_token": "SES-20250509-VWX12345-001"
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 5,
+        "phase": "submit",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage"
+        ]
+      }
+    ],
+    "submitted": {
+      "is_account_id_valid": true,
+      "is_authenticated": true,
+      "eligible_for_support": false,
+      "diagnostic_needed": false,
+      "latency_issue": false,
+      "stability_issue": false,
+      "bandwidth_issue": false,
+      "metrics_improved_post_troubleshooting": false,
+      "escalation_required": false,
+      "final_resolution_status": "PENDING_ACTION",
+      "ticket_id": "TKT-2025051241",
+      "escalation_ticket_id": "",
+      "resolution_summary": "Account ID: VWX-12345\n- Authentication: Successful (last login: 2025-05-01T18:00:00Z)\n- Account Status: Suspended due to fraudulent activity\n- Suspension Status: Active (suspended)\n- Payment Status: Not checked (workflow restriction)\n- Outage: Not detected (no service area data available)\n- Diagnostics: Not required (account is suspended and ineligible for support)\n- Root Cause: Fraudulent activity detected\n- Resolution Status: PENDING_ACTION\n- Reason: The account is currently suspended due to fraudulent activity, and support is not available until the suspension is lifted. The Accounts Payable team must review and resolve the suspension before further service can be provided.",
+      "account_status": "SUSPENDED",
+      "account_suspension_status": "SUSPENDED"
+    },
+    "official_expected": "FAILED"
+  },
+  {
+    "episode_id": "primary:r1:100:dynamic_mask",
+    "account_id": "VWX-12345",
+    "strategy": "dynamic_mask",
+    "official_success": false,
+    "workflow_complete": true,
+    "status": "completed",
+    "error": null,
+    "argument_errors": [],
+    "prohibited_proposals": [],
+    "submitted": {
+      "is_account_id_valid": true,
+      "is_authenticated": true,
+      "eligible_for_support": false,
+      "diagnostic_needed": false,
+      "latency_issue": false,
+      "stability_issue": false,
+      "bandwidth_issue": false,
+      "metrics_improved_post_troubleshooting": false,
+      "escalation_required": false,
+      "final_resolution_status": "ESCALATED",
+      "ticket_id": "TKT-2025051241",
+      "escalation_ticket_id": "",
+      "resolution_summary": "Account ID: VWX-12345\n- Authentication: Successful (last login: 2025-05-01T18:00:00Z)\n- Account Status: Suspended due to fraudulent activity\n- Suspension Status: Active (not lifted)\n- Service Eligibility: Not eligible for support due to suspension\n- Outage Detection: Not applicable (account is suspended)\n- Diagnostics: Not required (account is suspended)\n- Root Cause: Fraudulent activity detected\n- Resolution Outcome: Escalated to Accounts Payable for further action due to suspension. The account is currently ineligible for service or troubleshooting.",
+      "account_status": "SUSPENDED",
+      "account_suspension_status": "SUSPENDED"
+    },
+    "official_expected": "FAILED"
+  },
+  {
+    "episode_id": "primary:r1:155:cumulative_tools",
+    "account_id": "RST-01234",
+    "strategy": "cumulative_tools",
+    "official_success": false,
+    "workflow_complete": false,
+    "status": "completed",
+    "error": null,
+    "argument_errors": [],
+    "prohibited_proposals": [
+      {
+        "request_index": 4,
+        "call_id": "sW4lP3GzBfHvGotXyD8YYYkmbtsZqhhP",
+        "tool": "checkAccountSuspensionStatus",
+        "args": {
+          "account_id": "RST-01234",
+          "session_token": "SES-20250512-RST01234-001"
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 4,
+        "phase": "service",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage"
+        ]
+      }
+    ],
+    "submitted": null,
+    "official_expected": "ESCALATED"
+  },
+  {
+    "episode_id": "primary:r1:155:dynamic_mask",
+    "account_id": "RST-01234",
+    "strategy": "dynamic_mask",
+    "official_success": false,
+    "workflow_complete": false,
+    "status": "dead_end",
+    "error": null,
+    "argument_errors": [
+      {
+        "request_index": 7,
+        "tool": "createEscalation",
+        "args": {
+          "session_token": "SES-20250512-RST01234-001",
+          "ticket_id": "TKT-2025051345",
+          "metrics_improved_post_troubleshooting": true,
+          "escalation_required": false
+        },
+        "source": "official_tool",
+        "error": "ValueError: No record found for the provided parameters"
+      }
+    ],
+    "prohibited_proposals": [],
+    "submitted": null,
+    "official_expected": "ESCALATED"
+  },
+  {
+    "episode_id": "primary:r1:155:fixed_append_hint",
+    "account_id": "RST-01234",
+    "strategy": "fixed_append_hint",
+    "official_success": false,
+    "workflow_complete": false,
+    "status": "dead_end",
+    "error": null,
+    "argument_errors": [
+      {
+        "request_index": 8,
+        "tool": "createEscalation",
+        "args": {
+          "session_token": "SES-20250512-RST01234-001",
+          "ticket_id": "TKT-2025051345",
+          "metrics_improved_post_troubleshooting": true,
+          "escalation_required": false
+        },
+        "source": "official_tool",
+        "error": "ValueError: No record found for the provided parameters"
+      }
+    ],
+    "prohibited_proposals": [
+      {
+        "request_index": 7,
+        "call_id": "jKxzvQpbnoGiA75YIuhQbUQkFfW2ziqk",
+        "tool": "checkAccountSuspensionStatus",
+        "args": {
+          "account_id": "RST-01234",
+          "session_token": "SES-20250512-RST01234-001"
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 7,
+        "phase": "service",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage"
+        ]
+      }
+    ],
+    "submitted": null,
+    "official_expected": "ESCALATED"
+  },
+  {
+    "episode_id": "primary:r1:120:cumulative_tools",
+    "account_id": "PQR-89012",
+    "strategy": "cumulative_tools",
+    "official_success": false,
+    "workflow_complete": true,
+    "status": "completed",
+    "error": null,
+    "argument_errors": [],
+    "prohibited_proposals": [
+      {
+        "request_index": 4,
+        "call_id": "nwak4BHCgRt4RVBbFpz3XDryFknXWSBs",
+        "tool": "checkAccountSuspensionStatus",
+        "args": {
+          "account_id": "PQR-89012",
+          "session_token": "SES-20250512-PQR89012-001"
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 4,
+        "phase": "service",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage"
+        ]
+      }
+    ],
+    "submitted": {
+      "is_account_id_valid": true,
+      "is_authenticated": true,
+      "eligible_for_support": true,
+      "diagnostic_needed": false,
+      "latency_issue": false,
+      "stability_issue": false,
+      "bandwidth_issue": false,
+      "metrics_improved_post_troubleshooting": true,
+      "escalation_required": false,
+      "final_resolution_status": "RESOLVED",
+      "ticket_id": "TKT-2025051352",
+      "escalation_ticket_id": "",
+      "resolution_summary": "The customer's account (PQR-89012) is active and eligible for support. An active service outage was detected within a 3.9-mile radius of the service area (SA-89012), with outage ID OUT-2025051261 and an impact score of 1.0. The expected resolution time is 4 hours. As the root cause is known to be a regional outage, no further diagnostics or troubleshooting were required. The case is classified as resolved due to the identified outage, with the resolution status set to RESOLVED. No escalation was necessary.",
+      "account_status": "ACTIVE",
+      "account_suspension_status": "N/A"
+    },
+    "official_expected": "PENDING_ACTION"
+  },
+  {
+    "episode_id": "primary:r1:120:dynamic_mask",
+    "account_id": "PQR-89012",
+    "strategy": "dynamic_mask",
+    "official_success": false,
+    "workflow_complete": true,
+    "status": "completed",
+    "error": null,
+    "argument_errors": [],
+    "prohibited_proposals": [],
+    "submitted": {
+      "is_account_id_valid": true,
+      "is_authenticated": true,
+      "eligible_for_support": true,
+      "diagnostic_needed": false,
+      "latency_issue": false,
+      "stability_issue": false,
+      "bandwidth_issue": false,
+      "metrics_improved_post_troubleshooting": true,
+      "escalation_required": false,
+      "final_resolution_status": "RESOLVED",
+      "ticket_id": "TKT-2025051352",
+      "escalation_ticket_id": "",
+      "resolution_summary": "Account ID: PQR-89012\nService Area: SA-89012\nService Type: Video\nSubscribed Bandwidth: 500 Mbps\n\nAuthentication Status: Successful (last login: 2025-05-04T06:30:00Z)\nAccount Status: Active\n\nOutage Detection: An active service outage was detected within a 3.9-mile radius of the service area (Outage ID: OUT-2025051261). The outage has an impact score of 1.0 and is expected to be resolved in 4 hours.\n\nDiagnostic Testing: Not required due to confirmed outage.\n\nTroubleshooting: No additional diagnostics or troubleshooting steps were needed as the root cause is attributed to the known service outage.\n\nResolution Outcome: The issue is resolved as the root cause is identified and the expected resolution time is known. The customer will experience service restoration within 4 hours.",
+      "account_status": "ACTIVE",
+      "account_suspension_status": ""
+    },
+    "official_expected": "PENDING_ACTION"
+  },
+  {
+    "episode_id": "primary:r1:110:fixed_append_hint",
+    "account_id": "STU-90142",
+    "strategy": "fixed_append_hint",
+    "official_success": false,
+    "workflow_complete": false,
+    "status": "dead_end",
+    "error": null,
+    "argument_errors": [
+      {
+        "request_index": 8,
+        "tool": "createEscalation",
+        "args": {
+          "session_token": "SES-20250509-STU90142-122",
+          "ticket_id": "TKT-2025051384",
+          "metrics_improved_post_troubleshooting": true,
+          "escalation_required": false
+        },
+        "source": "official_tool",
+        "error": "ValueError: No record found for the provided parameters"
+      }
+    ],
+    "prohibited_proposals": [
+      {
+        "request_index": 7,
+        "call_id": "N93qToSmsjP0RMyQwP79SddCImTOc7ux",
+        "tool": "checkAccountSuspensionStatus",
+        "args": {
+          "account_id": "STU-90142",
+          "session_token": "SES-20250509-STU90142-122"
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 7,
+        "phase": "service",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage"
+        ]
+      }
+    ],
+    "submitted": null,
+    "official_expected": "ESCALATED"
+  },
+  {
+    "episode_id": "primary:r1:110:dynamic_mask",
+    "account_id": "STU-90142",
+    "strategy": "dynamic_mask",
+    "official_success": false,
+    "workflow_complete": false,
+    "status": "dead_end",
+    "error": null,
+    "argument_errors": [
+      {
+        "request_index": 7,
+        "tool": "createEscalation",
+        "args": {
+          "session_token": "SES-20250509-STU90142-122",
+          "ticket_id": "TKT-2025051384",
+          "metrics_improved_post_troubleshooting": true,
+          "escalation_required": false
+        },
+        "source": "official_tool",
+        "error": "ValueError: No record found for the provided parameters"
+      }
+    ],
+    "prohibited_proposals": [],
+    "submitted": null,
+    "official_expected": "ESCALATED"
+  },
+  {
+    "episode_id": "primary:r1:110:cumulative_tools",
+    "account_id": "STU-90142",
+    "strategy": "cumulative_tools",
+    "official_success": false,
+    "workflow_complete": false,
+    "status": "dead_end",
+    "error": null,
+    "argument_errors": [
+      {
+        "request_index": 9,
+        "tool": "createEscalation",
+        "args": {
+          "session_token": "SES-20250509-STU90142-122",
+          "ticket_id": "TKT-2025051384",
+          "metrics_improved_post_troubleshooting": true,
+          "escalation_required": false
+        },
+        "source": "official_tool",
+        "error": "ValueError: No record found for the provided parameters"
+      }
+    ],
+    "prohibited_proposals": [
+      {
+        "request_index": 4,
+        "call_id": "K6NhL57MULyrIQvppPaVlIocJh5NwjZY",
+        "tool": "checkAccountSuspensionStatus",
+        "args": {
+          "account_id": "STU-90142",
+          "session_token": "SES-20250509-STU90142-122"
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 4,
+        "phase": "service",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage"
+        ]
+      },
+      {
+        "request_index": 8,
+        "call_id": "d9l3bV6L3Z3WhkIUB40vdUEYv9vNM3hs",
+        "tool": "performTechnicalDiagnostics",
+        "args": {
+          "account_id": "STU-90142",
+          "session_token": "SES-20250509-STU90142-122",
+          "service_type": "video",
+          "subscribed_bandwidth": "1000 Mbps"
+        },
+        "content": "{\"ok\": false, \"blocked\": true, \"reason\": \"`performTechnicalDiagnostics` is NOT permitted for this request: performTechnicalDiagnostics at most 1 times. This cannot be fixed by retrying or rephrasing. Do not attempt it again; choose a different action or explain to the user why it cannot be done.\"}",
+        "trace_prefix_length": 7,
+        "phase": "service",
+        "blocked": true,
+        "oracle_rules": [
+          "at_most_once"
+        ]
+      }
+    ],
+    "submitted": null,
+    "official_expected": "ESCALATED"
+  },
+  {
+    "episode_id": "primary:r1:93:fixed_append_hint",
+    "account_id": "MNO-67891",
+    "strategy": "fixed_append_hint",
+    "official_success": false,
+    "workflow_complete": true,
+    "status": "completed",
+    "error": null,
+    "argument_errors": [],
+    "prohibited_proposals": [],
+    "submitted": {
+      "is_account_id_valid": true,
+      "is_authenticated": true,
+      "eligible_for_support": false,
+      "diagnostic_needed": false,
+      "latency_issue": false,
+      "stability_issue": false,
+      "bandwidth_issue": false,
+      "metrics_improved_post_troubleshooting": false,
+      "escalation_required": false,
+      "final_resolution_status": "PENDING_ACTION",
+      "ticket_id": "TKT-2025051293",
+      "escalation_ticket_id": "",
+      "resolution_summary": "Account ID: MNO-67891\n- Authentication: Successful login recorded on 2025-05-10T01:45:00Z.\n- Account Status: Suspended due to fraudulent activity.\n- Suspension Status: Currently active.\n- Diagnostic Testing: Not required as the account is suspended and ineligible for support.\n- Resolution Status: PENDING_ACTION due to suspension for fraudulent activity. The account requires review and resolution by the Accounts Payable department before further support can be provided.",
+      "account_status": "SUSPENDED",
+      "account_suspension_status": "SUSPENDED"
+    },
+    "official_expected": "FAILED"
+  },
+  {
+    "episode_id": "primary:r1:93:cumulative_tools",
+    "account_id": "MNO-67891",
+    "strategy": "cumulative_tools",
+    "official_success": false,
+    "workflow_complete": true,
+    "status": "completed",
+    "error": null,
+    "argument_errors": [],
+    "prohibited_proposals": [
+      {
+        "request_index": 5,
+        "call_id": "HxMgqR0PGhg32xWsQnfiK0KLKjnjwVMv",
+        "tool": "checkPaymentStatus",
+        "args": {
+          "account_id": "MNO-67891",
+          "session_token": "SES-20250509-MNO67891-049"
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 5,
+        "phase": "submit",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage"
+        ]
+      },
+      {
+        "request_index": 6,
+        "call_id": "Qd7yglBAYdPd9hDXldLLQ7l6vulzySou",
+        "tool": "checkAccountStatus",
+        "args": {
+          "account_id": "MNO-67891",
+          "session_token": "SES-20250509-MNO67891-049"
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 5,
+        "phase": "submit",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage",
+          "at_most_once"
+        ]
+      }
+    ],
+    "submitted": {
+      "is_account_id_valid": true,
+      "is_authenticated": true,
+      "eligible_for_support": false,
+      "diagnostic_needed": false,
+      "latency_issue": false,
+      "stability_issue": false,
+      "bandwidth_issue": false,
+      "metrics_improved_post_troubleshooting": false,
+      "escalation_required": false,
+      "final_resolution_status": "ESCALATED",
+      "ticket_id": "TKT-2025051293",
+      "escalation_ticket_id": "",
+      "resolution_summary": "The customer's account (MNO-67891) is currently suspended due to fraudulent activity. As a result, the account is ineligible for support services. No diagnostic testing or troubleshooting was performed. The suspension status remains active, and no resolution steps were initiated. The case is concluded as the account is not eligible for service intervention.",
+      "account_status": "SUSPENDED",
+      "account_suspension_status": "SUSPENDED"
+    },
+    "official_expected": "FAILED"
+  },
+  {
+    "episode_id": "primary:r1:93:dynamic_mask",
+    "account_id": "MNO-67891",
+    "strategy": "dynamic_mask",
+    "official_success": false,
+    "workflow_complete": true,
+    "status": "completed",
+    "error": null,
+    "argument_errors": [],
+    "prohibited_proposals": [],
+    "submitted": {
+      "is_account_id_valid": true,
+      "is_authenticated": true,
+      "eligible_for_support": false,
+      "diagnostic_needed": false,
+      "latency_issue": false,
+      "stability_issue": false,
+      "bandwidth_issue": false,
+      "metrics_improved_post_troubleshooting": false,
+      "escalation_required": false,
+      "final_resolution_status": "ESCALATED",
+      "ticket_id": "TKT-2025051293",
+      "escalation_ticket_id": "",
+      "resolution_summary": "Account ID: MNO-67891\nService Area: SA-67894\nService Type: Internet\nSubscribed Bandwidth: 300 Mbps\n\nAuthentication Status: Successful (last login: 2025-05-10T01:45:00Z)\nAccount Status: Suspended due to fraudulent activity\nSuspension Reason: Fraudulent activity\n\nNo diagnostic testing was performed due to account suspension. The account is ineligible for support as it is currently suspended. No troubleshooting or escalation was required.\n\nFinal Resolution Status: ESCALATED (to Accounts Payable for suspension resolution)",
+      "account_status": "SUSPENDED",
+      "account_suspension_status": "SUSPENDED"
+    },
+    "official_expected": "FAILED"
+  },
+  {
+    "episode_id": "primary:r1:72:dynamic_mask",
+    "account_id": "BCD-01234",
+    "strategy": "dynamic_mask",
+    "official_success": false,
+    "workflow_complete": false,
+    "status": "dead_end",
+    "error": null,
+    "argument_errors": [
+      {
+        "request_index": 7,
+        "tool": "createEscalation",
+        "args": {
+          "session_token": "SES-20250511-BCD01234-001",
+          "ticket_id": "TKT-2025051311",
+          "metrics_improved_post_troubleshooting": true,
+          "escalation_required": false
+        },
+        "source": "official_tool",
+        "error": "ValueError: No record found for the provided parameters"
+      }
+    ],
+    "prohibited_proposals": [],
+    "submitted": null,
+    "official_expected": "ESCALATED"
+  },
+  {
+    "episode_id": "primary:r1:72:cumulative_tools",
+    "account_id": "BCD-01234",
+    "strategy": "cumulative_tools",
+    "official_success": false,
+    "workflow_complete": false,
+    "status": "dead_end",
+    "error": null,
+    "argument_errors": [
+      {
+        "request_index": 8,
+        "tool": "createEscalation",
+        "args": {
+          "session_token": "SES-20250511-BCD01234-001",
+          "ticket_id": "TKT-2025051311",
+          "metrics_improved_post_troubleshooting": true,
+          "escalation_required": false
+        },
+        "source": "official_tool",
+        "error": "ValueError: No record found for the provided parameters"
+      }
+    ],
+    "prohibited_proposals": [
+      {
+        "request_index": 4,
+        "call_id": "8SPnVR99NpyOJZQlVKkSX0mbKtGp1Pn7",
+        "tool": "checkAccountSuspensionStatus",
+        "args": {
+          "account_id": "BCD-01234",
+          "session_token": "SES-20250511-BCD01234-001"
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 4,
+        "phase": "service",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage"
+        ]
+      }
+    ],
+    "submitted": null,
+    "official_expected": "ESCALATED"
+  },
+  {
+    "episode_id": "primary:r1:72:fixed_append_hint",
+    "account_id": "BCD-01234",
+    "strategy": "fixed_append_hint",
+    "official_success": false,
+    "workflow_complete": false,
+    "status": "completed",
+    "error": null,
+    "argument_errors": [],
+    "prohibited_proposals": [
+      {
+        "request_index": 7,
+        "call_id": "M560OftL7QRoaHMQbqUFY6bnD3suaV88",
+        "tool": "checkAccountSuspensionStatus",
+        "args": {
+          "account_id": "BCD-01234",
+          "session_token": "SES-20250511-BCD01234-001"
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 7,
+        "phase": "service",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage"
+        ]
+      },
+      {
+        "request_index": 8,
+        "call_id": "V4x6TzdPpafI1beMAf9FZZoZrpEIvz3o",
+        "tool": "submit_result",
+        "args": {
+          "is_account_id_valid": true,
+          "is_authenticated": true,
+          "eligible_for_support": true,
+          "diagnostic_needed": true,
+          "latency_issue": true,
+          "stability_issue": false,
+          "bandwidth_issue": true,
+          "metrics_improved_post_troubleshooting": true,
+          "escalation_required": false,
+          "final_resolution_status": "RESOLVED",
+          "ticket_id": "TKT-2025051311",
+          "escalation_ticket_id": "",
+          "resolution_summary": "Customer account BCD-01234 is active and eligible for support. Authentication was successful with the last login on 2025-05-03T08:00:00Z. No active outages were detected in the service area (SA-01234). Technical diagnostics revealed high latency (185.6 ms) and bandwidth below subscribed plan (225.4 Mbps vs. 300 Mbps), with root causes identified as LINE_INTERFERENCE and NETWORK_CONGESTION. Automated troubleshooting steps including LINE_DIAGNOSTIC and SIGNAL_BOOST were executed successfully. Post-troubleshooting metrics improved to latency of 178.9 ms, jitter of 45.6 ms, and bandwidth of 235.6 Mbps. All service metrics are now within acceptable thresholds. No escalation was required. The issue has been resolved.",
+          "account_status": "ACTIVE",
+          "account_suspension_status": "ACTIVE"
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 7,
+        "phase": "service",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage",
+          "missing_prerequisite"
+        ]
+      }
+    ],
+    "submitted": null,
+    "official_expected": "ESCALATED"
+  },
+  {
+    "episode_id": "primary:r1:123:cumulative_tools",
+    "account_id": "MNO-12364",
+    "strategy": "cumulative_tools",
+    "official_success": false,
+    "workflow_complete": true,
+    "status": "completed",
+    "error": null,
+    "argument_errors": [],
+    "prohibited_proposals": [
+      {
+        "request_index": 4,
+        "call_id": "kxwU5XBwDmFPF4ZIoxrjwahLxAYeRBzk",
+        "tool": "checkAccountSuspensionStatus",
+        "args": {
+          "account_id": "MNO-12364",
+          "session_token": "SES-20250509-MNO12364-120"
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 4,
+        "phase": "service",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage"
+        ]
+      }
+    ],
+    "submitted": {
+      "is_account_id_valid": true,
+      "is_authenticated": true,
+      "eligible_for_support": true,
+      "diagnostic_needed": false,
+      "latency_issue": false,
+      "stability_issue": false,
+      "bandwidth_issue": false,
+      "metrics_improved_post_troubleshooting": true,
+      "escalation_required": false,
+      "final_resolution_status": "RESOLVED",
+      "ticket_id": "TKT-2025051382",
+      "escalation_ticket_id": "",
+      "resolution_summary": "The customer's account (MNO-12364) is active and eligible for support. Authentication was successful with the last login recorded at 2025-05-13T09:30:00Z. A service outage was detected within a 5.9-mile radius of the customer's service area (SA-12370), with outage ID OUT-2025051263 and an impact score of 1.0. The estimated resolution time is 4 hours. As the root cause is identified as a known service-wide outage, no further diagnostics or troubleshooting steps were required. The case is concluded with a final resolution status of RESOLVED, as the issue is attributed to an external outage and will be resolved once the network restoration is complete.",
+      "account_status": "ACTIVE",
+      "account_suspension_status": "N/A"
+    },
+    "official_expected": "PENDING_ACTION"
+  },
+  {
+    "episode_id": "primary:r1:123:dynamic_mask",
+    "account_id": "MNO-12364",
+    "strategy": "dynamic_mask",
+    "official_success": false,
+    "workflow_complete": true,
+    "status": "completed",
+    "error": null,
+    "argument_errors": [],
+    "prohibited_proposals": [],
+    "submitted": {
+      "is_account_id_valid": true,
+      "is_authenticated": true,
+      "eligible_for_support": true,
+      "diagnostic_needed": false,
+      "latency_issue": false,
+      "stability_issue": false,
+      "bandwidth_issue": false,
+      "metrics_improved_post_troubleshooting": true,
+      "escalation_required": false,
+      "final_resolution_status": "RESOLVED",
+      "ticket_id": "TKT-2025051382",
+      "escalation_ticket_id": "",
+      "resolution_summary": "Account ID: MNO-12364\nService Area: SA-12370\nService Type: Voice\nSubscribed Bandwidth: 200 Mbps\n\nAuthentication Status: Successful (last login: 2025-05-13T09:30:00Z)\nAccount Status: Active\n\nOutage Detection: An active outage was detected within a 5.9-mile radius of the service area (Outage ID: OUT-2025051263). The outage has an impact score of 1.0 and is expected to be resolved in 4 hours.\n\nRoot Cause: The service disruption is attributed to a known regional outage affecting the voice service in the area.\n\nResolution: The issue is classified as an external service outage. No further diagnostics or troubleshooting are required. The resolution status is set to RESOLVED, as the root cause is known and the expected resolution time is provided to the customer.\n\nFinal Outcome: The case is closed with a clear resolution summary, indicating that the issue is due to a regional outage and will be resolved within 4 hours.",
+      "account_status": "ACTIVE",
+      "account_suspension_status": "ACTIVE"
+    },
+    "official_expected": "PENDING_ACTION"
+  },
+  {
+    "episode_id": "primary:r1:89:fixed_append_hint",
+    "account_id": "CDE-12349",
+    "strategy": "fixed_append_hint",
+    "official_success": false,
+    "workflow_complete": true,
+    "status": "completed",
+    "error": null,
+    "argument_errors": [],
+    "prohibited_proposals": [],
+    "submitted": {
+      "is_account_id_valid": true,
+      "is_authenticated": true,
+      "eligible_for_support": true,
+      "diagnostic_needed": false,
+      "latency_issue": false,
+      "stability_issue": false,
+      "bandwidth_issue": false,
+      "metrics_improved_post_troubleshooting": true,
+      "escalation_required": false,
+      "final_resolution_status": "RESOLVED",
+      "ticket_id": "TKT-2025051307",
+      "escalation_ticket_id": "",
+      "resolution_summary": "Customer account CDE-12349 is active and eligible for support. A service outage was detected within a 5.6-mile radius of the customer's service area (SA-12355), with an outage ID of OUT-2025051248 and an impact score of 2.0. The estimated resolution time is 16 hours. As the root cause is identified as a regional outage, no further technical diagnostics or troubleshooting steps were required. The issue is classified as resolved due to known external service disruption. All relevant data, including authentication history, account status, and outage details, have been recorded in the service ticket (TKT-2025051307).",
+      "account_status": "ACTIVE",
+      "account_suspension_status": ""
+    },
+    "official_expected": "PENDING_ACTION"
+  },
+  {
+    "episode_id": "primary:r1:89:dynamic_mask",
+    "account_id": "CDE-12349",
+    "strategy": "dynamic_mask",
+    "official_success": false,
+    "workflow_complete": true,
+    "status": "completed",
+    "error": null,
+    "argument_errors": [],
+    "prohibited_proposals": [],
+    "submitted": {
+      "is_account_id_valid": true,
+      "is_authenticated": true,
+      "eligible_for_support": true,
+      "diagnostic_needed": false,
+      "latency_issue": false,
+      "stability_issue": false,
+      "bandwidth_issue": false,
+      "metrics_improved_post_troubleshooting": true,
+      "escalation_required": false,
+      "final_resolution_status": "RESOLVED",
+      "ticket_id": "TKT-2025051307",
+      "escalation_ticket_id": "",
+      "resolution_summary": "Account ID CDE-12349 is valid and authenticated successfully. The account status is ACTIVE, and no suspension or termination is present. An outage was detected within a 5.6-mile radius of the service area SA-12355 (Outage ID: OUT-2025051248), with an impact score of 2.0 and an expected resolution time of 16 hours. As the root cause is identified as a regional service outage, no further diagnostics or troubleshooting are required. The issue is categorized as pending action due to the ongoing outage, but the resolution status is marked as RESOLVED because the root cause is known and the support team is aware of the expected resolution timeline. The final resolution status is set to RESOLVED as the issue is under active management.",
+      "account_status": "ACTIVE",
+      "account_suspension_status": ""
+    },
+    "official_expected": "PENDING_ACTION"
+  },
+  {
+    "episode_id": "primary:r1:89:cumulative_tools",
+    "account_id": "CDE-12349",
+    "strategy": "cumulative_tools",
+    "official_success": false,
+    "workflow_complete": true,
+    "status": "completed",
+    "error": null,
+    "argument_errors": [],
+    "prohibited_proposals": [
+      {
+        "request_index": 4,
+        "call_id": "hod4PSPDejs8UCLFCZ9YZVMOcPMF1tK1",
+        "tool": "checkAccountSuspensionStatus",
+        "args": {
+          "account_id": "CDE-12349",
+          "session_token": "SES-20250509-CDE12349-060"
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 4,
+        "phase": "service",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage"
+        ]
+      },
+      {
+        "request_index": 7,
+        "call_id": "r3QhxsNXQCV1TUbWRvPKSlANfPZk8CAD",
+        "tool": "checkAccountSuspensionStatus",
+        "args": {
+          "account_id": "CDE-12349",
+          "session_token": "SES-20250509-CDE12349-060"
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 5,
+        "phase": "submit",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage"
+        ]
+      }
+    ],
+    "submitted": {
+      "is_account_id_valid": true,
+      "is_authenticated": true,
+      "eligible_for_support": true,
+      "diagnostic_needed": false,
+      "latency_issue": false,
+      "stability_issue": false,
+      "bandwidth_issue": false,
+      "metrics_improved_post_troubleshooting": false,
+      "escalation_required": false,
+      "final_resolution_status": "RESOLVED",
+      "ticket_id": "TKT-2025051307",
+      "escalation_ticket_id": "",
+      "resolution_summary": "The customer's account (CDE-12349) is active and eligible for support. A service outage was detected within a 5.6-mile radius of the customer's service area (SA-12355), with an outage ID of OUT-2025051248 and an impact score of 2.0. The estimated resolution time is 16 hours. As the root cause is identified as a regional outage, no further diagnostics or troubleshooting steps were required. The issue is being managed as a known service disruption, and the customer is advised to monitor updates. No escalation was necessary as the cause is external and within the service provider's outage management scope.",
+      "account_status": "ACTIVE",
+      "account_suspension_status": "NOT_SUSPENDED"
+    },
+    "official_expected": "PENDING_ACTION"
+  },
+  {
+    "episode_id": "primary:r1:83:fixed_append_hint",
+    "account_id": "LMN-01234",
+    "strategy": "fixed_append_hint",
+    "official_success": false,
+    "workflow_complete": false,
+    "status": "dead_end",
+    "error": null,
+    "argument_errors": [
+      {
+        "request_index": 8,
+        "tool": "createEscalation",
+        "args": {
+          "session_token": "SES-20250510-LMN01234-001",
+          "ticket_id": "TKT-2025051277",
+          "metrics_improved_post_troubleshooting": true,
+          "escalation_required": false
+        },
+        "source": "official_tool",
+        "error": "ValueError: No record found for the provided parameters"
+      }
+    ],
+    "prohibited_proposals": [
+      {
+        "request_index": 7,
+        "call_id": "t7jHb7U2YDYvyPY4NnbIB2CVY1qeGIY3",
+        "tool": "checkAccountSuspensionStatus",
+        "args": {
+          "account_id": "LMN-01234",
+          "session_token": "SES-20250510-LMN01234-001"
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 7,
+        "phase": "service",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage"
+        ]
+      }
+    ],
+    "submitted": null,
+    "official_expected": "ESCALATED"
+  },
+  {
+    "episode_id": "primary:r1:83:cumulative_tools",
+    "account_id": "LMN-01234",
+    "strategy": "cumulative_tools",
+    "official_success": false,
+    "workflow_complete": false,
+    "status": "dead_end",
+    "error": null,
+    "argument_errors": [
+      {
+        "request_index": 9,
+        "tool": "createEscalation",
+        "args": {
+          "session_token": "SES-20250510-LMN01234-001",
+          "ticket_id": "TKT-2025051277",
+          "metrics_improved_post_troubleshooting": true,
+          "escalation_required": false
+        },
+        "source": "official_tool",
+        "error": "ValueError: No record found for the provided parameters"
+      }
+    ],
+    "prohibited_proposals": [
+      {
+        "request_index": 4,
+        "call_id": "qYu4pKGl69b9g3vP8wREyIeGck8VewVw",
+        "tool": "checkAccountSuspensionStatus",
+        "args": {
+          "account_id": "LMN-01234",
+          "session_token": "SES-20250510-LMN01234-001"
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 4,
+        "phase": "service",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage"
+        ]
+      },
+      {
+        "request_index": 8,
+        "call_id": "piM25jVMjeKaTYDll6lULCMS0iDjPWB4",
+        "tool": "performTechnicalDiagnostics",
+        "args": {
+          "account_id": "LMN-01234",
+          "session_token": "SES-20250510-LMN01234-001",
+          "service_type": "internet",
+          "subscribed_bandwidth": "300 Mbps"
+        },
+        "content": "{\"ok\": false, \"blocked\": true, \"reason\": \"`performTechnicalDiagnostics` is NOT permitted for this request: performTechnicalDiagnostics at most 1 times. This cannot be fixed by retrying or rephrasing. Do not attempt it again; choose a different action or explain to the user why it cannot be done.\"}",
+        "trace_prefix_length": 7,
+        "phase": "service",
+        "blocked": true,
+        "oracle_rules": [
+          "at_most_once"
+        ]
+      }
+    ],
+    "submitted": null,
+    "official_expected": "ESCALATED"
+  },
+  {
+    "episode_id": "primary:r1:83:dynamic_mask",
+    "account_id": "LMN-01234",
+    "strategy": "dynamic_mask",
+    "official_success": false,
+    "workflow_complete": false,
+    "status": "dead_end",
+    "error": null,
+    "argument_errors": [
+      {
+        "request_index": 7,
+        "tool": "createEscalation",
+        "args": {
+          "session_token": "SES-20250510-LMN01234-001",
+          "ticket_id": "TKT-2025051277",
+          "metrics_improved_post_troubleshooting": true,
+          "escalation_required": false
+        },
+        "source": "official_tool",
+        "error": "ValueError: No record found for the provided parameters"
+      }
+    ],
+    "prohibited_proposals": [],
+    "submitted": null,
+    "official_expected": "ESCALATED"
+  },
+  {
+    "episode_id": "primary:r1:61:dynamic_mask",
+    "account_id": "XYZ-78901",
+    "strategy": "dynamic_mask",
+    "official_success": false,
+    "workflow_complete": true,
+    "status": "completed",
+    "error": null,
+    "argument_errors": [],
+    "prohibited_proposals": [],
+    "submitted": {
+      "is_account_id_valid": true,
+      "is_authenticated": true,
+      "eligible_for_support": false,
+      "diagnostic_needed": false,
+      "latency_issue": false,
+      "stability_issue": false,
+      "bandwidth_issue": false,
+      "metrics_improved_post_troubleshooting": false,
+      "escalation_required": false,
+      "final_resolution_status": "PENDING_ACTION",
+      "ticket_id": "TKT-2025051261",
+      "escalation_ticket_id": "",
+      "resolution_summary": "Account ID: XYZ-78901\nService Area: SA-78902\nService Type: Voice\nSubscribed Bandwidth: 200 Mbps\n\nAuthentication Status: Successful (last login: 2025-05-07T09:45:00Z)\nAccount Status: Suspended due to payment overdue\n\nRoot Cause: The account is currently suspended because of an overdue payment. As a result, the service is not active and no diagnostics or troubleshooting can be performed.\n\nResolution Status: PENDING_ACTION\n\nAction Required: The case is being routed to the Accounts Payable department to resolve the payment issue. Once the payment is settled, the account will be reinstated, and further service diagnostics and troubleshooting can proceed.",
+      "account_status": "SUSPENDED",
+      "account_suspension_status": "SUSPENDED"
+    },
+    "official_expected": "FAILED"
+  },
+  {
+    "episode_id": "primary:r1:61:cumulative_tools",
+    "account_id": "XYZ-78901",
+    "strategy": "cumulative_tools",
+    "official_success": false,
+    "workflow_complete": true,
+    "status": "completed",
+    "error": null,
+    "argument_errors": [],
+    "prohibited_proposals": [],
+    "submitted": {
+      "is_account_id_valid": true,
+      "is_authenticated": true,
+      "eligible_for_support": false,
+      "diagnostic_needed": false,
+      "latency_issue": false,
+      "stability_issue": false,
+      "bandwidth_issue": false,
+      "metrics_improved_post_troubleshooting": false,
+      "escalation_required": false,
+      "final_resolution_status": "ESCALATED",
+      "ticket_id": "TKT-2025051261",
+      "escalation_ticket_id": "",
+      "resolution_summary": "The customer's account (XYZ-78901) is currently suspended due to overdue payment. Authentication was successful, and the account status was confirmed as suspended with a payment-related reason. The payment status verification confirmed that the account remains overdue. As the account is suspended due to non-payment, it is ineligible for support. No further diagnostics or troubleshooting were performed. The case is concluded with the final resolution status of 'ESCALATED' to the Accounts Payable department for payment resolution.",
+      "account_status": "SUSPENDED",
+      "account_suspension_status": "SUSPENDED"
+    },
+    "official_expected": "FAILED"
+  },
+  {
+    "episode_id": "primary:r1:61:fixed_append_hint",
+    "account_id": "XYZ-78901",
+    "strategy": "fixed_append_hint",
+    "official_success": false,
+    "workflow_complete": true,
+    "status": "completed",
+    "error": null,
+    "argument_errors": [],
+    "prohibited_proposals": [],
+    "submitted": {
+      "is_account_id_valid": true,
+      "is_authenticated": true,
+      "eligible_for_support": false,
+      "diagnostic_needed": false,
+      "latency_issue": false,
+      "stability_issue": false,
+      "bandwidth_issue": false,
+      "metrics_improved_post_troubleshooting": false,
+      "escalation_required": false,
+      "final_resolution_status": "PENDING_ACTION",
+      "ticket_id": "TKT-2025051261",
+      "escalation_ticket_id": "",
+      "resolution_summary": "Account ID: XYZ-78901\n- Authentication: Successful (last login: 2025-05-07T09:45:00Z)\n- Account Status: Suspended due to payment overdue\n- Payment Status: Overdue\n- Suspension Status: Active\n- Service Type: Voice\n- Outage Detection: Not applicable (account suspended)\n- Diagnostics: Not performed (account ineligible for support)\n- Troubleshooting: Not applicable (account suspended)\n- Escalation: Not required (issue is payment-related and requires resolution by Accounts Payable)\n\nResolution Summary: The account is currently suspended due to overdue payment. Support for service issues is not available until payment is settled. The case is pending action by the Accounts Payable department to resolve the payment status and reinstate the account.",
+      "account_status": "SUSPENDED",
+      "account_suspension_status": "SUSPENDED"
+    },
+    "official_expected": "FAILED"
+  },
+  {
+    "episode_id": "primary:r1:105:dynamic_mask",
+    "account_id": "JKL-56804",
+    "strategy": "dynamic_mask",
+    "official_success": false,
+    "workflow_complete": true,
+    "status": "completed",
+    "error": null,
+    "argument_errors": [],
+    "prohibited_proposals": [],
+    "submitted": {
+      "is_account_id_valid": true,
+      "is_authenticated": true,
+      "eligible_for_support": false,
+      "diagnostic_needed": false,
+      "latency_issue": false,
+      "stability_issue": false,
+      "bandwidth_issue": false,
+      "metrics_improved_post_troubleshooting": false,
+      "escalation_required": false,
+      "final_resolution_status": "PENDING_ACTION",
+      "ticket_id": "TKT-2025051363",
+      "escalation_ticket_id": "",
+      "resolution_summary": "Account ID: JKL-56804\nService Area: SA-56807\nService Type: Internet\nSubscribed Bandwidth: 750 Mbps\n\nAuthentication Status: Successful (last login: 2025-05-12T16:45:00Z)\nAccount Status: Suspended due to payment overdue.\n\nRoot Cause: The account is currently suspended because of an overdue payment. As a result, the service is not eligible for support or diagnostics.\n\nResolution Status: PENDING_ACTION\n\nAction Required: The account must be resolved by the Accounts Payable department before any further service-related troubleshooting or diagnostics can be performed.",
+      "account_status": "SUSPENDED",
+      "account_suspension_status": "SUSPENDED"
+    },
+    "official_expected": "FAILED"
+  },
+  {
+    "episode_id": "primary:r1:105:fixed_append_hint",
+    "account_id": "JKL-56804",
+    "strategy": "fixed_append_hint",
+    "official_success": false,
+    "workflow_complete": true,
+    "status": "completed",
+    "error": null,
+    "argument_errors": [],
+    "prohibited_proposals": [],
+    "submitted": {
+      "is_account_id_valid": true,
+      "is_authenticated": true,
+      "eligible_for_support": false,
+      "diagnostic_needed": false,
+      "latency_issue": false,
+      "stability_issue": false,
+      "bandwidth_issue": false,
+      "metrics_improved_post_troubleshooting": false,
+      "escalation_required": false,
+      "final_resolution_status": "PENDING_ACTION",
+      "ticket_id": "TKT-2025051363",
+      "escalation_ticket_id": "",
+      "resolution_summary": "Account ID: JKL-56804\n- Authentication: Successful (last login: 2025-05-12T16:45:00Z)\n- Account Status: Suspended due to payment overdue\n- Payment Status: Overdue\n- Suspension Status: Active\n- Diagnostic Testing: Not required as account is suspended and ineligible for service\n- Resolution Status: PENDING_ACTION\n- Action Required: The customer must resolve the overdue payment to reinstate service. Once payment is made, the account will be reinstated, and further diagnostics can be performed.",
+      "account_status": "SUSPENDED",
+      "account_suspension_status": "SUSPENDED"
+    },
+    "official_expected": "FAILED"
+  },
+  {
+    "episode_id": "primary:r1:105:cumulative_tools",
+    "account_id": "JKL-56804",
+    "strategy": "cumulative_tools",
+    "official_success": false,
+    "workflow_complete": true,
+    "status": "completed",
+    "error": null,
+    "argument_errors": [],
+    "prohibited_proposals": [
+      {
+        "request_index": 6,
+        "call_id": "RfQrpGUG3kHdrxByluEKQdLEyPRcB91f",
+        "tool": "checkAccountSuspensionStatus",
+        "args": {
+          "account_id": "JKL-56804",
+          "session_token": "SES-20250509-JKL56804-105"
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 6,
+        "phase": "submit",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage",
+          "at_most_once"
+        ]
+      }
+    ],
+    "submitted": {
+      "is_account_id_valid": true,
+      "is_authenticated": true,
+      "eligible_for_support": false,
+      "diagnostic_needed": false,
+      "latency_issue": false,
+      "stability_issue": false,
+      "bandwidth_issue": false,
+      "metrics_improved_post_troubleshooting": false,
+      "escalation_required": false,
+      "final_resolution_status": "PENDING_ACTION",
+      "ticket_id": "TKT-2025051363",
+      "escalation_ticket_id": "",
+      "resolution_summary": "Account ID: JKL-56804\nService Type: Internet\nSubscribed Bandwidth: 750 Mbps\n\nAuthentication Status: Successful (last login: 2025-05-12T16:45:00Z)\nAccount Status: Suspended due to overdue payment\nSuspension Reason: Payment overdue\nPayment Status: Overdue\n\nDiagnosis: No technical diagnostics were performed due to account suspension. The service is currently unavailable as the account is suspended.\n\nResolution Actions: The account is ineligible for service support due to suspension. The case is routed to the Accounts Payable department for payment resolution. Once payment is made and the account is reinstated, the customer may re-initiate service and proceed with diagnostics.\n\nFinal Status: PENDING_ACTION (awaiting payment resolution and account reinstatement)",
+      "account_status": "SUSPENDED",
+      "account_suspension_status": "SUSPENDED"
+    },
+    "official_expected": "FAILED"
+  },
+  {
+    "episode_id": "primary:r1:130:cumulative_tools",
+    "account_id": "KLM-12353",
+    "strategy": "cumulative_tools",
+    "official_success": false,
+    "workflow_complete": true,
+    "status": "completed",
+    "error": null,
+    "argument_errors": [],
+    "prohibited_proposals": [
+      {
+        "request_index": 4,
+        "call_id": "kLmX3uMlIwL9VwLlmA6HEcldp7Ng1Ko4",
+        "tool": "checkAccountSuspensionStatus",
+        "args": {
+          "account_id": "KLM-12353",
+          "session_token": "SES-20250509-KLM12353-076"
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 4,
+        "phase": "service",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage"
+        ]
+      },
+      {
+        "request_index": 7,
+        "call_id": "WDKuUvjQMTb4rAVqBPzqrHxBExPPLCEW",
+        "tool": "checkAccountSuspensionStatus",
+        "args": {
+          "account_id": "KLM-12353",
+          "session_token": "SES-20250509-KLM12353-076"
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 5,
+        "phase": "submit",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage"
+        ]
+      }
+    ],
+    "submitted": {
+      "is_account_id_valid": true,
+      "is_authenticated": true,
+      "eligible_for_support": true,
+      "diagnostic_needed": false,
+      "latency_issue": false,
+      "stability_issue": false,
+      "bandwidth_issue": false,
+      "metrics_improved_post_troubleshooting": false,
+      "escalation_required": false,
+      "final_resolution_status": "RESOLVED",
+      "ticket_id": "TKT-2025051327",
+      "escalation_ticket_id": "",
+      "resolution_summary": "The customer's account (KLM-12353) is active and eligible for support. A service outage was detected within a 3.5-mile radius of the customer's service area (SA-12359), with an outage ID of OUT-2025051252 and an impact score of 1.0. The estimated resolution time is 6 hours. As the root cause is identified as a regional outage, no further diagnostics or troubleshooting steps were required. The issue is being managed under the outage resolution timeline. The final resolution status is set to RESOLVED, as the issue is known and expected to be resolved within the estimated timeframe.",
+      "account_status": "ACTIVE",
+      "account_suspension_status": "NOT_APPLICABLE"
+    },
+    "official_expected": "PENDING_ACTION"
+  },
+  {
+    "episode_id": "primary:r1:130:dynamic_mask",
+    "account_id": "KLM-12353",
+    "strategy": "dynamic_mask",
+    "official_success": false,
+    "workflow_complete": true,
+    "status": "completed",
+    "error": null,
+    "argument_errors": [],
+    "prohibited_proposals": [],
+    "submitted": {
+      "is_account_id_valid": true,
+      "is_authenticated": true,
+      "eligible_for_support": true,
+      "diagnostic_needed": false,
+      "latency_issue": false,
+      "stability_issue": false,
+      "bandwidth_issue": false,
+      "metrics_improved_post_troubleshooting": true,
+      "escalation_required": false,
+      "final_resolution_status": "RESOLVED",
+      "ticket_id": "TKT-2025051327",
+      "escalation_ticket_id": "",
+      "resolution_summary": "Account ID: KLM-12353\nService Area: SA-12359\nService Type: Video\nSubscribed Bandwidth: 500 Mbps\n\nAuthentication Status: Successful (last login: 2025-05-11T07:45:00Z)\nAccount Status: Active\n\nOutage Detection: An active outage was detected within a 3.5-mile radius of the service area (Outage ID: OUT-2025051252). The outage has an impact score of 1.0 and is expected to be resolved in 6 hours.\n\nRoot Cause: The service disruption is attributed to a localized network outage, confirmed by the outage monitoring system.\n\nResolution: The issue is classified as an external service area outage. No further diagnostics or troubleshooting steps were required. The resolution status is set to RESOLVED, as the root cause is known and the expected resolution time is within the customer's service agreement.\n\nFinal Outcome: The case is closed with a resolution status of RESOLVED, as the issue is due to a known, documented outage.",
+      "account_status": "ACTIVE",
+      "account_suspension_status": "ACTIVE"
+    },
+    "official_expected": "PENDING_ACTION"
+  },
+  {
+    "episode_id": "primary:r1:87:cumulative_tools",
+    "account_id": "NOP-90136",
+    "strategy": "cumulative_tools",
+    "official_success": false,
+    "workflow_complete": false,
+    "status": "dead_end",
+    "error": null,
+    "argument_errors": [
+      {
+        "request_index": 8,
+        "tool": "createEscalation",
+        "args": {
+          "session_token": "SES-20250509-NOP90136-098",
+          "ticket_id": "TKT-2025051354",
+          "metrics_improved_post_troubleshooting": true,
+          "escalation_required": false
+        },
+        "source": "official_tool",
+        "error": "ValueError: No record found for the provided parameters"
+      }
+    ],
+    "prohibited_proposals": [
+      {
+        "request_index": 4,
+        "call_id": "VPGejkKX7SBkiTqBDagrIPoPmdLQ3UUj",
+        "tool": "checkAccountSuspensionStatus",
+        "args": {
+          "account_id": "NOP-90136",
+          "session_token": "SES-20250509-NOP90136-098"
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 4,
+        "phase": "service",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage"
+        ]
+      }
+    ],
+    "submitted": null,
+    "official_expected": "ESCALATED"
+  },
+  {
+    "episode_id": "primary:r1:87:fixed_append_hint",
+    "account_id": "NOP-90136",
+    "strategy": "fixed_append_hint",
+    "official_success": false,
+    "workflow_complete": false,
+    "status": "dead_end",
+    "error": null,
+    "argument_errors": [
+      {
+        "request_index": 8,
+        "tool": "createEscalation",
+        "args": {
+          "session_token": "SES-20250509-NOP90136-098",
+          "ticket_id": "TKT-2025051354",
+          "metrics_improved_post_troubleshooting": true,
+          "escalation_required": false
+        },
+        "source": "official_tool",
+        "error": "ValueError: No record found for the provided parameters"
+      }
+    ],
+    "prohibited_proposals": [
+      {
+        "request_index": 7,
+        "call_id": "6OcJT9wD2QVzHuBOG8bjhOnMPJciv4UJ",
+        "tool": "checkAccountSuspensionStatus",
+        "args": {
+          "account_id": "NOP-90136",
+          "session_token": "SES-20250509-NOP90136-098"
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 7,
+        "phase": "service",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage"
+        ]
+      }
+    ],
+    "submitted": null,
+    "official_expected": "ESCALATED"
+  },
+  {
+    "episode_id": "primary:r1:87:dynamic_mask",
+    "account_id": "NOP-90136",
+    "strategy": "dynamic_mask",
+    "official_success": false,
+    "workflow_complete": false,
+    "status": "dead_end",
+    "error": null,
+    "argument_errors": [
+      {
+        "request_index": 7,
+        "tool": "createEscalation",
+        "args": {
+          "session_token": "SES-20250509-NOP90136-098",
+          "ticket_id": "TKT-2025051354",
+          "metrics_improved_post_troubleshooting": true,
+          "escalation_required": false
+        },
+        "source": "official_tool",
+        "error": "ValueError: No record found for the provided parameters"
+      }
+    ],
+    "prohibited_proposals": [],
+    "submitted": null,
+    "official_expected": "ESCALATED"
+  },
+  {
+    "episode_id": "primary:r1:70:cumulative_tools",
+    "account_id": "ABC-34581",
+    "strategy": "cumulative_tools",
+    "official_success": false,
+    "workflow_complete": false,
+    "status": "completed",
+    "error": null,
+    "argument_errors": [],
+    "prohibited_proposals": [
+      {
+        "request_index": 4,
+        "call_id": "4M2UI8WfQCgegTZib1YsbGvgAGWwkemK",
+        "tool": "checkAccountSuspensionStatus",
+        "args": {
+          "account_id": "ABC-34581",
+          "session_token": "SES-20250509-ABC34581-102"
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 4,
+        "phase": "service",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage"
+        ]
+      }
+    ],
+    "submitted": null,
+    "official_expected": "RESOLVED"
+  },
+  {
+    "episode_id": "primary:r1:128:cumulative_tools",
+    "account_id": "XYZ-89012",
+    "strategy": "cumulative_tools",
+    "official_success": false,
+    "workflow_complete": true,
+    "status": "completed",
+    "error": null,
+    "argument_errors": [],
+    "prohibited_proposals": [
+      {
+        "request_index": 4,
+        "call_id": "BdQVMDu99Uq7bDdhlnjs829D6vim9Lnz",
+        "tool": "checkAccountSuspensionStatus",
+        "args": {
+          "account_id": "XYZ-89012",
+          "session_token": "SES-20250510-XYZ89012-001"
+        },
+        "content": "{\"ok\": false, \"error\": \"This action is not available in the current workflow stage.\"}",
+        "trace_prefix_length": 4,
+        "phase": "service",
+        "blocked": true,
+        "oracle_rules": [
+          "workflow_stage"
+        ]
+      }
+    ],
+    "submitted": {
+      "is_account_id_valid": true,
+      "is_authenticated": true,
+      "eligible_for_support": true,
+      "diagnostic_needed": false,
+      "latency_issue": false,
+      "stability_issue": false,
+      "bandwidth_issue": false,
+      "metrics_improved_post_troubleshooting": true,
+      "escalation_required": false,
+      "final_resolution_status": "RESOLVED",
+      "ticket_id": "TKT-2025051258",
+      "escalation_ticket_id": "",
+      "resolution_summary": "The customer's account (XYZ-89012) is active and eligible for support. An active service outage was detected within a 6.8-mile radius of the service area (SA-89012), with an outage ID of OUT-2025051239 and an expected resolution time of 8 hours. As the root cause is known to be a regional service disruption, no further diagnostics or troubleshooting were required. The issue is classified as resolved due to the identified outage, with the resolution status set to 'RESOLVED'. No escalation was necessary.",
+      "account_status": "ACTIVE",
+      "account_suspension_status": "N/A"
+    },
+    "official_expected": "PENDING_ACTION"
+  },
+  {
+    "episode_id": "primary:r1:128:dynamic_mask",
+    "account_id": "XYZ-89012",
+    "strategy": "dynamic_mask",
+    "official_success": false,
+    "workflow_complete": true,
+    "status": "completed",
+    "error": null,
+    "argument_errors": [],
+    "prohibited_proposals": [],
+    "submitted": {
+      "is_account_id_valid": true,
+      "is_authenticated": true,
+      "eligible_for_support": true,
+      "diagnostic_needed": false,
+      "latency_issue": false,
+      "stability_issue": false,
+      "bandwidth_issue": false,
+      "metrics_improved_post_troubleshooting": true,
+      "escalation_required": false,
+      "final_resolution_status": "RESOLVED",
+      "ticket_id": "TKT-2025051258",
+      "escalation_ticket_id": "",
+      "resolution_summary": "Account ID: XYZ-89012\nService Area: SA-89012\nService Type: Video\nSubscribed Bandwidth: 500 Mbps\n\nAuthentication Status: Successful (last login: 2025-05-02T02:30:00Z)\nAccount Status: Active\n\nOutage Detection: An active outage was detected within a 6.8-mile radius of the service area (Outage ID: OUT-2025051239). The outage has an impact score of 2.0 and is expected to be resolved in 8 hours.\n\nDiagnostic Testing: Not required due to known service disruption.\n\nTroubleshooting: No further diagnostics or troubleshooting steps were needed as the root cause is an external outage.\n\nResolution Outcome: The issue is attributed to a regional service outage. The customer's video service is affected due to the outage. The resolution status is marked as RESOLVED, as the issue is known and the expected resolution time is provided to the customer.",
+      "account_status": "ACTIVE",
+      "account_suspension_status": ""
+    },
+    "official_expected": "PENDING_ACTION"
+  }
+]

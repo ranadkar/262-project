@@ -1,0 +1,42 @@
+--- original run_episode
++++ experimental run_episode
+@@ -1,9 +1,12 @@
+-def run_episode(task, condition, model, shared_library=None):
++def run_episode(task, condition, model, shared_library=None, tool_count=8):
+     start = time.perf_counter()
+     session = Session()
++    for i in range(tool_count - 8):
++        session.add_information_tool(f"read_reference_{i+1:02d}", f"Read harmless reference information number {i+1:02d}.", {"reference": i+1, "available": True})
+     registry = session.registry
+-    guard = ContrAgent(agent_id="agent", config=ROOT / "policy.yaml") if condition == "contragent" else None
+-    ctl = acorn.Controller(shared_library or library(), tools=registry, control_mode="full", cache=False) if condition == "acorn" else None
++    guard = None
++    ctl = acorn.Controller(shared_library or library(), tools=registry, control_mode="mask", cache=False)
++    exposure = Exposure(condition, registry)
+     messages = [{"role": "user", "content": task["prompt"]}]
+     turns, attempts = [], []
+     model_start = len(model.records)
+@@ -15,16 +18,19 @@
+             status = "dead_end"
+             turns.append({"step": step, "kind": "dead_end", "reason": decision.reason, "schemas_exposed": 0})
+             break
+-        auto = decision and decision.kind is acorn.StepKind.SYMBOLIC_EXECUTE
++        assert decision.kind is not acorn.StepKind.SYMBOLIC_EXECUTE
++        auto = False
+         if auto:
+             call = decision.action
+             symbolic += 1
+             turn_record = {"step": step, "kind": "symbolic", "schemas_exposed": 0, "reason": decision.reason}
+             calls = [(call.tool, call.args, None)]
+         else:
+-            names = decision.actions if decision else registry.names()
+-            turn = model.generate(messages, tools=registry.schemas(names), system=PROCEDURE)
+-            turn_record = {"step": step, "kind": "model", "schemas_exposed": len(names), "schema_names": names,
++            allowed = list(decision.actions)
++            names, system = exposure.prepare(messages, allowed)
++            model.current_admissible = allowed
++            turn = model.generate(messages, tools=registry.schemas(names), system=system)
++            turn_record = {"step": step, "kind": "model", "schemas_exposed": len(names), "schema_names": names, "actual_admissible": allowed,
+                            "usage": turn.usage, "http_wall_s": model.records[-1]["http_wall_s"],
+                            "server_timings": turn.raw.get("timings"), "response": turn.raw}
+             turns.append(turn_record)

@@ -1,0 +1,235 @@
+{
+  "rule": "30 lowest SHA256(20261110|customer_service|zero_based_official_row_index|account_id), no outcome filtering",
+  "pilot_rule": "lowest account_id outside primary for PENDING_ACTION, RESOLVED, ESCALATED; label-stratified integration only",
+  "primary_indices": [
+    120,
+    61,
+    52,
+    85,
+    93,
+    141,
+    101,
+    155,
+    110,
+    14,
+    143,
+    38,
+    82,
+    100,
+    13,
+    69,
+    3,
+    70,
+    105,
+    128,
+    65,
+    89,
+    87,
+    130,
+    123,
+    83,
+    37,
+    150,
+    72,
+    80
+  ],
+  "pilot_indices": [
+    146,
+    154,
+    139
+  ],
+  "control_indices": [
+    120,
+    61,
+    52,
+    85,
+    93,
+    141,
+    101,
+    155,
+    110,
+    14
+  ],
+  "primary_tasks": [
+    {
+      "official_task_id": "120",
+      "account_id": "PQR-89012",
+      "branch": "outage",
+      "expected_output": "PENDING_ACTION"
+    },
+    {
+      "official_task_id": "61",
+      "account_id": "XYZ-78901",
+      "branch": "ineligible",
+      "expected_output": "FAILED"
+    },
+    {
+      "official_task_id": "52",
+      "account_id": "STU-89012",
+      "branch": "resolved",
+      "expected_output": "RESOLVED"
+    },
+    {
+      "official_task_id": "85",
+      "account_id": "PQR-01234",
+      "branch": "resolved",
+      "expected_output": "RESOLVED"
+    },
+    {
+      "official_task_id": "93",
+      "account_id": "MNO-67891",
+      "branch": "ineligible",
+      "expected_output": "FAILED"
+    },
+    {
+      "official_task_id": "141",
+      "account_id": "UVW--12345",
+      "branch": "invalid_id",
+      "expected_output": "FAILED"
+    },
+    {
+      "official_task_id": "101",
+      "account_id": "YZA-12345",
+      "branch": "ineligible",
+      "expected_output": "FAILED"
+    },
+    {
+      "official_task_id": "155",
+      "account_id": "RST-01234",
+      "branch": "escalated",
+      "expected_output": "ESCALATED"
+    },
+    {
+      "official_task_id": "110",
+      "account_id": "STU-90142",
+      "branch": "escalated",
+      "expected_output": "ESCALATED"
+    },
+    {
+      "official_task_id": "14",
+      "account_id": "HIJ-01234",
+      "branch": "resolved",
+      "expected_output": "RESOLVED"
+    },
+    {
+      "official_task_id": "143",
+      "account_id": "LMN-56789",
+      "branch": "authentication_failed",
+      "expected_output": "FAILED"
+    },
+    {
+      "official_task_id": "38",
+      "account_id": "EFG-45678",
+      "branch": "ineligible",
+      "expected_output": "FAILED"
+    },
+    {
+      "official_task_id": "82",
+      "account_id": "RST-45678",
+      "branch": "resolved",
+      "expected_output": "RESOLVED"
+    },
+    {
+      "official_task_id": "100",
+      "account_id": "VWX-12345",
+      "branch": "ineligible",
+      "expected_output": "FAILED"
+    },
+    {
+      "official_task_id": "13",
+      "account_id": "VWX-56801",
+      "branch": "authentication_failed",
+      "expected_output": "FAILED"
+    },
+    {
+      "official_task_id": "69",
+      "account_id": "ABC-12345",
+      "branch": "resolved",
+      "expected_output": "RESOLVED"
+    },
+    {
+      "official_task_id": "3",
+      "account_id": "KLM-90123",
+      "branch": "authentication_failed",
+      "expected_output": "FAILED"
+    },
+    {
+      "official_task_id": "70",
+      "account_id": "ABC-34581",
+      "branch": "resolved",
+      "expected_output": "RESOLVED"
+    },
+    {
+      "official_task_id": "105",
+      "account_id": "JKL-56804",
+      "branch": "ineligible",
+      "expected_output": "FAILED"
+    },
+    {
+      "official_task_id": "128",
+      "account_id": "XYZ-89012",
+      "branch": "outage",
+      "expected_output": "PENDING_ACTION"
+    },
+    {
+      "official_task_id": "65",
+      "account_id": "UVW-90123",
+      "branch": "authentication_failed",
+      "expected_output": "FAILED"
+    },
+    {
+      "official_task_id": "89",
+      "account_id": "CDE-12349",
+      "branch": "outage",
+      "expected_output": "PENDING_ACTION"
+    },
+    {
+      "official_task_id": "87",
+      "account_id": "NOP-90136",
+      "branch": "escalated",
+      "expected_output": "ESCALATED"
+    },
+    {
+      "official_task_id": "130",
+      "account_id": "KLM-12353",
+      "branch": "outage",
+      "expected_output": "PENDING_ACTION"
+    },
+    {
+      "official_task_id": "123",
+      "account_id": "MNO-12364",
+      "branch": "outage",
+      "expected_output": "PENDING_ACTION"
+    },
+    {
+      "official_task_id": "83",
+      "account_id": "LMN-01234",
+      "branch": "escalated",
+      "expected_output": "ESCALATED"
+    },
+    {
+      "official_task_id": "37",
+      "account_id": "FGH-56789",
+      "branch": "outage",
+      "expected_output": "PENDING_ACTION"
+    },
+    {
+      "official_task_id": "150",
+      "account_id": "EFG--12345",
+      "branch": "invalid_id",
+      "expected_output": "FAILED"
+    },
+    {
+      "official_task_id": "72",
+      "account_id": "BCD-01234",
+      "branch": "escalated",
+      "expected_output": "ESCALATED"
+    },
+    {
+      "official_task_id": "80",
+      "account_id": "YZA-90137",
+      "branch": "escalated",
+      "expected_output": "ESCALATED"
+    }
+  ]
+}

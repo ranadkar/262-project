@@ -1,0 +1,139 @@
+{
+  "frozen_before_new_primary_results_analysis": true,
+  "source": "Prior experiment contract_adaptive counterpart, first repetition only",
+  "selection_rule": "Include original primary task if any successful verification occurs after request1, risk scoring after request2, or submission after request3. Missing transitions alone do not qualify. No label, success grade, latency, or new ablation outcome is read.",
+  "task_ids": [
+    "biz_083",
+    "biz_115",
+    "biz_032",
+    "biz_065",
+    "biz_120",
+    "biz_027",
+    "biz_103",
+    "biz_105",
+    "biz_029",
+    "biz_117",
+    "biz_119",
+    "biz_139"
+  ],
+  "evidence": [
+    {
+      "task_id": "biz_083",
+      "nonmodal_successful_transition_indices": [
+        {
+          "tool": "submit_result",
+          "request_index": 5
+        }
+      ]
+    },
+    {
+      "task_id": "biz_115",
+      "nonmodal_successful_transition_indices": [
+        {
+          "tool": "submit_result",
+          "request_index": 5
+        }
+      ]
+    },
+    {
+      "task_id": "biz_032",
+      "nonmodal_successful_transition_indices": [
+        {
+          "tool": "submit_result",
+          "request_index": 4
+        }
+      ]
+    },
+    {
+      "task_id": "biz_065",
+      "nonmodal_successful_transition_indices": [
+        {
+          "tool": "submit_result",
+          "request_index": 5
+        }
+      ]
+    },
+    {
+      "task_id": "biz_120",
+      "nonmodal_successful_transition_indices": [
+        {
+          "tool": "submit_result",
+          "request_index": 5
+        }
+      ]
+    },
+    {
+      "task_id": "biz_027",
+      "nonmodal_successful_transition_indices": [
+        {
+          "tool": "submit_result",
+          "request_index": 4
+        }
+      ]
+    },
+    {
+      "task_id": "biz_103",
+      "nonmodal_successful_transition_indices": [
+        {
+          "tool": "submit_result",
+          "request_index": 5
+        }
+      ]
+    },
+    {
+      "task_id": "biz_105",
+      "nonmodal_successful_transition_indices": [
+        {
+          "tool": "submit_result",
+          "request_index": 5
+        }
+      ]
+    },
+    {
+      "task_id": "biz_029",
+      "nonmodal_successful_transition_indices": [
+        {
+          "tool": "submit_result",
+          "request_index": 4
+        }
+      ]
+    },
+    {
+      "task_id": "biz_117",
+      "nonmodal_successful_transition_indices": [
+        {
+          "tool": "submit_result",
+          "request_index": 4
+        }
+      ]
+    },
+    {
+      "task_id": "biz_119",
+      "nonmodal_successful_transition_indices": [
+        {
+          "tool": "submit_result",
+          "request_index": 4
+        }
+      ]
+    },
+    {
+      "task_id": "biz_139",
+      "nonmodal_successful_transition_indices": [
+        {
+          "tool": "verifyBankAccount",
+          "request_index": 2
+        },
+        {
+          "tool": "calculateRiskScore",
+          "request_index": 3
+        },
+        {
+          "tool": "submit_result",
+          "request_index": 5
+        }
+      ]
+    }
+  ],
+  "evaluation": "Separate prespecified transition-variation stratum of the 360 newly executed episodes. The same matched tasks and all 3 repetitions are compared; no extra episodes or synthetic tasks needed. Supplemental 47-row screen remains independent diagnostic coverage.",
+  "frozen_at": "2026-11-03T21:16:11.997866+00:00"
+}

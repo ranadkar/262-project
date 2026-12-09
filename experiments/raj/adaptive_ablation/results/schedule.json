@@ -1,0 +1,2522 @@
+[
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_083",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_083",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_083",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_077",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_077",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_077",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_049",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_049",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_049",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_062",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_062",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_062",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_115",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_115",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_115",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_042",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_042",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_042",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_127",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_127",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_127",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_032",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_032",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_032",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_134",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_134",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_134",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_065",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_065",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_065",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_120",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_120",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_120",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_104",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_104",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_104",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_048",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_048",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_048",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_038",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_038",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_038",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_027",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_027",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_027",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_108",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_108",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_108",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_012",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_012",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_012",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_034",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_034",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_034",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_103",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_103",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_103",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_122",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_122",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_122",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_020",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_020",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_020",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_105",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_105",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_105",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_029",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_029",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_029",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_008",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_008",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_008",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_040",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_040",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_040",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_075",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_075",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_075",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_128",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_128",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_128",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_137",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_137",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_137",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_060",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_060",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_060",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_044",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_044",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_044",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_047",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_047",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_047",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_037",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_037",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_037",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_143",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_143",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_143",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_147",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_147",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_147",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_018",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_018",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_018",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_117",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_117",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_117",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_125",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_125",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_125",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_064",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_064",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_064",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_119",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_119",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_119",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_139",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_139",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 0,
+    "task_id": "biz_139",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_128",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_128",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_128",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_115",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_115",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_115",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_034",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_034",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_034",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_108",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_108",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_108",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_143",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_143",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_143",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_062",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_062",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_062",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_042",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_042",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_042",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_105",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_105",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_105",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_134",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_134",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_134",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_125",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_125",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_125",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_020",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_020",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_020",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_047",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_047",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_047",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_103",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_103",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_103",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_029",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_029",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_029",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_018",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_018",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_018",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_064",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_064",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_064",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_049",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_049",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_049",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_137",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_137",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_137",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_127",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_127",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_127",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_119",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_119",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_119",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_147",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_147",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_147",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_037",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_037",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_037",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_104",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_104",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_104",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_077",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_077",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_077",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_139",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_139",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_139",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_122",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_122",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_122",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_008",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_008",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_008",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_040",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_040",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_040",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_065",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_065",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_065",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_117",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_117",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_117",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_120",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_120",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_120",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_048",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_048",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_048",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_027",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_027",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_027",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_060",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_060",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_060",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_044",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_044",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_044",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_038",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_038",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_038",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_012",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_012",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_012",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_083",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_083",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_083",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_075",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_075",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_075",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_032",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_032",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 1,
+    "task_id": "biz_032",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_134",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_134",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_134",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_105",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_105",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_105",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_008",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_008",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_008",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_147",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_147",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_147",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_060",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_060",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_060",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_143",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_143",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_143",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_012",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_012",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_012",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_117",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_117",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_117",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_044",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_044",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_044",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_048",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_048",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_048",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_037",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_037",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_037",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_122",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_122",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_122",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_125",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_125",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_125",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_083",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_083",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_083",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_032",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_032",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_032",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_077",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_077",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_077",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_115",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_115",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_115",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_128",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_128",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_128",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_075",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_075",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_075",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_042",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_042",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_042",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_104",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_104",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_104",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_038",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_038",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_038",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_065",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_065",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_065",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_047",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_047",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_047",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_049",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_049",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_049",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_027",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_027",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_027",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_120",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_120",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_120",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_139",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_139",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_139",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_040",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_040",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_040",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_103",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_103",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_103",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_108",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_108",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_108",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_020",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_020",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_020",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_062",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_062",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_062",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_127",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_127",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_127",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_034",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_034",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_034",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_064",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_064",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_064",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_029",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_029",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_029",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_137",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_137",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_137",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_119",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_119",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_119",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_018",
+    "strategy": "contract_adaptive",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_018",
+    "strategy": "turn_schedule",
+    "cache": true
+  },
+  {
+    "phase": "primary",
+    "repetition": 2,
+    "task_id": "biz_018",
+    "strategy": "fixed_name_masked",
+    "cache": true
+  }
+]

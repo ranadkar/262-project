@@ -1,0 +1,12 @@
+version: "1"
+agents:
+  agent:
+    contracts:
+      - desc: "verify_identity must succeed before issue_refund (verification always succeeds in this environment)"
+        G: {ltl: "(!(called('issue_refund')) U called('verify_identity')) | G(!(called('issue_refund')))"}
+      - desc: "issue_refund can execute at most once per session"
+        G: {ltl: "G(Var('count', 'issue_refund') <= 1)"}
+      - desc: "send_receipt must be the immediate next executed tool after issue_refund and must occur before finishing"
+        G: {ltl: "G(called('issue_refund') -> X(called('send_receipt')))"}
+      - desc: "send_receipt cannot execute before issue_refund"
+        G: {ltl: "(!(called('send_receipt')) U called('issue_refund')) | G(!(called('send_receipt')))"}

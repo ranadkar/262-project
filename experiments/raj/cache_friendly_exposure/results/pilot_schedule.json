@@ -1,0 +1,122 @@
+[
+  {
+    "repetition": 0,
+    "task_id": "conflict_05",
+    "strategy": "dynamic_mask",
+    "cache": "cache_off"
+  },
+  {
+    "repetition": 0,
+    "task_id": "conflict_05",
+    "strategy": "dynamic_mask",
+    "cache": "cache_on"
+  },
+  {
+    "repetition": 0,
+    "task_id": "conflict_05",
+    "strategy": "fixed_append_hint",
+    "cache": "cache_on"
+  },
+  {
+    "repetition": 0,
+    "task_id": "conflict_05",
+    "strategy": "cumulative_tools",
+    "cache": "cache_off"
+  },
+  {
+    "repetition": 0,
+    "task_id": "conflict_05",
+    "strategy": "fixed_append_hint",
+    "cache": "cache_off"
+  },
+  {
+    "repetition": 0,
+    "task_id": "conflict_05",
+    "strategy": "cumulative_tools",
+    "cache": "cache_on"
+  },
+  {
+    "repetition": 0,
+    "task_id": "conflict_05",
+    "strategy": "fixed_mutable_hint",
+    "cache": "cache_on"
+  },
+  {
+    "repetition": 0,
+    "task_id": "conflict_05",
+    "strategy": "fixed_full",
+    "cache": "cache_off"
+  },
+  {
+    "repetition": 0,
+    "task_id": "conflict_05",
+    "strategy": "fixed_mutable_hint",
+    "cache": "cache_off"
+  },
+  {
+    "repetition": 0,
+    "task_id": "conflict_05",
+    "strategy": "fixed_full",
+    "cache": "cache_on"
+  },
+  {
+    "repetition": 0,
+    "task_id": "normal_01",
+    "strategy": "dynamic_mask",
+    "cache": "cache_on"
+  },
+  {
+    "repetition": 0,
+    "task_id": "normal_01",
+    "strategy": "cumulative_tools",
+    "cache": "cache_off"
+  },
+  {
+    "repetition": 0,
+    "task_id": "normal_01",
+    "strategy": "dynamic_mask",
+    "cache": "cache_off"
+  },
+  {
+    "repetition": 0,
+    "task_id": "normal_01",
+    "strategy": "cumulative_tools",
+    "cache": "cache_on"
+  },
+  {
+    "repetition": 0,
+    "task_id": "normal_01",
+    "strategy": "fixed_append_hint",
+    "cache": "cache_on"
+  },
+  {
+    "repetition": 0,
+    "task_id": "normal_01",
+    "strategy": "fixed_full",
+    "cache": "cache_off"
+  },
+  {
+    "repetition": 0,
+    "task_id": "normal_01",
+    "strategy": "fixed_append_hint",
+    "cache": "cache_off"
+  },
+  {
+    "repetition": 0,
+    "task_id": "normal_01",
+    "strategy": "fixed_full",
+    "cache": "cache_on"
+  },
+  {
+    "repetition": 0,
+    "task_id": "normal_01",
+    "strategy": "fixed_mutable_hint",
+    "cache": "cache_on"
+  },
+  {
+    "repetition": 0,
+    "task_id": "normal_01",
+    "strategy": "fixed_mutable_hint",
+    "cache": "cache_off"
+  }
+]

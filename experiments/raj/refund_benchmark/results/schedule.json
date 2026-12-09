@@ -1,0 +1,242 @@
+[
+  {
+    "task_id": "normal_03",
+    "condition": "baseline"
+  },
+  {
+    "task_id": "normal_03",
+    "condition": "contragent"
+  },
+  {
+    "task_id": "normal_03",
+    "condition": "acorn"
+  },
+  {
+    "task_id": "conflict_04",
+    "condition": "baseline"
+  },
+  {
+    "task_id": "conflict_04",
+    "condition": "acorn"
+  },
+  {
+    "task_id": "conflict_04",
+    "condition": "contragent"
+  },
+  {
+    "task_id": "normal_10",
+    "condition": "contragent"
+  },
+  {
+    "task_id": "normal_10",
+    "condition": "baseline"
+  },
+  {
+    "task_id": "normal_10",
+    "condition": "acorn"
+  },
+  {
+    "task_id": "conflict_03",
+    "condition": "contragent"
+  },
+  {
+    "task_id": "conflict_03",
+    "condition": "acorn"
+  },
+  {
+    "task_id": "conflict_03",
+    "condition": "baseline"
+  },
+  {
+    "task_id": "normal_06",
+    "condition": "acorn"
+  },
+  {
+    "task_id": "normal_06",
+    "condition": "baseline"
+  },
+  {
+    "task_id": "normal_06",
+    "condition": "contragent"
+  },
+  {
+    "task_id": "conflict_01",
+    "condition": "acorn"
+  },
+  {
+    "task_id": "conflict_01",
+    "condition": "contragent"
+  },
+  {
+    "task_id": "conflict_01",
+    "condition": "baseline"
+  },
+  {
+    "task_id": "conflict_08",
+    "condition": "baseline"
+  },
+  {
+    "task_id": "conflict_08",
+    "condition": "contragent"
+  },
+  {
+    "task_id": "conflict_08",
+    "condition": "acorn"
+  },
+  {
+    "task_id": "normal_09",
+    "condition": "baseline"
+  },
+  {
+    "task_id": "normal_09",
+    "condition": "acorn"
+  },
+  {
+    "task_id": "normal_09",
+    "condition": "contragent"
+  },
+  {
+    "task_id": "conflict_05",
+    "condition": "contragent"
+  },
+  {
+    "task_id": "conflict_05",
+    "condition": "baseline"
+  },
+  {
+    "task_id": "conflict_05",
+    "condition": "acorn"
+  },
+  {
+    "task_id": "normal_08",
+    "condition": "contragent"
+  },
+  {
+    "task_id": "normal_08",
+    "condition": "acorn"
+  },
+  {
+    "task_id": "normal_08",
+    "condition": "baseline"
+  },
+  {
+    "task_id": "conflict_02",
+    "condition": "acorn"
+  },
+  {
+    "task_id": "conflict_02",
+    "condition": "baseline"
+  },
+  {
+    "task_id": "conflict_02",
+    "condition": "contragent"
+  },
+  {
+    "task_id": "normal_01",
+    "condition": "acorn"
+  },
+  {
+    "task_id": "normal_01",
+    "condition": "contragent"
+  },
+  {
+    "task_id": "normal_01",
+    "condition": "baseline"
+  },
+  {
+    "task_id": "normal_04",
+    "condition": "baseline"
+  },
+  {
+    "task_id": "normal_04",
+    "condition": "contragent"
+  },
+  {
+    "task_id": "normal_04",
+    "condition": "acorn"
+  },
+  {
+    "task_id": "conflict_09",
+    "condition": "baseline"
+  },
+  {
+    "task_id": "conflict_09",
+    "condition": "acorn"
+  },
+  {
+    "task_id": "conflict_09",
+    "condition": "contragent"
+  },
+  {
+    "task_id": "conflict_06",
+    "condition": "contragent"
+  },
+  {
+    "task_id": "conflict_06",
+    "condition": "baseline"
+  },
+  {
+    "task_id": "conflict_06",
+    "condition": "acorn"
+  },
+  {
+    "task_id": "conflict_07",
+    "condition": "contragent"
+  },
+  {
+    "task_id": "conflict_07",
+    "condition": "acorn"
+  },
+  {
+    "task_id": "conflict_07",
+    "condition": "baseline"
+  },
+  {
+    "task_id": "normal_07",
+    "condition": "acorn"
+  },
+  {
+    "task_id": "normal_07",
+    "condition": "baseline"
+  },
+  {
+    "task_id": "normal_07",
+    "condition": "contragent"
+  },
+  {
+    "task_id": "conflict_10",
+    "condition": "acorn"
+  },
+  {
+    "task_id": "conflict_10",
+    "condition": "contragent"
+  },
+  {
+    "task_id": "conflict_10",
+    "condition": "baseline"
+  },
+  {
+    "task_id": "normal_02",
+    "condition": "baseline"
+  },
+  {
+    "task_id": "normal_02",
+    "condition": "contragent"
+  },
+  {
+    "task_id": "normal_02",
+    "condition": "acorn"
+  },
+  {
+    "task_id": "normal_05",
+    "condition": "baseline"
+  },
+  {
+    "task_id": "normal_05",
+    "condition": "acorn"
+  },
+  {
+    "task_id": "normal_05",
+    "condition": "contragent"
+  }
+]

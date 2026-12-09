@@ -1,0 +1,12 @@
+{
+  "primary_episodes": 360,
+  "variation_screen_episodes": 47,
+  "variation_followup_episodes": 18,
+  "primary_model_requests": 1683,
+  "all_first_requests_cold": true,
+  "executed_policy_violations": 0,
+  "previous_files_unchanged": 151,
+  "measurement_source_hashes_match": true,
+  "transition_subset_frozen_before_primary": true,
+  "matched_success_tasks": 20
+}

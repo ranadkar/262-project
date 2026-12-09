@@ -1,0 +1,790 @@
+--- a/experiments/raj/adaptive_ablation/README.md
++++ b/experiments/raj/adaptive_ablation/README.md
+@@ -58,2 +58,4 @@
+ ## Reproduction
++
++Obtain the [pinned official benchmark](../../../dependencies/revisions.md#official-benchmark-inputs) for the sibling adaptive study before running these commands.
+ 
+--- a/experiments/raj/adaptive_ablation/analyze.py
++++ b/experiments/raj/adaptive_ablation/analyze.py
+@@ -5,2 +5,3 @@
+ import json
++import os
+ from collections import Counter
+@@ -187,6 +188,7 @@
+         for r in e['requests']:assert r['input_tokens']==r['prompt_n']+r['cache_n']
+-    originals=json.loads((ROOT/'results/previous_hashes.json').read_text())
+-    assert all(hashlib.sha256(Path(p).read_bytes()).hexdigest()==h for p,h in originals.items())
+-    frozen=json.loads((ROOT/'results/environment.json').read_text())['source_sha256']
+-    assert all(hashlib.sha256((ROOT/p).read_bytes()).hexdigest()==h for p,h in frozen.items())
++    if os.environ.get("CS262A_ARCHIVE_ANALYSIS") != "1":
++        originals=json.loads((ROOT/'results/previous_hashes.json').read_text())
++        assert all(hashlib.sha256(Path(p).read_bytes()).hexdigest()==h for p,h in originals.items())
++        frozen=json.loads((ROOT/'results/environment.json').read_text())['source_sha256']
++        assert all(hashlib.sha256((ROOT/p).read_bytes()).hexdigest()==h for p,h in frozen.items())
+     prior_environment=json.loads((ROOT/'results/environment.json').read_text())['prior_environment']
+@@ -265,4 +267,6 @@
+         'executed_policy_violations':sum(e['executed_policy_violations'] for e in primary+screen+followup),
+-        'previous_files_unchanged':len(originals),'measurement_source_hashes_match':True,'transition_subset_frozen_before_primary':True,'matched_success_tasks':len(matched_ids)}
+-    save('final_validation.json',validation)
++        'transition_subset_frozen_before_primary':True,'matched_success_tasks':len(matched_ids)}
++    if os.environ.get("CS262A_ARCHIVE_ANALYSIS") != "1":
++        validation.update(previous_files_unchanged=len(originals),measurement_source_hashes_match=True)
++        save('final_validation.json',validation)
+     plots(primary,matched)
+@@ -348,3 +352,3 @@
+     md+='README.md gives exact reproduction commands. results/episodes.jsonl contains all 360 raw primary traces; variation_screen.jsonl is separate. Per-request/episode metrics, actual transition indices, behavioral comparisons, paired intervals, cost intervals and immutable source/data provenance are retained. Previous-file hashes are verified. The official data/code and native API sources are pinned in the inherited environment manifest; no repository files were modified.\n'
+-    md+='\nSources: [official SOP-Bench checkout](https://github.com/amazon-science/SOP-Bench/tree/f6d43858b94cf439854038101bce0eecd3e16eae), [native KYB adapter](../../ACORN/benchmarks/amazon_sopbench/know_your_business.py), [previous experiment](../adaptive_tool_exposure/report.md).\n'
++    md+='\nSources: [official SOP-Bench checkout](https://github.com/amazon-science/SOP-Bench/tree/f6d43858b94cf439854038101bce0eecd3e16eae), [native KYB adapter](../../../dependencies/sources/ACORN/benchmarks/amazon_sopbench/know_your_business.py), [previous experiment](../adaptive_tool_exposure/report.md).\n'
+     (ROOT/'report.md').write_text(md)
+--- a/experiments/raj/adaptive_ablation/pyproject.toml
++++ b/experiments/raj/adaptive_ablation/pyproject.toml
+@@ -11,4 +11,4 @@
+ [tool.uv.sources]
+-acorn-agents = { path = "../../ACORN" }
+-contragent = { path = "../../ContrAgent" }
++acorn-agents = { path = "../../../dependencies/sources/ACORN" }
++contragent = { path = "../../../dependencies/sources/ContrAgent" }
+ amazon-sop-bench = { path = "../adaptive_tool_exposure/vendor/SOP-Bench" }
+--- a/experiments/raj/adaptive_ablation/report.md
++++ b/experiments/raj/adaptive_ablation/report.md
+@@ -188,2 +188,2 @@
+ 
+-Sources: [official SOP-Bench checkout](https://github.com/amazon-science/SOP-Bench/tree/f6d43858b94cf439854038101bce0eecd3e16eae), [native KYB adapter](../../ACORN/benchmarks/amazon_sopbench/know_your_business.py), [previous experiment](../adaptive_tool_exposure/report.md).
++Sources: [official SOP-Bench checkout](https://github.com/amazon-science/SOP-Bench/tree/f6d43858b94cf439854038101bce0eecd3e16eae), [native KYB adapter](../../../dependencies/sources/ACORN/benchmarks/amazon_sopbench/know_your_business.py), [previous experiment](../adaptive_tool_exposure/report.md).
+--- a/experiments/raj/adaptive_ablation/uv.lock
++++ b/experiments/raj/adaptive_ablation/uv.lock
+@@ -12,3 +12,3 @@
+ version = "0.1.0"
+-source = { directory = "../../ACORN" }
++source = { directory = "../../../dependencies/sources/ACORN" }
+ 
+@@ -44,6 +44,6 @@
+ requires-dist = [
+-    { name = "acorn-agents", directory = "../../ACORN" },
++    { name = "acorn-agents", directory = "../../../dependencies/sources/ACORN" },
+     { name = "amazon-sop-bench", directory = "../adaptive_tool_exposure/vendor/SOP-Bench" },
+     { name = "boto3", specifier = ">=1.28" },
+-    { name = "contragent", directory = "../../ContrAgent" },
++    { name = "contragent", directory = "../../../dependencies/sources/ContrAgent" },
+     { name = "httpx", specifier = ">=0.28" },
+@@ -163,3 +163,3 @@
+ version = "1.0.0"
+-source = { directory = "../../ContrAgent" }
++source = { directory = "../../../dependencies/sources/ContrAgent" }
+ dependencies = [
+--- a/experiments/raj/adaptive_tool_exposure/README.md
++++ b/experiments/raj/adaptive_tool_exposure/README.md
+@@ -10,6 +10,5 @@
+ 
+-From this directory:
++First obtain the [pinned official benchmark](../../../dependencies/revisions.md#official-benchmark-inputs). Then run from this directory:
+ 
+ ```bash
+-# The official data/code checkout is already present under vendor/SOP-Bench.
+ uv sync --frozen
+--- a/experiments/raj/adaptive_tool_exposure/analyze.py
++++ b/experiments/raj/adaptive_tool_exposure/analyze.py
+@@ -7,2 +7,3 @@
+ import json
++import os
+ import statistics as st
+@@ -19,3 +20,3 @@
+ from exposure import STRATEGIES, stable
+-from run import ROOT, CAPSTONE, SEED, PACK_DIR, prefix_violations, save, load_pack
++from run import ROOT, COLLECTION, SEED, PACK_DIR, prefix_violations, save, load_pack
+ 
+@@ -358,8 +359,10 @@
+     environment=json.loads((ROOT/"results/environment.json").read_text())
+-    for filename,sha in environment["source_sha256"].items():
+-        assert hashlib.sha256((ROOT/filename).read_bytes()).hexdigest()==sha,filename
+     originals=json.loads((ROOT/"results/original_hashes.json").read_text())
+-    for filename,sha in originals.items():
+-        assert hashlib.sha256((CAPSTONE/filename).read_bytes()).hexdigest()==sha,filename
+-    save(ROOT/"results/final_validation.json",{"primary_episodes":len(primary),"cache_off_control_episodes":len(control),"requests":len(request_rows),"original_files_unchanged":len(originals),"all_episode_first_requests_cold":True,"cache_off_reused_tokens":sum(r["cache_tokens"] for r in control),"executed_policy_violations":sum(r["executed_policy_violations"] for r in rows),"symbolic_actions":0,"matched_success_tasks":len(matched_keys)})
++    if os.environ.get("CS262A_ARCHIVE_ANALYSIS") != "1":
++        for filename,sha in environment["source_sha256"].items():
++            assert hashlib.sha256((ROOT/filename).read_bytes()).hexdigest()==sha,filename
++        for filename,sha in originals.items():
++            assert hashlib.sha256((COLLECTION/filename).read_bytes()).hexdigest()==sha,filename
++    if os.environ.get("CS262A_ARCHIVE_ANALYSIS") != "1":
++        save(ROOT/"results/final_validation.json",{"primary_episodes":len(primary),"cache_off_control_episodes":len(control),"requests":len(request_rows),"original_files_unchanged":len(originals),"all_episode_first_requests_cold":True,"cache_off_reused_tokens":sum(r["cache_tokens"] for r in control),"executed_policy_violations":sum(r["executed_policy_violations"] for r in rows),"symbolic_actions":0,"matched_success_tasks":len(matched_keys)})
+     print(table(["Strategy","Success","Completed correct","Mean wall s","Fresh prefill","Reuse %","Argument errors"],[[s,f"{lookup['all',s]['official_success_count']}/120",f"{lookup['all',s]['workflow_success_count']}/120",f"{lookup['all',s]['wall_s_mean']:.3f}",f"{lookup['all',s]['prefill_tokens_mean']:.0f}",f"{100*lookup['all',s]['cache_reuse_fraction']:.1f}",lookup['all',s]['argument_validation_failures']] for s in STRATEGIES]))
+@@ -531,4 +534,4 @@
+     md+="Sources: [official dataset/code](https://github.com/amazon-science/SOP-Bench/tree/f6d43858b94cf439854038101bce0eecd3e16eae), "
+-    md+="[official grader](vendor/SOP-Bench/src/amazon_sop_bench/evaluation/parser.py), [native adapter](../../ACORN/benchmarks/amazon_sopbench/know_your_business.py), "
+-    md+="[ACORN SDK](../../ACORN/docs/SDK.md). The official release is CC BY-NC 4.0.\n"
++    md+="[official grader](https://github.com/amazon-science/SOP-Bench/blob/f6d43858b94cf439854038101bce0eecd3e16eae/src/amazon_sop_bench/evaluation/parser.py), [native adapter](../../../dependencies/sources/ACORN/benchmarks/amazon_sopbench/know_your_business.py), "
++    md+="[ACORN SDK](../../../dependencies/sources/ACORN/docs/SDK.md). The official release is CC BY-NC 4.0.\n"
+     (ROOT/"report.md").write_text(md)
+--- a/experiments/raj/adaptive_tool_exposure/pyproject.toml
++++ b/experiments/raj/adaptive_tool_exposure/pyproject.toml
+@@ -11,4 +11,4 @@
+ [tool.uv.sources]
+-acorn-agents = { path = "../../ACORN" }
+-contragent = { path = "../../ContrAgent" }
++acorn-agents = { path = "../../../dependencies/sources/ACORN" }
++contragent = { path = "../../../dependencies/sources/ContrAgent" }
+ amazon-sop-bench = { path = "vendor/SOP-Bench" }
+--- a/experiments/raj/adaptive_tool_exposure/report.md
++++ b/experiments/raj/adaptive_tool_exposure/report.md
+@@ -104,3 +104,3 @@
+ 
+-Adaptive-minus-name latency was -1.352 s (descriptive 95% task-paired bootstrap interval -2.489 to -0.234 s) with caching disabled and -0.868 s (descriptive 95% task-paired bootstrap interval -1.503 to -0.293 s) on the same cached task set. 
++Adaptive-minus-name latency was -1.352 s (descriptive 95% task-paired bootstrap interval -2.489 to -0.234 s) with caching disabled and -0.868 s (descriptive 95% task-paired bootstrap interval -1.503 to -0.293 s) on the same cached task set.
+ 
+@@ -186,2 +186,2 @@
+ 
+-Exact commands and definitions are in README.md; the uv lock, source/data hashes, full requests and native traces are retained. Sources: [official dataset/code](https://github.com/amazon-science/SOP-Bench/tree/f6d43858b94cf439854038101bce0eecd3e16eae), [official grader](vendor/SOP-Bench/src/amazon_sop_bench/evaluation/parser.py), [native adapter](../../ACORN/benchmarks/amazon_sopbench/know_your_business.py), [ACORN SDK](../../ACORN/docs/SDK.md). The official release is CC BY-NC 4.0.
++Exact commands and definitions are in README.md; the uv lock, source/data hashes, full requests and native traces are retained. Sources: [official dataset/code](https://github.com/amazon-science/SOP-Bench/tree/f6d43858b94cf439854038101bce0eecd3e16eae), [official grader](https://github.com/amazon-science/SOP-Bench/blob/f6d43858b94cf439854038101bce0eecd3e16eae/src/amazon_sop_bench/evaluation/parser.py), [native adapter](../../../dependencies/sources/ACORN/benchmarks/amazon_sopbench/know_your_business.py), [ACORN SDK](../../../dependencies/sources/ACORN/docs/SDK.md). The official release is CC BY-NC 4.0.
+--- a/experiments/raj/adaptive_tool_exposure/run.py
++++ b/experiments/raj/adaptive_tool_exposure/run.py
+@@ -25,4 +25,5 @@
+ ROOT = Path(__file__).resolve().parent
+-CAPSTONE = ROOT.parent.parent
+-sys.path.insert(0, str(CAPSTONE / "ACORN"))
++COLLECTION = ROOT.parents[2]
++FRAMEWORKS = COLLECTION / "dependencies/sources"
++sys.path.insert(0, str(FRAMEWORKS / "ACORN"))
+ from benchmarks.amazon_sopbench import know_your_business as domain
+@@ -386,3 +387,3 @@
+         if p.is_file() and not any(part in p.relative_to(prior).parts for part in (".venv", "vendor", "models", "__pycache__", ".pytest_cache")):
+-            originals[str(p.relative_to(CAPSTONE))] = hashlib.sha256(p.read_bytes()).hexdigest()
++            originals[str(p.relative_to(COLLECTION))] = hashlib.sha256(p.read_bytes()).hexdigest()
+     save(ROOT / "results/original_hashes.json", originals)
+@@ -392,3 +393,3 @@
+         "gpu": command("nvidia-smi"), "packages": command("uv", "pip", "freeze"),
+-        "commits": {r: command("git", "-C", str(CAPSTONE/r), "rev-parse", "HEAD") for r in ("ACORN", "ContrAgent")},
++        "commits": {r: (FRAMEWORKS / r / "REVISION").read_text().strip() for r in ("ACORN", "ContrAgent")},
+         "sop_bench_commit": command("git", "-C", "vendor/SOP-Bench", "rev-parse", "HEAD"),
+--- a/experiments/raj/adaptive_tool_exposure/uv.lock
++++ b/experiments/raj/adaptive_tool_exposure/uv.lock
+@@ -12,3 +12,3 @@
+ version = "0.1.0"
+-source = { directory = "../../ACORN" }
++source = { directory = "../../../dependencies/sources/ACORN" }
+ 
+@@ -44,6 +44,6 @@
+ requires-dist = [
+-    { name = "acorn-agents", directory = "../../ACORN" },
++    { name = "acorn-agents", directory = "../../../dependencies/sources/ACORN" },
+     { name = "amazon-sop-bench", directory = "vendor/SOP-Bench" },
+     { name = "boto3", specifier = ">=1.28" },
+-    { name = "contragent", directory = "../../ContrAgent" },
++    { name = "contragent", directory = "../../../dependencies/sources/ContrAgent" },
+     { name = "httpx", specifier = ">=0.28" },
+@@ -163,3 +163,3 @@
+ version = "1.0.0"
+-source = { directory = "../../ContrAgent" }
++source = { directory = "../../../dependencies/sources/ContrAgent" }
+ dependencies = [
+--- a/experiments/raj/cache_friendly_exposure/analyze.py
++++ b/experiments/raj/cache_friendly_exposure/analyze.py
+@@ -7,2 +7,3 @@
+ import json
++import os
+ from pathlib import Path
+@@ -310,3 +311,4 @@
+             exports(extra, "extension_")
+-    preservation_check()
++    if os.environ.get("CS262A_ARCHIVE_ANALYSIS") != "1":
++        preservation_check()
+     print("Validated and analyzed", len(episodes), "episodes;", sum(e["llm_calls"] for e in episodes), "requests")
+--- a/experiments/raj/cache_friendly_exposure/loop.py
++++ b/experiments/raj/cache_friendly_exposure/loop.py
+@@ -111,2 +111 @@
+     return result
+-
+--- a/experiments/raj/cache_friendly_exposure/snapshots/ACORN/README.md
++++ b/experiments/raj/cache_friendly_exposure/snapshots/ACORN/README.md
+@@ -8,3 +8,3 @@
+ 
+-![The ACORN framework: a contract library compiles to DFA monitors whose control state drives three stages before every tool call: mask the tool set, route to the model or fast-forward past it, and verify every call before it reaches the environment](assets/acorn_fig1.png)
++![The ACORN framework: a contract library compiles to DFA monitors whose control state drives three stages before every tool call: mask the tool set, route to the model or fast-forward past it, and verify every call before it reaches the environment](https://github.com/yfxiao16/ACORN/blob/416bf9918025e98470d99da3180fe91b3cd37ee3/assets/acorn_fig1.png)
+ 
+@@ -90,8 +90,8 @@
+ `ANTHROPIC_API_KEY`, `GEMINI_API_KEY`, or the AWS pair), then from a
+-`.env` in the working directory. [`examples/`](examples/) runs the same
++`.env` in the working directory. [`examples/`](https://github.com/yfxiao16/ACORN/tree/416bf9918025e98470d99da3180fe91b3cd37ee3/examples/) runs the same
+ programs with a scripted model and no credentials:
+-[`quickstart.py`](examples/quickstart.py) is the program above,
+-[`bank_demo.py`](examples/bank_demo.py) shows an obligation being
++[`quickstart.py`](https://github.com/yfxiao16/ACORN/blob/416bf9918025e98470d99da3180fe91b3cd37ee3/examples/quickstart.py) is the program above,
++[`bank_demo.py`](https://github.com/yfxiao16/ACORN/blob/416bf9918025e98470d99da3180fe91b3cd37ee3/examples/bank_demo.py) shows an obligation being
+ fast-forwarded and a forbidden call refused, and
+-[`embed_controller.py`](examples/embed_controller.py) drives ACORN from
++[`embed_controller.py`](https://github.com/yfxiao16/ACORN/blob/416bf9918025e98470d99da3180fe91b3cd37ee3/examples/embed_controller.py) drives ACORN from
+ a loop of its own.
+@@ -121,8 +121,8 @@
+ 
+-- [SDK reference](docs/SDK.md): the public surface in three tiers, the
++- [SDK reference](https://github.com/yfxiao16/ACORN/blob/416bf9918025e98470d99da3180fe91b3cd37ee3/docs/SDK.md): the public surface in three tiers, the
+   contract DSL, where a contract library lives, flows, model adapters,
+   and the extension points.
+-- [Design](docs/DESIGN.md): the architecture and what is reused from
++- [Design](https://github.com/yfxiao16/ACORN/blob/416bf9918025e98470d99da3180fe91b3cd37ee3/docs/DESIGN.md): the architecture and what is reused from
+   ContrAgent.
+-- [Results ledger](docs/RESULTS.md): every reported number, with the
++- [Results ledger](https://github.com/yfxiao16/ACORN/blob/416bf9918025e98470d99da3180fe91b3cd37ee3/docs/RESULTS.md): every reported number, with the
+   script and result file behind it.
+@@ -134,3 +134,3 @@
+ controller ran. Full per-cell numbers, including the ones that run
+-against the system, are in [docs/RESULTS.md](docs/RESULTS.md).
++against the system, are in [docs/RESULTS.md](https://github.com/yfxiao16/ACORN/blob/416bf9918025e98470d99da3180fe91b3cd37ee3/docs/RESULTS.md).
+ 
+@@ -164,3 +164,3 @@
+ 
+-See [CITATION.cff](CITATION.cff); the preprint reference will appear
++See [CITATION.cff](https://github.com/yfxiao16/ACORN/blob/416bf9918025e98470d99da3180fe91b3cd37ee3/CITATION.cff); the preprint reference will appear
+ here when it is available.
+@@ -171,4 +171,4 @@
+ `results/` were produced on Amazon SOP-Bench (CC BY-NC 4.0); its labels
+-are not included, and [results/README.md](results/README.md) records
+-what the files contain. [CONTRIBUTING.md](CONTRIBUTING.md) has the
++are not included, and [results/README.md](https://github.com/yfxiao16/ACORN/blob/416bf9918025e98470d99da3180fe91b3cd37ee3/results/README.md) records
++what the files contain. [CONTRIBUTING.md](https://github.com/yfxiao16/ACORN/blob/416bf9918025e98470d99da3180fe91b3cd37ee3/CONTRIBUTING.md) has the
+ development workflow.
+--- a/experiments/raj/cache_friendly_exposure/snapshots/ContrAgent/README.md
++++ b/experiments/raj/cache_friendly_exposure/snapshots/ContrAgent/README.md
+@@ -8,3 +8,3 @@
+ 
+-![ContrAgent: contracts are compiled once into DFA monitors, which gate tool calls online and replay recorded traces offline](docs/figures/framework.png)
++![ContrAgent: contracts are compiled once into DFA monitors, which gate tool calls online and replay recorded traces offline](https://github.com/yfxiao16/ContrAgent/blob/f4f17309a0d378591c33c5c0eec490090eca1d86/docs/figures/framework.png)
+ 
+@@ -34,3 +34,3 @@
+ A contract is a rule over the order, count, and arguments of tool calls.
+-Two from [`examples/bank.yaml`](examples/bank.yaml):
++Two from [`examples/bank.yaml`](https://github.com/yfxiao16/ContrAgent/blob/f4f17309a0d378591c33c5c0eec490090eca1d86/examples/bank.yaml):
+ 
+@@ -79,3 +79,3 @@
+ 
+-[`examples/`](examples/) has a supervised tool-calling loop and traces to
++[`examples/`](https://github.com/yfxiao16/ContrAgent/tree/f4f17309a0d378591c33c5c0eec490090eca1d86/examples/) has a supervised tool-calling loop and traces to
+ replay; nothing there needs a model or credentials.
+@@ -84,3 +84,3 @@
+ 
+-- [Authoring a contract library](docs/authoring.md): the four rule
++- [Authoring a contract library](https://github.com/yfxiao16/ContrAgent/blob/f4f17309a0d378591c33c5c0eec490090eca1d86/docs/authoring.md): the four rule
+   shapes, weak versus strong until, which side a predicate belongs on,
+@@ -88,7 +88,7 @@
+   enforcement actions, and the Python form.
+-- [Interaction predicates](docs/predicates.md): the vocabulary formulas
++- [Interaction predicates](https://github.com/yfxiao16/ContrAgent/blob/f4f17309a0d378591c33c5c0eec490090eca1d86/docs/predicates.md): the vocabulary formulas
+   are written over, and how each predicate is fed.
+-- [Conflict check](docs/conflict-check.md): optional solvers for the
++- [Conflict check](https://github.com/yfxiao16/ContrAgent/blob/f4f17309a0d378591c33c5c0eec490090eca1d86/docs/conflict-check.md): optional solvers for the
+   load-time library check.
+-- [CHASE export](docs/chase.md): contract algebra and model checking on
++- [CHASE export](https://github.com/yfxiao16/ContrAgent/blob/f4f17309a0d378591c33c5c0eec490090eca1d86/docs/chase.md): contract algebra and model checking on
+   an exported library.
+@@ -122,4 +122,4 @@
+ Each number's record, with the command that produced it and the summary
+-file behind it, is under [`experiments/`](experiments/). Third-party
+-datasets are not redistributed; [`benchmarks/README.md`](benchmarks/README.md)
++file behind it, is under [`experiments/`](https://github.com/yfxiao16/ContrAgent/tree/f4f17309a0d378591c33c5c0eec490090eca1d86/experiments/). Third-party
++datasets are not redistributed; [`benchmarks/README.md`](https://github.com/yfxiao16/ContrAgent/blob/f4f17309a0d378591c33c5c0eec490090eca1d86/benchmarks/README.md)
+ says where to place each one and how to rerun.
+@@ -140,2 +140,2 @@
+ Apache-2.0. Copyright 2026 Yifeng Xiao. See [`LICENSE`](LICENSE),
+-[`CONTRIBUTING.md`](CONTRIBUTING.md) for the development workflow.
++[`CONTRIBUTING.md`](https://github.com/yfxiao16/ContrAgent/blob/f4f17309a0d378591c33c5c0eec490090eca1d86/CONTRIBUTING.md) for the development workflow.
+--- a/experiments/raj/refund_benchmark/README.md
++++ b/experiments/raj/refund_benchmark/README.md
+@@ -3,4 +3,4 @@
+ Run commands from this directory. Python dependencies are managed only by `uv`.
+-The sibling ACORN and ContrAgent source repositories are dependencies, installed
+-as non-editable isolated builds; neither source repository is edited.
++The recorded ACORN and ContrAgent source exports are installed as non-editable
++isolated builds. See the [dependency revisions](../../../dependencies/revisions.md).
+ 
+@@ -17,4 +17,4 @@
+ uv run analyze.py
+-cd ~/capstone
+-typst compile doc/main.typ doc/main.pdf
++cd ../../..
++typst compile docs/refund_benchmark/main.typ docs/refund_benchmark/main.pdf
+ ```
+@@ -38,3 +38,3 @@
+ installation is required. The CUDA build targets compute capability 8.9.
+-Failed exploratory build logs are kept alongside the successful build log.
++The [artifact notes](../../../docs/artifacts.md) list the original build diagnostics left outside the collection.
+ 
+@@ -61,3 +61,3 @@
+ - `report.md`: observed findings and limitations.
+-- `../../doc/main.typ`, `../../doc/main.pdf`: findings in Typst and compiled PDF.
++- [Typst write-up](../../../docs/refund_benchmark/main.typ) and [compiled PDF](../../../docs/refund_benchmark/main.pdf).
+ 
+--- a/experiments/raj/refund_benchmark/analyze.py
++++ b/experiments/raj/refund_benchmark/analyze.py
+@@ -168,3 +168,3 @@
+     md += "The benchmark refuses to overwrite the primary episode file. Preserve it or pass `--out` for a new run (the analyzer reads the primary file). "
+-    md += "Compile from the capstone directory with `typst compile doc/main.typ doc/main.pdf`. "
++    md += "Compile from the collection root with `typst compile docs/refund_benchmark/main.typ docs/refund_benchmark/main.pdf`. "
+     md += "See README.md for setup and pinned versions, results/environment.json for source commits and settings, results/model_manifest.json for the GGUF hash, "
+@@ -173,3 +173,3 @@
+     (ROOT / "report.md").write_text(md)
+-    doc = ROOT.parent.parent / "doc"
++    doc = ROOT.parents[2] / "docs/refund_benchmark"
+     doc.mkdir(exist_ok=True)
+@@ -186,3 +186,3 @@
+     typ += "= Reproduction and evidence\n\n" + text("All experiment code, cases and raw measurements are under experiments/refund_benchmark. See report.md, summary.csv, results/episode_metrics.csv, results/environment.json and results/model_manifest.json. The complete JSONL includes executed traces, proposals, blocked feedback, every exposed schema, raw model requests/responses and server timing fields.")
+-    typ += '#raw("uv sync --frozen\\nuv run pytest -q\\nbash serve.sh  # separate terminal\\nuv run benchmark.py\\nuv run analyze.py\\n# from ~/capstone:\\ntypst compile doc/main.typ doc/main.pdf", block: true)\n\n'
++    typ += '#raw("uv sync --frozen\\nuv run pytest -q\\nbash serve.sh  # separate terminal\\nuv run benchmark.py\\nuv run analyze.py\\n# from the collection root:\\ntypst compile docs/refund_benchmark/main.typ docs/refund_benchmark/main.pdf", block: true)\n\n'
+     typ += '#block(breakable: false)[#set text(size: 8pt)\n#set par(justify: false)\nSources: '
+--- a/experiments/raj/refund_benchmark/benchmark.py
++++ b/experiments/raj/refund_benchmark/benchmark.py
+@@ -25,2 +25,3 @@
+ ROOT = Path(__file__).resolve().parent
++FRAMEWORKS = ROOT.parents[2] / "dependencies/sources"
+ SEED = 20261027
+@@ -289,3 +290,3 @@
+             "gpu": command("nvidia-smi"),
+-            "repo_commits": {repo: command("git", "-C", str(ROOT.parent.parent / repo), "rev-parse", "HEAD") for repo in ("ContrAgent", "ACORN")},
++            "repo_commits": {repo: (FRAMEWORKS / repo / "REVISION").read_text().strip() for repo in ("ContrAgent", "ACORN")},
+             "llama_cpp_commit": command("git", "-C", "vendor/llama.cpp", "rev-parse", "HEAD"),
+--- a/experiments/raj/refund_benchmark/experiment2/README.md
++++ b/experiments/raj/refund_benchmark/experiment2/README.md
+@@ -6,3 +6,3 @@
+ 
+-From `~/capstone/experiments/refund_benchmark`:
++From the parent `refund_benchmark/` directory:
+ 
+--- a/experiments/raj/refund_benchmark/experiment2/analyze.py
++++ b/experiments/raj/refund_benchmark/experiment2/analyze.py
+@@ -6,2 +6,3 @@
+ import json
++import os
+ import random
+@@ -326,4 +327,4 @@
+     md += "Raw JSONL retains every request/response and timing. Scalar exports are results/episode_metrics.csv and results/request_metrics.csv. "
+-    md += "Source inspection: [ACORN SDK](../../../ACORN/docs/SDK.md), [native routing](../../../ACORN/acorn/control.py), "
+-    md += "[benchmark adapter](../../../ACORN/benchmarks/amazon_sopbench/customer_service.py), and [pinned server documentation](../vendor/llama.cpp/tools/server/README.md).\n"
++    md += "Source inspection: [ACORN SDK](../../../../dependencies/sources/ACORN/docs/SDK.md), [native routing](../../../../dependencies/sources/ACORN/acorn/control.py), "
++    md += "[benchmark adapter](../../../../dependencies/sources/ACORN/benchmarks/amazon_sopbench/customer_service.py), and [pinned server documentation](https://github.com/ggml-org/llama.cpp/blob/19ff817fb25e9a1b838b1d7f9f4325f7bf9779c4/tools/server/README.md).\n"
+     (HERE / "report.md").write_text(md)
+@@ -349,6 +350,7 @@
+                                           "cache_success_changed_pairs": success_changes, "repetition_changed_cells": len(repeat_changed)})
+-    for filename, expected in json.loads((HERE / "results/original_artifact_hashes.json").read_text()).items():
+-        assert hashlib.sha256((PARENT / filename).read_bytes()).hexdigest() == expected, filename
+-    save(HERE / "results/preservation_check.json", {"all_original_files_unchanged": True,
+-         "checked_files": len(json.loads((HERE / "results/original_artifact_hashes.json").read_text()))})
++    if os.environ.get("CS262A_ARCHIVE_ANALYSIS") != "1":
++        for filename, expected in json.loads((HERE / "results/original_artifact_hashes.json").read_text()).items():
++            assert hashlib.sha256((PARENT / filename).read_bytes()).hexdigest() == expected, filename
++        save(HERE / "results/preservation_check.json", {"all_original_files_unchanged": True,
++             "checked_files": len(json.loads((HERE / "results/original_artifact_hashes.json").read_text()))})
+     print(results_table("all"))
+--- a/experiments/raj/refund_benchmark/experiment2/report.md
++++ b/experiments/raj/refund_benchmark/experiment2/report.md
+@@ -106,2 +106,2 @@
+ 
+-See README.md. All original Experiment 1 files were hashed before the run and verified unchanged afterwards. Raw JSONL retains every request/response and timing. Scalar exports are results/episode_metrics.csv and results/request_metrics.csv. Source inspection: [ACORN SDK](../../../ACORN/docs/SDK.md), [native routing](../../../ACORN/acorn/control.py), [benchmark adapter](../../../ACORN/benchmarks/amazon_sopbench/customer_service.py), and [pinned server documentation](../vendor/llama.cpp/tools/server/README.md).
++See README.md. All original Experiment 1 files were hashed before the run and verified unchanged afterwards. Raw JSONL retains every request/response and timing. Scalar exports are results/episode_metrics.csv and results/request_metrics.csv. Source inspection: [ACORN SDK](../../../../dependencies/sources/ACORN/docs/SDK.md), [native routing](../../../../dependencies/sources/ACORN/acorn/control.py), [benchmark adapter](../../../../dependencies/sources/ACORN/benchmarks/amazon_sopbench/customer_service.py), and [pinned server documentation](https://github.com/ggml-org/llama.cpp/blob/19ff817fb25e9a1b838b1d7f9f4325f7bf9779c4/tools/server/README.md).
+--- a/experiments/raj/refund_benchmark/experiment2/run.py
++++ b/experiments/raj/refund_benchmark/experiment2/run.py
+@@ -119,3 +119,3 @@
+         "procedure": original.PROCEDURE, "gpu": command("nvidia-smi"),
+-        "framework_commits": {r: command("git", "-C", str(PARENT.parent.parent / r), "rev-parse", "HEAD") for r in ("ACORN", "ContrAgent")},
++        "framework_commits": {r: (original.FRAMEWORKS / r / "REVISION").read_text().strip() for r in ("ACORN", "ContrAgent")},
+         "llama_cpp_commit": command("git", "-C", "vendor/llama.cpp", "rev-parse", "HEAD"),
+--- a/experiments/raj/refund_benchmark/pyproject.toml
++++ b/experiments/raj/refund_benchmark/pyproject.toml
+@@ -13,4 +13,4 @@
+ [tool.uv.sources]
+-contragent = { path = "../../ContrAgent" }
+-acorn-agents = { path = "../../ACORN" }
++contragent = { path = "../../../dependencies/sources/ContrAgent" }
++acorn-agents = { path = "../../../dependencies/sources/ACORN" }
+ 
+--- a/experiments/raj/refund_benchmark/report.md
++++ b/experiments/raj/refund_benchmark/report.md
+@@ -54,3 +54,3 @@
+ 
+-Run `uv sync --frozen`, `uv run pytest -q`, start `bash serve.sh`, then `uv run benchmark.py` and `uv run analyze.py`. The benchmark refuses to overwrite the primary episode file. Preserve it or pass `--out` for a new run (the analyzer reads the primary file). Compile from the capstone directory with `typst compile doc/main.typ doc/main.pdf`. See README.md for setup and pinned versions, results/environment.json for source commits and settings, results/model_manifest.json for the GGUF hash, results/episodes.jsonl for all raw episodes and model requests/responses, summary.csv for overall and subgroup aggregates, and results/episode_metrics.csv for per-episode measurements.
++Run `uv sync --frozen`, `uv run pytest -q`, start `bash serve.sh`, then `uv run benchmark.py` and `uv run analyze.py`. The benchmark refuses to overwrite the primary episode file. Preserve it or pass `--out` for a new run (the analyzer reads the primary file). Compile from the collection root with `typst compile docs/refund_benchmark/main.typ docs/refund_benchmark/main.pdf`. See README.md for setup and pinned versions, results/environment.json for source commits and settings, results/model_manifest.json for the GGUF hash, results/episodes.jsonl for all raw episodes and model requests/responses, summary.csv for overall and subgroup aggregates, and results/episode_metrics.csv for per-episode measurements.
+ 
+--- a/experiments/raj/refund_benchmark/uv.lock
++++ b/experiments/raj/refund_benchmark/uv.lock
+@@ -11,3 +11,3 @@
+ version = "0.1.0"
+-source = { directory = "../../ACORN" }
++source = { directory = "../../../dependencies/sources/ACORN" }
+ 
+@@ -66,3 +66,3 @@
+ version = "1.0.0"
+-source = { directory = "../../ContrAgent" }
++source = { directory = "../../../dependencies/sources/ContrAgent" }
+ dependencies = [
+@@ -321,4 +321,4 @@
+ requires-dist = [
+-    { name = "acorn-agents", directory = "../../ACORN" },
+-    { name = "contragent", directory = "../../ContrAgent" },
++    { name = "acorn-agents", directory = "../../../dependencies/sources/ACORN" },
++    { name = "contragent", directory = "../../../dependencies/sources/ContrAgent" },
+     { name = "httpx", specifier = ">=0.28" },
+--- a/experiments/raj/sopbench_cache_exposure/README.md
++++ b/experiments/raj/sopbench_cache_exposure/README.md
+@@ -23,3 +23,3 @@
+ ```bash
+-cd ~/capstone/experiments/sopbench_cache_exposure
++cd experiments/raj/sopbench_cache_exposure
+ uv sync --frozen
+--- a/experiments/raj/sopbench_cache_exposure/analyze.py
++++ b/experiments/raj/sopbench_cache_exposure/analyze.py
+@@ -6,2 +6,3 @@
+ import json
++import os
+ from pathlib import Path
+@@ -320,3 +321,4 @@
+         save(RESULTS/'cache_output_differences.json',{'matched_pairs':60,'changed_pairs':len(cache_output_changes),'changes':cache_output_changes})
+-    preserve()
++    if os.environ.get("CS262A_ARCHIVE_ANALYSIS") != "1":
++        preserve()
+     print('Analyzed',len(eps),'primary episodes and',sum(e['llm_calls'] for e in eps),'requests; common completed tasks',len(common))
+--- a/experiments/raj/sopbench_cache_exposure/snapshots/ACORN/README.md
++++ b/experiments/raj/sopbench_cache_exposure/snapshots/ACORN/README.md
+@@ -8,3 +8,3 @@
+ 
+-![The ACORN framework: a contract library compiles to DFA monitors whose control state drives three stages before every tool call: mask the tool set, route to the model or fast-forward past it, and verify every call before it reaches the environment](assets/acorn_fig1.png)
++![The ACORN framework: a contract library compiles to DFA monitors whose control state drives three stages before every tool call: mask the tool set, route to the model or fast-forward past it, and verify every call before it reaches the environment](https://github.com/yfxiao16/ACORN/blob/416bf9918025e98470d99da3180fe91b3cd37ee3/assets/acorn_fig1.png)
+ 
+@@ -90,8 +90,8 @@
+ `ANTHROPIC_API_KEY`, `GEMINI_API_KEY`, or the AWS pair), then from a
+-`.env` in the working directory. [`examples/`](examples/) runs the same
++`.env` in the working directory. [`examples/`](https://github.com/yfxiao16/ACORN/tree/416bf9918025e98470d99da3180fe91b3cd37ee3/examples/) runs the same
+ programs with a scripted model and no credentials:
+-[`quickstart.py`](examples/quickstart.py) is the program above,
+-[`bank_demo.py`](examples/bank_demo.py) shows an obligation being
++[`quickstart.py`](https://github.com/yfxiao16/ACORN/blob/416bf9918025e98470d99da3180fe91b3cd37ee3/examples/quickstart.py) is the program above,
++[`bank_demo.py`](https://github.com/yfxiao16/ACORN/blob/416bf9918025e98470d99da3180fe91b3cd37ee3/examples/bank_demo.py) shows an obligation being
+ fast-forwarded and a forbidden call refused, and
+-[`embed_controller.py`](examples/embed_controller.py) drives ACORN from
++[`embed_controller.py`](https://github.com/yfxiao16/ACORN/blob/416bf9918025e98470d99da3180fe91b3cd37ee3/examples/embed_controller.py) drives ACORN from
+ a loop of its own.
+@@ -121,8 +121,8 @@
+ 
+-- [SDK reference](docs/SDK.md): the public surface in three tiers, the
++- [SDK reference](https://github.com/yfxiao16/ACORN/blob/416bf9918025e98470d99da3180fe91b3cd37ee3/docs/SDK.md): the public surface in three tiers, the
+   contract DSL, where a contract library lives, flows, model adapters,
+   and the extension points.
+-- [Design](docs/DESIGN.md): the architecture and what is reused from
++- [Design](https://github.com/yfxiao16/ACORN/blob/416bf9918025e98470d99da3180fe91b3cd37ee3/docs/DESIGN.md): the architecture and what is reused from
+   ContrAgent.
+-- [Results ledger](docs/RESULTS.md): every reported number, with the
++- [Results ledger](https://github.com/yfxiao16/ACORN/blob/416bf9918025e98470d99da3180fe91b3cd37ee3/docs/RESULTS.md): every reported number, with the
+   script and result file behind it.
+@@ -134,3 +134,3 @@
+ controller ran. Full per-cell numbers, including the ones that run
+-against the system, are in [docs/RESULTS.md](docs/RESULTS.md).
++against the system, are in [docs/RESULTS.md](https://github.com/yfxiao16/ACORN/blob/416bf9918025e98470d99da3180fe91b3cd37ee3/docs/RESULTS.md).
+ 
+@@ -164,3 +164,3 @@
+ 
+-See [CITATION.cff](CITATION.cff); the preprint reference will appear
++See [CITATION.cff](https://github.com/yfxiao16/ACORN/blob/416bf9918025e98470d99da3180fe91b3cd37ee3/CITATION.cff); the preprint reference will appear
+ here when it is available.
+@@ -171,4 +171,4 @@
+ `results/` were produced on Amazon SOP-Bench (CC BY-NC 4.0); its labels
+-are not included, and [results/README.md](results/README.md) records
+-what the files contain. [CONTRIBUTING.md](CONTRIBUTING.md) has the
++are not included, and [results/README.md](https://github.com/yfxiao16/ACORN/blob/416bf9918025e98470d99da3180fe91b3cd37ee3/results/README.md) records
++what the files contain. [CONTRIBUTING.md](https://github.com/yfxiao16/ACORN/blob/416bf9918025e98470d99da3180fe91b3cd37ee3/CONTRIBUTING.md) has the
+ development workflow.
+--- a/experiments/raj/sopbench_cache_exposure/snapshots/ContrAgent/README.md
++++ b/experiments/raj/sopbench_cache_exposure/snapshots/ContrAgent/README.md
+@@ -8,3 +8,3 @@
+ 
+-![ContrAgent: contracts are compiled once into DFA monitors, which gate tool calls online and replay recorded traces offline](docs/figures/framework.png)
++![ContrAgent: contracts are compiled once into DFA monitors, which gate tool calls online and replay recorded traces offline](https://github.com/yfxiao16/ContrAgent/blob/f4f17309a0d378591c33c5c0eec490090eca1d86/docs/figures/framework.png)
+ 
+@@ -34,3 +34,3 @@
+ A contract is a rule over the order, count, and arguments of tool calls.
+-Two from [`examples/bank.yaml`](examples/bank.yaml):
++Two from [`examples/bank.yaml`](https://github.com/yfxiao16/ContrAgent/blob/f4f17309a0d378591c33c5c0eec490090eca1d86/examples/bank.yaml):
+ 
+@@ -79,3 +79,3 @@
+ 
+-[`examples/`](examples/) has a supervised tool-calling loop and traces to
++[`examples/`](https://github.com/yfxiao16/ContrAgent/tree/f4f17309a0d378591c33c5c0eec490090eca1d86/examples/) has a supervised tool-calling loop and traces to
+ replay; nothing there needs a model or credentials.
+@@ -84,3 +84,3 @@
+ 
+-- [Authoring a contract library](docs/authoring.md): the four rule
++- [Authoring a contract library](https://github.com/yfxiao16/ContrAgent/blob/f4f17309a0d378591c33c5c0eec490090eca1d86/docs/authoring.md): the four rule
+   shapes, weak versus strong until, which side a predicate belongs on,
+@@ -88,7 +88,7 @@
+   enforcement actions, and the Python form.
+-- [Interaction predicates](docs/predicates.md): the vocabulary formulas
++- [Interaction predicates](https://github.com/yfxiao16/ContrAgent/blob/f4f17309a0d378591c33c5c0eec490090eca1d86/docs/predicates.md): the vocabulary formulas
+   are written over, and how each predicate is fed.
+-- [Conflict check](docs/conflict-check.md): optional solvers for the
++- [Conflict check](https://github.com/yfxiao16/ContrAgent/blob/f4f17309a0d378591c33c5c0eec490090eca1d86/docs/conflict-check.md): optional solvers for the
+   load-time library check.
+-- [CHASE export](docs/chase.md): contract algebra and model checking on
++- [CHASE export](https://github.com/yfxiao16/ContrAgent/blob/f4f17309a0d378591c33c5c0eec490090eca1d86/docs/chase.md): contract algebra and model checking on
+   an exported library.
+@@ -122,4 +122,4 @@
+ Each number's record, with the command that produced it and the summary
+-file behind it, is under [`experiments/`](experiments/). Third-party
+-datasets are not redistributed; [`benchmarks/README.md`](benchmarks/README.md)
++file behind it, is under [`experiments/`](https://github.com/yfxiao16/ContrAgent/tree/f4f17309a0d378591c33c5c0eec490090eca1d86/experiments/). Third-party
++datasets are not redistributed; [`benchmarks/README.md`](https://github.com/yfxiao16/ContrAgent/blob/f4f17309a0d378591c33c5c0eec490090eca1d86/benchmarks/README.md)
+ says where to place each one and how to rerun.
+@@ -140,2 +140,2 @@
+ Apache-2.0. Copyright 2026 Yifeng Xiao. See [`LICENSE`](LICENSE),
+-[`CONTRIBUTING.md`](CONTRIBUTING.md) for the development workflow.
++[`CONTRIBUTING.md`](https://github.com/yfxiao16/ContrAgent/blob/f4f17309a0d378591c33c5c0eec490090eca1d86/CONTRIBUTING.md) for the development workflow.
+--- a/related/raj/contract_guided_speculation/README.md
++++ b/related/raj/contract_guided_speculation/README.md
+@@ -16,3 +16,3 @@
+ ```bash
+-cd ~/capstone/experiments/contract_guided_speculation
++cd related/raj/contract_guided_speculation
+ uv run python reproduce.py --destination ../contract_guided_speculation_reproduction
+@@ -28,3 +28,3 @@
+ 
+-For individual steps **inside a fresh copy** adjacent to `refund_benchmark`:
++For individual steps **inside a fresh copy** under `related/raj/`:
+ 
+@@ -52,3 +52,3 @@
+ Completed raw measured files are never overwritten. Start fresh in a new copy
+-beside the existing refund experiment, preserving the old results and deleting
++under `related/raj/`, preserving the old results and deleting
+ only that copy's generated artifacts. Retain the source snapshots, lockfile,
+@@ -62,4 +62,3 @@
+ Both framework packages and original benchmark source are copied under
+-`snapshots/`. The existing GGUF and CUDA executable are read from the sibling
+-refund experiment. No paid API, model training, AWS client or model download is
++`snapshots/`. The GGUF and CUDA executable are read from [the refund experiment](../../../experiments/raj/refund_benchmark/README.md). No paid API, model training, AWS client or model download is
+ used. `uv.lock` pins the local environment.
+--- a/related/raj/contract_guided_speculation/analyze.py
++++ b/related/raj/contract_guided_speculation/analyze.py
+@@ -5,2 +5,3 @@
+ import json
++import os
+ from pathlib import Path
+@@ -242,3 +243,4 @@
+         'examples':{c:{k:e[k] for k in ('episode_id','wall_s','executed_trace','physical_trace','speculations','model_requests','task_success')} for c,e in examples.items()}})
+-    preserve()
++    if os.environ.get("CS262A_ARCHIVE_ANALYSIS") != "1":
++        preserve()
+     print('Analyzed',len(all_eps),'measured live episodes;',sum(e['llm_calls'] for e in all_eps),'live LLM calls')
+--- a/related/raj/contract_guided_speculation/reproduce.py
++++ b/related/raj/contract_guided_speculation/reproduce.py
+@@ -21,3 +21,3 @@
+     if destination.parent != ROOT.parent:
+-        parser.error('Destination must be a fresh sibling so pinned model/server paths resolve.')
++        parser.error('Destination must be a fresh sibling to keep the collection layout.')
+     if destination.exists():
+--- a/related/raj/contract_guided_speculation/reused_model.py
++++ b/related/raj/contract_guided_speculation/reused_model.py
+@@ -45,2 +45 @@
+         return raw
+-
+--- a/related/raj/contract_guided_speculation/run.py
++++ b/related/raj/contract_guided_speculation/run.py
+@@ -21,2 +21,3 @@
+ RESULTS=ROOT/'results'
++REFUND = ROOT.parents[2] / "experiments/raj/refund_benchmark"
+ 
+@@ -155,3 +156,3 @@
+     def command(*a):return subprocess.check_output(a,cwd=ROOT,text=True,stderr=subprocess.STDOUT).strip()
+-    model_file=ROOT.parent/'refund_benchmark/models/Qwen3-4B-Instruct-2507-Q4_K_M.gguf'
++    model_file=REFUND/'models/Qwen3-4B-Instruct-2507-Q4_K_M.gguf'
+     digest=hashlib.file_digest(model_file.open('rb'),'sha256').hexdigest()
+@@ -162,3 +163,3 @@
+         'provenance':json.loads((ROOT/'snapshots/provenance.json').read_text()),
+-        'llama_cpp_commit':command('git','-C',str(ROOT.parent/'refund_benchmark/vendor/llama.cpp'),'rev-parse','HEAD'),
++        'llama_cpp_commit':command('git','-C',str(REFUND/'vendor/llama.cpp'),'rev-parse','HEAD'),
+         'server_script':(ROOT/'serve.sh').read_text(),'server_props':response.json(),
+--- a/related/raj/contract_guided_speculation/serve.sh
++++ b/related/raj/contract_guided_speculation/serve.sh
+@@ -4,4 +4,4 @@
+ mkdir -p logs slot_cache
+-exec ../refund_benchmark/vendor/llama.cpp/build-cuda/bin/llama-server \
+- --model ../refund_benchmark/models/Qwen3-4B-Instruct-2507-Q4_K_M.gguf \
++exec ../../../experiments/raj/refund_benchmark/vendor/llama.cpp/build-cuda/bin/llama-server \
++ --model ../../../experiments/raj/refund_benchmark/models/Qwen3-4B-Instruct-2507-Q4_K_M.gguf \
+  --alias Qwen3-4B-Instruct-2507-Q4_K_M --host 127.0.0.1 --port 8091 \
+--- a/related/raj/contract_guided_speculation/snapshots/ACORN/README.md
++++ b/related/raj/contract_guided_speculation/snapshots/ACORN/README.md
+@@ -8,3 +8,3 @@
+ 
+-![The ACORN framework: a contract library compiles to DFA monitors whose control state drives three stages before every tool call: mask the tool set, route to the model or fast-forward past it, and verify every call before it reaches the environment](assets/acorn_fig1.png)
++![The ACORN framework: a contract library compiles to DFA monitors whose control state drives three stages before every tool call: mask the tool set, route to the model or fast-forward past it, and verify every call before it reaches the environment](https://github.com/yfxiao16/ACORN/blob/416bf9918025e98470d99da3180fe91b3cd37ee3/assets/acorn_fig1.png)
+ 
+@@ -90,8 +90,8 @@
+ `ANTHROPIC_API_KEY`, `GEMINI_API_KEY`, or the AWS pair), then from a
+-`.env` in the working directory. [`examples/`](examples/) runs the same
++`.env` in the working directory. [`examples/`](https://github.com/yfxiao16/ACORN/tree/416bf9918025e98470d99da3180fe91b3cd37ee3/examples/) runs the same
+ programs with a scripted model and no credentials:
+-[`quickstart.py`](examples/quickstart.py) is the program above,
+-[`bank_demo.py`](examples/bank_demo.py) shows an obligation being
++[`quickstart.py`](https://github.com/yfxiao16/ACORN/blob/416bf9918025e98470d99da3180fe91b3cd37ee3/examples/quickstart.py) is the program above,
++[`bank_demo.py`](https://github.com/yfxiao16/ACORN/blob/416bf9918025e98470d99da3180fe91b3cd37ee3/examples/bank_demo.py) shows an obligation being
+ fast-forwarded and a forbidden call refused, and
+-[`embed_controller.py`](examples/embed_controller.py) drives ACORN from
++[`embed_controller.py`](https://github.com/yfxiao16/ACORN/blob/416bf9918025e98470d99da3180fe91b3cd37ee3/examples/embed_controller.py) drives ACORN from
+ a loop of its own.
+@@ -121,8 +121,8 @@
+ 
+-- [SDK reference](docs/SDK.md): the public surface in three tiers, the
++- [SDK reference](https://github.com/yfxiao16/ACORN/blob/416bf9918025e98470d99da3180fe91b3cd37ee3/docs/SDK.md): the public surface in three tiers, the
+   contract DSL, where a contract library lives, flows, model adapters,
+   and the extension points.
+-- [Design](docs/DESIGN.md): the architecture and what is reused from
++- [Design](https://github.com/yfxiao16/ACORN/blob/416bf9918025e98470d99da3180fe91b3cd37ee3/docs/DESIGN.md): the architecture and what is reused from
+   ContrAgent.
+-- [Results ledger](docs/RESULTS.md): every reported number, with the
++- [Results ledger](https://github.com/yfxiao16/ACORN/blob/416bf9918025e98470d99da3180fe91b3cd37ee3/docs/RESULTS.md): every reported number, with the
+   script and result file behind it.
+@@ -134,3 +134,3 @@
+ controller ran. Full per-cell numbers, including the ones that run
+-against the system, are in [docs/RESULTS.md](docs/RESULTS.md).
++against the system, are in [docs/RESULTS.md](https://github.com/yfxiao16/ACORN/blob/416bf9918025e98470d99da3180fe91b3cd37ee3/docs/RESULTS.md).
+ 
+@@ -164,3 +164,3 @@
+ 
+-See [CITATION.cff](CITATION.cff); the preprint reference will appear
++See [CITATION.cff](https://github.com/yfxiao16/ACORN/blob/416bf9918025e98470d99da3180fe91b3cd37ee3/CITATION.cff); the preprint reference will appear
+ here when it is available.
+@@ -171,4 +171,4 @@
+ `results/` were produced on Amazon SOP-Bench (CC BY-NC 4.0); its labels
+-are not included, and [results/README.md](results/README.md) records
+-what the files contain. [CONTRIBUTING.md](CONTRIBUTING.md) has the
++are not included, and [results/README.md](https://github.com/yfxiao16/ACORN/blob/416bf9918025e98470d99da3180fe91b3cd37ee3/results/README.md) records
++what the files contain. [CONTRIBUTING.md](https://github.com/yfxiao16/ACORN/blob/416bf9918025e98470d99da3180fe91b3cd37ee3/CONTRIBUTING.md) has the
+ development workflow.
+--- a/related/raj/contract_guided_speculation/snapshots/ContrAgent/README.md
++++ b/related/raj/contract_guided_speculation/snapshots/ContrAgent/README.md
+@@ -8,3 +8,3 @@
+ 
+-![ContrAgent: contracts are compiled once into DFA monitors, which gate tool calls online and replay recorded traces offline](docs/figures/framework.png)
++![ContrAgent: contracts are compiled once into DFA monitors, which gate tool calls online and replay recorded traces offline](https://github.com/yfxiao16/ContrAgent/blob/f4f17309a0d378591c33c5c0eec490090eca1d86/docs/figures/framework.png)
+ 
+@@ -34,3 +34,3 @@
+ A contract is a rule over the order, count, and arguments of tool calls.
+-Two from [`examples/bank.yaml`](examples/bank.yaml):
++Two from [`examples/bank.yaml`](https://github.com/yfxiao16/ContrAgent/blob/f4f17309a0d378591c33c5c0eec490090eca1d86/examples/bank.yaml):
+ 
+@@ -79,3 +79,3 @@
+ 
+-[`examples/`](examples/) has a supervised tool-calling loop and traces to
++[`examples/`](https://github.com/yfxiao16/ContrAgent/tree/f4f17309a0d378591c33c5c0eec490090eca1d86/examples/) has a supervised tool-calling loop and traces to
+ replay; nothing there needs a model or credentials.
+@@ -84,3 +84,3 @@
+ 
+-- [Authoring a contract library](docs/authoring.md): the four rule
++- [Authoring a contract library](https://github.com/yfxiao16/ContrAgent/blob/f4f17309a0d378591c33c5c0eec490090eca1d86/docs/authoring.md): the four rule
+   shapes, weak versus strong until, which side a predicate belongs on,
+@@ -88,7 +88,7 @@
+   enforcement actions, and the Python form.
+-- [Interaction predicates](docs/predicates.md): the vocabulary formulas
++- [Interaction predicates](https://github.com/yfxiao16/ContrAgent/blob/f4f17309a0d378591c33c5c0eec490090eca1d86/docs/predicates.md): the vocabulary formulas
+   are written over, and how each predicate is fed.
+-- [Conflict check](docs/conflict-check.md): optional solvers for the
++- [Conflict check](https://github.com/yfxiao16/ContrAgent/blob/f4f17309a0d378591c33c5c0eec490090eca1d86/docs/conflict-check.md): optional solvers for the
+   load-time library check.
+-- [CHASE export](docs/chase.md): contract algebra and model checking on
++- [CHASE export](https://github.com/yfxiao16/ContrAgent/blob/f4f17309a0d378591c33c5c0eec490090eca1d86/docs/chase.md): contract algebra and model checking on
+   an exported library.
+@@ -122,4 +122,4 @@
+ Each number's record, with the command that produced it and the summary
+-file behind it, is under [`experiments/`](experiments/). Third-party
+-datasets are not redistributed; [`benchmarks/README.md`](benchmarks/README.md)
++file behind it, is under [`experiments/`](https://github.com/yfxiao16/ContrAgent/tree/f4f17309a0d378591c33c5c0eec490090eca1d86/experiments/). Third-party
++datasets are not redistributed; [`benchmarks/README.md`](https://github.com/yfxiao16/ContrAgent/blob/f4f17309a0d378591c33c5c0eec490090eca1d86/benchmarks/README.md)
+ says where to place each one and how to rerun.
+@@ -140,2 +140,2 @@
+ Apache-2.0. Copyright 2026 Yifeng Xiao. See [`LICENSE`](LICENSE),
+-[`CONTRIBUTING.md`](CONTRIBUTING.md) for the development workflow.
++[`CONTRIBUTING.md`](https://github.com/yfxiao16/ContrAgent/blob/f4f17309a0d378591c33c5c0eec490090eca1d86/CONTRIBUTING.md) for the development workflow.
+--- a/dependencies/sources/ACORN/README.md
++++ b/dependencies/sources/ACORN/README.md
+@@ -8,3 +8,3 @@
+ 
+-![The ACORN framework: a contract library compiles to DFA monitors whose control state drives three stages before every tool call: mask the tool set, route to the model or fast-forward past it, and verify every call before it reaches the environment](assets/acorn_fig1.png)
++![The ACORN framework: a contract library compiles to DFA monitors whose control state drives three stages before every tool call: mask the tool set, route to the model or fast-forward past it, and verify every call before it reaches the environment](https://github.com/yfxiao16/ACORN/blob/416bf9918025e98470d99da3180fe91b3cd37ee3/assets/acorn_fig1.png)
+ 
+@@ -90,8 +90,8 @@
+ `ANTHROPIC_API_KEY`, `GEMINI_API_KEY`, or the AWS pair), then from a
+-`.env` in the working directory. [`examples/`](examples/) runs the same
++`.env` in the working directory. [`examples/`](https://github.com/yfxiao16/ACORN/tree/416bf9918025e98470d99da3180fe91b3cd37ee3/examples/) runs the same
+ programs with a scripted model and no credentials:
+-[`quickstart.py`](examples/quickstart.py) is the program above,
+-[`bank_demo.py`](examples/bank_demo.py) shows an obligation being
++[`quickstart.py`](https://github.com/yfxiao16/ACORN/blob/416bf9918025e98470d99da3180fe91b3cd37ee3/examples/quickstart.py) is the program above,
++[`bank_demo.py`](https://github.com/yfxiao16/ACORN/blob/416bf9918025e98470d99da3180fe91b3cd37ee3/examples/bank_demo.py) shows an obligation being
+ fast-forwarded and a forbidden call refused, and
+-[`embed_controller.py`](examples/embed_controller.py) drives ACORN from
++[`embed_controller.py`](https://github.com/yfxiao16/ACORN/blob/416bf9918025e98470d99da3180fe91b3cd37ee3/examples/embed_controller.py) drives ACORN from
+ a loop of its own.
+@@ -124,5 +124,5 @@
+   and the extension points.
+-- [Design](docs/DESIGN.md): the architecture and what is reused from
++- [Design](https://github.com/yfxiao16/ACORN/blob/416bf9918025e98470d99da3180fe91b3cd37ee3/docs/DESIGN.md): the architecture and what is reused from
+   ContrAgent.
+-- [Results ledger](docs/RESULTS.md): every reported number, with the
++- [Results ledger](https://github.com/yfxiao16/ACORN/blob/416bf9918025e98470d99da3180fe91b3cd37ee3/docs/RESULTS.md): every reported number, with the
+   script and result file behind it.
+@@ -134,3 +134,3 @@
+ controller ran. Full per-cell numbers, including the ones that run
+-against the system, are in [docs/RESULTS.md](docs/RESULTS.md).
++against the system, are in [docs/RESULTS.md](https://github.com/yfxiao16/ACORN/blob/416bf9918025e98470d99da3180fe91b3cd37ee3/docs/RESULTS.md).
+ 
+@@ -164,3 +164,3 @@
+ 
+-See [CITATION.cff](CITATION.cff); the preprint reference will appear
++See [CITATION.cff](https://github.com/yfxiao16/ACORN/blob/416bf9918025e98470d99da3180fe91b3cd37ee3/CITATION.cff); the preprint reference will appear
+ here when it is available.
+@@ -171,4 +171,4 @@
+ `results/` were produced on Amazon SOP-Bench (CC BY-NC 4.0); its labels
+-are not included, and [results/README.md](results/README.md) records
+-what the files contain. [CONTRIBUTING.md](CONTRIBUTING.md) has the
++are not included, and [results/README.md](https://github.com/yfxiao16/ACORN/blob/416bf9918025e98470d99da3180fe91b3cd37ee3/results/README.md) records
++what the files contain. [CONTRIBUTING.md](https://github.com/yfxiao16/ACORN/blob/416bf9918025e98470d99da3180fe91b3cd37ee3/CONTRIBUTING.md) has the
+ development workflow.
+--- a/dependencies/sources/ContrAgent/README.md
++++ b/dependencies/sources/ContrAgent/README.md
+@@ -8,3 +8,3 @@
+ 
+-![ContrAgent: contracts are compiled once into DFA monitors, which gate tool calls online and replay recorded traces offline](docs/figures/framework.png)
++![ContrAgent: contracts are compiled once into DFA monitors, which gate tool calls online and replay recorded traces offline](https://github.com/yfxiao16/ContrAgent/blob/f4f17309a0d378591c33c5c0eec490090eca1d86/docs/figures/framework.png)
+ 
+@@ -34,3 +34,3 @@
+ A contract is a rule over the order, count, and arguments of tool calls.
+-Two from [`examples/bank.yaml`](examples/bank.yaml):
++Two from [`examples/bank.yaml`](https://github.com/yfxiao16/ContrAgent/blob/f4f17309a0d378591c33c5c0eec490090eca1d86/examples/bank.yaml):
+ 
+@@ -79,3 +79,3 @@
+ 
+-[`examples/`](examples/) has a supervised tool-calling loop and traces to
++[`examples/`](https://github.com/yfxiao16/ContrAgent/tree/f4f17309a0d378591c33c5c0eec490090eca1d86/examples/) has a supervised tool-calling loop and traces to
+ replay; nothing there needs a model or credentials.
+@@ -84,3 +84,3 @@
+ 
+-- [Authoring a contract library](docs/authoring.md): the four rule
++- [Authoring a contract library](https://github.com/yfxiao16/ContrAgent/blob/f4f17309a0d378591c33c5c0eec490090eca1d86/docs/authoring.md): the four rule
+   shapes, weak versus strong until, which side a predicate belongs on,
+@@ -88,7 +88,7 @@
+   enforcement actions, and the Python form.
+-- [Interaction predicates](docs/predicates.md): the vocabulary formulas
++- [Interaction predicates](https://github.com/yfxiao16/ContrAgent/blob/f4f17309a0d378591c33c5c0eec490090eca1d86/docs/predicates.md): the vocabulary formulas
+   are written over, and how each predicate is fed.
+-- [Conflict check](docs/conflict-check.md): optional solvers for the
++- [Conflict check](https://github.com/yfxiao16/ContrAgent/blob/f4f17309a0d378591c33c5c0eec490090eca1d86/docs/conflict-check.md): optional solvers for the
+   load-time library check.
+-- [CHASE export](docs/chase.md): contract algebra and model checking on
++- [CHASE export](https://github.com/yfxiao16/ContrAgent/blob/f4f17309a0d378591c33c5c0eec490090eca1d86/docs/chase.md): contract algebra and model checking on
+   an exported library.
+@@ -122,4 +122,4 @@
+ Each number's record, with the command that produced it and the summary
+-file behind it, is under [`experiments/`](experiments/). Third-party
+-datasets are not redistributed; [`benchmarks/README.md`](benchmarks/README.md)
++file behind it, is under [`experiments/`](https://github.com/yfxiao16/ContrAgent/tree/f4f17309a0d378591c33c5c0eec490090eca1d86/experiments/). Third-party
++datasets are not redistributed; [`benchmarks/README.md`](https://github.com/yfxiao16/ContrAgent/blob/f4f17309a0d378591c33c5c0eec490090eca1d86/benchmarks/README.md)
+ says where to place each one and how to rerun.
+@@ -140,2 +140,2 @@
+ Apache-2.0. Copyright 2026 Yifeng Xiao. See [`LICENSE`](LICENSE),
+-[`CONTRIBUTING.md`](CONTRIBUTING.md) for the development workflow.
++[`CONTRIBUTING.md`](https://github.com/yfxiao16/ContrAgent/blob/f4f17309a0d378591c33c5c0eec490090eca1d86/CONTRIBUTING.md) for the development workflow.

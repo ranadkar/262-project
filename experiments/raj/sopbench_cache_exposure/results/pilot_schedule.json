@@ -1,0 +1,47 @@
+[
+  {
+    "repetition": 0,
+    "task_id": "154",
+    "strategy": "dynamic_mask"
+  },
+  {
+    "repetition": 0,
+    "task_id": "154",
+    "strategy": "cumulative_tools"
+  },
+  {
+    "repetition": 0,
+    "task_id": "154",
+    "strategy": "fixed_append_hint"
+  },
+  {
+    "repetition": 0,
+    "task_id": "139",
+    "strategy": "dynamic_mask"
+  },
+  {
+    "repetition": 0,
+    "task_id": "139",
+    "strategy": "fixed_append_hint"
+  },
+  {
+    "repetition": 0,
+    "task_id": "139",
+    "strategy": "cumulative_tools"
+  },
+  {
+    "repetition": 0,
+    "task_id": "146",
+    "strategy": "cumulative_tools"
+  },
+  {
+    "repetition": 0,
+    "task_id": "146",
+    "strategy": "dynamic_mask"
+  },
+  {
+    "repetition": 0,
+    "task_id": "146",
+    "strategy": "fixed_append_hint"
+  }
+]

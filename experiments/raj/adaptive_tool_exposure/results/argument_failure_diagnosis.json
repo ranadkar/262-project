@@ -1,0 +1,26 @@
+[
+  {
+    "strategy": "name_masked_approx",
+    "argument_failures": 18,
+    "original_schema_or_task_id_failures": 18,
+    "official_mock_failures": 0,
+    "failures_on_bank_conflict_tasks": 18,
+    "failures_outside_bank_conflict_tasks": 0
+  },
+  {
+    "strategy": "full_schema",
+    "argument_failures": 18,
+    "original_schema_or_task_id_failures": 0,
+    "official_mock_failures": 18,
+    "failures_on_bank_conflict_tasks": 18,
+    "failures_outside_bank_conflict_tasks": 0
+  },
+  {
+    "strategy": "adaptive",
+    "argument_failures": 18,
+    "original_schema_or_task_id_failures": 0,
+    "official_mock_failures": 18,
+    "failures_on_bank_conflict_tasks": 18,
+    "failures_outside_bank_conflict_tasks": 0
+  }
+]

@@ -1,0 +1,30 @@
+--- cache_friendly_exposure/exposure.py
++++ sopbench_cache_exposure/exposure.py
+@@ -12,7 +12,8 @@
+ 
+ 
+ class Exposure:
+-    def __init__(self, strategy, registry):
++    def __init__(self, strategy, registry, procedure=PROCEDURE):
++        self.procedure = procedure
+         assert strategy in STRATEGIES
+         self.strategy = strategy
+         self.all_names = list(registry.names())
+@@ -23,7 +24,7 @@
+     def prepare(self, messages, allowed):
+         # Normalize a set into the registry's deterministic order.
+         allowed = [n for n in self.all_names if n in allowed]
+-        system = PROCEDURE
++        system = self.procedure
+         if self.strategy == "dynamic_mask":
+             exposed = allowed
+         elif self.strategy == "cumulative_tools":
+@@ -32,7 +33,7 @@
+         else:
+             exposed = list(self.all_names)
+         if self.strategy == "fixed_mutable_hint":
+-            system = "Currently allowed tools: " + ", ".join(allowed) + ".\n" + PROCEDURE
++            system = "Currently allowed tools: " + ", ".join(allowed) + ".\n" + self.procedure
+         elif self.strategy == "fixed_append_hint":
+             system += APPEND_RULE
+             if allowed != self.previous_allowed:

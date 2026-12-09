@@ -1,0 +1,16 @@
+{
+  "matched_episode_pairs": 120,
+  "requests_equal": 120,
+  "messages_equal": 120,
+  "schemas_equal": 120,
+  "modes_equal": 120,
+  "trace_equal": 120,
+  "official_success_equal": 120,
+  "workflow_success_equal": 120,
+  "prefill_tokens_equal": 120,
+  "cache_tokens_equal": 120,
+  "output_tokens_equal": 120,
+  "transition_stratum_pairs": 36,
+  "transition_stratum_different_schemas": 0,
+  "transition_stratum_different_requests": 0
+}

@@ -1,0 +1,12 @@
+{
+  "ok": true,
+  "checks": {
+    "requests": 365,
+    "episodes_reset": 100,
+    "cumulative_transitions": 53,
+    "fixed_schema_requests": 222,
+    "append_only_transitions": 52,
+    "forbidden_calls_blocked": 13
+  },
+  "episodes": 100
+}

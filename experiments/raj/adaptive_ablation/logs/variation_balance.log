@@ -1,0 +1,11 @@
+Dataset file path: /home/raj/capstone/experiments/adaptive_tool_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/know_your_business/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/adaptive_tool_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/know_your_business/toolspecs.json
+004 variation_balance r4 biz_043 turn_schedule success=False complete=False calls=7 wall=13.800s prefill=5605 reused=13307 switches=[(1, 3, 'full')]
+004 variation_balance r4 biz_043 contract_adaptive success=False complete=False calls=7 wall=12.966s prefill=7575 reused=11303 switches=[(1, 3, 'full'), (6, 8, 'names')]
+004 variation_balance r4 biz_043 fixed_name_masked success=False complete=False calls=8 wall=9.417s prefill=5946 reused=14125 switches=[]
+005 variation_balance r5 biz_043 contract_adaptive success=False complete=False calls=7 wall=12.851s prefill=7575 reused=11303 switches=[(1, 3, 'full'), (6, 8, 'names')]
+005 variation_balance r5 biz_043 fixed_name_masked success=False complete=False calls=8 wall=9.390s prefill=5946 reused=14125 switches=[]
+005 variation_balance r5 biz_043 turn_schedule success=False complete=False calls=7 wall=13.663s prefill=5605 reused=13307 switches=[(1, 3, 'full')]
+006 variation_balance r6 biz_043 contract_adaptive success=False complete=False calls=7 wall=13.083s prefill=7575 reused=11303 switches=[(1, 3, 'full'), (6, 8, 'names')]
+006 variation_balance r6 biz_043 turn_schedule success=False complete=False calls=7 wall=13.690s prefill=5605 reused=13307 switches=[(1, 3, 'full')]
+006 variation_balance r6 biz_043 fixed_name_masked success=False complete=False calls=8 wall=9.520s prefill=5946 reused=14125 switches=[]

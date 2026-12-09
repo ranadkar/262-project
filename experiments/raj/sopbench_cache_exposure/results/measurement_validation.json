@@ -1,0 +1,10 @@
+{
+  "ok": true,
+  "episodes": 180,
+  "cache": "cache_on",
+  "repetitions": 2,
+  "checks": {
+    "requests": 1342,
+    "episodes_reset": 180
+  }
+}

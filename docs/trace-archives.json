@@ -1,0 +1,74 @@
+[
+  {
+    "archive": "experiments/raj/adaptive_ablation/results/episodes.jsonl.gz",
+    "source": "experiments/adaptive_ablation/results/episodes.jsonl",
+    "bytes": 36930715,
+    "sha256": "20104643e45d76b2d7814ce644aaccf25b9182bd289c6a2b71847ebf2b42d8e8"
+  },
+  {
+    "archive": "experiments/raj/adaptive_ablation/results/variation_screen.jsonl.gz",
+    "source": "experiments/adaptive_ablation/results/variation_screen.jsonl",
+    "bytes": 4765304,
+    "sha256": "9dff07160b817b670595bbfb3c61845d436db153182584d8927cd53b5bb2d9f8"
+  },
+  {
+    "archive": "experiments/raj/adaptive_tool_exposure/results/episodes.jsonl.gz",
+    "source": "experiments/adaptive_tool_exposure/results/episodes.jsonl",
+    "bytes": 40862759,
+    "sha256": "a0571c60085d9f423ec589bdedc9d2092fa4710ea6f701a064444b157076a171"
+  },
+  {
+    "archive": "experiments/raj/adaptive_tool_exposure/results/excluded_relay_trial/episodes.jsonl.gz",
+    "source": "experiments/adaptive_tool_exposure/results/excluded_relay_trial/episodes.jsonl",
+    "bytes": 8834513,
+    "sha256": "3ad4c4eb9d32c23b8b7b7892690ac58bc2231c556dcba78bc346a77e77f66a7d"
+  },
+  {
+    "archive": "experiments/raj/cache_friendly_exposure/results/episodes.jsonl.gz",
+    "source": "experiments/cache_friendly_exposure/results/episodes.jsonl",
+    "bytes": 45093287,
+    "sha256": "db83671982698c91ee7015bca8def74d30b22cc5afea0c47a77eaee7e134436c"
+  },
+  {
+    "archive": "experiments/raj/cache_friendly_exposure/results/extension_24.jsonl.gz",
+    "source": "experiments/cache_friendly_exposure/results/extension_24.jsonl",
+    "bytes": 13257751,
+    "sha256": "b89f51593b44df40177a2658f35fd819ab373ee48234dde519e1bceee185bef4"
+  },
+  {
+    "archive": "related/raj/contract_guided_speculation/results/episodes.jsonl.gz",
+    "source": "experiments/contract_guided_speculation/results/episodes.jsonl",
+    "bytes": 30291896,
+    "sha256": "de935238b44f2a9098ba43d76568d2e98a28ed9594baeda243af659f45c5554a"
+  },
+  {
+    "archive": "related/raj/contract_guided_speculation/results/repeat_500ms.jsonl.gz",
+    "source": "experiments/contract_guided_speculation/results/repeat_500ms.jsonl",
+    "bytes": 10096952,
+    "sha256": "6a0465bab526e013a76ec531a203eb8dfa5aab4a7479164fd22c39ead17d62ac"
+  },
+  {
+    "archive": "experiments/raj/refund_benchmark/experiment2/results/episodes.jsonl.gz",
+    "source": "experiments/refund_benchmark/experiment2/results/episodes.jsonl",
+    "bytes": 7536834,
+    "sha256": "0e22f1719214752744fdcd73e9b3787d1ec5572e780120fb9453c3dde6b58e9c"
+  },
+  {
+    "archive": "experiments/raj/sopbench_cache_exposure/results/control.jsonl.gz",
+    "source": "experiments/sopbench_cache_exposure/results/control.jsonl",
+    "bytes": 18689927,
+    "sha256": "c54faf6ce474b584f5f6992c1c240d3b7f75e4e6b4798a818f65c1d5716ef7d0"
+  },
+  {
+    "archive": "experiments/raj/sopbench_cache_exposure/results/episodes.jsonl.gz",
+    "source": "experiments/sopbench_cache_exposure/results/episodes.jsonl",
+    "bytes": 109504264,
+    "sha256": "0bd59a1868c957729938ba9cdf6bcd0e4fcce8708fcd72dc1ee9e284c47c2bf4"
+  },
+  {
+    "archive": "experiments/raj/sopbench_cache_exposure/results/pilot.jsonl.gz",
+    "source": "experiments/sopbench_cache_exposure/results/pilot.jsonl",
+    "bytes": 5992720,
+    "sha256": "b6c21d300b2acfd9fa97a56afb31dac21c2fb95910f6d2adeb505e099904610d"
+  }
+]

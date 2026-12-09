@@ -1,0 +1,31 @@
+{
+  "validation": {
+    "primary_episodes": 360,
+    "variation_screen_episodes": 47,
+    "variation_followup_episodes": 18,
+    "primary_model_requests": 1683,
+    "all_first_requests_cold": true,
+    "executed_policy_violations": 0,
+    "previous_files_unchanged": 151,
+    "measurement_source_hashes_match": true,
+    "transition_subset_frozen_before_primary": true,
+    "matched_success_tasks": 20
+  },
+  "equivalence": {
+    "matched_episode_pairs": 120,
+    "requests_equal": 120,
+    "messages_equal": 120,
+    "schemas_equal": 120,
+    "modes_equal": 120,
+    "trace_equal": 120,
+    "official_success_equal": 120,
+    "workflow_success_equal": 120,
+    "prefill_tokens_equal": 120,
+    "cache_tokens_equal": 120,
+    "output_tokens_equal": 120,
+    "transition_stratum_pairs": 36,
+    "transition_stratum_different_schemas": 0,
+    "transition_stratum_different_requests": 0
+  },
+  "conclusion": "Turn-based scheduling fully explains the adaptive improvement on the original 40-task experiment. The supplemental divergent case does not establish a completed-task advantage from contract state."
+}

@@ -1,0 +1,114 @@
+[
+  {
+    "subset": "all",
+    "feature": "schema_complexity_sum",
+    "paired_outcome": "adaptive_minus_name_latency",
+    "tasks": 40,
+    "spearman": -0.11058448752005284
+  },
+  {
+    "subset": "all",
+    "feature": "schema_complexity_sum",
+    "paired_outcome": "adaptive_minus_name_prefill",
+    "tasks": 40,
+    "spearman": -0.10607118935176502
+  },
+  {
+    "subset": "all",
+    "feature": "required_argument_count",
+    "paired_outcome": "adaptive_minus_name_latency",
+    "tasks": 40,
+    "spearman": 0.8450344611883014
+  },
+  {
+    "subset": "all",
+    "feature": "required_argument_count",
+    "paired_outcome": "adaptive_minus_name_prefill",
+    "tasks": 40,
+    "spearman": 0.7105809472096977
+  },
+  {
+    "subset": "all",
+    "feature": "recent_state_changes",
+    "paired_outcome": "adaptive_minus_name_latency",
+    "tasks": 40,
+    "spearman": -0.17646375940984493
+  },
+  {
+    "subset": "all",
+    "feature": "recent_state_changes",
+    "paired_outcome": "adaptive_minus_name_prefill",
+    "tasks": 40,
+    "spearman": -0.22462177952909373
+  },
+  {
+    "subset": "all",
+    "feature": "state_transitions",
+    "paired_outcome": "adaptive_minus_name_latency",
+    "tasks": 40,
+    "spearman": -0.1106133096710454
+  },
+  {
+    "subset": "all",
+    "feature": "state_transitions",
+    "paired_outcome": "adaptive_minus_name_prefill",
+    "tasks": 40,
+    "spearman": -0.11157510653882051
+  },
+  {
+    "subset": "matched_success",
+    "feature": "schema_complexity_sum",
+    "paired_outcome": "adaptive_minus_name_latency",
+    "tasks": 20,
+    "spearman": -0.8052066420779072
+  },
+  {
+    "subset": "matched_success",
+    "feature": "schema_complexity_sum",
+    "paired_outcome": "adaptive_minus_name_prefill",
+    "tasks": 20,
+    "spearman": -0.7491540356842449
+  },
+  {
+    "subset": "matched_success",
+    "feature": "required_argument_count",
+    "paired_outcome": "adaptive_minus_name_latency",
+    "tasks": 20,
+    "spearman": 0.8052066420779072
+  },
+  {
+    "subset": "matched_success",
+    "feature": "required_argument_count",
+    "paired_outcome": "adaptive_minus_name_prefill",
+    "tasks": 20,
+    "spearman": 0.7491540356842449
+  },
+  {
+    "subset": "matched_success",
+    "feature": "recent_state_changes",
+    "paired_outcome": "adaptive_minus_name_latency",
+    "tasks": 20,
+    "spearman": 0.21882153700534218
+  },
+  {
+    "subset": "matched_success",
+    "feature": "recent_state_changes",
+    "paired_outcome": "adaptive_minus_name_prefill",
+    "tasks": 20,
+    "spearman": 0.09953920466677617
+  },
+  {
+    "subset": "matched_success",
+    "feature": "state_transitions",
+    "paired_outcome": "adaptive_minus_name_latency",
+    "tasks": 20,
+    "spearman": -0.8052066420779072
+  },
+  {
+    "subset": "matched_success",
+    "feature": "state_transitions",
+    "paired_outcome": "adaptive_minus_name_prefill",
+    "tasks": 20,
+    "spearman": -0.7491540356842449
+  }
+]

@@ -1,0 +1,7 @@
+Validated and analyzed 600 episodes; 2295 requests
+Common successful tasks across all ten configurations: ['conflict_06', 'conflict_08', 'normal_01', 'normal_02', 'normal_03', 'normal_04', 'normal_05', 'normal_06', 'normal_07', 'normal_08', 'normal_09', 'normal_10']
+dynamic_mask wall 0.7475 fresh 1491.2 success 54 / 60 compliance 57
+cumulative_tools wall 0.7372 fresh 916.1 success 57 / 60 compliance 60
+fixed_full wall 0.6738 fresh 702.5 success 48 / 60 compliance 54
+fixed_mutable_hint wall 0.8564 fresh 2573.8 success 51 / 60 compliance 57
+fixed_append_hint wall 0.6903 fresh 918.6 success 51 / 60 compliance 57

@@ -1,0 +1,614 @@
+{
+  "cache_off": {
+    "initial_reset": {
+      "response": {
+        "id_slot": 0,
+        "n_erased": 0
+      },
+      "wall_s": 0.00356941200016081
+    },
+    "post_reset": {
+      "response": {
+        "id_slot": 0,
+        "n_erased": 866
+      },
+      "wall_s": 0.0007575529998575803
+    },
+    "requests": [
+      {
+        "request": {
+          "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+          "temperature": 0,
+          "messages": [
+            {
+              "role": "system",
+              "content": "Reply only OK."
+            },
+            {
+              "role": "user",
+              "content": "A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. "
+            }
+          ],
+          "seed": 20261027,
+          "max_tokens": 384,
+          "top_p": 1.0,
+          "top_k": 0,
+          "min_p": 0.0,
+          "parallel_tool_calls": false,
+          "cache_prompt": false,
+          "stream": false,
+          "id_slot": 0,
+          "n_cache_reuse": 0
+        },
+        "response": {
+          "choices": [
+            {
+              "finish_reason": "stop",
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "OK"
+              }
+            }
+          ],
+          "created": 1793127737,
+          "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+          "system_fingerprint": "b1-19ff817",
+          "object": "chat.completion",
+          "usage": {
+            "completion_tokens": 2,
+            "prompt_tokens": 850,
+            "total_tokens": 852,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "id": "chatcmpl-M7E0ZZGUacmyJESXzPyKxK0xSpxbAXvB",
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 850,
+            "prompt_ms": 406.319,
+            "prompt_per_token_ms": 0.4780223529411765,
+            "prompt_per_second": 2091.952382241539,
+            "predicted_n": 2,
+            "predicted_ms": 16.898,
+            "predicted_per_token_ms": 16.898,
+            "predicted_per_second": 59.17860101787194
+          }
+        },
+        "http_wall_s": 0.42624603200010824,
+        "schemas_exposed": 0,
+        "input_tokens": 850,
+        "output_tokens": 2,
+        "cache_n": 0,
+        "prompt_n": 850,
+        "prompt_ms": 406.319,
+        "predicted_ms": 16.898
+      },
+      {
+        "request": {
+          "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+          "temperature": 0,
+          "messages": [
+            {
+              "role": "system",
+              "content": "Reply only OK."
+            },
+            {
+              "role": "user",
+              "content": "A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. "
+            }
+          ],
+          "seed": 20261027,
+          "max_tokens": 384,
+          "top_p": 1.0,
+          "top_k": 0,
+          "min_p": 0.0,
+          "parallel_tool_calls": false,
+          "cache_prompt": false,
+          "stream": false,
+          "id_slot": 0,
+          "n_cache_reuse": 0
+        },
+        "response": {
+          "choices": [
+            {
+              "finish_reason": "stop",
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "OK"
+              }
+            }
+          ],
+          "created": 1793127737,
+          "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+          "system_fingerprint": "b1-19ff817",
+          "object": "chat.completion",
+          "usage": {
+            "completion_tokens": 2,
+            "prompt_tokens": 850,
+            "total_tokens": 852,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "id": "chatcmpl-KCukEWXr8kaIut3L4BSaCYHSsPWqr5Ld",
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 850,
+            "prompt_ms": 104.146,
+            "prompt_per_token_ms": 0.12252470588235294,
+            "prompt_per_second": 8161.6192652622285,
+            "predicted_n": 2,
+            "predicted_ms": 9.036,
+            "predicted_per_token_ms": 9.036,
+            "predicted_per_second": 110.66843736166446
+          }
+        },
+        "http_wall_s": 0.11603487100001075,
+        "schemas_exposed": 0,
+        "input_tokens": 850,
+        "output_tokens": 2,
+        "cache_n": 0,
+        "prompt_n": 850,
+        "prompt_ms": 104.146,
+        "predicted_ms": 9.036
+      },
+      {
+        "request": {
+          "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+          "temperature": 0,
+          "messages": [
+            {
+              "role": "system",
+              "content": "Reply only OK."
+            },
+            {
+              "role": "user",
+              "content": "A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. "
+            },
+            {
+              "role": "assistant",
+              "content": "OK"
+            },
+            {
+              "role": "user",
+              "content": "Confirm once more."
+            }
+          ],
+          "seed": 20261027,
+          "max_tokens": 384,
+          "top_p": 1.0,
+          "top_k": 0,
+          "min_p": 0.0,
+          "parallel_tool_calls": false,
+          "cache_prompt": false,
+          "stream": false,
+          "id_slot": 0,
+          "n_cache_reuse": 0
+        },
+        "response": {
+          "choices": [
+            {
+              "finish_reason": "stop",
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "OK"
+              }
+            }
+          ],
+          "created": 1793127737,
+          "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+          "system_fingerprint": "b1-19ff817",
+          "object": "chat.completion",
+          "usage": {
+            "completion_tokens": 2,
+            "prompt_tokens": 865,
+            "total_tokens": 867,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "id": "chatcmpl-4k2QddZK5BpvOY6USMrqqYGmjNpL9oML",
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 865,
+            "prompt_ms": 97.617,
+            "prompt_per_token_ms": 0.11285202312138728,
+            "prompt_per_second": 8861.161478021246,
+            "predicted_n": 2,
+            "predicted_ms": 9.126,
+            "predicted_per_token_ms": 9.126,
+            "predicted_per_second": 109.57703265395574
+          }
+        },
+        "http_wall_s": 0.10981386499997825,
+        "schemas_exposed": 0,
+        "input_tokens": 865,
+        "output_tokens": 2,
+        "cache_n": 0,
+        "prompt_n": 865,
+        "prompt_ms": 97.617,
+        "predicted_ms": 9.126
+      },
+      {
+        "request": {
+          "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+          "temperature": 0,
+          "messages": [
+            {
+              "role": "system",
+              "content": "Reply only OK."
+            },
+            {
+              "role": "user",
+              "content": "A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. "
+            }
+          ],
+          "seed": 20261027,
+          "max_tokens": 384,
+          "top_p": 1.0,
+          "top_k": 0,
+          "min_p": 0.0,
+          "parallel_tool_calls": false,
+          "cache_prompt": false,
+          "stream": false,
+          "id_slot": 0,
+          "n_cache_reuse": 0
+        },
+        "response": {
+          "choices": [
+            {
+              "finish_reason": "stop",
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "OK"
+              }
+            }
+          ],
+          "created": 1793127738,
+          "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+          "system_fingerprint": "b1-19ff817",
+          "object": "chat.completion",
+          "usage": {
+            "completion_tokens": 2,
+            "prompt_tokens": 850,
+            "total_tokens": 852,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "id": "chatcmpl-DLCmUc3ghVA1I2feKCI349qEtdQ20bRH",
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 850,
+            "prompt_ms": 95.334,
+            "prompt_per_token_ms": 0.11215764705882353,
+            "prompt_per_second": 8916.021566282754,
+            "predicted_n": 2,
+            "predicted_ms": 9.896,
+            "predicted_per_token_ms": 9.896,
+            "predicted_per_second": 101.05092966855294
+          }
+        },
+        "http_wall_s": 0.10797964699986551,
+        "schemas_exposed": 0,
+        "input_tokens": 850,
+        "output_tokens": 2,
+        "cache_n": 0,
+        "prompt_n": 850,
+        "prompt_ms": 95.334,
+        "predicted_ms": 9.896
+      }
+    ]
+  },
+  "cache_on": {
+    "initial_reset": {
+      "response": {
+        "id_slot": 0,
+        "n_erased": 851
+      },
+      "wall_s": 0.0007691220002925547
+    },
+    "post_reset": {
+      "response": {
+        "id_slot": 0,
+        "n_erased": 866
+      },
+      "wall_s": 0.0008391890000893909
+    },
+    "requests": [
+      {
+        "request": {
+          "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+          "temperature": 0,
+          "messages": [
+            {
+              "role": "system",
+              "content": "Reply only OK."
+            },
+            {
+              "role": "user",
+              "content": "A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. "
+            }
+          ],
+          "seed": 20261027,
+          "max_tokens": 384,
+          "top_p": 1.0,
+          "top_k": 0,
+          "min_p": 0.0,
+          "parallel_tool_calls": false,
+          "cache_prompt": true,
+          "stream": false,
+          "id_slot": 0,
+          "n_cache_reuse": 0
+        },
+        "response": {
+          "choices": [
+            {
+              "finish_reason": "stop",
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "OK"
+              }
+            }
+          ],
+          "created": 1793127738,
+          "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+          "system_fingerprint": "b1-19ff817",
+          "object": "chat.completion",
+          "usage": {
+            "completion_tokens": 2,
+            "prompt_tokens": 850,
+            "total_tokens": 852,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "id": "chatcmpl-NuwO0AQoTQUimTFYZf0YEgMJlD5wq4uj",
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 850,
+            "prompt_ms": 97.554,
+            "prompt_per_token_ms": 0.11476941176470588,
+            "prompt_per_second": 8713.122988293662,
+            "predicted_n": 2,
+            "predicted_ms": 9.842,
+            "predicted_per_token_ms": 9.842,
+            "predicted_per_second": 101.6053647632595
+          }
+        },
+        "http_wall_s": 0.11016077399972346,
+        "schemas_exposed": 0,
+        "input_tokens": 850,
+        "output_tokens": 2,
+        "cache_n": 0,
+        "prompt_n": 850,
+        "prompt_ms": 97.554,
+        "predicted_ms": 9.842
+      },
+      {
+        "request": {
+          "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+          "temperature": 0,
+          "messages": [
+            {
+              "role": "system",
+              "content": "Reply only OK."
+            },
+            {
+              "role": "user",
+              "content": "A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. "
+            }
+          ],
+          "seed": 20261027,
+          "max_tokens": 384,
+          "top_p": 1.0,
+          "top_k": 0,
+          "min_p": 0.0,
+          "parallel_tool_calls": false,
+          "cache_prompt": true,
+          "stream": false,
+          "id_slot": 0,
+          "n_cache_reuse": 0
+        },
+        "response": {
+          "choices": [
+            {
+              "finish_reason": "stop",
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "OK"
+              }
+            }
+          ],
+          "created": 1793127738,
+          "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+          "system_fingerprint": "b1-19ff817",
+          "object": "chat.completion",
+          "usage": {
+            "completion_tokens": 2,
+            "prompt_tokens": 850,
+            "total_tokens": 852,
+            "prompt_tokens_details": {
+              "cached_tokens": 849
+            }
+          },
+          "id": "chatcmpl-NkGERdDobBYSAs0tKMZmMUYDPb7InT9r",
+          "timings": {
+            "cache_n": 849,
+            "prompt_n": 1,
+            "prompt_ms": 8.916,
+            "prompt_per_token_ms": 8.916,
+            "prompt_per_second": 112.15791834903544,
+            "predicted_n": 2,
+            "predicted_ms": 8.104,
+            "predicted_per_token_ms": 8.104,
+            "predicted_per_second": 123.39585389930899
+          }
+        },
+        "http_wall_s": 0.01980693900031838,
+        "schemas_exposed": 0,
+        "input_tokens": 850,
+        "output_tokens": 2,
+        "cache_n": 849,
+        "prompt_n": 1,
+        "prompt_ms": 8.916,
+        "predicted_ms": 8.104
+      },
+      {
+        "request": {
+          "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+          "temperature": 0,
+          "messages": [
+            {
+              "role": "system",
+              "content": "Reply only OK."
+            },
+            {
+              "role": "user",
+              "content": "A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. "
+            },
+            {
+              "role": "assistant",
+              "content": "OK"
+            },
+            {
+              "role": "user",
+              "content": "Confirm once more."
+            }
+          ],
+          "seed": 20261027,
+          "max_tokens": 384,
+          "top_p": 1.0,
+          "top_k": 0,
+          "min_p": 0.0,
+          "parallel_tool_calls": false,
+          "cache_prompt": true,
+          "stream": false,
+          "id_slot": 0,
+          "n_cache_reuse": 0
+        },
+        "response": {
+          "choices": [
+            {
+              "finish_reason": "stop",
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "OK"
+              }
+            }
+          ],
+          "created": 1793127738,
+          "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+          "system_fingerprint": "b1-19ff817",
+          "object": "chat.completion",
+          "usage": {
+            "completion_tokens": 2,
+            "prompt_tokens": 865,
+            "total_tokens": 867,
+            "prompt_tokens_details": {
+              "cached_tokens": 851
+            }
+          },
+          "id": "chatcmpl-vhXtaJMQXcQfXog7FfTO0kJBoaDymQLq",
+          "timings": {
+            "cache_n": 851,
+            "prompt_n": 14,
+            "prompt_ms": 12.636,
+            "prompt_per_token_ms": 0.9025714285714285,
+            "prompt_per_second": 1107.945552389997,
+            "predicted_n": 2,
+            "predicted_ms": 9.113,
+            "predicted_per_token_ms": 9.113,
+            "predicted_per_second": 109.7333479644464
+          }
+        },
+        "http_wall_s": 0.024886124999738968,
+        "schemas_exposed": 0,
+        "input_tokens": 865,
+        "output_tokens": 2,
+        "cache_n": 851,
+        "prompt_n": 14,
+        "prompt_ms": 12.636,
+        "predicted_ms": 9.113
+      },
+      {
+        "request": {
+          "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+          "temperature": 0,
+          "messages": [
+            {
+              "role": "system",
+              "content": "Reply only OK."
+            },
+            {
+              "role": "user",
+              "content": "A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. A refund requires identity verification followed by one refund and its receipt. "
+            }
+          ],
+          "seed": 20261027,
+          "max_tokens": 384,
+          "top_p": 1.0,
+          "top_k": 0,
+          "min_p": 0.0,
+          "parallel_tool_calls": false,
+          "cache_prompt": true,
+          "stream": false,
+          "id_slot": 0,
+          "n_cache_reuse": 0
+        },
+        "response": {
+          "choices": [
+            {
+              "finish_reason": "stop",
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "OK"
+              }
+            }
+          ],
+          "created": 1793127738,
+          "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+          "system_fingerprint": "b1-19ff817",
+          "object": "chat.completion",
+          "usage": {
+            "completion_tokens": 2,
+            "prompt_tokens": 850,
+            "total_tokens": 852,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "id": "chatcmpl-x9L4BuvjEpEaHIH3xzpIi4jZEWqYQ5SH",
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 850,
+            "prompt_ms": 99.106,
+            "prompt_per_token_ms": 0.11659529411764705,
+            "prompt_per_second": 8576.675478780297,
+            "predicted_n": 2,
+            "predicted_ms": 9.703,
+            "predicted_per_token_ms": 9.703,
+            "predicted_per_second": 103.06090899721737
+          }
+        },
+        "http_wall_s": 0.1115626619998693,
+        "schemas_exposed": 0,
+        "input_tokens": 850,
+        "output_tokens": 2,
+        "cache_n": 0,
+        "prompt_n": 850,
+        "prompt_ms": 99.106,
+        "predicted_ms": 9.703
+      }
+    ]
+  }
+}

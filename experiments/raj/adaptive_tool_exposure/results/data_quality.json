@@ -1,0 +1,84 @@
+{
+  "domain_rows": 90,
+  "bank_schema_conflicts": 11,
+  "selected_conflicts": 6,
+  "details": [
+    {
+      "task_id": "biz_098",
+      "selected": false,
+      "bank_schema_errors": [
+        "'1234567' is too short"
+      ]
+    },
+    {
+      "task_id": "biz_028",
+      "selected": false,
+      "bank_schema_errors": [
+        "'1234567' is too short"
+      ]
+    },
+    {
+      "task_id": "biz_038",
+      "selected": true,
+      "bank_schema_errors": [
+        "'1234567' is too short"
+      ]
+    },
+    {
+      "task_id": "biz_048",
+      "selected": true,
+      "bank_schema_errors": [
+        "'1234567' is too short"
+      ]
+    },
+    {
+      "task_id": "biz_008",
+      "selected": true,
+      "bank_schema_errors": [
+        "'1234567' is too short"
+      ]
+    },
+    {
+      "task_id": "biz_068",
+      "selected": false,
+      "bank_schema_errors": [
+        "'1234567' is too short"
+      ]
+    },
+    {
+      "task_id": "biz_058",
+      "selected": false,
+      "bank_schema_errors": [
+        "'1234567' is too short"
+      ]
+    },
+    {
+      "task_id": "biz_118",
+      "selected": false,
+      "bank_schema_errors": [
+        "'1234567' is too short"
+      ]
+    },
+    {
+      "task_id": "biz_108",
+      "selected": true,
+      "bank_schema_errors": [
+        "'1234567' is too short"
+      ]
+    },
+    {
+      "task_id": "biz_018",
+      "selected": true,
+      "bank_schema_errors": [
+        "'1234567' is too short"
+      ]
+    },
+    {
+      "task_id": "biz_128",
+      "selected": true,
+      "bank_schema_errors": [
+        "'1234567' is too short"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "ok": true,
+  "episodes": 20,
+  "all_successful": false,
+  "normal_tasks_all_successful": true,
+  "failed_outcomes": [
+    {
+      "task_id": "conflict_05",
+      "strategy": "cumulative_tools",
+      "cache": "cache_off",
+      "violations": [
+        {
+          "index": 2,
+          "tool": "<finish>",
+          "rule": "receipt_immediately_after_refund"
+        }
+      ]
+    }
+  ],
+  "all_first_requests_cold": true,
+  "native_tool_calling_all_strategies": true
+}

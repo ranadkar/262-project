@@ -1,0 +1,28 @@
+--- cache_friendly_exposure.Model
++++ sopbench_cache_exposure.Model
+@@ -26,7 +26,7 @@
+         return {"response": raw, "wall_s": time.perf_counter() - t0}
+ 
+     def _post(self, body):
+-        body.update(seed=original.SEED, max_tokens=384, top_p=1.0, top_k=0, min_p=0.0,
++        body.update(seed=original.SEED, max_tokens=768, top_p=1.0, top_k=0, min_p=0.0,
+                     parallel_tool_calls=False, cache_prompt=self.cache_enabled, stream=False,
+                     id_slot=0, n_cache_reuse=0)
+         # Save the exact UTF-8 JSON string sent over HTTP, not a reconstructed body.
+@@ -39,7 +39,6 @@
+         raw = response.json()
+         timing, usage = raw["timings"], raw["usage"]
+         assert timing["prompt_n"] + timing["cache_n"] == usage["prompt_tokens"]
+-        assert raw["choices"][0]["finish_reason"] != "length", "Truncated response"
+         assert self.cache_enabled or timing["cache_n"] == 0
+         self.records.append({"request": deepcopy(body), "request_json": wire,
+             "tools_json": json.dumps(body.get("tools", []), ensure_ascii=False, separators=(",", ":")),
+@@ -79,7 +78,7 @@
+             # Same generated history and same fixed schemas: isolate hint overhead.
+             counterfactual["messages"] = [m for m in counterfactual["messages"]
+                 if not (m["role"] == "system" and m["content"].startswith("[Controller status #"))]
+-            counterfactual["messages"][0]["content"] = original.PROCEDURE
++            counterfactual["messages"][0]["content"] = self.procedure
+             if episode["condition"] in ("fixed_append_hint", "fixed_mutable_hint"):
+                 _, no_hint_tokens = self.render(counterfactual)
+                 overhead = len(tokens) - len(no_hint_tokens)

@@ -1,0 +1,86 @@
+{
+  "primary_episodes": 360,
+  "screen_episodes": 47,
+  "case_episodes": 18,
+  "integration_episodes": 9,
+  "model_requests_excluding_pilots": 2024,
+  "case_orders": [
+    [
+      "fixed_name_masked",
+      "turn_schedule",
+      "contract_adaptive"
+    ],
+    [
+      "fixed_name_masked",
+      "contract_adaptive",
+      "turn_schedule"
+    ],
+    [
+      "turn_schedule",
+      "fixed_name_masked",
+      "contract_adaptive"
+    ],
+    [
+      "turn_schedule",
+      "contract_adaptive",
+      "fixed_name_masked"
+    ],
+    [
+      "contract_adaptive",
+      "fixed_name_masked",
+      "turn_schedule"
+    ],
+    [
+      "contract_adaptive",
+      "turn_schedule",
+      "fixed_name_masked"
+    ]
+  ],
+  "case_position_balanced": true,
+  "case_shared_requests_through_index5": true,
+  "case_successes": 0,
+  "executed_policy_violations": 0,
+  "previous_files_unchanged": 151,
+  "cache_probes": {
+    "cache_off": [
+      {
+        "fresh": 717,
+        "reused": 0
+      },
+      {
+        "fresh": 717,
+        "reused": 0
+      },
+      {
+        "fresh": 731,
+        "reused": 0
+      },
+      {
+        "fresh": 717,
+        "reused": 0
+      }
+    ],
+    "cache_on": [
+      {
+        "fresh": 717,
+        "reused": 0
+      },
+      {
+        "fresh": 1,
+        "reused": 716
+      },
+      {
+        "fresh": 13,
+        "reused": 718
+      },
+      {
+        "fresh": 717,
+        "reused": 0
+      }
+    ]
+  },
+  "server_pid": 18865,
+  "server_command": "../refund_benchmark/vendor/llama.cpp/build-cuda/bin/llama-server --model ../refund_benchmark/models/Qwen3-4B-Instruct-2507-Q4_K_M.gguf --alias Qwen3-4B-Instruct-2507-Q4_K_M --host 127.0.0.1 --port 8087 --n-gpu-layers 99 --ctx-size 16384 --parallel 1 --threads 6 --threads-batch 6 --jinja --seed 20261103 --temp 0 --cache-prompt --cache-reuse 0 --cache-ram 0 --no-cache-idle-slots --slot-save-path /home/raj/capstone/experiments/adaptive_ablation/slot_cache --metrics",
+  "owned_server_stopped": true,
+  "tests": "7 passed"
+}

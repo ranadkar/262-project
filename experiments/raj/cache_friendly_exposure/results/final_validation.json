@@ -1,0 +1,24 @@
+{
+  "ok": true,
+  "episode_counts": {
+    "episodes.jsonl": 600,
+    "pilot.jsonl": 20,
+    "extension_24.jsonl": 100
+  },
+  "primary_requests": 2295,
+  "required_deliverables": [
+    "report.md",
+    "meeting.md",
+    "README.md",
+    "results/episodes.jsonl",
+    "results/request_metrics.csv",
+    "results/summary.csv",
+    "results/prompt_comparison.json",
+    "plots/latency.png",
+    "plots/cache_reuse.png",
+    "plots/prefill_vs_generation.png",
+    "plots/success_compliance.png"
+  ],
+  "tests": "13 passed; logs/tests.log",
+  "original_files_unchanged": true
+}

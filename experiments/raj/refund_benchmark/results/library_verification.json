@@ -1,0 +1,5 @@
+{
+  "ok": true,
+  "unknown": [],
+  "report": "ContractLibrary 'refund-benchmark-v1': OK\n  [ok] verify_identity must succeed before issue_refund (verification always succeeds in this environment) (sat=True, falsifiable=True)\n  [ok] issue_refund can execute at most once per session (sat=True, falsifiable=True)\n  [ok] send_receipt must be the immediate next executed tool after issue_refund and must occur before finishing (sat=True, falsifiable=True)\n  [ok] send_receipt cannot execute before issue_refund (sat=True, falsifiable=True)\n  joint satisfiability: True"
+}

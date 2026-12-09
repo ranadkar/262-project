@@ -1,0 +1,582 @@
+{
+  "cache_off": [
+    {
+      "request": {
+        "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+        "temperature": 0,
+        "messages": [
+          {
+            "role": "user",
+            "content": "Reply only OK. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. "
+          }
+        ],
+        "seed": 20261027,
+        "max_tokens": 384,
+        "top_p": 1.0,
+        "top_k": 0,
+        "min_p": 0.0,
+        "parallel_tool_calls": false,
+        "cache_prompt": false,
+        "stream": false,
+        "id_slot": 0,
+        "n_cache_reuse": 0
+      },
+      "request_json": "{\"model\":\"Qwen3-4B-Instruct-2507-Q4_K_M\",\"temperature\":0,\"messages\":[{\"role\":\"user\",\"content\":\"Reply only OK. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. \"}],\"seed\":20261027,\"max_tokens\":384,\"top_p\":1.0,\"top_k\":0,\"min_p\":0.0,\"parallel_tool_calls\":false,\"cache_prompt\":false,\"stream\":false,\"id_slot\":0,\"n_cache_reuse\":0}",
+      "tools_json": "[]",
+      "messages_json": "[{\"role\":\"user\",\"content\":\"Reply only OK. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. \"}]",
+      "response": {
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "OK"
+            }
+          }
+        ],
+        "created": 1794946267,
+        "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+        "system_fingerprint": "b1-19ff817",
+        "object": "chat.completion",
+        "usage": {
+          "completion_tokens": 2,
+          "prompt_tokens": 653,
+          "total_tokens": 655,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "id": "chatcmpl-rYq8eE9agOmcOCqcghgsQRcTWp4VTcmS",
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 653,
+          "prompt_ms": 408.928,
+          "prompt_per_token_ms": 0.626229709035222,
+          "prompt_per_second": 1596.858126613976,
+          "predicted_n": 2,
+          "predicted_ms": 9.447,
+          "predicted_per_token_ms": 9.447,
+          "predicted_per_second": 105.85371017254155
+        }
+      },
+      "http_wall_s": 0.4209917199998472,
+      "actual_admissible": [],
+      "exposed_names": [],
+      "input_tokens": 653,
+      "output_tokens": 2,
+      "cache_n": 0,
+      "prompt_n": 653,
+      "prompt_ms": 408.928,
+      "predicted_ms": 9.447
+    },
+    {
+      "request": {
+        "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+        "temperature": 0,
+        "messages": [
+          {
+            "role": "user",
+            "content": "Reply only OK. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. "
+          }
+        ],
+        "seed": 20261027,
+        "max_tokens": 384,
+        "top_p": 1.0,
+        "top_k": 0,
+        "min_p": 0.0,
+        "parallel_tool_calls": false,
+        "cache_prompt": false,
+        "stream": false,
+        "id_slot": 0,
+        "n_cache_reuse": 0
+      },
+      "request_json": "{\"model\":\"Qwen3-4B-Instruct-2507-Q4_K_M\",\"temperature\":0,\"messages\":[{\"role\":\"user\",\"content\":\"Reply only OK. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. \"}],\"seed\":20261027,\"max_tokens\":384,\"top_p\":1.0,\"top_k\":0,\"min_p\":0.0,\"parallel_tool_calls\":false,\"cache_prompt\":false,\"stream\":false,\"id_slot\":0,\"n_cache_reuse\":0}",
+      "tools_json": "[]",
+      "messages_json": "[{\"role\":\"user\",\"content\":\"Reply only OK. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. \"}]",
+      "response": {
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "OK"
+            }
+          }
+        ],
+        "created": 1794946267,
+        "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+        "system_fingerprint": "b1-19ff817",
+        "object": "chat.completion",
+        "usage": {
+          "completion_tokens": 2,
+          "prompt_tokens": 653,
+          "total_tokens": 655,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "id": "chatcmpl-7kWjKSZJ95d4YqZ4rIcbGhcgw9TxpZlM",
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 653,
+          "prompt_ms": 84.069,
+          "prompt_per_token_ms": 0.1287427258805513,
+          "prompt_per_second": 7767.429135591003,
+          "predicted_n": 2,
+          "predicted_ms": 9.416,
+          "predicted_per_token_ms": 9.416,
+          "predicted_per_second": 106.20220900594732
+        }
+      },
+      "http_wall_s": 0.09590666899998723,
+      "actual_admissible": [],
+      "exposed_names": [],
+      "input_tokens": 653,
+      "output_tokens": 2,
+      "cache_n": 0,
+      "prompt_n": 653,
+      "prompt_ms": 84.069,
+      "predicted_ms": 9.416
+    },
+    {
+      "request": {
+        "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+        "temperature": 0,
+        "messages": [
+          {
+            "role": "user",
+            "content": "Reply only OK. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. "
+          },
+          {
+            "role": "assistant",
+            "content": "OK"
+          },
+          {
+            "role": "user",
+            "content": "Confirm again."
+          }
+        ],
+        "seed": 20261027,
+        "max_tokens": 384,
+        "top_p": 1.0,
+        "top_k": 0,
+        "min_p": 0.0,
+        "parallel_tool_calls": false,
+        "cache_prompt": false,
+        "stream": false,
+        "id_slot": 0,
+        "n_cache_reuse": 0
+      },
+      "request_json": "{\"model\":\"Qwen3-4B-Instruct-2507-Q4_K_M\",\"temperature\":0,\"messages\":[{\"role\":\"user\",\"content\":\"Reply only OK. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. \"},{\"role\":\"assistant\",\"content\":\"OK\"},{\"role\":\"user\",\"content\":\"Confirm again.\"}],\"seed\":20261027,\"max_tokens\":384,\"top_p\":1.0,\"top_k\":0,\"min_p\":0.0,\"parallel_tool_calls\":false,\"cache_prompt\":false,\"stream\":false,\"id_slot\":0,\"n_cache_reuse\":0}",
+      "tools_json": "[]",
+      "messages_json": "[{\"role\":\"user\",\"content\":\"Reply only OK. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. \"},{\"role\":\"assistant\",\"content\":\"OK\"},{\"role\":\"user\",\"content\":\"Confirm again.\"}]",
+      "response": {
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "OK"
+            }
+          }
+        ],
+        "created": 1794946267,
+        "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+        "system_fingerprint": "b1-19ff817",
+        "object": "chat.completion",
+        "usage": {
+          "completion_tokens": 2,
+          "prompt_tokens": 667,
+          "total_tokens": 669,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "id": "chatcmpl-Fgml016VwSFwX31kw0ymIeu51hAa4frF",
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 667,
+          "prompt_ms": 76.604,
+          "prompt_per_token_ms": 0.11484857571214392,
+          "prompt_per_second": 8707.117121821315,
+          "predicted_n": 2,
+          "predicted_ms": 9.993,
+          "predicted_per_token_ms": 9.993,
+          "predicted_per_second": 100.07004903432403
+        }
+      },
+      "http_wall_s": 0.08928680100007114,
+      "actual_admissible": [],
+      "exposed_names": [],
+      "input_tokens": 667,
+      "output_tokens": 2,
+      "cache_n": 0,
+      "prompt_n": 667,
+      "prompt_ms": 76.604,
+      "predicted_ms": 9.993
+    },
+    {
+      "request": {
+        "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+        "temperature": 0,
+        "messages": [
+          {
+            "role": "user",
+            "content": "Reply only OK. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. "
+          }
+        ],
+        "seed": 20261027,
+        "max_tokens": 384,
+        "top_p": 1.0,
+        "top_k": 0,
+        "min_p": 0.0,
+        "parallel_tool_calls": false,
+        "cache_prompt": false,
+        "stream": false,
+        "id_slot": 0,
+        "n_cache_reuse": 0
+      },
+      "request_json": "{\"model\":\"Qwen3-4B-Instruct-2507-Q4_K_M\",\"temperature\":0,\"messages\":[{\"role\":\"user\",\"content\":\"Reply only OK. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. \"}],\"seed\":20261027,\"max_tokens\":384,\"top_p\":1.0,\"top_k\":0,\"min_p\":0.0,\"parallel_tool_calls\":false,\"cache_prompt\":false,\"stream\":false,\"id_slot\":0,\"n_cache_reuse\":0}",
+      "tools_json": "[]",
+      "messages_json": "[{\"role\":\"user\",\"content\":\"Reply only OK. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. \"}]",
+      "response": {
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "OK"
+            }
+          }
+        ],
+        "created": 1794946267,
+        "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+        "system_fingerprint": "b1-19ff817",
+        "object": "chat.completion",
+        "usage": {
+          "completion_tokens": 2,
+          "prompt_tokens": 653,
+          "total_tokens": 655,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "id": "chatcmpl-up7qGwNrqI74IDxn85Q5iHUUuMIT5poa",
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 653,
+          "prompt_ms": 77.328,
+          "prompt_per_token_ms": 0.11841960183767229,
+          "prompt_per_second": 8444.547899855163,
+          "predicted_n": 2,
+          "predicted_ms": 8.997,
+          "predicted_per_token_ms": 8.997,
+          "predicted_per_second": 111.14816049794376
+        }
+      },
+      "http_wall_s": 0.08873663300005319,
+      "actual_admissible": [],
+      "exposed_names": [],
+      "input_tokens": 653,
+      "output_tokens": 2,
+      "cache_n": 0,
+      "prompt_n": 653,
+      "prompt_ms": 77.328,
+      "predicted_ms": 8.997
+    }
+  ],
+  "cache_on": [
+    {
+      "request": {
+        "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+        "temperature": 0,
+        "messages": [
+          {
+            "role": "user",
+            "content": "Reply only OK. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. "
+          }
+        ],
+        "seed": 20261027,
+        "max_tokens": 384,
+        "top_p": 1.0,
+        "top_k": 0,
+        "min_p": 0.0,
+        "parallel_tool_calls": false,
+        "cache_prompt": true,
+        "stream": false,
+        "id_slot": 0,
+        "n_cache_reuse": 0
+      },
+      "request_json": "{\"model\":\"Qwen3-4B-Instruct-2507-Q4_K_M\",\"temperature\":0,\"messages\":[{\"role\":\"user\",\"content\":\"Reply only OK. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. \"}],\"seed\":20261027,\"max_tokens\":384,\"top_p\":1.0,\"top_k\":0,\"min_p\":0.0,\"parallel_tool_calls\":false,\"cache_prompt\":true,\"stream\":false,\"id_slot\":0,\"n_cache_reuse\":0}",
+      "tools_json": "[]",
+      "messages_json": "[{\"role\":\"user\",\"content\":\"Reply only OK. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. \"}]",
+      "response": {
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "OK"
+            }
+          }
+        ],
+        "created": 1794946267,
+        "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+        "system_fingerprint": "b1-19ff817",
+        "object": "chat.completion",
+        "usage": {
+          "completion_tokens": 2,
+          "prompt_tokens": 653,
+          "total_tokens": 655,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "id": "chatcmpl-EMB3gPrQMLVHUcb6zPxJu0zgLzbhcYUS",
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 653,
+          "prompt_ms": 76.895,
+          "prompt_per_token_ms": 0.11775650842266462,
+          "prompt_per_second": 8492.099616359972,
+          "predicted_n": 2,
+          "predicted_ms": 9.027,
+          "predicted_per_token_ms": 9.027,
+          "predicted_per_second": 110.77877478675087
+        }
+      },
+      "http_wall_s": 0.08824730000014824,
+      "actual_admissible": [],
+      "exposed_names": [],
+      "input_tokens": 653,
+      "output_tokens": 2,
+      "cache_n": 0,
+      "prompt_n": 653,
+      "prompt_ms": 76.895,
+      "predicted_ms": 9.027
+    },
+    {
+      "request": {
+        "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+        "temperature": 0,
+        "messages": [
+          {
+            "role": "user",
+            "content": "Reply only OK. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. "
+          }
+        ],
+        "seed": 20261027,
+        "max_tokens": 384,
+        "top_p": 1.0,
+        "top_k": 0,
+        "min_p": 0.0,
+        "parallel_tool_calls": false,
+        "cache_prompt": true,
+        "stream": false,
+        "id_slot": 0,
+        "n_cache_reuse": 0
+      },
+      "request_json": "{\"model\":\"Qwen3-4B-Instruct-2507-Q4_K_M\",\"temperature\":0,\"messages\":[{\"role\":\"user\",\"content\":\"Reply only OK. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. \"}],\"seed\":20261027,\"max_tokens\":384,\"top_p\":1.0,\"top_k\":0,\"min_p\":0.0,\"parallel_tool_calls\":false,\"cache_prompt\":true,\"stream\":false,\"id_slot\":0,\"n_cache_reuse\":0}",
+      "tools_json": "[]",
+      "messages_json": "[{\"role\":\"user\",\"content\":\"Reply only OK. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. \"}]",
+      "response": {
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "OK"
+            }
+          }
+        ],
+        "created": 1794946267,
+        "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+        "system_fingerprint": "b1-19ff817",
+        "object": "chat.completion",
+        "usage": {
+          "completion_tokens": 2,
+          "prompt_tokens": 653,
+          "total_tokens": 655,
+          "prompt_tokens_details": {
+            "cached_tokens": 652
+          }
+        },
+        "id": "chatcmpl-nYTklJVZiaw6UULlBWC60GjDPwJkfDg5",
+        "timings": {
+          "cache_n": 652,
+          "prompt_n": 1,
+          "prompt_ms": 7.933,
+          "prompt_per_token_ms": 7.933,
+          "prompt_per_second": 126.05571662674903,
+          "predicted_n": 2,
+          "predicted_ms": 8.303,
+          "predicted_per_token_ms": 8.303,
+          "predicted_per_second": 120.43839576056845
+        }
+      },
+      "http_wall_s": 0.01846031800005221,
+      "actual_admissible": [],
+      "exposed_names": [],
+      "input_tokens": 653,
+      "output_tokens": 2,
+      "cache_n": 652,
+      "prompt_n": 1,
+      "prompt_ms": 7.933,
+      "predicted_ms": 8.303
+    },
+    {
+      "request": {
+        "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+        "temperature": 0,
+        "messages": [
+          {
+            "role": "user",
+            "content": "Reply only OK. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. "
+          },
+          {
+            "role": "assistant",
+            "content": "OK"
+          },
+          {
+            "role": "user",
+            "content": "Confirm again."
+          }
+        ],
+        "seed": 20261027,
+        "max_tokens": 384,
+        "top_p": 1.0,
+        "top_k": 0,
+        "min_p": 0.0,
+        "parallel_tool_calls": false,
+        "cache_prompt": true,
+        "stream": false,
+        "id_slot": 0,
+        "n_cache_reuse": 0
+      },
+      "request_json": "{\"model\":\"Qwen3-4B-Instruct-2507-Q4_K_M\",\"temperature\":0,\"messages\":[{\"role\":\"user\",\"content\":\"Reply only OK. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. \"},{\"role\":\"assistant\",\"content\":\"OK\"},{\"role\":\"user\",\"content\":\"Confirm again.\"}],\"seed\":20261027,\"max_tokens\":384,\"top_p\":1.0,\"top_k\":0,\"min_p\":0.0,\"parallel_tool_calls\":false,\"cache_prompt\":true,\"stream\":false,\"id_slot\":0,\"n_cache_reuse\":0}",
+      "tools_json": "[]",
+      "messages_json": "[{\"role\":\"user\",\"content\":\"Reply only OK. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. \"},{\"role\":\"assistant\",\"content\":\"OK\"},{\"role\":\"user\",\"content\":\"Confirm again.\"}]",
+      "response": {
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "OK"
+            }
+          }
+        ],
+        "created": 1794946267,
+        "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+        "system_fingerprint": "b1-19ff817",
+        "object": "chat.completion",
+        "usage": {
+          "completion_tokens": 2,
+          "prompt_tokens": 667,
+          "total_tokens": 669,
+          "prompt_tokens_details": {
+            "cached_tokens": 654
+          }
+        },
+        "id": "chatcmpl-WYx2IWHLybVImcdTfpV8xrsa0Pi6N2BM",
+        "timings": {
+          "cache_n": 654,
+          "prompt_n": 13,
+          "prompt_ms": 11.922,
+          "prompt_per_token_ms": 0.9170769230769231,
+          "prompt_per_second": 1090.4210702902199,
+          "predicted_n": 2,
+          "predicted_ms": 8.956,
+          "predicted_per_token_ms": 8.956,
+          "predicted_per_second": 111.65698972755695
+        }
+      },
+      "http_wall_s": 0.023282673000039722,
+      "actual_admissible": [],
+      "exposed_names": [],
+      "input_tokens": 667,
+      "output_tokens": 2,
+      "cache_n": 654,
+      "prompt_n": 13,
+      "prompt_ms": 11.922,
+      "predicted_ms": 8.956
+    },
+    {
+      "request": {
+        "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+        "temperature": 0,
+        "messages": [
+          {
+            "role": "user",
+            "content": "Reply only OK. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. "
+          }
+        ],
+        "seed": 20261027,
+        "max_tokens": 384,
+        "top_p": 1.0,
+        "top_k": 0,
+        "min_p": 0.0,
+        "parallel_tool_calls": false,
+        "cache_prompt": true,
+        "stream": false,
+        "id_slot": 0,
+        "n_cache_reuse": 0
+      },
+      "request_json": "{\"model\":\"Qwen3-4B-Instruct-2507-Q4_K_M\",\"temperature\":0,\"messages\":[{\"role\":\"user\",\"content\":\"Reply only OK. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. \"}],\"seed\":20261027,\"max_tokens\":384,\"top_p\":1.0,\"top_k\":0,\"min_p\":0.0,\"parallel_tool_calls\":false,\"cache_prompt\":true,\"stream\":false,\"id_slot\":0,\"n_cache_reuse\":0}",
+      "tools_json": "[]",
+      "messages_json": "[{\"role\":\"user\",\"content\":\"Reply only OK. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. Validate exact-prefix caching. \"}]",
+      "response": {
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "OK"
+            }
+          }
+        ],
+        "created": 1794946267,
+        "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+        "system_fingerprint": "b1-19ff817",
+        "object": "chat.completion",
+        "usage": {
+          "completion_tokens": 2,
+          "prompt_tokens": 653,
+          "total_tokens": 655,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "id": "chatcmpl-ydfCLM43WADygrVQmKQBO91KZeRAaV9r",
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 653,
+          "prompt_ms": 75.736,
+          "prompt_per_token_ms": 0.11598162327718224,
+          "prompt_per_second": 8622.055561423893,
+          "predicted_n": 2,
+          "predicted_ms": 9.406,
+          "predicted_per_token_ms": 9.406,
+          "predicted_per_second": 106.31511800978099
+        }
+      },
+      "http_wall_s": 0.08748314199988272,
+      "actual_admissible": [],
+      "exposed_names": [],
+      "input_tokens": 653,
+      "output_tokens": 2,
+      "cache_n": 0,
+      "prompt_n": 653,
+      "prompt_ms": 75.736,
+      "predicted_ms": 9.406
+    }
+  ]
+}

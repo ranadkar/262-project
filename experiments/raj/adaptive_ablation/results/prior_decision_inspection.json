@@ -1,0 +1,1074 @@
+{
+  "prior_adaptive_episodes": 120,
+  "switch_counts": [
+    {
+      "request_index_zero_based": 1,
+      "preceding_tool_invocations": 3,
+      "episodes": 120
+    }
+  ],
+  "first_switch_reason_counts": {
+    "at_least_four_required_arguments": 120,
+    "nested_or_array_arguments": 120
+  },
+  "constant_state_replay_changed_episodes": 102,
+  "zero_failures_replay_changed_episodes": 0,
+  "turn_schedule_different_schema_episodes": 0,
+  "decision_profiles": [
+    {
+      "request_index": 0,
+      "mode": "names",
+      "reasons": [
+        "simple_state"
+      ],
+      "n": 120
+    },
+    {
+      "request_index": 1,
+      "mode": "full",
+      "reasons": [
+        "at_least_four_required_arguments",
+        "nested_or_array_arguments"
+      ],
+      "n": 120
+    },
+    {
+      "request_index": 2,
+      "mode": "full",
+      "reasons": [
+        "hysteresis_hold"
+      ],
+      "n": 99
+    },
+    {
+      "request_index": 3,
+      "mode": "full",
+      "reasons": [
+        "rapid_state_changes_with_three_required_arguments"
+      ],
+      "n": 99
+    },
+    {
+      "request_index": 4,
+      "mode": "full",
+      "reasons": [
+        "rapid_state_changes_with_three_required_arguments"
+      ],
+      "n": 36
+    },
+    {
+      "request_index": 5,
+      "mode": "full",
+      "reasons": [
+        "hysteresis_hold"
+      ],
+      "n": 18
+    },
+    {
+      "request_index": 2,
+      "mode": "full",
+      "reasons": [
+        "at_least_four_required_arguments",
+        "rapid_state_changes_with_three_required_arguments"
+      ],
+      "n": 3
+    },
+    {
+      "request_index": 3,
+      "mode": "full",
+      "reasons": [
+        "hysteresis_hold"
+      ],
+      "n": 3
+    },
+    {
+      "request_index": 5,
+      "mode": "full",
+      "reasons": [
+        "rapid_state_changes_with_three_required_arguments"
+      ],
+      "n": 3
+    }
+  ],
+  "interpretation": "Original state_key values are never parsed: only equality changes are used. First switches are triggered by admissible-schema complexity, indirectly contract-derived, not the recent-state-change threshold. State-change history can affect later hysteresis holds. Constant-state replay changes a signal, not official tasks or performance measurements.",
+  "counterfactual_episodes": [
+    {
+      "episode_id": "primary:r0:biz_083:adaptive",
+      "constant_state_different_requests": [
+        3,
+        4,
+        5
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r0:biz_077:adaptive",
+      "constant_state_different_requests": [
+        3
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r0:biz_049:adaptive",
+      "constant_state_different_requests": [
+        3
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r0:biz_062:adaptive",
+      "constant_state_different_requests": [
+        3
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r0:biz_115:adaptive",
+      "constant_state_different_requests": [
+        3,
+        4,
+        5
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r0:biz_042:adaptive",
+      "constant_state_different_requests": [
+        3
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r0:biz_127:adaptive",
+      "constant_state_different_requests": [
+        3
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r0:biz_032:adaptive",
+      "constant_state_different_requests": [
+        3,
+        4
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r0:biz_134:adaptive",
+      "constant_state_different_requests": [
+        3
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r0:biz_065:adaptive",
+      "constant_state_different_requests": [
+        3,
+        4,
+        5
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r0:biz_120:adaptive",
+      "constant_state_different_requests": [
+        3,
+        4,
+        5
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r0:biz_104:adaptive",
+      "constant_state_different_requests": [
+        3
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r0:biz_048:adaptive",
+      "constant_state_different_requests": [],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r0:biz_038:adaptive",
+      "constant_state_different_requests": [],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r0:biz_027:adaptive",
+      "constant_state_different_requests": [
+        3,
+        4
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r0:biz_108:adaptive",
+      "constant_state_different_requests": [],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r0:biz_012:adaptive",
+      "constant_state_different_requests": [
+        3
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r0:biz_034:adaptive",
+      "constant_state_different_requests": [
+        3
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r0:biz_103:adaptive",
+      "constant_state_different_requests": [
+        3,
+        4,
+        5
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r0:biz_122:adaptive",
+      "constant_state_different_requests": [
+        3
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r0:biz_020:adaptive",
+      "constant_state_different_requests": [
+        3
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r0:biz_105:adaptive",
+      "constant_state_different_requests": [
+        3,
+        4,
+        5
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r0:biz_029:adaptive",
+      "constant_state_different_requests": [
+        3,
+        4
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r0:biz_008:adaptive",
+      "constant_state_different_requests": [],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r0:biz_040:adaptive",
+      "constant_state_different_requests": [
+        3
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r0:biz_075:adaptive",
+      "constant_state_different_requests": [
+        3
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r0:biz_128:adaptive",
+      "constant_state_different_requests": [],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r0:biz_137:adaptive",
+      "constant_state_different_requests": [
+        3
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r0:biz_060:adaptive",
+      "constant_state_different_requests": [
+        3
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r0:biz_044:adaptive",
+      "constant_state_different_requests": [
+        3
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r0:biz_047:adaptive",
+      "constant_state_different_requests": [
+        3
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r0:biz_037:adaptive",
+      "constant_state_different_requests": [
+        3
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r0:biz_143:adaptive",
+      "constant_state_different_requests": [
+        3
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r0:biz_147:adaptive",
+      "constant_state_different_requests": [
+        3
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r0:biz_018:adaptive",
+      "constant_state_different_requests": [],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r0:biz_117:adaptive",
+      "constant_state_different_requests": [
+        3,
+        4
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r0:biz_125:adaptive",
+      "constant_state_different_requests": [
+        3
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r0:biz_064:adaptive",
+      "constant_state_different_requests": [
+        3
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r0:biz_119:adaptive",
+      "constant_state_different_requests": [
+        3,
+        4
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r0:biz_139:adaptive",
+      "constant_state_different_requests": [
+        4,
+        5
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r1:biz_128:adaptive",
+      "constant_state_different_requests": [],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r1:biz_115:adaptive",
+      "constant_state_different_requests": [
+        3,
+        4,
+        5
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r1:biz_034:adaptive",
+      "constant_state_different_requests": [
+        3
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r1:biz_108:adaptive",
+      "constant_state_different_requests": [],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r1:biz_143:adaptive",
+      "constant_state_different_requests": [
+        3
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r1:biz_062:adaptive",
+      "constant_state_different_requests": [
+        3
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r1:biz_042:adaptive",
+      "constant_state_different_requests": [
+        3
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r1:biz_105:adaptive",
+      "constant_state_different_requests": [
+        3,
+        4,
+        5
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r1:biz_134:adaptive",
+      "constant_state_different_requests": [
+        3
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r1:biz_125:adaptive",
+      "constant_state_different_requests": [
+        3
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r1:biz_020:adaptive",
+      "constant_state_different_requests": [
+        3
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r1:biz_047:adaptive",
+      "constant_state_different_requests": [
+        3
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r1:biz_103:adaptive",
+      "constant_state_different_requests": [
+        3,
+        4,
+        5
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r1:biz_029:adaptive",
+      "constant_state_different_requests": [
+        3,
+        4
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r1:biz_018:adaptive",
+      "constant_state_different_requests": [],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r1:biz_064:adaptive",
+      "constant_state_different_requests": [
+        3
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r1:biz_049:adaptive",
+      "constant_state_different_requests": [
+        3
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r1:biz_137:adaptive",
+      "constant_state_different_requests": [
+        3
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r1:biz_127:adaptive",
+      "constant_state_different_requests": [
+        3
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r1:biz_119:adaptive",
+      "constant_state_different_requests": [
+        3,
+        4
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r1:biz_147:adaptive",
+      "constant_state_different_requests": [
+        3
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r1:biz_037:adaptive",
+      "constant_state_different_requests": [
+        3
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r1:biz_104:adaptive",
+      "constant_state_different_requests": [
+        3
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r1:biz_077:adaptive",
+      "constant_state_different_requests": [
+        3
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r1:biz_139:adaptive",
+      "constant_state_different_requests": [
+        4,
+        5
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r1:biz_122:adaptive",
+      "constant_state_different_requests": [
+        3
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r1:biz_008:adaptive",
+      "constant_state_different_requests": [],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r1:biz_040:adaptive",
+      "constant_state_different_requests": [
+        3
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r1:biz_065:adaptive",
+      "constant_state_different_requests": [
+        3,
+        4,
+        5
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r1:biz_117:adaptive",
+      "constant_state_different_requests": [
+        3,
+        4
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r1:biz_120:adaptive",
+      "constant_state_different_requests": [
+        3,
+        4,
+        5
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r1:biz_048:adaptive",
+      "constant_state_different_requests": [],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r1:biz_027:adaptive",
+      "constant_state_different_requests": [
+        3,
+        4
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r1:biz_060:adaptive",
+      "constant_state_different_requests": [
+        3
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r1:biz_044:adaptive",
+      "constant_state_different_requests": [
+        3
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r1:biz_038:adaptive",
+      "constant_state_different_requests": [],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r1:biz_012:adaptive",
+      "constant_state_different_requests": [
+        3
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r1:biz_083:adaptive",
+      "constant_state_different_requests": [
+        3,
+        4,
+        5
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r1:biz_075:adaptive",
+      "constant_state_different_requests": [
+        3
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r1:biz_032:adaptive",
+      "constant_state_different_requests": [
+        3,
+        4
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r2:biz_134:adaptive",
+      "constant_state_different_requests": [
+        3
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r2:biz_105:adaptive",
+      "constant_state_different_requests": [
+        3,
+        4,
+        5
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r2:biz_008:adaptive",
+      "constant_state_different_requests": [],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r2:biz_147:adaptive",
+      "constant_state_different_requests": [
+        3
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r2:biz_060:adaptive",
+      "constant_state_different_requests": [
+        3
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r2:biz_143:adaptive",
+      "constant_state_different_requests": [
+        3
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r2:biz_012:adaptive",
+      "constant_state_different_requests": [
+        3
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r2:biz_117:adaptive",
+      "constant_state_different_requests": [
+        3,
+        4
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r2:biz_044:adaptive",
+      "constant_state_different_requests": [
+        3
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r2:biz_048:adaptive",
+      "constant_state_different_requests": [],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r2:biz_037:adaptive",
+      "constant_state_different_requests": [
+        3
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r2:biz_122:adaptive",
+      "constant_state_different_requests": [
+        3
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r2:biz_125:adaptive",
+      "constant_state_different_requests": [
+        3
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r2:biz_083:adaptive",
+      "constant_state_different_requests": [
+        3,
+        4,
+        5
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r2:biz_032:adaptive",
+      "constant_state_different_requests": [
+        3,
+        4
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r2:biz_077:adaptive",
+      "constant_state_different_requests": [
+        3
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r2:biz_115:adaptive",
+      "constant_state_different_requests": [
+        3,
+        4,
+        5
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r2:biz_128:adaptive",
+      "constant_state_different_requests": [],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r2:biz_075:adaptive",
+      "constant_state_different_requests": [
+        3
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r2:biz_042:adaptive",
+      "constant_state_different_requests": [
+        3
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r2:biz_104:adaptive",
+      "constant_state_different_requests": [
+        3
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r2:biz_038:adaptive",
+      "constant_state_different_requests": [],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r2:biz_065:adaptive",
+      "constant_state_different_requests": [
+        3,
+        4,
+        5
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r2:biz_047:adaptive",
+      "constant_state_different_requests": [
+        3
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r2:biz_049:adaptive",
+      "constant_state_different_requests": [
+        3
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r2:biz_027:adaptive",
+      "constant_state_different_requests": [
+        3,
+        4
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r2:biz_120:adaptive",
+      "constant_state_different_requests": [
+        3,
+        4,
+        5
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r2:biz_139:adaptive",
+      "constant_state_different_requests": [
+        4,
+        5
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r2:biz_040:adaptive",
+      "constant_state_different_requests": [
+        3
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r2:biz_103:adaptive",
+      "constant_state_different_requests": [
+        3,
+        4,
+        5
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r2:biz_108:adaptive",
+      "constant_state_different_requests": [],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r2:biz_020:adaptive",
+      "constant_state_different_requests": [
+        3
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r2:biz_062:adaptive",
+      "constant_state_different_requests": [
+        3
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r2:biz_127:adaptive",
+      "constant_state_different_requests": [
+        3
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r2:biz_034:adaptive",
+      "constant_state_different_requests": [
+        3
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r2:biz_064:adaptive",
+      "constant_state_different_requests": [
+        3
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r2:biz_029:adaptive",
+      "constant_state_different_requests": [
+        3,
+        4
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r2:biz_137:adaptive",
+      "constant_state_different_requests": [
+        3
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r2:biz_119:adaptive",
+      "constant_state_different_requests": [
+        3,
+        4
+      ],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    },
+    {
+      "episode_id": "primary:r2:biz_018:adaptive",
+      "constant_state_different_requests": [],
+      "zero_failures_different_requests": [],
+      "turn_schedule_different_schemas": []
+    }
+  ]
+}

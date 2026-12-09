@@ -1,0 +1,30 @@
+{
+  "frozen_at": "2026-11-03T21:57:25.304109+00:00",
+  "task_ids": [
+    "biz_043"
+  ],
+  "reason": "With one selected task, the first three permutations are not position-balanced. Preserve all original nine measurements and execute the remaining three permutations to balance each policy across positions. No selection based on correctness or latency; no policy changes.",
+  "permutations": [
+    [
+      "turn_schedule",
+      "contract_adaptive",
+      "fixed_name_masked"
+    ],
+    [
+      "contract_adaptive",
+      "fixed_name_masked",
+      "turn_schedule"
+    ],
+    [
+      "contract_adaptive",
+      "turn_schedule",
+      "fixed_name_masked"
+    ]
+  ],
+  "repetitions": [
+    3,
+    4,
+    5
+  ],
+  "interpretation": "Six repeated measurements of one trajectory-selected official task; no task-population uncertainty interval or completed-task benefit claim from a failed workflow."
+}

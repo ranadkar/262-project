@@ -1,0 +1,71 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+# Distribution name: "acorn" is taken on PyPI, so the package installs as
+# acorn-agents and imports as ``acorn``.
+name = "acorn-agents"
+version = "0.1.0"
+description = "ACORN: Agentic COntract-based Runtime coNtrol, a neuro-symbolic agent control framework"
+readme = "README.md"
+license = { text = "Apache-2.0" }
+authors = [{ name = "Yifeng Xiao" }]
+requires-python = ">=3.10"
+keywords = [
+    "llm-agents",
+    "runtime-enforcement",
+    "assume-guarantee-contracts",
+    "ltlf",
+    "tool-use",
+    "neuro-symbolic",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: Apache Software License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Typing :: Typed",
+]
+# The framework depends only on ContrAgent (the contract kernel) and the
+# standard library. ContrAgent is not on PyPI yet, so it is installed from
+# its repository first (see README "Install"); it is deliberately not
+# listed here because PyPI rejects direct-URL dependencies.
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/yfxiao16/ACORN"
+Repository = "https://github.com/yfxiao16/ACORN"
+Issues = "https://github.com/yfxiao16/ACORN/issues"
+Changelog = "https://github.com/yfxiao16/ACORN/blob/main/CHANGELOG.md"
+
+[project.optional-dependencies]
+dev = ["pytest>=7", "ruff==0.15.16", "pyyaml"]
+# The benchmark adapters read YAML contract libraries; the tau2 adapter
+# also needs pydantic and an importable tau2-bench (not on PyPI; see README).
+benchmarks = ["pyyaml", "pydantic"]
+
+[tool.setuptools.packages.find]
+include = ["acorn*"]
+
+[tool.setuptools.package-data]
+acorn = ["py.typed"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+extend-exclude = [".contragent"]
+
+[tool.ruff.lint.per-file-ignores]
+# Benchmark runners and analysis scripts put the repository and ContrAgent
+# on sys.path before importing them.
+"benchmarks/**" = ["E402"]
+"scripts/**" = ["E402", "E731"]

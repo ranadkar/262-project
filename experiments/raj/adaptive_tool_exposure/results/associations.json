@@ -1,0 +1,86 @@
+[
+  {
+    "strategy": "name_masked_approx",
+    "feature": "schema_complexity_sum",
+    "outcome": "mean_fresh_prefill_per_request",
+    "task_count": 40,
+    "spearman": 0.8082352532452024
+  },
+  {
+    "strategy": "name_masked_approx",
+    "feature": "recent_state_changes",
+    "outcome": "mean_fresh_prefill_per_request",
+    "task_count": 40,
+    "spearman": -0.1086675977116851
+  },
+  {
+    "strategy": "name_masked_approx",
+    "feature": "state_transitions",
+    "outcome": "mean_fresh_prefill_per_request",
+    "task_count": 40,
+    "spearman": 0.8043129461273739
+  },
+  {
+    "strategy": "name_masked_approx",
+    "feature": "required_argument_count",
+    "outcome": "mean_fresh_prefill_per_request",
+    "task_count": 40,
+    "spearman": -0.09288466889781916
+  },
+  {
+    "strategy": "full_schema",
+    "feature": "schema_complexity_sum",
+    "outcome": "mean_fresh_prefill_per_request",
+    "task_count": 40,
+    "spearman": 0.9118439392281278
+  },
+  {
+    "strategy": "full_schema",
+    "feature": "recent_state_changes",
+    "outcome": "mean_fresh_prefill_per_request",
+    "task_count": 40,
+    "spearman": -0.583332450464926
+  },
+  {
+    "strategy": "full_schema",
+    "feature": "state_transitions",
+    "outcome": "mean_fresh_prefill_per_request",
+    "task_count": 40,
+    "spearman": 0.9015342074097445
+  },
+  {
+    "strategy": "full_schema",
+    "feature": "required_argument_count",
+    "outcome": "mean_fresh_prefill_per_request",
+    "task_count": 40,
+    "spearman": -0.4469351081621876
+  },
+  {
+    "strategy": "adaptive",
+    "feature": "schema_complexity_sum",
+    "outcome": "mean_fresh_prefill_per_request",
+    "task_count": 40,
+    "spearman": 0.905854836298872
+  },
+  {
+    "strategy": "adaptive",
+    "feature": "recent_state_changes",
+    "outcome": "mean_fresh_prefill_per_request",
+    "task_count": 40,
+    "spearman": -0.6621368696761746
+  },
+  {
+    "strategy": "adaptive",
+    "feature": "state_transitions",
+    "outcome": "mean_fresh_prefill_per_request",
+    "task_count": 40,
+    "spearman": 0.9016630496156616
+  },
+  {
+    "strategy": "adaptive",
+    "feature": "required_argument_count",
+    "outcome": "mean_fresh_prefill_per_request",
+    "task_count": 40,
+    "spearman": -0.21305742254311924
+  }
+]

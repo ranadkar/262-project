@@ -1,0 +1,22 @@
+{
+  "sop.txt": {
+    "matches_official_commit": true,
+    "sha256": "cadf1ea145a27efc4a48ad39a9c16ba833d5cd58bbda0c6a426754ea2be420f4"
+  },
+  "tools.py": {
+    "matches_official_commit": true,
+    "sha256": "c7494db15580e1a3ad443949605665212fe0d22defe30c306a8bd7520b01c1cf"
+  },
+  "toolspecs.json": {
+    "matches_official_commit": true,
+    "sha256": "a1a93219568789614cf5bb86c6c59af0367015df32be87c924405f4fab413562"
+  },
+  "metadata.json": {
+    "matches_official_commit": true,
+    "sha256": "84ee61ec0838a7628610696e15d9373a33245756d05603e7ab80eb871024321f"
+  },
+  "test_set_with_outputs.csv": {
+    "matches_official_commit": true,
+    "sha256": "675ae521af8ff350878c45370247566d3f950af11234dfb758311cbe5ed39c3b"
+  }
+}

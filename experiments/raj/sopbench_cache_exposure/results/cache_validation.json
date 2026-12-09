@@ -1,0 +1,582 @@
+{
+  "cache_off": [
+    {
+      "request": {
+        "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+        "temperature": 0,
+        "messages": [
+          {
+            "role": "user",
+            "content": "Reply only OK. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. "
+          }
+        ],
+        "seed": 20261027,
+        "max_tokens": 768,
+        "top_p": 1.0,
+        "top_k": 0,
+        "min_p": 0.0,
+        "parallel_tool_calls": false,
+        "cache_prompt": false,
+        "stream": false,
+        "id_slot": 0,
+        "n_cache_reuse": 0
+      },
+      "request_json": "{\"model\":\"Qwen3-4B-Instruct-2507-Q4_K_M\",\"temperature\":0,\"messages\":[{\"role\":\"user\",\"content\":\"Reply only OK. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. \"}],\"seed\":20261027,\"max_tokens\":768,\"top_p\":1.0,\"top_k\":0,\"min_p\":0.0,\"parallel_tool_calls\":false,\"cache_prompt\":false,\"stream\":false,\"id_slot\":0,\"n_cache_reuse\":0}",
+      "tools_json": "[]",
+      "messages_json": "[{\"role\":\"user\",\"content\":\"Reply only OK. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. \"}]",
+      "response": {
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "OK"
+            }
+          }
+        ],
+        "created": 1794340925,
+        "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+        "system_fingerprint": "b1-19ff817",
+        "object": "chat.completion",
+        "usage": {
+          "completion_tokens": 2,
+          "prompt_tokens": 653,
+          "total_tokens": 655,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "id": "chatcmpl-h8462Am12utO2DS1RubbiAuOOkaNi3zS",
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 653,
+          "prompt_ms": 415.098,
+          "prompt_per_token_ms": 0.6356784073506891,
+          "prompt_per_second": 1573.1224915562107,
+          "predicted_n": 2,
+          "predicted_ms": 15.501,
+          "predicted_per_token_ms": 15.501,
+          "predicted_per_second": 64.51196696987292
+        }
+      },
+      "http_wall_s": 0.4332403040002646,
+      "actual_admissible": [],
+      "exposed_names": [],
+      "input_tokens": 653,
+      "output_tokens": 2,
+      "cache_n": 0,
+      "prompt_n": 653,
+      "prompt_ms": 415.098,
+      "predicted_ms": 15.501
+    },
+    {
+      "request": {
+        "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+        "temperature": 0,
+        "messages": [
+          {
+            "role": "user",
+            "content": "Reply only OK. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. "
+          }
+        ],
+        "seed": 20261027,
+        "max_tokens": 768,
+        "top_p": 1.0,
+        "top_k": 0,
+        "min_p": 0.0,
+        "parallel_tool_calls": false,
+        "cache_prompt": false,
+        "stream": false,
+        "id_slot": 0,
+        "n_cache_reuse": 0
+      },
+      "request_json": "{\"model\":\"Qwen3-4B-Instruct-2507-Q4_K_M\",\"temperature\":0,\"messages\":[{\"role\":\"user\",\"content\":\"Reply only OK. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. \"}],\"seed\":20261027,\"max_tokens\":768,\"top_p\":1.0,\"top_k\":0,\"min_p\":0.0,\"parallel_tool_calls\":false,\"cache_prompt\":false,\"stream\":false,\"id_slot\":0,\"n_cache_reuse\":0}",
+      "tools_json": "[]",
+      "messages_json": "[{\"role\":\"user\",\"content\":\"Reply only OK. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. \"}]",
+      "response": {
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "OK"
+            }
+          }
+        ],
+        "created": 1794340925,
+        "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+        "system_fingerprint": "b1-19ff817",
+        "object": "chat.completion",
+        "usage": {
+          "completion_tokens": 2,
+          "prompt_tokens": 653,
+          "total_tokens": 655,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "id": "chatcmpl-zVP4nYf9RRsZKmXwS87ulUkqLNwgiPtz",
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 653,
+          "prompt_ms": 84.001,
+          "prompt_per_token_ms": 0.1286385911179173,
+          "prompt_per_second": 7773.716979559767,
+          "predicted_n": 2,
+          "predicted_ms": 10.564,
+          "predicted_per_token_ms": 10.564,
+          "predicted_per_second": 94.6611132146914
+        }
+      },
+      "http_wall_s": 0.09689161999995122,
+      "actual_admissible": [],
+      "exposed_names": [],
+      "input_tokens": 653,
+      "output_tokens": 2,
+      "cache_n": 0,
+      "prompt_n": 653,
+      "prompt_ms": 84.001,
+      "predicted_ms": 10.564
+    },
+    {
+      "request": {
+        "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+        "temperature": 0,
+        "messages": [
+          {
+            "role": "user",
+            "content": "Reply only OK. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. "
+          },
+          {
+            "role": "assistant",
+            "content": "OK"
+          },
+          {
+            "role": "user",
+            "content": "Confirm again."
+          }
+        ],
+        "seed": 20261027,
+        "max_tokens": 768,
+        "top_p": 1.0,
+        "top_k": 0,
+        "min_p": 0.0,
+        "parallel_tool_calls": false,
+        "cache_prompt": false,
+        "stream": false,
+        "id_slot": 0,
+        "n_cache_reuse": 0
+      },
+      "request_json": "{\"model\":\"Qwen3-4B-Instruct-2507-Q4_K_M\",\"temperature\":0,\"messages\":[{\"role\":\"user\",\"content\":\"Reply only OK. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. \"},{\"role\":\"assistant\",\"content\":\"OK\"},{\"role\":\"user\",\"content\":\"Confirm again.\"}],\"seed\":20261027,\"max_tokens\":768,\"top_p\":1.0,\"top_k\":0,\"min_p\":0.0,\"parallel_tool_calls\":false,\"cache_prompt\":false,\"stream\":false,\"id_slot\":0,\"n_cache_reuse\":0}",
+      "tools_json": "[]",
+      "messages_json": "[{\"role\":\"user\",\"content\":\"Reply only OK. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. \"},{\"role\":\"assistant\",\"content\":\"OK\"},{\"role\":\"user\",\"content\":\"Confirm again.\"}]",
+      "response": {
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "OK"
+            }
+          }
+        ],
+        "created": 1794340925,
+        "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+        "system_fingerprint": "b1-19ff817",
+        "object": "chat.completion",
+        "usage": {
+          "completion_tokens": 2,
+          "prompt_tokens": 667,
+          "total_tokens": 669,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "id": "chatcmpl-h1xUkVZs4SDb0xX1sXKyP7p9csVorAA1",
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 667,
+          "prompt_ms": 76.836,
+          "prompt_per_token_ms": 0.11519640179910044,
+          "prompt_per_second": 8680.82669581967,
+          "predicted_n": 2,
+          "predicted_ms": 9.524,
+          "predicted_per_token_ms": 9.524,
+          "predicted_per_second": 104.99790004199917
+        }
+      },
+      "http_wall_s": 0.08888485799980117,
+      "actual_admissible": [],
+      "exposed_names": [],
+      "input_tokens": 667,
+      "output_tokens": 2,
+      "cache_n": 0,
+      "prompt_n": 667,
+      "prompt_ms": 76.836,
+      "predicted_ms": 9.524
+    },
+    {
+      "request": {
+        "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+        "temperature": 0,
+        "messages": [
+          {
+            "role": "user",
+            "content": "Reply only OK. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. "
+          }
+        ],
+        "seed": 20261027,
+        "max_tokens": 768,
+        "top_p": 1.0,
+        "top_k": 0,
+        "min_p": 0.0,
+        "parallel_tool_calls": false,
+        "cache_prompt": false,
+        "stream": false,
+        "id_slot": 0,
+        "n_cache_reuse": 0
+      },
+      "request_json": "{\"model\":\"Qwen3-4B-Instruct-2507-Q4_K_M\",\"temperature\":0,\"messages\":[{\"role\":\"user\",\"content\":\"Reply only OK. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. \"}],\"seed\":20261027,\"max_tokens\":768,\"top_p\":1.0,\"top_k\":0,\"min_p\":0.0,\"parallel_tool_calls\":false,\"cache_prompt\":false,\"stream\":false,\"id_slot\":0,\"n_cache_reuse\":0}",
+      "tools_json": "[]",
+      "messages_json": "[{\"role\":\"user\",\"content\":\"Reply only OK. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. \"}]",
+      "response": {
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "OK"
+            }
+          }
+        ],
+        "created": 1794340925,
+        "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+        "system_fingerprint": "b1-19ff817",
+        "object": "chat.completion",
+        "usage": {
+          "completion_tokens": 2,
+          "prompt_tokens": 653,
+          "total_tokens": 655,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "id": "chatcmpl-Z3yJ0T5yRSsS5SDoddEoN7VKaphWsnIK",
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 653,
+          "prompt_ms": 77.382,
+          "prompt_per_token_ms": 0.11850229709035223,
+          "prompt_per_second": 8438.654984363287,
+          "predicted_n": 2,
+          "predicted_ms": 9.299,
+          "predicted_per_token_ms": 9.299,
+          "predicted_per_second": 107.5384449940854
+        }
+      },
+      "http_wall_s": 0.08890939200000503,
+      "actual_admissible": [],
+      "exposed_names": [],
+      "input_tokens": 653,
+      "output_tokens": 2,
+      "cache_n": 0,
+      "prompt_n": 653,
+      "prompt_ms": 77.382,
+      "predicted_ms": 9.299
+    }
+  ],
+  "cache_on": [
+    {
+      "request": {
+        "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+        "temperature": 0,
+        "messages": [
+          {
+            "role": "user",
+            "content": "Reply only OK. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. "
+          }
+        ],
+        "seed": 20261027,
+        "max_tokens": 768,
+        "top_p": 1.0,
+        "top_k": 0,
+        "min_p": 0.0,
+        "parallel_tool_calls": false,
+        "cache_prompt": true,
+        "stream": false,
+        "id_slot": 0,
+        "n_cache_reuse": 0
+      },
+      "request_json": "{\"model\":\"Qwen3-4B-Instruct-2507-Q4_K_M\",\"temperature\":0,\"messages\":[{\"role\":\"user\",\"content\":\"Reply only OK. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. \"}],\"seed\":20261027,\"max_tokens\":768,\"top_p\":1.0,\"top_k\":0,\"min_p\":0.0,\"parallel_tool_calls\":false,\"cache_prompt\":true,\"stream\":false,\"id_slot\":0,\"n_cache_reuse\":0}",
+      "tools_json": "[]",
+      "messages_json": "[{\"role\":\"user\",\"content\":\"Reply only OK. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. \"}]",
+      "response": {
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "OK"
+            }
+          }
+        ],
+        "created": 1794340926,
+        "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+        "system_fingerprint": "b1-19ff817",
+        "object": "chat.completion",
+        "usage": {
+          "completion_tokens": 2,
+          "prompt_tokens": 653,
+          "total_tokens": 655,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "id": "chatcmpl-wUjqYA5ndZVEAoPWCkXCpmZiz89czwPn",
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 653,
+          "prompt_ms": 77.764,
+          "prompt_per_token_ms": 0.11908728943338437,
+          "prompt_per_second": 8397.201790031377,
+          "predicted_n": 2,
+          "predicted_ms": 9.006,
+          "predicted_per_token_ms": 9.006,
+          "predicted_per_second": 111.0370863868532
+        }
+      },
+      "http_wall_s": 0.089100636999774,
+      "actual_admissible": [],
+      "exposed_names": [],
+      "input_tokens": 653,
+      "output_tokens": 2,
+      "cache_n": 0,
+      "prompt_n": 653,
+      "prompt_ms": 77.764,
+      "predicted_ms": 9.006
+    },
+    {
+      "request": {
+        "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+        "temperature": 0,
+        "messages": [
+          {
+            "role": "user",
+            "content": "Reply only OK. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. "
+          }
+        ],
+        "seed": 20261027,
+        "max_tokens": 768,
+        "top_p": 1.0,
+        "top_k": 0,
+        "min_p": 0.0,
+        "parallel_tool_calls": false,
+        "cache_prompt": true,
+        "stream": false,
+        "id_slot": 0,
+        "n_cache_reuse": 0
+      },
+      "request_json": "{\"model\":\"Qwen3-4B-Instruct-2507-Q4_K_M\",\"temperature\":0,\"messages\":[{\"role\":\"user\",\"content\":\"Reply only OK. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. \"}],\"seed\":20261027,\"max_tokens\":768,\"top_p\":1.0,\"top_k\":0,\"min_p\":0.0,\"parallel_tool_calls\":false,\"cache_prompt\":true,\"stream\":false,\"id_slot\":0,\"n_cache_reuse\":0}",
+      "tools_json": "[]",
+      "messages_json": "[{\"role\":\"user\",\"content\":\"Reply only OK. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. \"}]",
+      "response": {
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "OK"
+            }
+          }
+        ],
+        "created": 1794340926,
+        "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+        "system_fingerprint": "b1-19ff817",
+        "object": "chat.completion",
+        "usage": {
+          "completion_tokens": 2,
+          "prompt_tokens": 653,
+          "total_tokens": 655,
+          "prompt_tokens_details": {
+            "cached_tokens": 652
+          }
+        },
+        "id": "chatcmpl-976fCnPgivCc9yzf7Pv2rGlhyE1b1QCm",
+        "timings": {
+          "cache_n": 652,
+          "prompt_n": 1,
+          "prompt_ms": 9.201,
+          "prompt_per_token_ms": 9.201,
+          "prompt_per_second": 108.68383871318335,
+          "predicted_n": 2,
+          "predicted_ms": 8.388,
+          "predicted_per_token_ms": 8.388,
+          "predicted_per_second": 119.21793037672866
+        }
+      },
+      "http_wall_s": 0.01982070699978067,
+      "actual_admissible": [],
+      "exposed_names": [],
+      "input_tokens": 653,
+      "output_tokens": 2,
+      "cache_n": 652,
+      "prompt_n": 1,
+      "prompt_ms": 9.201,
+      "predicted_ms": 8.388
+    },
+    {
+      "request": {
+        "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+        "temperature": 0,
+        "messages": [
+          {
+            "role": "user",
+            "content": "Reply only OK. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. "
+          },
+          {
+            "role": "assistant",
+            "content": "OK"
+          },
+          {
+            "role": "user",
+            "content": "Confirm again."
+          }
+        ],
+        "seed": 20261027,
+        "max_tokens": 768,
+        "top_p": 1.0,
+        "top_k": 0,
+        "min_p": 0.0,
+        "parallel_tool_calls": false,
+        "cache_prompt": true,
+        "stream": false,
+        "id_slot": 0,
+        "n_cache_reuse": 0
+      },
+      "request_json": "{\"model\":\"Qwen3-4B-Instruct-2507-Q4_K_M\",\"temperature\":0,\"messages\":[{\"role\":\"user\",\"content\":\"Reply only OK. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. \"},{\"role\":\"assistant\",\"content\":\"OK\"},{\"role\":\"user\",\"content\":\"Confirm again.\"}],\"seed\":20261027,\"max_tokens\":768,\"top_p\":1.0,\"top_k\":0,\"min_p\":0.0,\"parallel_tool_calls\":false,\"cache_prompt\":true,\"stream\":false,\"id_slot\":0,\"n_cache_reuse\":0}",
+      "tools_json": "[]",
+      "messages_json": "[{\"role\":\"user\",\"content\":\"Reply only OK. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. \"},{\"role\":\"assistant\",\"content\":\"OK\"},{\"role\":\"user\",\"content\":\"Confirm again.\"}]",
+      "response": {
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "OK"
+            }
+          }
+        ],
+        "created": 1794340926,
+        "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+        "system_fingerprint": "b1-19ff817",
+        "object": "chat.completion",
+        "usage": {
+          "completion_tokens": 2,
+          "prompt_tokens": 667,
+          "total_tokens": 669,
+          "prompt_tokens_details": {
+            "cached_tokens": 654
+          }
+        },
+        "id": "chatcmpl-gafUprN9m5Sk7do3pqps7Ww4BJVbmrQN",
+        "timings": {
+          "cache_n": 654,
+          "prompt_n": 13,
+          "prompt_ms": 13.561,
+          "prompt_per_token_ms": 1.043153846153846,
+          "prompt_per_second": 958.6313693680407,
+          "predicted_n": 2,
+          "predicted_ms": 9.261,
+          "predicted_per_token_ms": 9.261,
+          "predicted_per_second": 107.97969981643452
+        }
+      },
+      "http_wall_s": 0.025322575000245706,
+      "actual_admissible": [],
+      "exposed_names": [],
+      "input_tokens": 667,
+      "output_tokens": 2,
+      "cache_n": 654,
+      "prompt_n": 13,
+      "prompt_ms": 13.561,
+      "predicted_ms": 9.261
+    },
+    {
+      "request": {
+        "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+        "temperature": 0,
+        "messages": [
+          {
+            "role": "user",
+            "content": "Reply only OK. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. "
+          }
+        ],
+        "seed": 20261027,
+        "max_tokens": 768,
+        "top_p": 1.0,
+        "top_k": 0,
+        "min_p": 0.0,
+        "parallel_tool_calls": false,
+        "cache_prompt": true,
+        "stream": false,
+        "id_slot": 0,
+        "n_cache_reuse": 0
+      },
+      "request_json": "{\"model\":\"Qwen3-4B-Instruct-2507-Q4_K_M\",\"temperature\":0,\"messages\":[{\"role\":\"user\",\"content\":\"Reply only OK. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. \"}],\"seed\":20261027,\"max_tokens\":768,\"top_p\":1.0,\"top_k\":0,\"min_p\":0.0,\"parallel_tool_calls\":false,\"cache_prompt\":true,\"stream\":false,\"id_slot\":0,\"n_cache_reuse\":0}",
+      "tools_json": "[]",
+      "messages_json": "[{\"role\":\"user\",\"content\":\"Reply only OK. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. Exact-prefix cache validation. \"}]",
+      "response": {
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "OK"
+            }
+          }
+        ],
+        "created": 1794340926,
+        "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+        "system_fingerprint": "b1-19ff817",
+        "object": "chat.completion",
+        "usage": {
+          "completion_tokens": 2,
+          "prompt_tokens": 653,
+          "total_tokens": 655,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "id": "chatcmpl-Tyh9dmKfAH6oWr4LQ78ZkBJWQLz6vvES",
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 653,
+          "prompt_ms": 78.011,
+          "prompt_per_token_ms": 0.11946554364471669,
+          "prompt_per_second": 8370.614400533259,
+          "predicted_n": 2,
+          "predicted_ms": 9.638,
+          "predicted_per_token_ms": 9.638,
+          "predicted_per_second": 103.75596596804316
+        }
+      },
+      "http_wall_s": 0.08982044599997607,
+      "actual_admissible": [],
+      "exposed_names": [],
+      "input_tokens": 653,
+      "output_tokens": 2,
+      "cache_n": 0,
+      "prompt_n": 653,
+      "prompt_ms": 78.011,
+      "predicted_ms": 9.638
+    }
+  ]
+}

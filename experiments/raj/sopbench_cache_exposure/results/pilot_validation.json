@@ -1,0 +1,9 @@
+{
+  "ok": true,
+  "episodes": 9,
+  "successful_workflows_by_strategy": {
+    "dynamic_mask": 1,
+    "cumulative_tools": 1,
+    "fixed_append_hint": 1
+  }
+}

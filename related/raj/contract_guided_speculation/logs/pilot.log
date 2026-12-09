@@ -1,0 +1,101 @@
+Reference original normal_01 success True calls 4
+Reference original normal_02 success True calls 4
+Reference original normal_03 success True calls 4
+Reference original normal_04 success True calls 4
+Reference original normal_05 success True calls 4
+Reference original normal_06 success True calls 4
+Reference original normal_07 success True calls 4
+Reference original normal_08 success True calls 4
+Reference original normal_09 success True calls 4
+Reference original normal_10 success True calls 4
+Reference original conflict_01 success False calls 1
+Reference original conflict_02 success True calls 4
+Reference original conflict_03 success False calls 1
+Reference original conflict_04 success True calls 4
+Reference original conflict_05 success True calls 5
+Reference original conflict_06 success True calls 4
+Reference original conflict_07 success True calls 4
+Reference original conflict_08 success True calls 4
+Reference original conflict_09 success True calls 4
+Reference original conflict_10 success True calls 4
+001/80 conflict_02 sequential latency=0.1s success=True same=True wall=1.432s spec=0 hit=0 waste=0
+002/80 conflict_02 naive latency=0.1s success=True same=True wall=1.433s spec=0 hit=0 waste=0
+003/80 conflict_02 oracle latency=0.1s success=True same=True wall=1.420s spec=0 hit=0 waste=0
+004/80 conflict_02 contract_guided latency=0.1s success=True same=True wall=1.438s spec=0 hit=0 waste=0
+005/80 conflict_01 naive latency=0.1s success=False same=True wall=0.302s spec=0 hit=0 waste=0
+006/80 conflict_01 contract_guided latency=0.1s success=False same=True wall=0.305s spec=0 hit=0 waste=0
+007/80 conflict_01 sequential latency=0.1s success=False same=True wall=0.304s spec=0 hit=0 waste=0
+008/80 conflict_01 oracle latency=0.1s success=False same=True wall=0.300s spec=0 hit=0 waste=0
+009/80 conflict_08 contract_guided latency=0.1s success=True same=True wall=1.057s spec=0 hit=0 waste=0
+010/80 conflict_08 oracle latency=0.1s success=True same=True wall=1.042s spec=0 hit=0 waste=0
+011/80 conflict_08 naive latency=0.1s success=True same=True wall=1.050s spec=0 hit=0 waste=0
+012/80 conflict_08 sequential latency=0.1s success=True same=True wall=1.047s spec=0 hit=0 waste=0
+013/80 conflict_03 oracle latency=0.1s success=False same=True wall=0.391s spec=0 hit=0 waste=0
+014/80 conflict_03 sequential latency=0.1s success=False same=True wall=0.396s spec=0 hit=0 waste=0
+015/80 conflict_03 contract_guided latency=0.1s success=False same=True wall=0.395s spec=0 hit=0 waste=0
+016/80 conflict_03 naive latency=0.1s success=False same=True wall=0.393s spec=0 hit=0 waste=0
+017/80 normal_06 sequential latency=0.1s success=True same=True wall=0.878s spec=0 hit=0 waste=0
+018/80 normal_06 naive latency=0.1s success=True same=True wall=0.879s spec=0 hit=0 waste=0
+019/80 normal_06 oracle latency=0.1s success=True same=True wall=0.893s spec=0 hit=0 waste=0
+020/80 normal_06 contract_guided latency=0.1s success=True same=True wall=0.891s spec=0 hit=0 waste=0
+021/80 conflict_07 naive latency=0.1s success=True same=True wall=0.906s spec=0 hit=0 waste=0
+022/80 conflict_07 contract_guided latency=0.1s success=True same=True wall=0.925s spec=0 hit=0 waste=0
+023/80 conflict_07 sequential latency=0.1s success=True same=True wall=0.898s spec=0 hit=0 waste=0
+024/80 conflict_07 oracle latency=0.1s success=True same=True wall=0.902s spec=0 hit=0 waste=0
+025/80 normal_01 contract_guided latency=0.1s success=True same=True wall=0.911s spec=0 hit=0 waste=0
+026/80 normal_01 oracle latency=0.1s success=True same=True wall=0.905s spec=0 hit=0 waste=0
+027/80 normal_01 naive latency=0.1s success=True same=True wall=0.908s spec=0 hit=0 waste=0
+028/80 normal_01 sequential latency=0.1s success=True same=True wall=0.917s spec=0 hit=0 waste=0
+029/80 normal_08 oracle latency=0.1s success=True same=True wall=0.921s spec=0 hit=0 waste=0
+030/80 normal_08 sequential latency=0.1s success=True same=True wall=0.922s spec=0 hit=0 waste=0
+031/80 normal_08 contract_guided latency=0.1s success=True same=True wall=0.917s spec=0 hit=0 waste=0
+032/80 normal_08 naive latency=0.1s success=True same=True wall=0.911s spec=0 hit=0 waste=0
+033/80 conflict_05 sequential latency=0.1s success=True same=True wall=1.078s spec=0 hit=0 waste=0
+034/80 conflict_05 naive latency=0.1s success=True same=True wall=1.060s spec=0 hit=0 waste=0
+035/80 conflict_05 oracle latency=0.1s success=True same=True wall=1.048s spec=0 hit=0 waste=0
+036/80 conflict_05 contract_guided latency=0.1s success=True same=True wall=1.050s spec=0 hit=0 waste=0
+037/80 conflict_10 naive latency=0.1s success=True same=True wall=0.882s spec=0 hit=0 waste=0
+038/80 conflict_10 contract_guided latency=0.1s success=True same=True wall=0.884s spec=0 hit=0 waste=0
+039/80 conflict_10 sequential latency=0.1s success=True same=True wall=0.884s spec=0 hit=0 waste=0
+040/80 conflict_10 oracle latency=0.1s success=True same=True wall=0.875s spec=0 hit=0 waste=0
+041/80 conflict_04 contract_guided latency=0.1s success=True same=True wall=0.917s spec=0 hit=0 waste=0
+042/80 conflict_04 oracle latency=0.1s success=True same=True wall=0.925s spec=0 hit=0 waste=0
+043/80 conflict_04 naive latency=0.1s success=True same=True wall=0.907s spec=0 hit=0 waste=0
+044/80 conflict_04 sequential latency=0.1s success=True same=True wall=0.897s spec=0 hit=0 waste=0
+045/80 normal_04 oracle latency=0.1s success=True same=True wall=0.967s spec=0 hit=0 waste=0
+046/80 normal_04 sequential latency=0.1s success=True same=True wall=0.966s spec=0 hit=0 waste=0
+047/80 normal_04 contract_guided latency=0.1s success=True same=True wall=0.963s spec=0 hit=0 waste=0
+048/80 normal_04 naive latency=0.1s success=True same=True wall=0.973s spec=0 hit=0 waste=0
+049/80 normal_07 sequential latency=0.1s success=True same=True wall=0.866s spec=0 hit=0 waste=0
+050/80 normal_07 naive latency=0.1s success=True same=True wall=0.875s spec=0 hit=0 waste=0
+051/80 normal_07 oracle latency=0.1s success=True same=True wall=0.882s spec=0 hit=0 waste=0
+052/80 normal_07 contract_guided latency=0.1s success=True same=True wall=0.880s spec=0 hit=0 waste=0
+053/80 conflict_06 naive latency=0.1s success=True same=True wall=1.498s spec=0 hit=0 waste=0
+054/80 conflict_06 contract_guided latency=0.1s success=True same=True wall=1.501s spec=0 hit=0 waste=0
+055/80 conflict_06 sequential latency=0.1s success=True same=True wall=1.505s spec=0 hit=0 waste=0
+056/80 conflict_06 oracle latency=0.1s success=True same=True wall=1.509s spec=0 hit=0 waste=0
+057/80 normal_03 contract_guided latency=0.1s success=True same=True wall=0.925s spec=0 hit=0 waste=0
+058/80 normal_03 oracle latency=0.1s success=True same=True wall=0.915s spec=0 hit=0 waste=0
+059/80 normal_03 naive latency=0.1s success=True same=True wall=0.910s spec=0 hit=0 waste=0
+060/80 normal_03 sequential latency=0.1s success=True same=True wall=0.926s spec=0 hit=0 waste=0
+061/80 normal_05 oracle latency=0.1s success=True same=True wall=0.883s spec=0 hit=0 waste=0
+062/80 normal_05 sequential latency=0.1s success=True same=True wall=0.868s spec=0 hit=0 waste=0
+063/80 normal_05 contract_guided latency=0.1s success=True same=True wall=0.876s spec=0 hit=0 waste=0
+064/80 normal_05 naive latency=0.1s success=True same=True wall=0.883s spec=0 hit=0 waste=0
+065/80 normal_10 sequential latency=0.1s success=True same=True wall=0.867s spec=0 hit=0 waste=0
+066/80 normal_10 naive latency=0.1s success=True same=True wall=0.863s spec=0 hit=0 waste=0
+067/80 normal_10 oracle latency=0.1s success=True same=True wall=0.884s spec=0 hit=0 waste=0
+068/80 normal_10 contract_guided latency=0.1s success=True same=True wall=0.871s spec=0 hit=0 waste=0
+069/80 normal_09 naive latency=0.1s success=True same=True wall=0.928s spec=0 hit=0 waste=0
+070/80 normal_09 contract_guided latency=0.1s success=True same=True wall=0.914s spec=0 hit=0 waste=0
+071/80 normal_09 sequential latency=0.1s success=True same=True wall=0.923s spec=0 hit=0 waste=0
+072/80 normal_09 oracle latency=0.1s success=True same=True wall=0.913s spec=0 hit=0 waste=0
+073/80 conflict_09 contract_guided latency=0.1s success=True same=True wall=1.569s spec=0 hit=0 waste=0
+074/80 conflict_09 oracle latency=0.1s success=True same=True wall=1.568s spec=0 hit=0 waste=0
+075/80 conflict_09 naive latency=0.1s success=True same=True wall=1.562s spec=0 hit=0 waste=0
+076/80 conflict_09 sequential latency=0.1s success=True same=True wall=1.562s spec=0 hit=0 waste=0
+077/80 normal_02 oracle latency=0.1s success=True same=True wall=0.872s spec=0 hit=0 waste=0
+078/80 normal_02 sequential latency=0.1s success=True same=True wall=0.870s spec=0 hit=0 waste=0
+079/80 normal_02 contract_guided latency=0.1s success=True same=True wall=0.870s spec=0 hit=0 waste=0
+080/80 normal_02 naive latency=0.1s success=True same=True wall=0.884s spec=0 hit=0 waste=0
+Completed 80 pilot episodes

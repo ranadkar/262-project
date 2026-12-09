@@ -1,0 +1,542 @@
+{
+  "cache_off": [
+    {
+      "request": {
+        "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+        "messages": [
+          {
+            "role": "user",
+            "content": "Confirm only OK. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. "
+          }
+        ],
+        "temperature": 0,
+        "seed": 20261103,
+        "max_tokens": 768,
+        "top_p": 1.0,
+        "top_k": 0,
+        "min_p": 0.0,
+        "parallel_tool_calls": false,
+        "cache_prompt": false,
+        "stream": false,
+        "id_slot": 0,
+        "n_cache_reuse": 0
+      },
+      "response": {
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "OK"
+            }
+          }
+        ],
+        "created": 1793737164,
+        "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+        "system_fingerprint": "b1-19ff817",
+        "object": "chat.completion",
+        "usage": {
+          "completion_tokens": 2,
+          "prompt_tokens": 717,
+          "total_tokens": 719,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "id": "chatcmpl-tXwQuoNhBVPrJnjJsy1RKkN9RNirkFDc",
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 717,
+          "prompt_ms": 87.016,
+          "prompt_per_token_ms": 0.12136122733612274,
+          "prompt_per_second": 8239.86393306978,
+          "predicted_n": 2,
+          "predicted_ms": 9.927,
+          "predicted_per_token_ms": 9.927,
+          "predicted_per_second": 100.73536818777073
+        }
+      },
+      "http_wall_s": 0.1002543939998759,
+      "input_tokens": 717,
+      "output_tokens": 2,
+      "cache_n": 0,
+      "prompt_n": 717,
+      "prompt_ms": 87.016,
+      "predicted_ms": 9.927
+    },
+    {
+      "request": {
+        "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+        "messages": [
+          {
+            "role": "user",
+            "content": "Confirm only OK. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. "
+          }
+        ],
+        "temperature": 0,
+        "seed": 20261103,
+        "max_tokens": 768,
+        "top_p": 1.0,
+        "top_k": 0,
+        "min_p": 0.0,
+        "parallel_tool_calls": false,
+        "cache_prompt": false,
+        "stream": false,
+        "id_slot": 0,
+        "n_cache_reuse": 0
+      },
+      "response": {
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "OK"
+            }
+          }
+        ],
+        "created": 1793737164,
+        "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+        "system_fingerprint": "b1-19ff817",
+        "object": "chat.completion",
+        "usage": {
+          "completion_tokens": 2,
+          "prompt_tokens": 717,
+          "total_tokens": 719,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "id": "chatcmpl-ejxKyse4D1smXjWXfHyeciA5OvfpBPle",
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 717,
+          "prompt_ms": 87.305,
+          "prompt_per_token_ms": 0.12176429567642957,
+          "prompt_per_second": 8212.588053376096,
+          "predicted_n": 2,
+          "predicted_ms": 9.922,
+          "predicted_per_token_ms": 9.922,
+          "predicted_per_second": 100.78613182826042
+        }
+      },
+      "http_wall_s": 0.09989750699992328,
+      "input_tokens": 717,
+      "output_tokens": 2,
+      "cache_n": 0,
+      "prompt_n": 717,
+      "prompt_ms": 87.305,
+      "predicted_ms": 9.922
+    },
+    {
+      "request": {
+        "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+        "messages": [
+          {
+            "role": "user",
+            "content": "Confirm only OK. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. "
+          },
+          {
+            "role": "assistant",
+            "content": "OK"
+          },
+          {
+            "role": "user",
+            "content": "Confirm again."
+          }
+        ],
+        "temperature": 0,
+        "seed": 20261103,
+        "max_tokens": 768,
+        "top_p": 1.0,
+        "top_k": 0,
+        "min_p": 0.0,
+        "parallel_tool_calls": false,
+        "cache_prompt": false,
+        "stream": false,
+        "id_slot": 0,
+        "n_cache_reuse": 0
+      },
+      "response": {
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "OK"
+            }
+          }
+        ],
+        "created": 1793737164,
+        "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+        "system_fingerprint": "b1-19ff817",
+        "object": "chat.completion",
+        "usage": {
+          "completion_tokens": 2,
+          "prompt_tokens": 731,
+          "total_tokens": 733,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "id": "chatcmpl-3XKQcZCwMINQrWYOtSv9OhmRuAcWk8do",
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 731,
+          "prompt_ms": 86.833,
+          "prompt_per_token_ms": 0.11878659370725034,
+          "prompt_per_second": 8418.458420185874,
+          "predicted_n": 2,
+          "predicted_ms": 10.358,
+          "predicted_per_token_ms": 10.358,
+          "predicted_per_second": 96.54373431164316
+        }
+      },
+      "http_wall_s": 0.10005741199984186,
+      "input_tokens": 731,
+      "output_tokens": 2,
+      "cache_n": 0,
+      "prompt_n": 731,
+      "prompt_ms": 86.833,
+      "predicted_ms": 10.358
+    },
+    {
+      "request": {
+        "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+        "messages": [
+          {
+            "role": "user",
+            "content": "Confirm only OK. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. "
+          }
+        ],
+        "temperature": 0,
+        "seed": 20261103,
+        "max_tokens": 768,
+        "top_p": 1.0,
+        "top_k": 0,
+        "min_p": 0.0,
+        "parallel_tool_calls": false,
+        "cache_prompt": false,
+        "stream": false,
+        "id_slot": 0,
+        "n_cache_reuse": 0
+      },
+      "response": {
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "OK"
+            }
+          }
+        ],
+        "created": 1793737164,
+        "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+        "system_fingerprint": "b1-19ff817",
+        "object": "chat.completion",
+        "usage": {
+          "completion_tokens": 2,
+          "prompt_tokens": 717,
+          "total_tokens": 719,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "id": "chatcmpl-jmJqkes4Tl9QhaL18hrg6cZuge3p1hHR",
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 717,
+          "prompt_ms": 86.966,
+          "prompt_per_token_ms": 0.12129149232914922,
+          "prompt_per_second": 8244.60133845411,
+          "predicted_n": 2,
+          "predicted_ms": 10.046,
+          "predicted_per_token_ms": 10.046,
+          "predicted_per_second": 99.54210631096954
+        }
+      },
+      "http_wall_s": 0.09987501299997348,
+      "input_tokens": 717,
+      "output_tokens": 2,
+      "cache_n": 0,
+      "prompt_n": 717,
+      "prompt_ms": 86.966,
+      "predicted_ms": 10.046
+    }
+  ],
+  "cache_on": [
+    {
+      "request": {
+        "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+        "messages": [
+          {
+            "role": "user",
+            "content": "Confirm only OK. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. "
+          }
+        ],
+        "temperature": 0,
+        "seed": 20261103,
+        "max_tokens": 768,
+        "top_p": 1.0,
+        "top_k": 0,
+        "min_p": 0.0,
+        "parallel_tool_calls": false,
+        "cache_prompt": true,
+        "stream": false,
+        "id_slot": 0,
+        "n_cache_reuse": 0
+      },
+      "response": {
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "OK"
+            }
+          }
+        ],
+        "created": 1793737164,
+        "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+        "system_fingerprint": "b1-19ff817",
+        "object": "chat.completion",
+        "usage": {
+          "completion_tokens": 2,
+          "prompt_tokens": 717,
+          "total_tokens": 719,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "id": "chatcmpl-4Le4MBDZL04UBPkSzFHhVVtmF9dhaDYJ",
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 717,
+          "prompt_ms": 87.714,
+          "prompt_per_token_ms": 0.1223347280334728,
+          "prompt_per_second": 8174.293727341132,
+          "predicted_n": 2,
+          "predicted_ms": 9.471,
+          "predicted_per_token_ms": 9.471,
+          "predicted_per_second": 105.58547143912998
+        }
+      },
+      "http_wall_s": 0.09998146399993857,
+      "input_tokens": 717,
+      "output_tokens": 2,
+      "cache_n": 0,
+      "prompt_n": 717,
+      "prompt_ms": 87.714,
+      "predicted_ms": 9.471
+    },
+    {
+      "request": {
+        "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+        "messages": [
+          {
+            "role": "user",
+            "content": "Confirm only OK. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. "
+          }
+        ],
+        "temperature": 0,
+        "seed": 20261103,
+        "max_tokens": 768,
+        "top_p": 1.0,
+        "top_k": 0,
+        "min_p": 0.0,
+        "parallel_tool_calls": false,
+        "cache_prompt": true,
+        "stream": false,
+        "id_slot": 0,
+        "n_cache_reuse": 0
+      },
+      "response": {
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "OK"
+            }
+          }
+        ],
+        "created": 1793737164,
+        "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+        "system_fingerprint": "b1-19ff817",
+        "object": "chat.completion",
+        "usage": {
+          "completion_tokens": 2,
+          "prompt_tokens": 717,
+          "total_tokens": 719,
+          "prompt_tokens_details": {
+            "cached_tokens": 716
+          }
+        },
+        "id": "chatcmpl-TZgCCrmZfB6zkLGIEiqwdAk4DAXYYsU9",
+        "timings": {
+          "cache_n": 716,
+          "prompt_n": 1,
+          "prompt_ms": 9.069,
+          "prompt_per_token_ms": 9.069,
+          "prompt_per_second": 110.26574043444701,
+          "predicted_n": 2,
+          "predicted_ms": 8.336,
+          "predicted_per_token_ms": 8.336,
+          "predicted_per_second": 119.96161228406909
+        }
+      },
+      "http_wall_s": 0.020421321000185344,
+      "input_tokens": 717,
+      "output_tokens": 2,
+      "cache_n": 716,
+      "prompt_n": 1,
+      "prompt_ms": 9.069,
+      "predicted_ms": 8.336
+    },
+    {
+      "request": {
+        "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+        "messages": [
+          {
+            "role": "user",
+            "content": "Confirm only OK. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. "
+          },
+          {
+            "role": "assistant",
+            "content": "OK"
+          },
+          {
+            "role": "user",
+            "content": "Confirm again."
+          }
+        ],
+        "temperature": 0,
+        "seed": 20261103,
+        "max_tokens": 768,
+        "top_p": 1.0,
+        "top_k": 0,
+        "min_p": 0.0,
+        "parallel_tool_calls": false,
+        "cache_prompt": true,
+        "stream": false,
+        "id_slot": 0,
+        "n_cache_reuse": 0
+      },
+      "response": {
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "OK"
+            }
+          }
+        ],
+        "created": 1793737164,
+        "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+        "system_fingerprint": "b1-19ff817",
+        "object": "chat.completion",
+        "usage": {
+          "completion_tokens": 2,
+          "prompt_tokens": 731,
+          "total_tokens": 733,
+          "prompt_tokens_details": {
+            "cached_tokens": 718
+          }
+        },
+        "id": "chatcmpl-jzXR2NiYOmVSiXdarpSocuRlBbkIuJ65",
+        "timings": {
+          "cache_n": 718,
+          "prompt_n": 13,
+          "prompt_ms": 12.402,
+          "prompt_per_token_ms": 0.954,
+          "prompt_per_second": 1048.2180293501049,
+          "predicted_n": 2,
+          "predicted_ms": 8.965,
+          "predicted_per_token_ms": 8.965,
+          "predicted_per_second": 111.54489682097044
+        }
+      },
+      "http_wall_s": 0.024262009999802103,
+      "input_tokens": 731,
+      "output_tokens": 2,
+      "cache_n": 718,
+      "prompt_n": 13,
+      "prompt_ms": 12.402,
+      "predicted_ms": 8.965
+    },
+    {
+      "request": {
+        "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+        "messages": [
+          {
+            "role": "user",
+            "content": "Confirm only OK. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. Identity, ownership, sanctions and banking are verification steps. "
+          }
+        ],
+        "temperature": 0,
+        "seed": 20261103,
+        "max_tokens": 768,
+        "top_p": 1.0,
+        "top_k": 0,
+        "min_p": 0.0,
+        "parallel_tool_calls": false,
+        "cache_prompt": true,
+        "stream": false,
+        "id_slot": 0,
+        "n_cache_reuse": 0
+      },
+      "response": {
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "OK"
+            }
+          }
+        ],
+        "created": 1793737164,
+        "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+        "system_fingerprint": "b1-19ff817",
+        "object": "chat.completion",
+        "usage": {
+          "completion_tokens": 2,
+          "prompt_tokens": 717,
+          "total_tokens": 719,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "id": "chatcmpl-qwzNbvtTYs7506tpj2ySziiPfGV0rfSA",
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 717,
+          "prompt_ms": 87.041,
+          "prompt_per_token_ms": 0.12139609483960948,
+          "prompt_per_second": 8237.497271400835,
+          "predicted_n": 2,
+          "predicted_ms": 10.266,
+          "predicted_per_token_ms": 10.266,
+          "predicted_per_second": 97.40892265731541
+        }
+      },
+      "http_wall_s": 0.09992267100005847,
+      "input_tokens": 717,
+      "output_tokens": 2,
+      "cache_n": 0,
+      "prompt_n": 717,
+      "prompt_ms": 87.041,
+      "predicted_ms": 10.266
+    }
+  ]
+}

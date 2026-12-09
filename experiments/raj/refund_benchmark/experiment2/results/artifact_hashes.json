@@ -1,0 +1,15 @@
+{
+  "run.py": "7a5cb17c7c5a21021b93b515985ee81b28c069a06a90ffca1f4c53023b551e15",
+  "common_loop.py": "0a869028a036f2377019dfcfd4b4ca2f9bf624581d3cd5a81b943a42fb02fe76",
+  "analyze.py": "405604a6158fac95768309c2ff8502a5a8922cf54281547d247bcd5d7d076c49",
+  "report.md": "db2a0959a54efa1dd788fc4f0f5a82b41080830ff3311b58198573f1168d1069",
+  "meeting.md": "e7853004ae0e7bb6ecf2f2fa5798714554fb2abdaae9bb117f415f3b074fd4fd",
+  "results/episodes.jsonl": "0e22f1719214752744fdcd73e9b3787d1ec5572e780120fb9453c3dde6b58e9c",
+  "results/summary.csv": "039406348c0b89590b944ac0e00c963cdc62da195d511aebe0d45957c6cceeaf",
+  "plots/prefill_and_reuse.pdf": "bd4f44719db63c43b487d63d0d08c04de17a7368b2ebeec4e1cc6eb2ad9804a7",
+  "plots/prefill_and_reuse.png": "8d8050859188d5d21fbf62e4ec8b743a13d5f69f6406cfbdd9ba3bb6f0473294",
+  "plots/time_breakdown.pdf": "7034de5fbe0a92c5b711ad040856df1cc374d6c1daa14ae50447a42af9303934",
+  "plots/time_breakdown.png": "4fea1ae3101d22e24cafd113906cbb1cd74fd494935d7322cd7a3bd75da51c67",
+  "plots/wall_time.pdf": "017dfd5c00af70a544b759cf5b2c39886ff06aed3d9208668580f02f728512f4",
+  "plots/wall_time.png": "42c66ca792c06fbec9c0f796ee41f5304fafa7c3556363b3498b8e9c85959d28"
+}

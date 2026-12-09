@@ -1,0 +1,8 @@
+{
+  "excluded_sequential_references": 40,
+  "live_llm_calls": 199,
+  "input_tokens": 178428,
+  "output_tokens": 3623,
+  "wall_s": 33.95236301999989,
+  "note": "Excluded from measured condition timings; oracle lookahead is privileged and not deployable."
+}

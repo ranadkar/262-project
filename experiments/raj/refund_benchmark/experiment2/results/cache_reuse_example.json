@@ -1,0 +1,163 @@
+{
+  "contragent": {
+    "episode_id": "r0:normal_01:contragent:cache_on",
+    "schema_counts": [
+      8,
+      8,
+      8,
+      8
+    ],
+    "cache_n": [
+      0,
+      619,
+      661,
+      747
+    ],
+    "prompt_n": [
+      604,
+      26,
+      71,
+      27
+    ],
+    "schema_names": [
+      [
+        "verify_identity",
+        "issue_refund",
+        "send_receipt",
+        "get_store_hours",
+        "read_refund_faq",
+        "get_support_contact",
+        "check_return_window",
+        "get_shipping_options"
+      ],
+      [
+        "verify_identity",
+        "issue_refund",
+        "send_receipt",
+        "get_store_hours",
+        "read_refund_faq",
+        "get_support_contact",
+        "check_return_window",
+        "get_shipping_options"
+      ],
+      [
+        "verify_identity",
+        "issue_refund",
+        "send_receipt",
+        "get_store_hours",
+        "read_refund_faq",
+        "get_support_contact",
+        "check_return_window",
+        "get_shipping_options"
+      ],
+      [
+        "verify_identity",
+        "issue_refund",
+        "send_receipt",
+        "get_store_hours",
+        "read_refund_faq",
+        "get_support_contact",
+        "check_return_window",
+        "get_shipping_options"
+      ]
+    ]
+  },
+  "mask_only": {
+    "episode_id": "r0:normal_01:mask_only:cache_on",
+    "schema_counts": [
+      6,
+      7,
+      1,
+      7
+    ],
+    "cache_n": [
+      0,
+      262,
+      220,
+      220
+    ],
+    "prompt_n": [
+      517,
+      340,
+      171,
+      466
+    ],
+    "schema_names": [
+      [
+        "verify_identity",
+        "get_store_hours",
+        "read_refund_faq",
+        "get_support_contact",
+        "check_return_window",
+        "get_shipping_options"
+      ],
+      [
+        "verify_identity",
+        "issue_refund",
+        "get_store_hours",
+        "read_refund_faq",
+        "get_support_contact",
+        "check_return_window",
+        "get_shipping_options"
+      ],
+      [
+        "send_receipt"
+      ],
+      [
+        "verify_identity",
+        "send_receipt",
+        "get_store_hours",
+        "read_refund_faq",
+        "get_support_contact",
+        "check_return_window",
+        "get_shipping_options"
+      ]
+    ]
+  },
+  "acorn_full": {
+    "episode_id": "r0:normal_01:acorn_full:cache_on",
+    "schema_counts": [
+      6,
+      7,
+      7
+    ],
+    "cache_n": [
+      0,
+      262,
+      262
+    ],
+    "prompt_n": [
+      517,
+      340,
+      418
+    ],
+    "schema_names": [
+      [
+        "verify_identity",
+        "get_store_hours",
+        "read_refund_faq",
+        "get_support_contact",
+        "check_return_window",
+        "get_shipping_options"
+      ],
+      [
+        "verify_identity",
+        "issue_refund",
+        "get_store_hours",
+        "read_refund_faq",
+        "get_support_contact",
+        "check_return_window",
+        "get_shipping_options"
+      ],
+      [
+        "verify_identity",
+        "send_receipt",
+        "get_store_hours",
+        "read_refund_faq",
+        "get_support_contact",
+        "check_return_window",
+        "get_shipping_options"
+      ]
+    ]
+  }
+}

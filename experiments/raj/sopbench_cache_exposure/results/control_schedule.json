@@ -1,0 +1,152 @@
+[
+  {
+    "task_id": "120",
+    "strategy": "dynamic_mask",
+    "repetition": 0
+  },
+  {
+    "task_id": "120",
+    "strategy": "cumulative_tools",
+    "repetition": 0
+  },
+  {
+    "task_id": "120",
+    "strategy": "fixed_append_hint",
+    "repetition": 0
+  },
+  {
+    "task_id": "61",
+    "strategy": "dynamic_mask",
+    "repetition": 0
+  },
+  {
+    "task_id": "61",
+    "strategy": "fixed_append_hint",
+    "repetition": 0
+  },
+  {
+    "task_id": "61",
+    "strategy": "cumulative_tools",
+    "repetition": 0
+  },
+  {
+    "task_id": "52",
+    "strategy": "cumulative_tools",
+    "repetition": 0
+  },
+  {
+    "task_id": "52",
+    "strategy": "dynamic_mask",
+    "repetition": 0
+  },
+  {
+    "task_id": "52",
+    "strategy": "fixed_append_hint",
+    "repetition": 0
+  },
+  {
+    "task_id": "85",
+    "strategy": "cumulative_tools",
+    "repetition": 0
+  },
+  {
+    "task_id": "85",
+    "strategy": "fixed_append_hint",
+    "repetition": 0
+  },
+  {
+    "task_id": "85",
+    "strategy": "dynamic_mask",
+    "repetition": 0
+  },
+  {
+    "task_id": "93",
+    "strategy": "fixed_append_hint",
+    "repetition": 0
+  },
+  {
+    "task_id": "93",
+    "strategy": "dynamic_mask",
+    "repetition": 0
+  },
+  {
+    "task_id": "93",
+    "strategy": "cumulative_tools",
+    "repetition": 0
+  },
+  {
+    "task_id": "141",
+    "strategy": "fixed_append_hint",
+    "repetition": 0
+  },
+  {
+    "task_id": "141",
+    "strategy": "cumulative_tools",
+    "repetition": 0
+  },
+  {
+    "task_id": "141",
+    "strategy": "dynamic_mask",
+    "repetition": 0
+  },
+  {
+    "task_id": "101",
+    "strategy": "dynamic_mask",
+    "repetition": 0
+  },
+  {
+    "task_id": "101",
+    "strategy": "cumulative_tools",
+    "repetition": 0
+  },
+  {
+    "task_id": "101",
+    "strategy": "fixed_append_hint",
+    "repetition": 0
+  },
+  {
+    "task_id": "155",
+    "strategy": "cumulative_tools",
+    "repetition": 0
+  },
+  {
+    "task_id": "155",
+    "strategy": "fixed_append_hint",
+    "repetition": 0
+  },
+  {
+    "task_id": "155",
+    "strategy": "dynamic_mask",
+    "repetition": 0
+  },
+  {
+    "task_id": "110",
+    "strategy": "fixed_append_hint",
+    "repetition": 0
+  },
+  {
+    "task_id": "110",
+    "strategy": "dynamic_mask",
+    "repetition": 0
+  },
+  {
+    "task_id": "110",
+    "strategy": "cumulative_tools",
+    "repetition": 0
+  },
+  {
+    "task_id": "14",
+    "strategy": "dynamic_mask",
+    "repetition": 0
+  },
+  {
+    "task_id": "14",
+    "strategy": "cumulative_tools",
+    "repetition": 0
+  },
+  {
+    "task_id": "14",
+    "strategy": "fixed_append_hint",
+    "repetition": 0
+  }
+]

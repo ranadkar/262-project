@@ -1,0 +1,33 @@
+{
+  "screened_official_tasks": 47,
+  "different_exposure_task_ids": [
+    "biz_043"
+  ],
+  "switch_indices": [
+    {
+      "model_request_index": 1,
+      "preceding_tool_invocations": 3,
+      "episodes": 47
+    },
+    {
+      "model_request_index": 6,
+      "preceding_tool_invocations": 8,
+      "episodes": 1
+    }
+  ],
+  "historical_transition_stratum": [
+    "biz_083",
+    "biz_115",
+    "biz_032",
+    "biz_065",
+    "biz_120",
+    "biz_027",
+    "biz_103",
+    "biz_105",
+    "biz_029",
+    "biz_117",
+    "biz_119",
+    "biz_139"
+  ],
+  "followup_episodes": 18
+}

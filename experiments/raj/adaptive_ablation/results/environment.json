@@ -1,0 +1,59 @@
+{
+  "recorded_at": "2026-11-03T21:15:13.506042+00:00",
+  "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+  "seed": 20261103,
+  "prior_environment": {
+    "recorded_at": "2026-11-03T20:20:40.932147+00:00",
+    "seed": 20261103,
+    "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+    "settings": {
+      "temperature": 0,
+      "max_tokens": 768,
+      "ctx_size": 16384,
+      "max_steps": 18,
+      "parallel_tool_calls": false,
+      "cache_reuse": 0,
+      "parallel_slots": 1
+    },
+    "gpu": "Tue Nov  3 12:20:40 2026       \n+-----------------------------------------------------------------------------------------+\n| NVIDIA-SMI 610.57.01              KMD Version: 610.88        CUDA UMD Version: 13.3     |\n+-----------------------------------------+------------------------+----------------------+\n| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |\n| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |\n|                                         |                        |               MIG M. |\n|=========================================+========================+======================|\n|   0  NVIDIA GeForce RTX 4070 ...    On  |   00000000:01:00.0  On |                  N/A |\n| 50%   50C    P8             15W /  220W |    5809MiB /  12282MiB |     14%      Default |\n|                                         |                        |                  N/A |\n+-----------------------------------------+------------------------+----------------------+\n\n+-----------------------------------------------------------------------------------------+\n| Processes:                                                                              |\n|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |\n|        ID   ID                                                               Usage      |\n|=========================================================================================|\n|    0   N/A  N/A              27      G   /Xwayland                             N/A      |\n|    0   N/A  N/A           15842      C   /llama-server                         N/A      |\n+-----------------------------------------------------------------------------------------+",
+    "packages": "acorn-agents @ file:///home/raj/capstone/ACORN\namazon-sop-bench @ file:///home/raj/capstone/experiments/adaptive_tool_exposure/vendor/SOP-Bench\nanyio==4.16.0\nattrs==26.1.0\nboto3==1.43.123\nbotocore==1.43.123\ncertifi==2026.10.23\nclick==8.5.0\ncontourpy==1.4.0\ncontragent @ file:///home/raj/capstone/ContrAgent\ncycler==0.12.1\nfonttools==4.68.0\nh11==0.16.0\nhttpcore==1.0.9\nhttpx==0.28.1\nidna==3.20\niniconfig==2.3.1\njmespath==1.1.0\njsonschema==4.26.0\njsonschema-specifications==2025.9.1\nkiwisolver==1.5.1\nmarkdown-it-py==4.2.0\nmatplotlib==3.10.8\nmdurl==0.1.2\nnumpy==2.5.4\npackaging==26.3\npandas==3.1.0\npillow==13.0.0\npluggy==1.7.0\npygments==2.21.0\npyparsing==3.3.3\npytest==9.2.0\npython-dateutil==2.9.0.post0\npython-dotenv==1.2.4\npyyaml==6.0.3\nreferencing==0.37.0\nrich==15.0.0\nrpds-py==2026.9.1\ns3transfer==0.19.3\nsix==1.17.0\ntyping-extensions==4.16.0\nurllib3==2.8.0",
+    "commits": {
+      "ACORN": "416bf9918025e98470d99da3180fe91b3cd37ee3",
+      "ContrAgent": "f4f17309a0d378591c33c5c0eec490090eca1d86"
+    },
+    "sop_bench_commit": "f6d43858b94cf439854038101bce0eecd3e16eae",
+    "llama_cpp_commit": "19ff817fb25e9a1b838b1d7f9f4325f7bf9779c4",
+    "data_sha256": {
+      "vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/know_your_business/LICENSE.md": "afe583de9852c18d28f05dded3cf2c547e5664f187f203fd6caba6a249746622",
+      "vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/know_your_business/metadata.json": "30620da1f28a66f1d2fa12499aa62d7eabc87204d0369b8affc2cbc71041d4fe",
+      "vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/know_your_business/croissant.json": "00e4bc6dc5528223310ff87ed3cd3164416560b7ae69792cb1190210cf4564e0",
+      "vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/know_your_business/sop.txt": "3c086285f9657657619dc2c07d3305a65abd183d4ff00745296d0e303e71fbaf",
+      "vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/know_your_business/test_set_without_outputs.csv": "df9817b5d03a54601d6194c92780ab6f5b1ff327e18794a6a58887f98be039be",
+      "vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/know_your_business/disclaimer.txt": "a5e0ad5045c375d38fd396bba273085bd50c7ef860c7304c6ae703805d6fb546",
+      "vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/know_your_business/toolspecs.json": "937bc3c9cb8954fc12f4b4ecf70e2aa9da2ca4d28eb4d6de56a3da919e9b9675",
+      "vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/know_your_business/test_set_with_outputs.csv": "149544ac0468a496780967130b482473216e624342b3e43b9b3fe6bf80559e88",
+      "vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/know_your_business/tools.py": "07b6e8883ff29df22120dc661c6cb4a94b09641fbb4f367a4113057e99436e66"
+    },
+    "source_sha256": {
+      "run.py": "972724423d3cd5b6425e992ddad9c2d38f933ed8ab78e0533796bf45887fe996",
+      "exposure.py": "efdf80d3648d0af18ca841dedcaba9ccfed77f5fe5eb67e17d709679f12d18ed",
+      "serve.sh": "5bca6278708412f41773f7575122333c437277b950fbc972eb49a8dd491c074c",
+      "pyproject.toml": "6456f05667b6b3eacf76e35088d0679b4206bde6c0dc8eb8b18d12e040ae2e41"
+    },
+    "baseline_substitution": "No teammate implementation found. name_masked_approx is a separate typed signature skeleton baseline, not a reproduction or claimed best strategy. It retains names, properties, required fields, nested structural types and additionalProperties, omitting descriptions and value constraints.",
+    "adapter": "Native know_your_business build_agent(condition=mask, flow_profile=free); complete native library, acorn.run, no symbolic execution. Common native GraphFlow completion gate adds no ordering constraints. Actual official mock tool methods receive unmodified arguments before native output-format relay, preventing the relay from returning results for semantically invalid arguments. Decimal risk_score is preserved as the official CSV float instead of truncated by int(float(...)); strict original-schema checks and task-ID check are shared by all strategies. Raw official tool outputs are saved.",
+    "grading": "Official OutputParser.parse_decision and compare_decisions against the scalar official escalation_status label (single metadata output column). Actual submit_result JSON is rendered in the official final_output protocol; otherwise the actual final text is parsed. Native adapter strict verdict agreement also recorded."
+  },
+  "gpu": "Tue Nov  3 13:15:13 2026       \n+-----------------------------------------------------------------------------------------+\n| NVIDIA-SMI 610.57.01              KMD Version: 610.88        CUDA UMD Version: 13.3     |\n+-----------------------------------------+------------------------+----------------------+\n| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |\n| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |\n|                                         |                        |               MIG M. |\n|=========================================+========================+======================|\n|   0  NVIDIA GeForce RTX 4070 ...    On  |   00000000:01:00.0  On |                  N/A |\n|  0%   51C    P8             12W /  220W |    5815MiB /  12282MiB |     15%      Default |\n|                                         |                        |                  N/A |\n+-----------------------------------------+------------------------+----------------------+\n\n+-----------------------------------------------------------------------------------------+\n| Processes:                                                                              |\n|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |\n|        ID   ID                                                               Usage      |\n|=========================================================================================|\n|    0   N/A  N/A              27      G   /Xwayland                             N/A      |\n|    0   N/A  N/A           18865      C   /llama-server                         N/A      |\n+-----------------------------------------------------------------------------------------+",
+  "packages": "acorn-agents @ file:///home/raj/capstone/ACORN\namazon-sop-bench @ file:///home/raj/capstone/experiments/adaptive_tool_exposure/vendor/SOP-Bench\nanyio==4.16.0\nattrs==26.1.0\nboto3==1.43.123\nbotocore==1.43.123\ncertifi==2026.10.23\nclick==8.5.0\ncontourpy==1.4.0\ncontragent @ file:///home/raj/capstone/ContrAgent\ncycler==0.12.1\nfonttools==4.68.0\nh11==0.16.0\nhttpcore==1.0.9\nhttpx==0.28.1\nidna==3.20\niniconfig==2.3.1\njmespath==1.1.0\njsonschema==4.26.0\njsonschema-specifications==2025.9.1\nkiwisolver==1.5.1\nmarkdown-it-py==4.2.0\nmatplotlib==3.10.8\nmdurl==0.1.2\nnumpy==2.5.4\npackaging==26.3\npandas==3.1.0\npillow==13.0.0\npluggy==1.7.0\npygments==2.21.0\npyparsing==3.3.3\npytest==9.2.0\npython-dateutil==2.9.0.post0\npython-dotenv==1.2.4\npyyaml==6.0.3\nreferencing==0.37.0\nrich==15.0.0\nrpds-py==2026.9.1\ns3transfer==0.19.3\nsix==1.17.0\ntyping-extensions==4.16.0\nurllib3==2.8.0",
+  "source_sha256": {
+    "run.py": "7650e80f750a847d7cb5a050032cf1c116ebe9c1cf509ea28966223810caa3ef",
+    "policies.py": "fe1f02adb80d6e58494f280dfaadb9401911aedfe35ea8426d5895cb3d063207",
+    "serve.sh": "5bca6278708412f41773f7575122333c437277b950fbc972eb49a8dd491c074c",
+    "pyproject.toml": "e6598d7aefde7759d28f85ac747b110ff8c7b6d1f610036ac21f8e1c027c5b07",
+    "snapshots/original_exposure.py": "efdf80d3648d0af18ca841dedcaba9ccfed77f5fe5eb67e17d709679f12d18ed",
+    "snapshots/original_runner.py": "972724423d3cd5b6425e992ddad9c2d38f933ed8ab78e0533796bf45887fe996"
+  },
+  "shared_instrumentation": "All arms additionally compute the same fixed-policy state/schema diagnostics; these do not choose the turn schedule's mode. Native model body, episode function, loop, tools, contracts, auditors and grading are reused unchanged.",
+  "settings": "Same prior temperature0/seed20261103/max_tokens768/context16384/max_steps18; single slot; cache_prompt true; cache_reuse0; erase before episodes; no symbolic execution."
+}

@@ -1,0 +1,7 @@
+{
+  "original_root": "/home/raj/capstone/experiments/refund_benchmark",
+  "framework_commits": {
+    "ACORN": "416bf9918025e98470d99da3180fe91b3cd37ee3",
+    "ContrAgent": "f4f17309a0d378591c33c5c0eec490090eca1d86"
+  }
+}

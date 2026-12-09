@@ -1,0 +1,28 @@
+{
+  "ok": true,
+  "episode_counts": {
+    "episodes.jsonl": 180,
+    "control.jsonl": 30,
+    "pilot.jsonl": 9
+  },
+  "primary_model_requests": 1342,
+  "control_model_requests": 229,
+  "official_tasks": 30,
+  "required_deliverables": [
+    "README.md",
+    "report.md",
+    "meeting.md",
+    "results/episodes.jsonl",
+    "results/request_metrics.csv",
+    "results/episode_metrics.csv",
+    "results/summary.csv",
+    "results/prompt_comparison.json",
+    "plots/latency.png",
+    "plots/prefill_and_reuse.png",
+    "plots/success_compliance.png",
+    "plots/tool_exposure.png"
+  ],
+  "tests": "11 passed in 0.45s",
+  "actor_sources_unchanged_since_primary": true,
+  "prior_files_unchanged": true
+}

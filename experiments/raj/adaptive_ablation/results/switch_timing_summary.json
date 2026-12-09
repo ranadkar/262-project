@@ -1,0 +1,16 @@
+[
+  {
+    "strategy": "turn_schedule",
+    "model_request_index": 1,
+    "preceding_tool_invocations": 3,
+    "preceding_successful_tools": 3,
+    "episodes": 120
+  },
+  {
+    "strategy": "contract_adaptive",
+    "model_request_index": 1,
+    "preceding_tool_invocations": 3,
+    "preceding_successful_tools": 3,
+    "episodes": 120
+  }
+]

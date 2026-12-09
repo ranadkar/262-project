@@ -1,0 +1,13 @@
+[project]
+name = "sopbench-cache-exposure"
+version = "0.1.0"
+requires-python = ">=3.12,<3.13"
+dependencies = ["acorn-agents", "contragent", "amazon-sop-bench", "httpx==0.28.1", "jsonschema>=4.23", "numpy==2.5.4", "matplotlib==3.10.8", "pandas>=2", "rich>=13", "python-dotenv>=1", "boto3>=1.28", "pytest==9.1.1"]
+
+[tool.uv.sources]
+acorn-agents = { path = "snapshots/ACORN" }
+contragent = { path = "snapshots/ContrAgent" }
+amazon-sop-bench = { path = "vendor/SOP-Bench" }
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

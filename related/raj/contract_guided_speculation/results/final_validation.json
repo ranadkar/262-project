@@ -1,0 +1,14 @@
+{
+  "ok": true,
+  "utc": "2026-11-17T20:34:49.469359+00:00",
+  "measured_episodes": 480,
+  "live_model_requests": 2780,
+  "distinct_tasks": 40,
+  "prediction_matched_control_pairs": 80,
+  "exact_behavior_equivalence": true,
+  "native_issue_commit_safety": true,
+  "measured_actor_hashes_unchanged": true,
+  "original_policies_preserved": true,
+  "original_and_previous_artifacts_unchanged": true,
+  "plots_readable": true
+}

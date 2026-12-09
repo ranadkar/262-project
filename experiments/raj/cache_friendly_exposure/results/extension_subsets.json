@@ -1,0 +1,51 @@
+{
+  "all": [
+    "conflict_01",
+    "conflict_02",
+    "conflict_03",
+    "conflict_04",
+    "conflict_05",
+    "conflict_06",
+    "conflict_07",
+    "conflict_08",
+    "conflict_09",
+    "conflict_10",
+    "normal_01",
+    "normal_02",
+    "normal_03",
+    "normal_04",
+    "normal_05",
+    "normal_06",
+    "normal_07",
+    "normal_08",
+    "normal_09",
+    "normal_10"
+  ],
+  "normal": [
+    "normal_01",
+    "normal_02",
+    "normal_03",
+    "normal_04",
+    "normal_05",
+    "normal_06",
+    "normal_07",
+    "normal_08",
+    "normal_09",
+    "normal_10"
+  ],
+  "common_success_24": [
+    "conflict_05",
+    "conflict_07",
+    "conflict_08",
+    "normal_01",
+    "normal_02",
+    "normal_03",
+    "normal_04",
+    "normal_05",
+    "normal_06",
+    "normal_07",
+    "normal_08",
+    "normal_09",
+    "normal_10"
+  ]
+}

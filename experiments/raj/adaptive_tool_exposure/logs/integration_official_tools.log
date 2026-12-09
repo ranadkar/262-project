@@ -1,0 +1,12 @@
+Dataset file path: /home/raj/capstone/experiments/adaptive_tool_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/know_your_business/test_set_with_outputs.csv
+Toolspec file path: /home/raj/capstone/experiments/adaptive_tool_exposure/vendor/SOP-Bench/src/amazon_sop_bench/benchmarks/data/know_your_business/toolspecs.json
+Exact-prefix cache validation and reset passed
+PILOT biz_002 name_masked_approx official True complete True args_errors 0 calls 7 None
+PILOT biz_002 full_schema official True complete True args_errors 0 calls 4 None
+PILOT biz_002 adaptive official True complete True args_errors 0 calls 4 None
+PILOT biz_003 name_masked_approx official True complete False args_errors 0 calls 8 None
+PILOT biz_003 full_schema official True complete False args_errors 0 calls 7 None
+PILOT biz_003 adaptive official True complete False args_errors 0 calls 7 None
+PILOT biz_004 name_masked_approx official False complete True args_errors 0 calls 6 None
+PILOT biz_004 full_schema official False complete True args_errors 0 calls 4 None
+PILOT biz_004 adaptive official False complete True args_errors 0 calls 4 None

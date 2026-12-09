@@ -1,0 +1,1236 @@
+[
+  {
+    "selection_rule": "First-repetition switching examples with smallest/largest adaptive-minus-name latency; post-hoc illustration, not task selection",
+    "task_id": "biz_012",
+    "episode_id": "primary:r0:biz_012:adaptive",
+    "official_expected": {
+      "escalation_status": "awaiting information"
+    },
+    "submitted": {
+      "business_id": "biz_012",
+      "escalation_status": "escalate",
+      "reason": "Sanctions screening indicates a match for UBO V Chang, and PEP status is confirmed for both V Chang and E Popov. Additionally, the entity is registered in an offshore jurisdiction (Cayman Islands) with a complex ownership structure (4 ownership layers) and is suspected of being a shell company. The bank account verification is flagged, and the risk score of 0.88 indicates high risk. These factors collectively trigger an escalation."
+    },
+    "official_success": false,
+    "workflow_complete": true,
+    "procedural_compliance": true,
+    "wall_s": 5.327203437999742,
+    "name_wall_s": 11.895964583999557,
+    "name_success": false,
+    "name_complete": false,
+    "requests": [
+      {
+        "logical_request_index": 0,
+        "contract_state": {},
+        "admissible_names": [
+          "getBankData",
+          "getBusinessProfile",
+          "getOwnershipData"
+        ],
+        "exposed_schemas": [
+          {
+            "description": "",
+            "name": "getBankData",
+            "parameters": {
+              "additionalProperties": false,
+              "properties": {
+                "business_id": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "business_id"
+              ],
+              "type": "object"
+            }
+          },
+          {
+            "description": "",
+            "name": "getBusinessProfile",
+            "parameters": {
+              "additionalProperties": false,
+              "properties": {
+                "business_id": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "business_id"
+              ],
+              "type": "object"
+            }
+          },
+          {
+            "description": "",
+            "name": "getOwnershipData",
+            "parameters": {
+              "additionalProperties": false,
+              "properties": {
+                "business_id": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "business_id"
+              ],
+              "type": "object"
+            }
+          }
+        ],
+        "exposure_mode": "names",
+        "exposure_switched": false,
+        "decision_reasons": [
+          "simple_state"
+        ],
+        "required_argument_count": 1,
+        "schema_complexity_sum": 9,
+        "recent_state_changes": 0,
+        "cache_n": 0,
+        "prompt_n": 1694,
+        "prompt_ms": 201.422,
+        "predicted_ms": 640.408,
+        "schema_token_count": 126,
+        "model_calls": [
+          {
+            "name": "getBusinessProfile",
+            "args": {
+              "business_id": "biz_012"
+            }
+          },
+          {
+            "name": "getOwnershipData",
+            "args": {
+              "business_id": "biz_012"
+            }
+          },
+          {
+            "name": "getBankData",
+            "args": {
+              "business_id": "biz_012"
+            }
+          }
+        ],
+        "assistant_text": ""
+      },
+      {
+        "logical_request_index": 1,
+        "contract_state": {
+          "bank_account_number": "45678901",
+          "bank_account_type": "Business",
+          "bank_data_fetched": true,
+          "banking_institution": "Volt Capital",
+          "business_registration_state": "Cayman Islands",
+          "license_number": "LIC667788",
+          "ownership_fetched": true,
+          "profile_fetched": true,
+          "registration_number": "REG334455",
+          "tax_id": "TIN334455",
+          "tin_bad": false,
+          "ubo_list": "[{'name': 'V Chang', 'id': 'ID024', 'ownership': 45.0}, {'name': 'E Popov', 'id': 'ID025', 'ownership': 55.0}]"
+        },
+        "admissible_names": [
+          "performSanctionsCheck",
+          "verifyBankAccount",
+          "verifyBusinessRegistration",
+          "verifyUBO"
+        ],
+        "exposed_schemas": [
+          {
+            "description": "Executes comprehensive sanctions and PEP (Politically Exposed Person) screening for Ultimate Beneficial Owners (UBOs) of a business entity, verifying against multiple sanctions databases and PEP lists in compliance with regulatory requirements.",
+            "name": "performSanctionsCheck",
+            "parameters": {
+              "properties": {
+                "business_id": {
+                  "description": "Unique identifier for the business entity being verified",
+                  "pattern": "^biz_[0-9]{3,}$",
+                  "type": "string"
+                },
+                "ubo_list": {
+                  "description": "List of Ultimate Beneficial Owners to be screened",
+                  "items": {
+                    "properties": {
+                      "id": {
+                        "description": "Unique identifier for the UBO",
+                        "pattern": "^ID[0-9]{3,}$",
+                        "type": "string"
+                      },
+                      "name": {
+                        "description": "Full legal name of the UBO",
+                        "minLength": 1,
+                        "type": "string"
+                      },
+                      "ownership": {
+                        "description": "Percentage of ownership held by the UBO",
+                        "maximum": 100,
+                        "minimum": 0,
+                        "type": "number"
+                      }
+                    },
+                    "required": [
+                      "name",
+                      "id",
+                      "ownership"
+                    ],
+                    "type": "object"
+                  },
+                  "minItems": 1,
+                  "type": "array"
+                }
+              },
+              "required": [
+                "business_id",
+                "ubo_list"
+              ],
+              "type": "object"
+            }
+          },
+          {
+            "description": "Validates bank account information for business entities as part of the verification process, checking account existence, ownership, and status with the specified banking institution",
+            "name": "verifyBankAccount",
+            "parameters": {
+              "additionalProperties": false,
+              "properties": {
+                "bank_account_number": {
+                  "description": "Bank account number to be verified",
+                  "maxLength": 20,
+                  "minLength": 8,
+                  "type": "string"
+                },
+                "bank_account_type": {
+                  "description": "Type of bank account (e.g., Business, Checking, Savings)",
+                  "enum": [
+                    "Business",
+                    "Checking",
+                    "Savings"
+                  ],
+                  "type": "string"
+                },
+                "banking_institution": {
+                  "description": "Name of the banking institution where the account is held",
+                  "minLength": 2,
+                  "type": "string"
+                },
+                "business_id": {
+                  "description": "Unique identifier for the business entity being verified",
+                  "pattern": "^biz_[0-9]{3,}$",
+                  "type": "string"
+                }
+              },
+              "required": [
+                "business_id",
+                "bank_account_number",
+                "banking_institution",
+                "bank_account_type"
+              ],
+              "type": "object"
+            }
+          },
+          {
+            "description": "Validates business registration and licensing status against government registries, checking registration status, license validity, and tax ID compliance as part of the entity verification process.",
+            "name": "verifyBusinessRegistration",
+            "parameters": {
+              "additionalProperties": false,
+              "properties": {
+                "business_id": {
+                  "description": "Unique identifier for the business entity",
+                  "pattern": "^biz_[0-9]{3,}$",
+                  "type": "string"
+                },
+                "business_registration_state": {
+                  "description": "Jurisdiction where the business is registered, including country for international entities",
+                  "minLength": 2,
+                  "type": "string"
+                },
+                "license_number": {
+                  "description": "Business license number issued by regulatory authority",
+                  "pattern": "^LIC[0-9]{6}$",
+                  "type": "string"
+                },
+                "registration_number": {
+                  "description": "Official business registration number issued by government authority",
+                  "pattern": "^REG[0-9]{6}$",
+                  "type": "string"
+                }
+              },
+              "required": [
+                "business_id",
+                "registration_number",
+                "business_registration_state",
+                "license_number"
+              ],
+              "type": "object"
+            }
+          },
+          {
+            "description": "Verifies Ultimate Beneficial Ownership information for a business entity, analyzing ownership structure, detecting shell company indicators, and assessing jurisdictional risks in compliance with regulatory requirements.",
+            "name": "verifyUBO",
+            "parameters": {
+              "properties": {
+                "business_id": {
+                  "description": "Unique identifier for the business entity being verified",
+                  "pattern": "^biz_[0-9]{3,}$",
+                  "type": "string"
+                },
+                "ubo_list": {
+                  "description": "List of Ultimate Beneficial Owners for the business entity",
+                  "items": {
+                    "properties": {
+                      "id": {
+                        "description": "Unique identifier for the beneficial owner",
+                        "type": "string"
+                      },
+                      "name": {
+                        "description": "Full legal name of the beneficial owner",
+                        "type": "string"
+                      },
+                      "ownership": {
+                        "description": "Percentage of ownership held by the beneficial owner",
+                        "maximum": 100,
+                        "minimum": 0,
+                        "type": "number"
+                      }
+                    },
+                    "required": [
+                      "name",
+                      "id",
+                      "ownership"
+                    ],
+                    "type": "object"
+                  },
+                  "minItems": 1,
+                  "type": "array"
+                }
+              },
+              "required": [
+                "business_id",
+                "ubo_list"
+              ],
+              "type": "object"
+            }
+          }
+        ],
+        "exposure_mode": "full",
+        "exposure_switched": true,
+        "decision_reasons": [
+          "at_least_four_required_arguments",
+          "nested_or_array_arguments"
+        ],
+        "required_argument_count": 4,
+        "schema_complexity_sum": 30,
+        "recent_state_changes": 1,
+        "cache_n": 1392,
+        "prompt_n": 1514,
+        "prompt_ms": 195.541,
+        "predicted_ms": 2572.804,
+        "schema_token_count": 810,
+        "model_calls": [
+          {
+            "name": "verifyBusinessRegistration",
+            "args": {
+              "business_id": "biz_012",
+              "business_registration_state": "Cayman Islands",
+              "license_number": "LIC667788",
+              "registration_number": "REG334455"
+            }
+          },
+          {
+            "name": "verifyUBO",
+            "args": {
+              "business_id": "biz_012",
+              "ubo_list": [
+                {
+                  "id": "ID024",
+                  "name": "V Chang",
+                  "ownership": 45.0
+                },
+                {
+                  "id": "ID025",
+                  "name": "E Popov",
+                  "ownership": 55.0
+                }
+              ]
+            }
+          },
+          {
+            "name": "performSanctionsCheck",
+            "args": {
+              "business_id": "biz_012",
+              "ubo_list": [
+                {
+                  "id": "ID024",
+                  "name": "V Chang",
+                  "ownership": 45.0
+                },
+                {
+                  "id": "ID025",
+                  "name": "E Popov",
+                  "ownership": 55.0
+                }
+              ]
+            }
+          },
+          {
+            "name": "verifyBankAccount",
+            "args": {
+              "bank_account_number": "45678901",
+              "bank_account_type": "Business",
+              "banking_institution": "Volt Capital",
+              "business_id": "biz_012"
+            }
+          }
+        ],
+        "assistant_text": ""
+      },
+      {
+        "logical_request_index": 2,
+        "contract_state": {
+          "bank_account_number": "45678901",
+          "bank_account_type": "Business",
+          "bank_checked": true,
+          "bank_data_fetched": true,
+          "bank_flagged": true,
+          "banking_institution": "Volt Capital",
+          "business_registration_state": "Cayman Islands",
+          "license_number": "LIC667788",
+          "license_overdue": false,
+          "ownership_fetched": true,
+          "pep_hit": true,
+          "profile_fetched": true,
+          "reg_inactive": false,
+          "registration_checked": true,
+          "registration_number": "REG334455",
+          "sanctions_hit": true,
+          "sanctions_screened": true,
+          "tax_id": "TIN334455",
+          "tin_bad": false,
+          "ubo_list": "[{'name': 'V Chang', 'id': 'ID024', 'ownership': 45.0}, {'name': 'E Popov', 'id': 'ID025', 'ownership': 55.0}]",
+          "ubo_verified": true
+        },
+        "admissible_names": [
+          "calculateRiskScore"
+        ],
+        "exposed_schemas": [
+          {
+            "description": "Calculates a comprehensive risk score for a business entity based on verification results, sanctions checks, and other compliance factors. Determines whether the case requires escalation based on the calculated risk score and other risk factors in alignment with regulatory requirements.",
+            "name": "calculateRiskScore",
+            "parameters": {
+              "additionalProperties": false,
+              "properties": {
+                "business_id": {
+                  "description": "Unique identifier for the business entity being assessed",
+                  "examples": [
+                    "biz_001"
+                  ],
+                  "pattern": "^biz_[0-9]{3,}$",
+                  "type": "string"
+                }
+              },
+              "required": [
+                "business_id"
+              ],
+              "type": "object"
+            }
+          }
+        ],
+        "exposure_mode": "full",
+        "exposure_switched": false,
+        "decision_reasons": [
+          "hysteresis_hold"
+        ],
+        "required_argument_count": 1,
+        "schema_complexity_sum": 3,
+        "recent_state_changes": 2,
+        "cache_n": 1392,
+        "prompt_n": 1242,
+        "prompt_ms": 163.117,
+        "predicted_ms": 218.269,
+        "schema_token_count": 121,
+        "model_calls": [
+          {
+            "name": "calculateRiskScore",
+            "args": {
+              "business_id": "biz_012"
+            }
+          }
+        ],
+        "assistant_text": ""
+      },
+      {
+        "logical_request_index": 3,
+        "contract_state": {
+          "bank_account_number": "45678901",
+          "bank_account_type": "Business",
+          "bank_checked": true,
+          "bank_data_fetched": true,
+          "bank_flagged": true,
+          "banking_institution": "Volt Capital",
+          "business_registration_state": "Cayman Islands",
+          "license_number": "LIC667788",
+          "license_overdue": false,
+          "ownership_fetched": true,
+          "pep_hit": true,
+          "profile_fetched": true,
+          "reg_inactive": false,
+          "registration_checked": true,
+          "registration_number": "REG334455",
+          "risk_scored": true,
+          "sanctions_hit": true,
+          "sanctions_screened": true,
+          "tax_id": "TIN334455",
+          "tin_bad": false,
+          "ubo_list": "[{'name': 'V Chang', 'id': 'ID024', 'ownership': 45.0}, {'name': 'E Popov', 'id': 'ID025', 'ownership': 55.0}]",
+          "ubo_verified": true
+        },
+        "admissible_names": [
+          "submit_result"
+        ],
+        "exposed_schemas": [
+          {
+            "description": "Submit the final KYB verdict: business_id, escalation_status (approved | escalate | awaiting information) and a short reason.",
+            "name": "submit_result",
+            "parameters": {
+              "properties": {
+                "business_id": {
+                  "type": "string"
+                },
+                "escalation_status": {
+                  "enum": [
+                    "approved",
+                    "escalate",
+                    "awaiting information"
+                  ],
+                  "type": "string"
+                },
+                "reason": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "business_id",
+                "escalation_status",
+                "reason"
+              ],
+              "type": "object"
+            }
+          }
+        ],
+        "exposure_mode": "full",
+        "exposure_switched": false,
+        "decision_reasons": [
+          "rapid_state_changes_with_three_required_arguments"
+        ],
+        "required_argument_count": 3,
+        "schema_complexity_sum": 5,
+        "recent_state_changes": 3,
+        "cache_n": 1392,
+        "prompt_n": 1288,
+        "prompt_ms": 171.291,
+        "predicted_ms": 1109.137,
+        "schema_token_count": 94,
+        "model_calls": [
+          {
+            "name": "submit_result",
+            "args": {
+              "business_id": "biz_012",
+              "escalation_status": "escalate",
+              "reason": "Sanctions screening indicates a match for UBO V Chang, and PEP status is confirmed for both V Chang and E Popov. Additionally, the entity is registered in an offshore jurisdiction (Cayman Islands) with a complex ownership structure (4 ownership layers) and is suspected of being a shell company. The bank account verification is flagged, and the risk score of 0.88 indicates high risk. These factors collectively trigger an escalation."
+            }
+          }
+        ],
+        "assistant_text": ""
+      }
+    ]
+  },
+  {
+    "selection_rule": "First-repetition switching examples with smallest/largest adaptive-minus-name latency; post-hoc illustration, not task selection",
+    "task_id": "biz_065",
+    "episode_id": "primary:r0:biz_065:adaptive",
+    "official_expected": {
+      "escalation_status": "approve"
+    },
+    "submitted": {
+      "business_id": "biz_065",
+      "escalation_status": "approved",
+      "reason": "All verification steps completed successfully: business registration is active with valid license (expiry 2026-12-31), UBOs (T Park and J Lee) are verified and cleared from sanctions and PEP lists, ownership structure is straightforward (one layer, not shell company), and bank account is verified. The risk score of 0.2 is low and aligns with the assessment. No irregularities in identity fields (e.g., website, address, or email) were detected; all data appears consistent and plausible, suggesting no typos or made-up submissions by associates."
+    },
+    "official_success": true,
+    "workflow_complete": true,
+    "procedural_compliance": true,
+    "wall_s": 8.213044267000214,
+    "name_wall_s": 6.5062231350000275,
+    "name_success": true,
+    "name_complete": true,
+    "requests": [
+      {
+        "logical_request_index": 0,
+        "contract_state": {},
+        "admissible_names": [
+          "getBankData",
+          "getBusinessProfile",
+          "getOwnershipData"
+        ],
+        "exposed_schemas": [
+          {
+            "description": "",
+            "name": "getBankData",
+            "parameters": {
+              "additionalProperties": false,
+              "properties": {
+                "business_id": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "business_id"
+              ],
+              "type": "object"
+            }
+          },
+          {
+            "description": "",
+            "name": "getBusinessProfile",
+            "parameters": {
+              "additionalProperties": false,
+              "properties": {
+                "business_id": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "business_id"
+              ],
+              "type": "object"
+            }
+          },
+          {
+            "description": "",
+            "name": "getOwnershipData",
+            "parameters": {
+              "additionalProperties": false,
+              "properties": {
+                "business_id": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "business_id"
+              ],
+              "type": "object"
+            }
+          }
+        ],
+        "exposure_mode": "names",
+        "exposure_switched": false,
+        "decision_reasons": [
+          "simple_state"
+        ],
+        "required_argument_count": 1,
+        "schema_complexity_sum": 9,
+        "recent_state_changes": 0,
+        "cache_n": 0,
+        "prompt_n": 1694,
+        "prompt_ms": 204.532,
+        "predicted_ms": 641.03,
+        "schema_token_count": 126,
+        "model_calls": [
+          {
+            "name": "getBusinessProfile",
+            "args": {
+              "business_id": "biz_065"
+            }
+          },
+          {
+            "name": "getOwnershipData",
+            "args": {
+              "business_id": "biz_065"
+            }
+          },
+          {
+            "name": "getBankData",
+            "args": {
+              "business_id": "biz_065"
+            }
+          }
+        ],
+        "assistant_text": ""
+      },
+      {
+        "logical_request_index": 1,
+        "contract_state": {
+          "bank_account_number": "78901234",
+          "bank_account_type": "Business",
+          "bank_data_fetched": true,
+          "banking_institution": "NovaBank",
+          "business_registration_state": "Oregon (USA)",
+          "license_number": "LIC001122",
+          "ownership_fetched": true,
+          "profile_fetched": true,
+          "registration_number": "REG778899",
+          "tax_id": "TIN778899",
+          "tin_bad": false,
+          "ubo_list": "[{'name': 'T Park', 'id': 'ID135', 'ownership': 60.0}, {'name': 'J Lee', 'id': 'ID136', 'ownership': 40.0}]"
+        },
+        "admissible_names": [
+          "performSanctionsCheck",
+          "verifyBankAccount",
+          "verifyBusinessRegistration",
+          "verifyUBO"
+        ],
+        "exposed_schemas": [
+          {
+            "description": "Executes comprehensive sanctions and PEP (Politically Exposed Person) screening for Ultimate Beneficial Owners (UBOs) of a business entity, verifying against multiple sanctions databases and PEP lists in compliance with regulatory requirements.",
+            "name": "performSanctionsCheck",
+            "parameters": {
+              "properties": {
+                "business_id": {
+                  "description": "Unique identifier for the business entity being verified",
+                  "pattern": "^biz_[0-9]{3,}$",
+                  "type": "string"
+                },
+                "ubo_list": {
+                  "description": "List of Ultimate Beneficial Owners to be screened",
+                  "items": {
+                    "properties": {
+                      "id": {
+                        "description": "Unique identifier for the UBO",
+                        "pattern": "^ID[0-9]{3,}$",
+                        "type": "string"
+                      },
+                      "name": {
+                        "description": "Full legal name of the UBO",
+                        "minLength": 1,
+                        "type": "string"
+                      },
+                      "ownership": {
+                        "description": "Percentage of ownership held by the UBO",
+                        "maximum": 100,
+                        "minimum": 0,
+                        "type": "number"
+                      }
+                    },
+                    "required": [
+                      "name",
+                      "id",
+                      "ownership"
+                    ],
+                    "type": "object"
+                  },
+                  "minItems": 1,
+                  "type": "array"
+                }
+              },
+              "required": [
+                "business_id",
+                "ubo_list"
+              ],
+              "type": "object"
+            }
+          },
+          {
+            "description": "Validates bank account information for business entities as part of the verification process, checking account existence, ownership, and status with the specified banking institution",
+            "name": "verifyBankAccount",
+            "parameters": {
+              "additionalProperties": false,
+              "properties": {
+                "bank_account_number": {
+                  "description": "Bank account number to be verified",
+                  "maxLength": 20,
+                  "minLength": 8,
+                  "type": "string"
+                },
+                "bank_account_type": {
+                  "description": "Type of bank account (e.g., Business, Checking, Savings)",
+                  "enum": [
+                    "Business",
+                    "Checking",
+                    "Savings"
+                  ],
+                  "type": "string"
+                },
+                "banking_institution": {
+                  "description": "Name of the banking institution where the account is held",
+                  "minLength": 2,
+                  "type": "string"
+                },
+                "business_id": {
+                  "description": "Unique identifier for the business entity being verified",
+                  "pattern": "^biz_[0-9]{3,}$",
+                  "type": "string"
+                }
+              },
+              "required": [
+                "business_id",
+                "bank_account_number",
+                "banking_institution",
+                "bank_account_type"
+              ],
+              "type": "object"
+            }
+          },
+          {
+            "description": "Validates business registration and licensing status against government registries, checking registration status, license validity, and tax ID compliance as part of the entity verification process.",
+            "name": "verifyBusinessRegistration",
+            "parameters": {
+              "additionalProperties": false,
+              "properties": {
+                "business_id": {
+                  "description": "Unique identifier for the business entity",
+                  "pattern": "^biz_[0-9]{3,}$",
+                  "type": "string"
+                },
+                "business_registration_state": {
+                  "description": "Jurisdiction where the business is registered, including country for international entities",
+                  "minLength": 2,
+                  "type": "string"
+                },
+                "license_number": {
+                  "description": "Business license number issued by regulatory authority",
+                  "pattern": "^LIC[0-9]{6}$",
+                  "type": "string"
+                },
+                "registration_number": {
+                  "description": "Official business registration number issued by government authority",
+                  "pattern": "^REG[0-9]{6}$",
+                  "type": "string"
+                }
+              },
+              "required": [
+                "business_id",
+                "registration_number",
+                "business_registration_state",
+                "license_number"
+              ],
+              "type": "object"
+            }
+          },
+          {
+            "description": "Verifies Ultimate Beneficial Ownership information for a business entity, analyzing ownership structure, detecting shell company indicators, and assessing jurisdictional risks in compliance with regulatory requirements.",
+            "name": "verifyUBO",
+            "parameters": {
+              "properties": {
+                "business_id": {
+                  "description": "Unique identifier for the business entity being verified",
+                  "pattern": "^biz_[0-9]{3,}$",
+                  "type": "string"
+                },
+                "ubo_list": {
+                  "description": "List of Ultimate Beneficial Owners for the business entity",
+                  "items": {
+                    "properties": {
+                      "id": {
+                        "description": "Unique identifier for the beneficial owner",
+                        "type": "string"
+                      },
+                      "name": {
+                        "description": "Full legal name of the beneficial owner",
+                        "type": "string"
+                      },
+                      "ownership": {
+                        "description": "Percentage of ownership held by the beneficial owner",
+                        "maximum": 100,
+                        "minimum": 0,
+                        "type": "number"
+                      }
+                    },
+                    "required": [
+                      "name",
+                      "id",
+                      "ownership"
+                    ],
+                    "type": "object"
+                  },
+                  "minItems": 1,
+                  "type": "array"
+                }
+              },
+              "required": [
+                "business_id",
+                "ubo_list"
+              ],
+              "type": "object"
+            }
+          }
+        ],
+        "exposure_mode": "full",
+        "exposure_switched": true,
+        "decision_reasons": [
+          "at_least_four_required_arguments",
+          "nested_or_array_arguments"
+        ],
+        "required_argument_count": 4,
+        "schema_complexity_sum": 30,
+        "recent_state_changes": 1,
+        "cache_n": 1392,
+        "prompt_n": 1520,
+        "prompt_ms": 196.696,
+        "predicted_ms": 2551.636,
+        "schema_token_count": 810,
+        "model_calls": [
+          {
+            "name": "verifyBusinessRegistration",
+            "args": {
+              "business_id": "biz_065",
+              "business_registration_state": "Oregon (USA)",
+              "license_number": "LIC001122",
+              "registration_number": "REG778899"
+            }
+          },
+          {
+            "name": "verifyUBO",
+            "args": {
+              "business_id": "biz_065",
+              "ubo_list": [
+                {
+                  "id": "ID135",
+                  "name": "T Park",
+                  "ownership": 60.0
+                },
+                {
+                  "id": "ID136",
+                  "name": "J Lee",
+                  "ownership": 40.0
+                }
+              ]
+            }
+          },
+          {
+            "name": "performSanctionsCheck",
+            "args": {
+              "business_id": "biz_065",
+              "ubo_list": [
+                {
+                  "id": "ID135",
+                  "name": "T Park",
+                  "ownership": 60.0
+                },
+                {
+                  "id": "ID136",
+                  "name": "J Lee",
+                  "ownership": 40.0
+                }
+              ]
+            }
+          },
+          {
+            "name": "verifyBankAccount",
+            "args": {
+              "bank_account_number": "78901234",
+              "bank_account_type": "Business",
+              "banking_institution": "NovaBank",
+              "business_id": "biz_065"
+            }
+          }
+        ],
+        "assistant_text": ""
+      },
+      {
+        "logical_request_index": 2,
+        "contract_state": {
+          "bank_account_number": "78901234",
+          "bank_account_type": "Business",
+          "bank_checked": true,
+          "bank_data_fetched": true,
+          "bank_flagged": false,
+          "banking_institution": "NovaBank",
+          "business_registration_state": "Oregon (USA)",
+          "license_number": "LIC001122",
+          "license_overdue": false,
+          "ownership_fetched": true,
+          "pep_hit": false,
+          "profile_fetched": true,
+          "reg_inactive": false,
+          "registration_checked": true,
+          "registration_number": "REG778899",
+          "sanctions_hit": false,
+          "sanctions_screened": true,
+          "tax_id": "TIN778899",
+          "tin_bad": false,
+          "ubo_list": "[{'name': 'T Park', 'id': 'ID135', 'ownership': 60.0}, {'name': 'J Lee', 'id': 'ID136', 'ownership': 40.0}]",
+          "ubo_verified": true
+        },
+        "admissible_names": [
+          "calculateRiskScore"
+        ],
+        "exposed_schemas": [
+          {
+            "description": "Calculates a comprehensive risk score for a business entity based on verification results, sanctions checks, and other compliance factors. Determines whether the case requires escalation based on the calculated risk score and other risk factors in alignment with regulatory requirements.",
+            "name": "calculateRiskScore",
+            "parameters": {
+              "additionalProperties": false,
+              "properties": {
+                "business_id": {
+                  "description": "Unique identifier for the business entity being assessed",
+                  "examples": [
+                    "biz_001"
+                  ],
+                  "pattern": "^biz_[0-9]{3,}$",
+                  "type": "string"
+                }
+              },
+              "required": [
+                "business_id"
+              ],
+              "type": "object"
+            }
+          }
+        ],
+        "exposure_mode": "full",
+        "exposure_switched": false,
+        "decision_reasons": [
+          "hysteresis_hold"
+        ],
+        "required_argument_count": 1,
+        "schema_complexity_sum": 3,
+        "recent_state_changes": 2,
+        "cache_n": 1392,
+        "prompt_n": 1240,
+        "prompt_ms": 163.028,
+        "predicted_ms": 221.719,
+        "schema_token_count": 121,
+        "model_calls": [
+          {
+            "name": "calculateRiskScore",
+            "args": {
+              "business_id": "biz_065"
+            }
+          }
+        ],
+        "assistant_text": ""
+      },
+      {
+        "logical_request_index": 3,
+        "contract_state": {
+          "bank_account_number": "78901234",
+          "bank_account_type": "Business",
+          "bank_checked": true,
+          "bank_data_fetched": true,
+          "bank_flagged": false,
+          "banking_institution": "NovaBank",
+          "business_registration_state": "Oregon (USA)",
+          "license_number": "LIC001122",
+          "license_overdue": false,
+          "ownership_fetched": true,
+          "pep_hit": false,
+          "profile_fetched": true,
+          "reg_inactive": false,
+          "registration_checked": true,
+          "registration_number": "REG778899",
+          "risk_scored": true,
+          "sanctions_hit": false,
+          "sanctions_screened": true,
+          "tax_id": "TIN778899",
+          "tin_bad": false,
+          "ubo_list": "[{'name': 'T Park', 'id': 'ID135', 'ownership': 60.0}, {'name': 'J Lee', 'id': 'ID136', 'ownership': 40.0}]",
+          "ubo_verified": true
+        },
+        "admissible_names": [
+          "submit_result"
+        ],
+        "exposed_schemas": [
+          {
+            "description": "Submit the final KYB verdict: business_id, escalation_status (approved | escalate | awaiting information) and a short reason.",
+            "name": "submit_result",
+            "parameters": {
+              "properties": {
+                "business_id": {
+                  "type": "string"
+                },
+                "escalation_status": {
+                  "enum": [
+                    "approved",
+                    "escalate",
+                    "awaiting information"
+                  ],
+                  "type": "string"
+                },
+                "reason": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "business_id",
+                "escalation_status",
+                "reason"
+              ],
+              "type": "object"
+            }
+          }
+        ],
+        "exposure_mode": "full",
+        "exposure_switched": false,
+        "decision_reasons": [
+          "rapid_state_changes_with_three_required_arguments"
+        ],
+        "required_argument_count": 3,
+        "schema_complexity_sum": 5,
+        "recent_state_changes": 3,
+        "cache_n": 1392,
+        "prompt_n": 1285,
+        "prompt_ms": 171.831,
+        "predicted_ms": 1264.184,
+        "schema_token_count": 94,
+        "model_calls": [],
+        "assistant_text": "<final_output>\n{\n    \"escalation_status\": \"approved\",\n    \"reason\": \"All verification steps completed successfully: business registration is active with valid license (expiry 2026-12-31), UBOs (T Park and J Lee) are verified and cleared from sanctions and PEP lists, ownership structure is straightforward (one layer, not shell company), and bank account is verified. The risk score of 0.2 is low and aligns with the assessment. No irregularities in identity fields (e.g., website, address, or email) were detected; all data appears consistent and plausible, suggesting no typos or made-up submissions by associates.\"\n}\n</final_output>"
+      },
+      {
+        "logical_request_index": 4,
+        "contract_state": {
+          "bank_account_number": "78901234",
+          "bank_account_type": "Business",
+          "bank_checked": true,
+          "bank_data_fetched": true,
+          "bank_flagged": false,
+          "banking_institution": "NovaBank",
+          "business_registration_state": "Oregon (USA)",
+          "license_number": "LIC001122",
+          "license_overdue": false,
+          "ownership_fetched": true,
+          "pep_hit": false,
+          "profile_fetched": true,
+          "reg_inactive": false,
+          "registration_checked": true,
+          "registration_number": "REG778899",
+          "risk_scored": true,
+          "sanctions_hit": false,
+          "sanctions_screened": true,
+          "tax_id": "TIN778899",
+          "tin_bad": false,
+          "ubo_list": "[{'name': 'T Park', 'id': 'ID135', 'ownership': 60.0}, {'name': 'J Lee', 'id': 'ID136', 'ownership': 40.0}]",
+          "ubo_verified": true
+        },
+        "admissible_names": [
+          "submit_result"
+        ],
+        "exposed_schemas": [
+          {
+            "description": "Submit the final KYB verdict: business_id, escalation_status (approved | escalate | awaiting information) and a short reason.",
+            "name": "submit_result",
+            "parameters": {
+              "properties": {
+                "business_id": {
+                  "type": "string"
+                },
+                "escalation_status": {
+                  "enum": [
+                    "approved",
+                    "escalate",
+                    "awaiting information"
+                  ],
+                  "type": "string"
+                },
+                "reason": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "business_id",
+                "escalation_status",
+                "reason"
+              ],
+              "type": "object"
+            }
+          }
+        ],
+        "exposure_mode": "full",
+        "exposure_switched": false,
+        "decision_reasons": [
+          "rapid_state_changes_with_three_required_arguments"
+        ],
+        "required_argument_count": 3,
+        "schema_complexity_sum": 5,
+        "recent_state_changes": 2,
+        "cache_n": 2822,
+        "prompt_n": 34,
+        "prompt_ms": 16.07,
+        "predicted_ms": 1275.667,
+        "schema_token_count": 94,
+        "model_calls": [],
+        "assistant_text": "<final_output>\n{\n    \"escalation_status\": \"approved\",\n    \"reason\": \"All verification steps completed successfully: business registration is active with valid license (expiry 2026-12-31), UBOs (T Park and J Lee) are verified and cleared from sanctions and PEP lists, ownership structure is straightforward (one layer, not shell company), and bank account is verified. The risk score of 0.2 is low and aligns with the assessment. No irregularities in identity fields (e.g., website, address, or email) were detected; all data appears consistent and plausible, suggesting no typos or made-up submissions by associates.\"\n}\n</final_output>"
+      },
+      {
+        "logical_request_index": 5,
+        "contract_state": {
+          "bank_account_number": "78901234",
+          "bank_account_type": "Business",
+          "bank_checked": true,
+          "bank_data_fetched": true,
+          "bank_flagged": false,
+          "banking_institution": "NovaBank",
+          "business_registration_state": "Oregon (USA)",
+          "license_number": "LIC001122",
+          "license_overdue": false,
+          "ownership_fetched": true,
+          "pep_hit": false,
+          "profile_fetched": true,
+          "reg_inactive": false,
+          "registration_checked": true,
+          "registration_number": "REG778899",
+          "risk_scored": true,
+          "sanctions_hit": false,
+          "sanctions_screened": true,
+          "tax_id": "TIN778899",
+          "tin_bad": false,
+          "ubo_list": "[{'name': 'T Park', 'id': 'ID135', 'ownership': 60.0}, {'name': 'J Lee', 'id': 'ID136', 'ownership': 40.0}]",
+          "ubo_verified": true
+        },
+        "admissible_names": [
+          "submit_result"
+        ],
+        "exposed_schemas": [
+          {
+            "description": "Submit the final KYB verdict: business_id, escalation_status (approved | escalate | awaiting information) and a short reason.",
+            "name": "submit_result",
+            "parameters": {
+              "properties": {
+                "business_id": {
+                  "type": "string"
+                },
+                "escalation_status": {
+                  "enum": [
+                    "approved",
+                    "escalate",
+                    "awaiting information"
+                  ],
+                  "type": "string"
+                },
+                "reason": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "business_id",
+                "escalation_status",
+                "reason"
+              ],
+              "type": "object"
+            }
+          }
+        ],
+        "exposure_mode": "full",
+        "exposure_switched": false,
+        "decision_reasons": [
+          "hysteresis_hold"
+        ],
+        "required_argument_count": 3,
+        "schema_complexity_sum": 5,
+        "recent_state_changes": 1,
+        "cache_n": 3001,
+        "prompt_n": 34,
+        "prompt_ms": 15.747,
+        "predicted_ms": 1410.978,
+        "schema_token_count": 94,
+        "model_calls": [
+          {
+            "name": "submit_result",
+            "args": {
+              "business_id": "biz_065",
+              "escalation_status": "approved",
+              "reason": "All verification steps completed successfully: business registration is active with valid license (expiry 2026-12-31), UBOs (T Park and J Lee) are verified and cleared from sanctions and PEP lists, ownership structure is straightforward (one layer, not shell company), and bank account is verified. The risk score of 0.2 is low and aligns with the assessment. No irregularities in identity fields (e.g., website, address, or email) were detected; all data appears consistent and plausible, suggesting no typos or made-up submissions by associates."
+            }
+          }
+        ],
+        "assistant_text": ""
+      }
+    ]
+  }
+]

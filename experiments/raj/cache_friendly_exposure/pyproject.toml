@@ -1,0 +1,12 @@
+[project]
+name = "cache-friendly-exposure"
+version = "0.1.0"
+requires-python = ">=3.12,<3.13"
+dependencies = ["acorn-agents", "contragent", "httpx==0.28.1", "pytest==9.1.1", "numpy==2.5.4", "matplotlib==3.10.8"]
+
+[tool.uv.sources]
+acorn-agents = { path = "snapshots/ACORN" }
+contragent = { path = "snapshots/ContrAgent" }
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

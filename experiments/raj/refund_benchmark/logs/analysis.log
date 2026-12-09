@@ -1,0 +1,6 @@
+Across 20 matched tasks per condition, ACORN used 22.7% fewer LLM calls, 32.4% fewer total tokens, and 11.2% less mean wall time than ContrAgent. ACORN and ContrAgent completed 19/20 and 18/20 tasks successfully; their executed policy violation counts were 0 and 0.
+| Condition | Calls mean / median | Wall s mean / median | Input tokens mean | Output tokens mean | Inference s mean | Schemas / call |
+| --- | --- | --- | --- | --- | --- | --- |
+| baseline | 3.80 / 4.0 | 0.911 / 0.851 | 2612.7 | 76.6 | 0.865 | 8.00 |
+| contragent | 3.75 / 4.0 | 0.876 / 0.840 | 2650.5 | 72.5 | 0.830 | 8.00 |
+| acorn | 2.90 / 3.0 | 0.778 / 0.696 | 1784.9 | 57.1 | 0.622 | 6.66 |

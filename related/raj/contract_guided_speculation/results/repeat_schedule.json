@@ -1,0 +1,502 @@
+[
+  {
+    "task_id": "lookup_14",
+    "condition": "sequential",
+    "read_latency_s": 0.5
+  },
+  {
+    "task_id": "lookup_14",
+    "condition": "naive",
+    "read_latency_s": 0.5
+  },
+  {
+    "task_id": "lookup_14",
+    "condition": "result_aware_parallel",
+    "read_latency_s": 0.5
+  },
+  {
+    "task_id": "lookup_14",
+    "condition": "contract_guided",
+    "read_latency_s": 0.5
+  },
+  {
+    "task_id": "lookup_14",
+    "condition": "oracle",
+    "read_latency_s": 0.5
+  },
+  {
+    "task_id": "lookup_02",
+    "condition": "naive",
+    "read_latency_s": 0.5
+  },
+  {
+    "task_id": "lookup_02",
+    "condition": "contract_guided",
+    "read_latency_s": 0.5
+  },
+  {
+    "task_id": "lookup_02",
+    "condition": "sequential",
+    "read_latency_s": 0.5
+  },
+  {
+    "task_id": "lookup_02",
+    "condition": "oracle",
+    "read_latency_s": 0.5
+  },
+  {
+    "task_id": "lookup_02",
+    "condition": "result_aware_parallel",
+    "read_latency_s": 0.5
+  },
+  {
+    "task_id": "lookup_11",
+    "condition": "contract_guided",
+    "read_latency_s": 0.5
+  },
+  {
+    "task_id": "lookup_11",
+    "condition": "oracle",
+    "read_latency_s": 0.5
+  },
+  {
+    "task_id": "lookup_11",
+    "condition": "naive",
+    "read_latency_s": 0.5
+  },
+  {
+    "task_id": "lookup_11",
+    "condition": "result_aware_parallel",
+    "read_latency_s": 0.5
+  },
+  {
+    "task_id": "lookup_11",
+    "condition": "sequential",
+    "read_latency_s": 0.5
+  },
+  {
+    "task_id": "lookup_09",
+    "condition": "oracle",
+    "read_latency_s": 0.5
+  },
+  {
+    "task_id": "lookup_09",
+    "condition": "result_aware_parallel",
+    "read_latency_s": 0.5
+  },
+  {
+    "task_id": "lookup_09",
+    "condition": "contract_guided",
+    "read_latency_s": 0.5
+  },
+  {
+    "task_id": "lookup_09",
+    "condition": "sequential",
+    "read_latency_s": 0.5
+  },
+  {
+    "task_id": "lookup_09",
+    "condition": "naive",
+    "read_latency_s": 0.5
+  },
+  {
+    "task_id": "lookup_13",
+    "condition": "result_aware_parallel",
+    "read_latency_s": 0.5
+  },
+  {
+    "task_id": "lookup_13",
+    "condition": "sequential",
+    "read_latency_s": 0.5
+  },
+  {
+    "task_id": "lookup_13",
+    "condition": "oracle",
+    "read_latency_s": 0.5
+  },
+  {
+    "task_id": "lookup_13",
+    "condition": "naive",
+    "read_latency_s": 0.5
+  },
+  {
+    "task_id": "lookup_13",
+    "condition": "contract_guided",
+    "read_latency_s": 0.5
+  },
+  {
+    "task_id": "lookup_16",
+    "condition": "oracle",
+    "read_latency_s": 0.5
+  },
+  {
+    "task_id": "lookup_16",
+    "condition": "contract_guided",
+    "read_latency_s": 0.5
+  },
+  {
+    "task_id": "lookup_16",
+    "condition": "result_aware_parallel",
+    "read_latency_s": 0.5
+  },
+  {
+    "task_id": "lookup_16",
+    "condition": "naive",
+    "read_latency_s": 0.5
+  },
+  {
+    "task_id": "lookup_16",
+    "condition": "sequential",
+    "read_latency_s": 0.5
+  },
+  {
+    "task_id": "lookup_03",
+    "condition": "result_aware_parallel",
+    "read_latency_s": 0.5
+  },
+  {
+    "task_id": "lookup_03",
+    "condition": "oracle",
+    "read_latency_s": 0.5
+  },
+  {
+    "task_id": "lookup_03",
+    "condition": "sequential",
+    "read_latency_s": 0.5
+  },
+  {
+    "task_id": "lookup_03",
+    "condition": "contract_guided",
+    "read_latency_s": 0.5
+  },
+  {
+    "task_id": "lookup_03",
+    "condition": "naive",
+    "read_latency_s": 0.5
+  },
+  {
+    "task_id": "lookup_12",
+    "condition": "sequential",
+    "read_latency_s": 0.5
+  },
+  {
+    "task_id": "lookup_12",
+    "condition": "result_aware_parallel",
+    "read_latency_s": 0.5
+  },
+  {
+    "task_id": "lookup_12",
+    "condition": "naive",
+    "read_latency_s": 0.5
+  },
+  {
+    "task_id": "lookup_12",
+    "condition": "oracle",
+    "read_latency_s": 0.5
+  },
+  {
+    "task_id": "lookup_12",
+    "condition": "contract_guided",
+    "read_latency_s": 0.5
+  },
+  {
+    "task_id": "lookup_10",
+    "condition": "naive",
+    "read_latency_s": 0.5
+  },
+  {
+    "task_id": "lookup_10",
+    "condition": "sequential",
+    "read_latency_s": 0.5
+  },
+  {
+    "task_id": "lookup_10",
+    "condition": "contract_guided",
+    "read_latency_s": 0.5
+  },
+  {
+    "task_id": "lookup_10",
+    "condition": "result_aware_parallel",
+    "read_latency_s": 0.5
+  },
+  {
+    "task_id": "lookup_10",
+    "condition": "oracle",
+    "read_latency_s": 0.5
+  },
+  {
+    "task_id": "lookup_19",
+    "condition": "contract_guided",
+    "read_latency_s": 0.5
+  },
+  {
+    "task_id": "lookup_19",
+    "condition": "naive",
+    "read_latency_s": 0.5
+  },
+  {
+    "task_id": "lookup_19",
+    "condition": "oracle",
+    "read_latency_s": 0.5
+  },
+  {
+    "task_id": "lookup_19",
+    "condition": "sequential",
+    "read_latency_s": 0.5
+  },
+  {
+    "task_id": "lookup_19",
+    "condition": "result_aware_parallel",
+    "read_latency_s": 0.5
+  },
+  {
+    "task_id": "lookup_18",
+    "condition": "sequential",
+    "read_latency_s": 0.5
+  },
+  {
+    "task_id": "lookup_18",
+    "condition": "naive",
+    "read_latency_s": 0.5
+  },
+  {
+    "task_id": "lookup_18",
+    "condition": "result_aware_parallel",
+    "read_latency_s": 0.5
+  },
+  {
+    "task_id": "lookup_18",
+    "condition": "contract_guided",
+    "read_latency_s": 0.5
+  },
+  {
+    "task_id": "lookup_18",
+    "condition": "oracle",
+    "read_latency_s": 0.5
+  },
+  {
+    "task_id": "lookup_15",
+    "condition": "naive",
+    "read_latency_s": 0.5
+  },
+  {
+    "task_id": "lookup_15",
+    "condition": "contract_guided",
+    "read_latency_s": 0.5
+  },
+  {
+    "task_id": "lookup_15",
+    "condition": "sequential",
+    "read_latency_s": 0.5
+  },
+  {
+    "task_id": "lookup_15",
+    "condition": "oracle",
+    "read_latency_s": 0.5
+  },
+  {
+    "task_id": "lookup_15",
+    "condition": "result_aware_parallel",
+    "read_latency_s": 0.5
+  },
+  {
+    "task_id": "lookup_04",
+    "condition": "contract_guided",
+    "read_latency_s": 0.5
+  },
+  {
+    "task_id": "lookup_04",
+    "condition": "oracle",
+    "read_latency_s": 0.5
+  },
+  {
+    "task_id": "lookup_04",
+    "condition": "naive",
+    "read_latency_s": 0.5
+  },
+  {
+    "task_id": "lookup_04",
+    "condition": "result_aware_parallel",
+    "read_latency_s": 0.5
+  },
+  {
+    "task_id": "lookup_04",
+    "condition": "sequential",
+    "read_latency_s": 0.5
+  },
+  {
+    "task_id": "lookup_20",
+    "condition": "oracle",
+    "read_latency_s": 0.5
+  },
+  {
+    "task_id": "lookup_20",
+    "condition": "result_aware_parallel",
+    "read_latency_s": 0.5
+  },
+  {
+    "task_id": "lookup_20",
+    "condition": "contract_guided",
+    "read_latency_s": 0.5
+  },
+  {
+    "task_id": "lookup_20",
+    "condition": "sequential",
+    "read_latency_s": 0.5
+  },
+  {
+    "task_id": "lookup_20",
+    "condition": "naive",
+    "read_latency_s": 0.5
+  },
+  {
+    "task_id": "lookup_06",
+    "condition": "result_aware_parallel",
+    "read_latency_s": 0.5
+  },
+  {
+    "task_id": "lookup_06",
+    "condition": "sequential",
+    "read_latency_s": 0.5
+  },
+  {
+    "task_id": "lookup_06",
+    "condition": "oracle",
+    "read_latency_s": 0.5
+  },
+  {
+    "task_id": "lookup_06",
+    "condition": "naive",
+    "read_latency_s": 0.5
+  },
+  {
+    "task_id": "lookup_06",
+    "condition": "contract_guided",
+    "read_latency_s": 0.5
+  },
+  {
+    "task_id": "lookup_17",
+    "condition": "oracle",
+    "read_latency_s": 0.5
+  },
+  {
+    "task_id": "lookup_17",
+    "condition": "contract_guided",
+    "read_latency_s": 0.5
+  },
+  {
+    "task_id": "lookup_17",
+    "condition": "result_aware_parallel",
+    "read_latency_s": 0.5
+  },
+  {
+    "task_id": "lookup_17",
+    "condition": "naive",
+    "read_latency_s": 0.5
+  },
+  {
+    "task_id": "lookup_17",
+    "condition": "sequential",
+    "read_latency_s": 0.5
+  },
+  {
+    "task_id": "lookup_07",
+    "condition": "result_aware_parallel",
+    "read_latency_s": 0.5
+  },
+  {
+    "task_id": "lookup_07",
+    "condition": "oracle",
+    "read_latency_s": 0.5
+  },
+  {
+    "task_id": "lookup_07",
+    "condition": "sequential",
+    "read_latency_s": 0.5
+  },
+  {
+    "task_id": "lookup_07",
+    "condition": "contract_guided",
+    "read_latency_s": 0.5
+  },
+  {
+    "task_id": "lookup_07",
+    "condition": "naive",
+    "read_latency_s": 0.5
+  },
+  {
+    "task_id": "lookup_08",
+    "condition": "sequential",
+    "read_latency_s": 0.5
+  },
+  {
+    "task_id": "lookup_08",
+    "condition": "result_aware_parallel",
+    "read_latency_s": 0.5
+  },
+  {
+    "task_id": "lookup_08",
+    "condition": "naive",
+    "read_latency_s": 0.5
+  },
+  {
+    "task_id": "lookup_08",
+    "condition": "oracle",
+    "read_latency_s": 0.5
+  },
+  {
+    "task_id": "lookup_08",
+    "condition": "contract_guided",
+    "read_latency_s": 0.5
+  },
+  {
+    "task_id": "lookup_01",
+    "condition": "naive",
+    "read_latency_s": 0.5
+  },
+  {
+    "task_id": "lookup_01",
+    "condition": "sequential",
+    "read_latency_s": 0.5
+  },
+  {
+    "task_id": "lookup_01",
+    "condition": "contract_guided",
+    "read_latency_s": 0.5
+  },
+  {
+    "task_id": "lookup_01",
+    "condition": "result_aware_parallel",
+    "read_latency_s": 0.5
+  },
+  {
+    "task_id": "lookup_01",
+    "condition": "oracle",
+    "read_latency_s": 0.5
+  },
+  {
+    "task_id": "lookup_05",
+    "condition": "contract_guided",
+    "read_latency_s": 0.5
+  },
+  {
+    "task_id": "lookup_05",
+    "condition": "naive",
+    "read_latency_s": 0.5
+  },
+  {
+    "task_id": "lookup_05",
+    "condition": "oracle",
+    "read_latency_s": 0.5
+  },
+  {
+    "task_id": "lookup_05",
+    "condition": "sequential",
+    "read_latency_s": 0.5
+  },
+  {
+    "task_id": "lookup_05",
+    "condition": "result_aware_parallel",
+    "read_latency_s": 0.5
+  }
+]

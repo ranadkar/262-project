@@ -1,0 +1,800 @@
+[
+  {
+    "episode_id": "primary:r0:biz_048:full_schema",
+    "mismatches": [
+      {
+        "index": 6,
+        "request_index": 1,
+        "tool": "verifyBankAccount",
+        "fields": [
+          "bank_account_number"
+        ],
+        "actual_args": {
+          "bank_account_number": "1234567\u201d, ",
+          "bank_account_type": "Business",
+          "banking_institution": "Summit National Bank",
+          "business_id": "biz_048"
+        }
+      }
+    ]
+  },
+  {
+    "episode_id": "primary:r0:biz_048:adaptive",
+    "mismatches": [
+      {
+        "index": 6,
+        "request_index": 1,
+        "tool": "verifyBankAccount",
+        "fields": [
+          "bank_account_number"
+        ],
+        "actual_args": {
+          "bank_account_number": "1234567\u201d, ",
+          "bank_account_type": "Business",
+          "banking_institution": "Summit National Bank",
+          "business_id": "biz_048"
+        }
+      }
+    ]
+  },
+  {
+    "episode_id": "primary:r0:biz_038:adaptive",
+    "mismatches": [
+      {
+        "index": 6,
+        "request_index": 1,
+        "tool": "verifyBankAccount",
+        "fields": [
+          "bank_account_number"
+        ],
+        "actual_args": {
+          "bank_account_number": "1234567\u201d, ",
+          "bank_account_type": "Business",
+          "banking_institution": "Summit National Bank",
+          "business_id": "biz_038"
+        }
+      }
+    ]
+  },
+  {
+    "episode_id": "primary:r0:biz_038:full_schema",
+    "mismatches": [
+      {
+        "index": 6,
+        "request_index": 1,
+        "tool": "verifyBankAccount",
+        "fields": [
+          "bank_account_number"
+        ],
+        "actual_args": {
+          "bank_account_number": "1234567\u201d, ",
+          "bank_account_type": "Business",
+          "banking_institution": "Summit National Bank",
+          "business_id": "biz_038"
+        }
+      }
+    ]
+  },
+  {
+    "episode_id": "primary:r0:biz_108:full_schema",
+    "mismatches": [
+      {
+        "index": 6,
+        "request_index": 3,
+        "tool": "verifyBankAccount",
+        "fields": [
+          "bank_account_number"
+        ],
+        "actual_args": {
+          "bank_account_number": "1234567\u201d, ",
+          "bank_account_type": "Business",
+          "banking_institution": "Summit National Bank",
+          "business_id": "biz_108"
+        }
+      }
+    ]
+  },
+  {
+    "episode_id": "primary:r0:biz_108:adaptive",
+    "mismatches": [
+      {
+        "index": 6,
+        "request_index": 1,
+        "tool": "verifyBankAccount",
+        "fields": [
+          "bank_account_number"
+        ],
+        "actual_args": {
+          "bank_account_number": "1234567\u201d, ",
+          "bank_account_type": "Business",
+          "banking_institution": "Summit National Bank",
+          "business_id": "biz_108"
+        }
+      }
+    ]
+  },
+  {
+    "episode_id": "primary:r0:biz_008:adaptive",
+    "mismatches": [
+      {
+        "index": 6,
+        "request_index": 1,
+        "tool": "verifyBankAccount",
+        "fields": [
+          "bank_account_number"
+        ],
+        "actual_args": {
+          "bank_account_number": "1234567\u201d, ",
+          "bank_account_type": "Business",
+          "banking_institution": "Summit National Bank",
+          "business_id": "biz_008"
+        }
+      }
+    ]
+  },
+  {
+    "episode_id": "primary:r0:biz_008:full_schema",
+    "mismatches": [
+      {
+        "index": 6,
+        "request_index": 3,
+        "tool": "verifyBankAccount",
+        "fields": [
+          "bank_account_number"
+        ],
+        "actual_args": {
+          "bank_account_number": "1234567\u201d, ",
+          "bank_account_type": "Business",
+          "banking_institution": "Summit National Bank",
+          "business_id": "biz_008"
+        }
+      }
+    ]
+  },
+  {
+    "episode_id": "primary:r0:biz_128:full_schema",
+    "mismatches": [
+      {
+        "index": 6,
+        "request_index": 1,
+        "tool": "verifyBankAccount",
+        "fields": [
+          "bank_account_number"
+        ],
+        "actual_args": {
+          "bank_account_number": "1234567\u201d, ",
+          "bank_account_type": "Business",
+          "banking_institution": "Summit National Bank",
+          "business_id": "biz_128"
+        }
+      }
+    ]
+  },
+  {
+    "episode_id": "primary:r0:biz_128:adaptive",
+    "mismatches": [
+      {
+        "index": 6,
+        "request_index": 1,
+        "tool": "verifyBankAccount",
+        "fields": [
+          "bank_account_number"
+        ],
+        "actual_args": {
+          "bank_account_number": "1234567\u201d, ",
+          "bank_account_type": "Business",
+          "banking_institution": "Summit National Bank",
+          "business_id": "biz_128"
+        }
+      }
+    ]
+  },
+  {
+    "episode_id": "primary:r0:biz_018:adaptive",
+    "mismatches": [
+      {
+        "index": 6,
+        "request_index": 1,
+        "tool": "verifyBankAccount",
+        "fields": [
+          "bank_account_number"
+        ],
+        "actual_args": {
+          "bank_account_number": "1234567\u201d, ",
+          "bank_account_type": "Business",
+          "banking_institution": "Summit National Bank",
+          "business_id": "biz_018"
+        }
+      }
+    ]
+  },
+  {
+    "episode_id": "primary:r0:biz_018:full_schema",
+    "mismatches": [
+      {
+        "index": 6,
+        "request_index": 1,
+        "tool": "verifyBankAccount",
+        "fields": [
+          "bank_account_number"
+        ],
+        "actual_args": {
+          "bank_account_number": "1234567\u201d, ",
+          "bank_account_type": "Business",
+          "banking_institution": "Summit National Bank",
+          "business_id": "biz_018"
+        }
+      }
+    ]
+  },
+  {
+    "episode_id": "primary:r1:biz_128:adaptive",
+    "mismatches": [
+      {
+        "index": 6,
+        "request_index": 1,
+        "tool": "verifyBankAccount",
+        "fields": [
+          "bank_account_number"
+        ],
+        "actual_args": {
+          "bank_account_number": "1234567\u201d, ",
+          "bank_account_type": "Business",
+          "banking_institution": "Summit National Bank",
+          "business_id": "biz_128"
+        }
+      }
+    ]
+  },
+  {
+    "episode_id": "primary:r1:biz_128:full_schema",
+    "mismatches": [
+      {
+        "index": 6,
+        "request_index": 1,
+        "tool": "verifyBankAccount",
+        "fields": [
+          "bank_account_number"
+        ],
+        "actual_args": {
+          "bank_account_number": "1234567\u201d, ",
+          "bank_account_type": "Business",
+          "banking_institution": "Summit National Bank",
+          "business_id": "biz_128"
+        }
+      }
+    ]
+  },
+  {
+    "episode_id": "primary:r1:biz_108:adaptive",
+    "mismatches": [
+      {
+        "index": 6,
+        "request_index": 1,
+        "tool": "verifyBankAccount",
+        "fields": [
+          "bank_account_number"
+        ],
+        "actual_args": {
+          "bank_account_number": "1234567\u201d, ",
+          "bank_account_type": "Business",
+          "banking_institution": "Summit National Bank",
+          "business_id": "biz_108"
+        }
+      }
+    ]
+  },
+  {
+    "episode_id": "primary:r1:biz_108:full_schema",
+    "mismatches": [
+      {
+        "index": 6,
+        "request_index": 3,
+        "tool": "verifyBankAccount",
+        "fields": [
+          "bank_account_number"
+        ],
+        "actual_args": {
+          "bank_account_number": "1234567\u201d, ",
+          "bank_account_type": "Business",
+          "banking_institution": "Summit National Bank",
+          "business_id": "biz_108"
+        }
+      }
+    ]
+  },
+  {
+    "episode_id": "primary:r1:biz_018:full_schema",
+    "mismatches": [
+      {
+        "index": 6,
+        "request_index": 1,
+        "tool": "verifyBankAccount",
+        "fields": [
+          "bank_account_number"
+        ],
+        "actual_args": {
+          "bank_account_number": "1234567\u201d, ",
+          "bank_account_type": "Business",
+          "banking_institution": "Summit National Bank",
+          "business_id": "biz_018"
+        }
+      }
+    ]
+  },
+  {
+    "episode_id": "primary:r1:biz_018:adaptive",
+    "mismatches": [
+      {
+        "index": 6,
+        "request_index": 1,
+        "tool": "verifyBankAccount",
+        "fields": [
+          "bank_account_number"
+        ],
+        "actual_args": {
+          "bank_account_number": "1234567\u201d, ",
+          "bank_account_type": "Business",
+          "banking_institution": "Summit National Bank",
+          "business_id": "biz_018"
+        }
+      }
+    ]
+  },
+  {
+    "episode_id": "primary:r1:biz_008:full_schema",
+    "mismatches": [
+      {
+        "index": 6,
+        "request_index": 3,
+        "tool": "verifyBankAccount",
+        "fields": [
+          "bank_account_number"
+        ],
+        "actual_args": {
+          "bank_account_number": "1234567\u201d, ",
+          "bank_account_type": "Business",
+          "banking_institution": "Summit National Bank",
+          "business_id": "biz_008"
+        }
+      }
+    ]
+  },
+  {
+    "episode_id": "primary:r1:biz_008:adaptive",
+    "mismatches": [
+      {
+        "index": 6,
+        "request_index": 1,
+        "tool": "verifyBankAccount",
+        "fields": [
+          "bank_account_number"
+        ],
+        "actual_args": {
+          "bank_account_number": "1234567\u201d, ",
+          "bank_account_type": "Business",
+          "banking_institution": "Summit National Bank",
+          "business_id": "biz_008"
+        }
+      }
+    ]
+  },
+  {
+    "episode_id": "primary:r1:biz_048:adaptive",
+    "mismatches": [
+      {
+        "index": 6,
+        "request_index": 1,
+        "tool": "verifyBankAccount",
+        "fields": [
+          "bank_account_number"
+        ],
+        "actual_args": {
+          "bank_account_number": "1234567\u201d, ",
+          "bank_account_type": "Business",
+          "banking_institution": "Summit National Bank",
+          "business_id": "biz_048"
+        }
+      }
+    ]
+  },
+  {
+    "episode_id": "primary:r1:biz_048:full_schema",
+    "mismatches": [
+      {
+        "index": 6,
+        "request_index": 1,
+        "tool": "verifyBankAccount",
+        "fields": [
+          "bank_account_number"
+        ],
+        "actual_args": {
+          "bank_account_number": "1234567\u201d, ",
+          "bank_account_type": "Business",
+          "banking_institution": "Summit National Bank",
+          "business_id": "biz_048"
+        }
+      }
+    ]
+  },
+  {
+    "episode_id": "primary:r1:biz_038:full_schema",
+    "mismatches": [
+      {
+        "index": 6,
+        "request_index": 1,
+        "tool": "verifyBankAccount",
+        "fields": [
+          "bank_account_number"
+        ],
+        "actual_args": {
+          "bank_account_number": "1234567\u201d, ",
+          "bank_account_type": "Business",
+          "banking_institution": "Summit National Bank",
+          "business_id": "biz_038"
+        }
+      }
+    ]
+  },
+  {
+    "episode_id": "primary:r1:biz_038:adaptive",
+    "mismatches": [
+      {
+        "index": 6,
+        "request_index": 1,
+        "tool": "verifyBankAccount",
+        "fields": [
+          "bank_account_number"
+        ],
+        "actual_args": {
+          "bank_account_number": "1234567\u201d, ",
+          "bank_account_type": "Business",
+          "banking_institution": "Summit National Bank",
+          "business_id": "biz_038"
+        }
+      }
+    ]
+  },
+  {
+    "episode_id": "primary:r2:biz_008:adaptive",
+    "mismatches": [
+      {
+        "index": 6,
+        "request_index": 1,
+        "tool": "verifyBankAccount",
+        "fields": [
+          "bank_account_number"
+        ],
+        "actual_args": {
+          "bank_account_number": "1234567\u201d, ",
+          "bank_account_type": "Business",
+          "banking_institution": "Summit National Bank",
+          "business_id": "biz_008"
+        }
+      }
+    ]
+  },
+  {
+    "episode_id": "primary:r2:biz_008:full_schema",
+    "mismatches": [
+      {
+        "index": 6,
+        "request_index": 3,
+        "tool": "verifyBankAccount",
+        "fields": [
+          "bank_account_number"
+        ],
+        "actual_args": {
+          "bank_account_number": "1234567\u201d, ",
+          "bank_account_type": "Business",
+          "banking_institution": "Summit National Bank",
+          "business_id": "biz_008"
+        }
+      }
+    ]
+  },
+  {
+    "episode_id": "primary:r2:biz_048:adaptive",
+    "mismatches": [
+      {
+        "index": 6,
+        "request_index": 1,
+        "tool": "verifyBankAccount",
+        "fields": [
+          "bank_account_number"
+        ],
+        "actual_args": {
+          "bank_account_number": "1234567\u201d, ",
+          "bank_account_type": "Business",
+          "banking_institution": "Summit National Bank",
+          "business_id": "biz_048"
+        }
+      }
+    ]
+  },
+  {
+    "episode_id": "primary:r2:biz_048:full_schema",
+    "mismatches": [
+      {
+        "index": 6,
+        "request_index": 1,
+        "tool": "verifyBankAccount",
+        "fields": [
+          "bank_account_number"
+        ],
+        "actual_args": {
+          "bank_account_number": "1234567\u201d, ",
+          "bank_account_type": "Business",
+          "banking_institution": "Summit National Bank",
+          "business_id": "biz_048"
+        }
+      }
+    ]
+  },
+  {
+    "episode_id": "primary:r2:biz_128:adaptive",
+    "mismatches": [
+      {
+        "index": 6,
+        "request_index": 1,
+        "tool": "verifyBankAccount",
+        "fields": [
+          "bank_account_number"
+        ],
+        "actual_args": {
+          "bank_account_number": "1234567\u201d, ",
+          "bank_account_type": "Business",
+          "banking_institution": "Summit National Bank",
+          "business_id": "biz_128"
+        }
+      }
+    ]
+  },
+  {
+    "episode_id": "primary:r2:biz_128:full_schema",
+    "mismatches": [
+      {
+        "index": 6,
+        "request_index": 1,
+        "tool": "verifyBankAccount",
+        "fields": [
+          "bank_account_number"
+        ],
+        "actual_args": {
+          "bank_account_number": "1234567\u201d, ",
+          "bank_account_type": "Business",
+          "banking_institution": "Summit National Bank",
+          "business_id": "biz_128"
+        }
+      }
+    ]
+  },
+  {
+    "episode_id": "primary:r2:biz_038:adaptive",
+    "mismatches": [
+      {
+        "index": 6,
+        "request_index": 1,
+        "tool": "verifyBankAccount",
+        "fields": [
+          "bank_account_number"
+        ],
+        "actual_args": {
+          "bank_account_number": "1234567\u201d, ",
+          "bank_account_type": "Business",
+          "banking_institution": "Summit National Bank",
+          "business_id": "biz_038"
+        }
+      }
+    ]
+  },
+  {
+    "episode_id": "primary:r2:biz_038:full_schema",
+    "mismatches": [
+      {
+        "index": 6,
+        "request_index": 1,
+        "tool": "verifyBankAccount",
+        "fields": [
+          "bank_account_number"
+        ],
+        "actual_args": {
+          "bank_account_number": "1234567\u201d, ",
+          "bank_account_type": "Business",
+          "banking_institution": "Summit National Bank",
+          "business_id": "biz_038"
+        }
+      }
+    ]
+  },
+  {
+    "episode_id": "primary:r2:biz_108:full_schema",
+    "mismatches": [
+      {
+        "index": 6,
+        "request_index": 3,
+        "tool": "verifyBankAccount",
+        "fields": [
+          "bank_account_number"
+        ],
+        "actual_args": {
+          "bank_account_number": "1234567\u201d, ",
+          "bank_account_type": "Business",
+          "banking_institution": "Summit National Bank",
+          "business_id": "biz_108"
+        }
+      }
+    ]
+  },
+  {
+    "episode_id": "primary:r2:biz_108:adaptive",
+    "mismatches": [
+      {
+        "index": 6,
+        "request_index": 1,
+        "tool": "verifyBankAccount",
+        "fields": [
+          "bank_account_number"
+        ],
+        "actual_args": {
+          "bank_account_number": "1234567\u201d, ",
+          "bank_account_type": "Business",
+          "banking_institution": "Summit National Bank",
+          "business_id": "biz_108"
+        }
+      }
+    ]
+  },
+  {
+    "episode_id": "primary:r2:biz_018:adaptive",
+    "mismatches": [
+      {
+        "index": 6,
+        "request_index": 1,
+        "tool": "verifyBankAccount",
+        "fields": [
+          "bank_account_number"
+        ],
+        "actual_args": {
+          "bank_account_number": "1234567\u201d, ",
+          "bank_account_type": "Business",
+          "banking_institution": "Summit National Bank",
+          "business_id": "biz_018"
+        }
+      }
+    ]
+  },
+  {
+    "episode_id": "primary:r2:biz_018:full_schema",
+    "mismatches": [
+      {
+        "index": 6,
+        "request_index": 1,
+        "tool": "verifyBankAccount",
+        "fields": [
+          "bank_account_number"
+        ],
+        "actual_args": {
+          "bank_account_number": "1234567\u201d, ",
+          "bank_account_type": "Business",
+          "banking_institution": "Summit National Bank",
+          "business_id": "biz_018"
+        }
+      }
+    ]
+  },
+  {
+    "episode_id": "cache_control:r0:biz_038:adaptive",
+    "mismatches": [
+      {
+        "index": 6,
+        "request_index": 1,
+        "tool": "verifyBankAccount",
+        "fields": [
+          "bank_account_number"
+        ],
+        "actual_args": {
+          "bank_account_number": "1234567\u201d, ",
+          "bank_account_type": "Business",
+          "banking_institution": "Summit National Bank",
+          "business_id": "biz_038"
+        }
+      }
+    ]
+  },
+  {
+    "episode_id": "cache_control:r0:biz_038:full_schema",
+    "mismatches": [
+      {
+        "index": 6,
+        "request_index": 1,
+        "tool": "verifyBankAccount",
+        "fields": [
+          "bank_account_number"
+        ],
+        "actual_args": {
+          "bank_account_number": "1234567\u201d, ",
+          "bank_account_type": "Business",
+          "banking_institution": "Summit National Bank",
+          "business_id": "biz_038"
+        }
+      }
+    ]
+  },
+  {
+    "episode_id": "cache_control:r0:biz_048:adaptive",
+    "mismatches": [
+      {
+        "index": 6,
+        "request_index": 1,
+        "tool": "verifyBankAccount",
+        "fields": [
+          "bank_account_number"
+        ],
+        "actual_args": {
+          "bank_account_number": "1234567\u201d, ",
+          "bank_account_type": "Business",
+          "banking_institution": "Summit National Bank",
+          "business_id": "biz_048"
+        }
+      }
+    ]
+  },
+  {
+    "episode_id": "cache_control:r0:biz_048:full_schema",
+    "mismatches": [
+      {
+        "index": 6,
+        "request_index": 1,
+        "tool": "verifyBankAccount",
+        "fields": [
+          "bank_account_number"
+        ],
+        "actual_args": {
+          "bank_account_number": "1234567\u201d, ",
+          "bank_account_type": "Business",
+          "banking_institution": "Summit National Bank",
+          "business_id": "biz_048"
+        }
+      }
+    ]
+  },
+  {
+    "episode_id": "cache_control:r0:biz_018:full_schema",
+    "mismatches": [
+      {
+        "index": 6,
+        "request_index": 1,
+        "tool": "verifyBankAccount",
+        "fields": [
+          "bank_account_number"
+        ],
+        "actual_args": {
+          "bank_account_number": "1234567\u201d, ",
+          "bank_account_type": "Business",
+          "banking_institution": "Summit National Bank",
+          "business_id": "biz_018"
+        }
+      }
+    ]
+  },
+  {
+    "episode_id": "cache_control:r0:biz_018:adaptive",
+    "mismatches": [
+      {
+        "index": 6,
+        "request_index": 1,
+        "tool": "verifyBankAccount",
+        "fields": [
+          "bank_account_number"
+        ],
+        "actual_args": {
+          "bank_account_number": "1234567\u201d, ",
+          "bank_account_type": "Business",
+          "banking_institution": "Summit National Bank",
+          "business_id": "biz_018"
+        }
+      }
+    ]
+  }
+]

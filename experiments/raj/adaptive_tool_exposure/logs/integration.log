@@ -1,0 +1,17 @@
+Exact-prefix cache validation and reset passed
+PILOT biz_002 name_masked_approx official False complete False args_errors 2 calls 3 None
+PILOT biz_002 full_schema official True complete True args_errors 0 calls 4 None
+PILOT biz_002 adaptive official True complete True args_errors 0 calls 4 None
+PILOT biz_003 name_masked_approx official False complete False args_errors 2 calls 3 None
+PILOT biz_003 full_schema official False complete False args_errors 0 calls 4 None
+PILOT biz_003 adaptive official False complete False args_errors 0 calls 4 None
+PILOT biz_004 name_masked_approx official False complete False args_errors 2 calls 2 None
+PILOT biz_004 full_schema official False complete True args_errors 0 calls 4 None
+PILOT biz_004 adaptive official False complete True args_errors 0 calls 4 None
+Traceback (most recent call last):
+  File "/home/raj/capstone/experiments/adaptive_tool_exposure/run.py", line 396, in <module>
+    main()
+  File "/home/raj/capstone/experiments/adaptive_tool_exposure/run.py", line 366, in main
+    assert all(any(e["workflow_complete"] for e in pilots if e["strategy"] == s) for s in STRATEGIES), "Each strategy must demonstrate a complete official workflow before measurement"
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Each strategy must demonstrate a complete official workflow before measurement

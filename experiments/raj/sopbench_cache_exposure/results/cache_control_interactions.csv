@@ -1,0 +1,15 @@
+left,right,metric,tasks,cached_contrast_minus_uncached_contrast,ci_low,ci_high
+cumulative_tools,dynamic_mask,wall_s,10,-0.7286041498998884,-2.3773171446501236,1.3818043635465378
+cumulative_tools,dynamic_mask,prefill_tokens,10,-12767.6,-16124.135,-9362.735
+cumulative_tools,dynamic_mask,prompt_ms,10,-1524.47985,-1933.8303525,-1108.9840250000002
+cumulative_tools,dynamic_mask,generation_ms,10,797.6962999999998,-764.9964499999999,3000.687942499999
+cumulative_tools,dynamic_mask,llm_calls,10,0.0,-0.6,0.6
+cumulative_tools,dynamic_mask,official_success,10,0.0,0.0,0.0
+cumulative_tools,dynamic_mask,correct_completed_compliant,10,0.1,0.0,0.3
+fixed_append_hint,dynamic_mask,wall_s,10,-2.130966493150163,-3.0960507515866498,-1.4366254242273213
+fixed_append_hint,dynamic_mask,prefill_tokens,10,-16948.9,-20663.184999999998,-13339.9725
+fixed_append_hint,dynamic_mask,prompt_ms,10,-2143.4841499999998,-2623.1236874999995,-1677.5696599999999
+fixed_append_hint,dynamic_mask,generation_ms,10,10.28020000000006,-567.11207625,407.5768999999999
+fixed_append_hint,dynamic_mask,llm_calls,10,0.2,-0.4,0.8
+fixed_append_hint,dynamic_mask,official_success,10,0.1,-0.2,0.4
+fixed_append_hint,dynamic_mask,correct_completed_compliant,10,0.1,-0.2,0.4

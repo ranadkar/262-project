@@ -1,0 +1,11 @@
+--- experiment1/run_episode
++++ experiment2/run_episode
+@@ -3,7 +3,7 @@
+     session = Session()
+     registry = session.registry
+     guard = ContrAgent(agent_id="agent", config=ROOT / "policy.yaml") if condition == "contragent" else None
+-    ctl = acorn.Controller(shared_library or library(), tools=registry, control_mode="full", cache=False) if condition == "acorn" else None
++    ctl = acorn.Controller(shared_library or library(), tools=registry, control_mode={"mask_only": "mask", "acorn_full": "full"}[condition], cache=False) if condition in ("mask_only", "acorn_full") else None
+     messages = [{"role": "user", "content": task["prompt"]}]
+     turns, attempts = [], []
+     model_start = len(model.records)
