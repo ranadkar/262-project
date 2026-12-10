@@ -172,7 +172,7 @@ def exposure():
     save(fig, "tool_exposure_example")
 
 
-def interaction():
+def interaction_values():
     files = {
         "a": REUSE / "phaseA_episodes.jsonl.gz",
         "b": TOOL_COUNT / "results/cells/4b_STEP_M_native_na_mps.jsonl.gz",
@@ -205,7 +205,11 @@ def interaction():
         raise ValueError("The paired interaction differs from the saved analysis")
     counts = [sum(data[arm].values()) for arm in "abcd"]
     print(f"Mac factorial ok counts: {counts}, n={n}; paired interaction {effect}")
+    return counts, effect
 
+
+def interaction():
+    counts, effect = interaction_values()
     fig, ax = plt.subplots(figsize=(WIDTH, 4.05))
     fig.subplots_adjust(left=0.15, right=0.947, top=0.80, bottom=0.255)
     heading(fig, "Name masking helped with full schemas",
@@ -235,7 +239,7 @@ def interaction():
     save(fig, "name_mask_interaction")
 
 
-def customer_service():
+def customer_service_values():
     arms = ("dynamic_mask", "fixed_append_hint")
     timings = defaultdict(dict)
     for row in load_csv(CUSTOMER / "episode_metrics.csv"):
@@ -270,7 +274,11 @@ def customer_service():
     faster, slower, tied = (int(np.sum(mask)) for mask in (estimates < 0, estimates > 0, estimates == 0))
     print(f"Customer Service delta {avg:+.6f} s [{low:+.6f}, {high:+.6f}]; "
           f"{slower} slower, {faster} faster, {tied} tied")
+    return estimates, avg, low, high, faster, slower, tied
 
+
+def customer_service():
+    estimates, avg, low, high, faster, slower, tied = customer_service_values()
     fig, ax = plt.subplots(figsize=(WIDTH, 4.35))
     fig.subplots_adjust(left=0.14, right=0.95, bottom=0.255, top=0.75)
     heading(fig, "Where Customer Service got slower",
