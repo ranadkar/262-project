@@ -36,7 +36,7 @@
 #v(19pt)
 #line(length: 100%, stroke: 2.5pt + gold)
 #v(22pt)
-#text(size: 34pt)[An agent must verify identity before issuing a refund. Its next call after the refund must send the receipt.]
+#text(size: 34pt)[How much does runtime verification cost, and how does tool exposure affect agent efficiency and task success?]
 #v(25pt)
 
 #grid(
@@ -45,6 +45,8 @@
   align: top + left,
   [
     = Refund workflow
+    The agent verifies identity before issuing a refund, then sends the receipt on its next call.
+
     The prompt controls which tool descriptions the model sees. A decode-time mask controls which tool names it can generate, so #code[issue_refund] can be visible while its name is blocked before verification.
     #v(12pt)
     #set table(
@@ -71,7 +73,7 @@
       )
     ]
     #v(8pt)
-    #note[Abbreviated prompts at the same recorded refund transition.]
+    #note[Recorded refund transition with abbreviated prompts.]
     #v(17pt)
     #divider
     #v(11pt)
@@ -117,13 +119,18 @@
   ],
   [
     = Tool-name masking
-    #note[Same 60 live Amazon SOP-Bench tasks and native tool catalogs · One Qwen3-4B attempt per task in each of four conditions]
+    #note[60 Amazon SOP-Bench tasks, each run once under four conditions with Qwen3-4B.]
     #v(20pt)
     #image("graphics/name-mask.svg", width: 11.2in, alt: "Graded report-step success for changing schemas is 47 with the mask off and 46 on. For full schemas it rises from 43 to 60.")
     #v(4pt)
     #note[The mask’s benefit was 30 percentage points greater with full schemas than with changing schemas (95% paired interval +18.3 to +41.7 points).]
     #v(12pt)
     A graded success means reaching the report step with all contracts met and a matching grade. The benchmark adapter can fill in the final submission.
+    #v(24pt)
+    #divider
+    #v(11pt)
+    == Conclusion
+    In our experiments, incremental verification was inexpensive. Tool exposure changed inference cost and interacted with name masking to affect task success.
   ],
 )
 
