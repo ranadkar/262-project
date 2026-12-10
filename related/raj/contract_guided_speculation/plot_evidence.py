@@ -156,7 +156,7 @@ def plot_timeline():
         Patch(color=TOOL_COLOR, label="Ordinary tool"),
         Patch(color=ARMS["contract_guided"][1], label="Speculative read"),
         Patch(facecolor=HTTP_FILL, edgecolor=HTTP_COLOR, hatch="///", label="HTTP window (estimated)"),
-        Line2D([], [], marker="v", color=INK, linestyle="none", label="Contract allows issue"),
+        Line2D([], [], marker="v", color=INK, linestyle="none", label="Contract approves read"),
         Line2D([], [], marker="o", color=INK, markerfacecolor="white",
                linestyle="none", label="Result ready"),
         Line2D([], [], marker="D", color=INK, linestyle="none", label="Result used (estimated)"),
